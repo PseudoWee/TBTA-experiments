@@ -1,6 +1,6 @@
 ---
 name: "presciencelabs"
-description: "Presciencelabs / TBTA / TaBiThA Phase 1 toolkit (one entry point for six skills): encode raw NIV verses into Phase 1 or He1 (niv-to-phase1); review/fix an existing encoding as a Was/Now/Reason table (phase1-encoding-review); draft encodings for verses with no corpus work and log them (phase1-new-verses); get AI-assisted encodings (phase1-ai-assist); call the TaBiThA editor API /check /analyze (tabitha-editor-api); create, update or sync any of these skills or the phase1-handbook (presciencelabs-skill-maintenance). Loads current instructions from GitHub."
+description: "Presciencelabs / TBTA / TaBiThA Phase 1 toolkit (one entry point for seven skills): encode raw NIV verses into Phase 1 or He1 (niv-to-phase1); review/fix an existing encoding as a Was/Now/Reason table (phase1-encoding-review); draft encodings for verses with no corpus work and log them (phase1-new-verses); get AI-assisted encodings (phase1-ai-assist); call the TaBiThA editor API /check /analyze (tabitha-editor-api); round-trip a verse's Phase 2 encoding back to Phase 1 and classify differences, Experiment 3 (phase2-to-phase1); create, update or sync any of these skills or the phase1-handbook (presciencelabs-skill-maintenance). Loads current instructions from GitHub."
 ---
 
 # Presciencelabs router
