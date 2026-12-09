@@ -19,6 +19,7 @@ source of truth, and rules live in `phase1-handbook/`.
 | `phase1-new-verses` | draft encodings for verses with no prior corpus work and log them to the Phase 1 Encoding Watch dashboard |
 | `phase1-ai-assist` | get an AI-suggested encoding for a raw NIV verse from the TaBiThA editor's AI-assist |
 | `tabitha-editor-api` | validate / analyze / backtranslate encodings with the TaBiThA Editor API (/check, /analyze), singly or in batches |
+| `phase2-to-phase1` | Experiment 3: rebuild Phase 1 from a verse's Phase 2 tree, back-translate both and classify the differences |
 | `presciencelabs-skill-maintenance` | create, update, fix or sync any of these skills or the handbook |
 
 More than one can apply (e.g. encode, then check, then review). Load each one
