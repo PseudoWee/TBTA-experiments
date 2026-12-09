@@ -1,6 +1,6 @@
 ---
 name: "presciencelabs"
-description: "Presciencelabs / TBTA / TaBiThA Phase 1 toolkit (one entry point for six skills): encode raw NIV verses into Phase 1 or He1 (niv-to-phase1); review/fix an existing encoding as a Was/Now/Reason table (phase1-encoding-review); draft encodings for verses with no corpus work and log them (phase1-new-verses); get AI-assisted encodings (phase1-ai-assist); call the TaBiThA editor API /check /analyze (tabitha-editor-api); create, update or sync any of these skills or the phase1-handbook (presciencelabs-skill-maintenance). Loads current instructions from GitHub."
+description: "Presciencelabs / TBTA / TaBiThA Phase 1 toolkit (one entry point for seven skills): encode raw NIV verses into Phase 1 or He1 (niv-to-phase1); review/fix an existing encoding as a Was/Now/Reason table (phase1-encoding-review); draft encodings for verses with no corpus work and log them (phase1-new-verses); get AI-assisted encodings (phase1-ai-assist); call the TaBiThA editor API /check /analyze (tabitha-editor-api); round-trip a verse's Phase 2 encoding back to Phase 1 and classify differences, Experiment 3 (phase2-to-phase1); create, update or sync any of these skills or the phase1-handbook (presciencelabs-skill-maintenance). Loads current instructions from GitHub."
 ---
 
 # Presciencelabs router
@@ -19,6 +19,7 @@ source of truth, and rules live in `phase1-handbook/`.
 | `phase1-new-verses` | draft encodings for verses with no prior corpus work and log them to the Phase 1 Encoding Watch dashboard |
 | `phase1-ai-assist` | get an AI-suggested encoding for a raw NIV verse from the TaBiThA editor's AI-assist |
 | `tabitha-editor-api` | validate / analyze / backtranslate encodings with the TaBiThA Editor API (/check, /analyze), singly or in batches |
+| `phase2-to-phase1` | Experiment 3: rebuild Phase 1 from a verse's Phase 2 tree, back-translate both and classify the differences |
 | `presciencelabs-skill-maintenance` | create, update, fix or sync any of these skills or the handbook |
 
 More than one can apply (e.g. encode, then check, then review). Load each one
