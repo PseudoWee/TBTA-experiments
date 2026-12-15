@@ -30,7 +30,16 @@ can compare source and output without looking it up separately.
    `messages` key, `pronoun` included — a walker that only recurses into
    `sub_tokens` silently undercounts errors and warnings, which can make a
    fix look complete (all messages you found are gone) when a pronoun-nested
-   one is still sitting there unseen.
+   one is still sitting there unseen. **A third nesting point is a token's
+   `pairing` sub-object** (any `simple/complex` pairing, e.g. `possessions`
+   inside `things/possessions`): it carries its own `messages[]`, such as
+   `Word must be a level 2 or 3` (checker:built-in:5) on the complex side.
+   Confirmed on 4 of 200 verses (Matthew 19:22, Habakkuk 3:17, Acts 3:21,
+   Proverbs 13:24): the server's top-level `status` said `error` while a
+   `sub_tokens`+`pronoun` walker counted no errors. Recurse generically into
+   every nested dict and list rather than naming keys; the `walk()` helper
+   in `tabitha-editor-api` does this. Cross-check: if your tally finds no
+   errors but `status` is `error`, your walker is missing a nesting point.
 
 2. **Separate root causes from cascades before fixing anything.** The
    checker says so itself: *"because this word is not recognized, errors and
@@ -434,6 +443,20 @@ parenthesis" error paired with a "missing bracket" error on the same
 sentence — that combination usually means parens were used where brackets
 belonged, not that a character is literally missing.
 
+**Before converting to square brackets, ask whether the wrapped content
+modifies something nearby or is a free-standing remark.** A clause meant to
+attach to a host noun or verb gets `[...]`. A standalone aside, such as a
+closing genealogical remark (`(Those men were descendants of Kadmiel and
+Hodaviah.)` in Nehemiah 7:43), must not be bracketed, because that would
+subordinate it into the preceding clause. Give it its own sentence with the
+right aside tag instead (see "Footnote vs. parenthetical comment" below):
+`(comment-begin) ... (comment-end)` when the NIV itself has the words in
+parentheses (as Nehemiah 7:43 does), `(footnote)` only for a translator-added
+note at the end of the verse. Either tag cleared the parenthesis cascade on
+Nehemiah 7:43. Fixing it then unmasked two independent faults on the same
+clause: a bare `descendants` (pair it as `people/descendants`) and a
+checker:17 unrepeated adposition (`of Kadmiel and of Hodaviah`).
+
 ### Quote-clause bracket faults — missing or misordered bracket before a quote (checker:19)
 
 A quoted-speech clause needs a bracket immediately before its opening quote
@@ -489,6 +512,14 @@ register as a real clause tag, the checker never saw `harps`/`lyres` as
 exactly as if used bare. Retagging as `(complex) ... (simple) ...` cleared
 both word-level errors with no other change.
 
+**Retag both sentences of the pair, not only the one carrying `(alt)`.** On
+1 Kings 8:41 the first sentence was untagged and the second carried `(alt)`;
+retagging only the second (`(literal)`) left 2 of the 3 cascade messages (the
+`have and hear` multiple-verb errors). Only tagging both sentences as a valid
+pair cleared all 3. This applies to existing tagged text you are reviewing;
+when drafting new text, do not add `(literal)`/`(dynamic)` at all (see
+`phase1-handbook/04-notation-reference.md` §5.1).
+
 The same run also carried two `checker:5` "multiple verbs" errors — `have
 brought`, `have not seen` — elsewhere in the same verse. Both were pure
 cascade from the `(alt)` fault and nearby glued brackets, not a real problem
@@ -536,6 +567,22 @@ around subject+infinitive) validates clean with no other change. Unlike the
 `let` case above, the bracket already exists — it's just scoped too
 narrowly, excluding the embedded subject.
 
+### Jussive `Let X do Y` (checker:10)
+
+Do not confuse this with the bracket fix above; it takes the opposite fix.
+When `Let` is a third-person or first-person-plural wish (*Let us bring the
+Ark...*), not a grant of permission, adding brackets is wrong. Rewrite it
+with the jussive notation: `X do (jussive) Y`. The checker:10 message states
+this fix itself. Left as `Let us(Israelites) bring the Ark-of-the-Covenant
+...`, 1 Samuel 4:3 threw 5 messages at once: checker:6 (imperative with no
+subject), a built-in:1 "put brackets around the clause after let" error,
+checker:10, a built-in:1 case-frame warning on the patient, and checker:5
+(multiple verbs in the same clause). All 5 cleared together with the
+jussive rewrite. The tell: checker:10 present. If it is, the
+"put brackets after let" message is part of the cascade, not the fix.
+Permission `let` (someone allows someone else to act) still takes
+`let [X to Verb Y]`.
+
 ### A `named X` postmodifier inside `give`'s destination NP
 
 A rule 0.24 `named X` postmodifier breaks `give`'s case-frame validation
@@ -552,6 +599,15 @@ with no other change. The tell is `give`/"does not match any sense" plus
 "requires the patient to immediately follow" errors when the patient
 visibly already follows the verb, which usually means a `named X` clause is
 embedded in the destination rather than a genuine word-order fault.
+
+**The same break fires from `give`'s subject when two coordinated `named X`
+phrases precede the verb.** A single `named X` subject validates (`Our(Paul's)
+Father named God will give peace to you(friends)`), but `Our(Paul's) Father
+named God and the Lord-B named Jesus Christ will give peace ...` throws the
+same "does not match any sense" / "patient must immediately follow" errors.
+Same fix: `Our(Paul's) Father [who is named God] and the Lord-B [who is
+named Jesus Christ] will give ...`. Confirmed on 1 Corinthians 1:3, in both
+of its `(complex)`/`(simple)` sentences.
 
 ### `show` with a bare `that`-clause complement misread as a relative clause
 
@@ -615,6 +671,44 @@ restored. When a preposition throws "does not match any sense," check
 whether its object noun is missing a determiner before concluding the
 preposition's case frame itself is at fault.
 
+### A bracketed `than ...` comparison on a comparative Adjective
+
+`small` (and likely other comparative-capable Adjectives) is ontology-tagged
+"never used predicatively with a different-participant clausal argument" but
+"sometimes used comparatively". Bracketing the whole `than ...` comparison
+makes the checker read it as the Adjective's clausal argument, which its
+grid forbids: `was much smaller [than the amount of money [that those
+people have]]` throws `Incorrect usage of small-A` plus `small-A cannot be
+used with a different-participant patient clause`. Drop only the **outer**
+bracket and keep the inner relative clause bracketed: `was much smaller than
+the amount of money [that those people have]` clears both with an unchanged
+backtranslation (Luke 21:4). When a comparative Adjective throws this error
+on its `than X` argument, try removing that bracket before treating the
+Adjective's case frame as a dead end.
+
+### Unhyphenated `each other` — the cascade hits its own verb
+
+`each other` as two words cascades onto the verb that governs it directly,
+not a later one (the reverse of the `where` cascade above). 1 Samuel 4:6's
+`the Philistines asked each other` threw 3 extra warnings on `asked`/`each`
+(`ask does not match any sense`, `ask can never be used with a predicate
+adjective`); writing `each-other(Philistines)` alone cleared them. The
+stand-alone reciprocal also needs its referent in parentheses. The same
+verse also had a `where`-relativizer cascade landing two clauses downstream
+(on `brought` inside a nested bracket); the two faults were independent, and
+each needed its own fix. Isolate them separately.
+
+### A bare quantifier subject with no head noun
+
+`All of those joined the Israelite leaders` errors on `joined` ("does not
+match any sense"), though the verb is used correctly. Add a head noun:
+`All of those people joined ...` validates clean, as does `Those people
+joined ...` (Nehemiah 10:29). This is a different fault from the "`all`
+before a non-generic Noun" rule below, which is about the noun needing `all
+of`; here there is no noun at all. The tell: a verb throwing a false sense
+error whose subject is a bare demonstrative (`those`/`these`) with nothing
+after it. Add the head noun before suspecting the verb's sense.
+
 ## Recurring failure patterns
 
 Confirmed against the API. Check for these first — they account for most
@@ -659,6 +753,25 @@ on the verb rather than a determiner+adjective construction issue — check
 for an untagged adjective right after `some` before concluding the verb
 itself is broken.
 
+### Repeat the adposition before each coordinated noun (checker:17)
+
+`Repeat the adposition before a coordinated noun.` As mechanical as `all of`,
+and consistently in the top 5–10 rules (17 occurrences in 15 verses in the
+2026-11-30 200-verse run; 14 in the run before). It is not tied to any verb
+or preposition, and fires on proper and common nouns alike (Darda, Hamath,
+Beth-Millo, Talmon; villages, people, things, spirit, line, pool). Scan every
+coordinated noun phrase for a single adposition governing two separately
+headed conjuncts, and repeat it before each:
+
+| Was | Now |
+|---|---|
+| `between the dead and the living` | `between the dead and between the living` |
+| `of Kadmiel and Hodaviah` | `of Kadmiel and of Hodaviah` |
+| `search for Paul and Silas` | `search for Paul and for Silas` |
+
+Confirmed by isolation on a minimal `stood between the dead people and the
+living people` carrier: the warning fires, and repeating `between` clears it.
+
 ### Level-2/3 word used bare (rule 0.2)
 
 By far the most common error in the corpus — **85 of 241 errors** in the
@@ -684,13 +797,14 @@ The repeat offenders, with the fix each takes:
 | `neighbor` | `person [who lives near X]` — no pairing exists | — |
 | `paralyzed X` | `X [that is not able [to move X's legs]]` | — |
 | `statue` | `model/statue`, or `object [that has the shape of X]` | — |
-| `disciple` | `man [who follows-B _routinely Jesus]` | — |
+| `disciple` | `person [who follows-B _routinely Jesus//Christ]`; for `X's disciple`, `person [who follows-B _routinely X]` | — |
 | `teacher` | `master/teacher`, or `person [who teaches-A things _generic to people _generic]` | — |
 | `redeem` | `buy/redeem` (also `save`, `protect`, `defend`) | — |
 | `ancestor` | `father/ancestor`, `person/ancestor` or `parent/ancestor` | — |
 | `descendant` | `person/descendant`, `son/descendant` or `child/descendant` — but use `Son-of-David` for that case | — |
 | `vision` | `dream/vision` or `picture/vision`; some cases need a full rewrite instead | — |
 | `apostle` (L3) | explicate as `man [that Jesus sent to people _genericOptional [so that that man would be Jesus's representative]]`, then pair with `representative` or `leader` | — |
+| `apostle` inside a pronoun referent (`you(apostles)`, `your(apostles')`) | `men` / `men's` — a referent is one level-0/1 token, so no pairing or explication fits; the ontology's own hint endorses `men` for the apostles (Luke 9:5: 8 errors to `ok`) | — |
 | `scripture` | `God's book` (singular; a theta grid rule handles the plural) | — |
 | `chariot` | `vehicle/wagon of war` (note the order — adjusted from `war vehicle/wagon` for the P2) | — |
 | `sacrifice` (Noun) | `animal/sacrifice`, `gift/sacrifice`, or explicate as `animal [that a person gives to God//Yahweh [so that the priest would kill that animal]]` | — |
@@ -754,6 +868,16 @@ When one L2 word repeats across a verse — `neighbor's` fires six times in
 Exodus 20:17 — the explication has to be written out in full at every
 occurrence. That is one table row, and the verbosity is by design; do not
 collapse it back to the bare word.
+
+**If writing it out in full pushes past the nesting limit**
+(`clause:nesting_depth`, more than 3 levels), still do not abbreviate it,
+because that only trades the warning for a rule 0.2 error. Split the
+offending relative clause out into its own preceding sentence and refer back
+with a bare pronoun. On Judges 1:25, `spy` → `those men [who secretly got
+information [that was about other people]]` repeated inside a `who helped
+X` relative inside an `allowed [...]` bracket tripped the warning; `That man
+helped those men [...]. But those men [...] allowed [that man to leave].`
+kept every explication and cleared it.
 
 ### Malformed pronoun-referent parens
 
@@ -853,6 +977,37 @@ name rather than re-diagnosing from scratch each time:
   equivalent meaning (confirmed on 2 Samuel 21:6). Default to `[in order
   to...]` rather than a bare `[to...]` complement for `choose`, and spot-
   check other election/selection verbs for the same gap.
+- **`learn` takes no bracketed infinitival complement at all; use
+  `learn-how`.** `learn [to understand things]` fails ("does not match any
+  sense" / "cannot be used with a same-participant patient clause") under
+  every bracket scoping, including the `[in-order-to ...]` rewrite the
+  checker suggests. Bare `learn` alone also fails there, so it is not a
+  cascade. `learn-how [to understand things]` validates clean with the same
+  meaning (Proverbs 4:7). Do not treat it as a bracket-scoping problem.
+- **`search` needs `for` before its Patient, repeated before each
+  conjunct.** `[in order to search Paul and Silas]` errors ("does not match
+  any sense"); `search for Paul and Silas` clears that but leaves a
+  checker:17 warning; `search for Paul and for Silas` validates clean
+  (Acts 17:5). The same verse had an unrelated ambiguous-POS warning on
+  `upset`; the two faults were independent and needed isolating separately.
+- **`promise` rejects every infinitival form, including the checker's own
+  suggested rewrites.** `promised [to do X]`, `promised [in-order-to do X]`
+  and `promised [so-that X]` all fail "does not match any sense"; only an
+  explicit Patient-proposition `that`-clause validates: `promised [that those
+  people would do X]` (with or without the modal; Nehemiah 10:29). Unlike
+  `warn` or `ask`, do not assume the checker-suggested fix works here.
+- **`command` rejects a `[to Verb]` patient clause; use the checker's
+  suggested `[in-order-to ...]` / `[so-that ...]` rewrite.** On 1 Kings 13:1
+  `commanded a man of God [to go ...]` errors, and `commanded a man of God
+  [in-order-to go ...]` validates clean with no other change. (The
+  subject-inside-the-bracket fix that works for `tell` above is a plausible
+  alternative but is unconfirmed for `command`.)
+- **`say` has no Source role in any of its seven senses (A–G).** `X said
+  from Y` always errors ("does not match any sense" plus two "unexpected
+  source" messages), whichever sense is picked. Move the source phrase onto
+  the subject noun phrase instead: `a voice said from heaven` → `a voice
+  from heaven said` (Matthew 3:17; this also matches the NIV's own word
+  order).
 
 ### Reused two-word preposition misread as feeding an unrelated verb
 
@@ -884,6 +1039,15 @@ validates clean, taking Exodus 13:13 to `status: ok`. Try the tag on any
 such warning — including `named` in the rule 0.24 construction — before
 concluding it is unavoidable. The one known exception is the distributive
 above, where no tag helps and the clause has to be restructured.
+
+**Resolve every ambiguous-POS warning in a sentence before trusting any
+other message anywhere in that sentence.** The cascade reaches sentence-wide,
+not just within its own clause. In Daniel 7:14 an untagged `honor` produced a
+false checker:17 error on `power` later in the clause. In 1 Kings 6:35 an
+untagged `gold` (4 occurrences) produced three false case-frame errors on
+unrelated verbs across three downstream clauses (`cover ... with`, `cause
+... to be`, `hit ... with a hammer`); tagging `gold _noun` and `flat _adj`
+cleared all three with no other change.
 
 Note the spacing: the tag is a separate token preceded by a space
 (`first _adv`). Attaching it directly to the word (`man-of-God_noun`)

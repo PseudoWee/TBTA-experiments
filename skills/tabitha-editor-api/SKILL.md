@@ -375,11 +375,21 @@ top-level `tokens[].messages` misses most of them:
 
 ```python
 def walk(token):
+    # Messages nest under sub_tokens, but also under a token's `pronoun` and
+    # `pairing` sub-objects. Recurse into every nested dict/list so none is
+    # missed (a sub_tokens-only walker undercounts).
     for m in token.get("messages") or []:
         yield token.get("token", ""), m
-    for sub in token.get("sub_tokens") or []:
-        yield from walk(sub)
+    for key, val in token.items():
+        if key == "messages":
+            continue
+        for child in (val if isinstance(val, list) else [val]):
+            if isinstance(child, dict):
+                yield from walk(child)
 ```
+
+If your tally finds no errors while the top-level `status` is `error`, a
+nesting point is being skipped.
 
 Each message is `{label, severity, message, rule_id}` where `label` is one of
 `error`, `warning`, `suggest`, `info`. Only `error` and `warning` normally

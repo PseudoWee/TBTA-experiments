@@ -20,10 +20,16 @@ def check(text, retries=2, timeout=40):
     return {"error": err}
 
 def walk(token):
+    # Recurse into every nested dict/list: messages also sit under a token's
+    # `pronoun` and `pairing` sub-objects, not only `sub_tokens`.
     for m in token.get("messages") or []:
         yield token.get("token", ""), m
-    for s in token.get("sub_tokens") or []:
-        yield from walk(s)
+    for key, val in token.items():
+        if key == "messages":
+            continue
+        for child in (val if isinstance(val, list) else [val]):
+            if isinstance(child, dict):
+                yield from walk(child)
 
 def messages(result, labels=("error", "warning")):
     return [{"token": tk, **m} for t in result.get("tokens", []) for tk, m in walk(t) if m.get("label") in labels]

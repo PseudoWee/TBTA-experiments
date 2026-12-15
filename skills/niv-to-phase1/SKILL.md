@@ -122,6 +122,20 @@ can compare source and output without looking it up separately.
      for, simply never looked up before the encoding was generated.
    - If the local table and a live lookup disagree, the live lookup wins —
      `complex-terms.md` is a snapshot, not a live mirror.
+   - **Pre-empt these by name; they recur constantly.** `disciple(s)` and
+     `descendant(s)` alone were 26 of 123 `checker:built-in:4` errors in the
+     2026-11-26 200-verse run, the largest error source corpus-wide:
+     - `disciple` → `person [who follows-B _routinely Jesus//Christ]`;
+       `X's disciple` → `person [who follows-B _routinely X]`.
+     - `descendant` → `person/descendant`, `son/descendant` or
+       `child/descendant` by context; `Son-of-David`, not `son/descendant of
+       David`.
+     - `apostle` inside a pronoun referent (`you(apostles)`) → `you(men)`,
+       since a referent must be one level-0/1 token; the ontology's hint for
+       `apostle` endorses `men` for the apostles.
+   - **`hold-up` is not in the ontology at all** (`checker:built-in:7`, not a
+     level problem). For structural support use `support` (support-B, level
+     1): `the beams [that support the floor]` (1 Kings 6:6).
    - **Access note:** hitting these endpoints requires either the Chrome
      browser tool (connected and signed in) or a `web_fetch`-capable
      context where the URL is fetchable. If neither is available, say so
