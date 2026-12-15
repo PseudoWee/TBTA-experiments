@@ -4,7 +4,9 @@ Fetch ONE verse (or a short range) of NIV or NASB from API.Bible by reference.
 Default verse source for the skill (the local docx / get_verse.py is not used).
 
 Usage:
-    export API_BIBLE_KEY=<key>          # never commit or paste the key into files
+    # Key: in a Claude cloud environment with an API.Bible network secret (host rest.api.bible,
+    # header api-key), the proxy adds the key itself and no variable is needed. Elsewhere:
+    #   export API_BIBLE_KEY=<key>      # never commit or paste the key into files
     python get_verse_api.py NIV  "1 Chronicles 10:2"
     python get_verse_api.py NASB "Song of Songs 2:1-3"
     python get_verse_api.py --list-bibles [--lang eng]   # find/verify Bible ids
@@ -72,15 +74,19 @@ def parse_reference(ref):
 
 
 def api_get(path, **params):
+    # API_BIBLE_KEY is optional: when unset, the request goes out without a key so that a
+    # network secret (e.g. a Claude cloud environment's proxy) can attach the api-key header.
     key = os.environ.get("API_BIBLE_KEY")
-    if not key:
-        sys.exit("Set the API_BIBLE_KEY environment variable (do not hard-code the key).")
+    headers = {"api-key": key} if key else {}
     try:
-        r = requests.get(f"{BASE}{path}", headers={"api-key": key}, timeout=30,
+        r = requests.get(f"{BASE}{path}", headers=headers, timeout=30,
                          params={k: v for k, v in params.items() if v is not None})
     except requests.RequestException as e:
         sys.exit(f"Could not reach API.Bible ({e}). If this is a sandbox, allow rest.api.bible.")
     if r.status_code in (401, 403):
+        if not key:
+            sys.exit(f"HTTP {r.status_code}: no key reached API.Bible. Add an API.Bible network secret "
+                     "to the cloud environment, or set API_BIBLE_KEY.")
         sys.exit(f"HTTP {r.status_code}: key invalid or not licensed for this Bible id.")
     if r.status_code == 404:
         sys.exit("HTTP 404: Bible id or passage id not found.")
