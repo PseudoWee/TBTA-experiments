@@ -31,7 +31,6 @@ NIV docx (`get_verse.py`) — it is not a source for this skill. When the user g
 reference (e.g. "1 Chronicles 10:2") rather than pasting the verse, fetch it:
 
 ```
-export API_BIBLE_KEY=<key>      # supplied by the user at run time; never write it into a file or commit it
 python scripts/get_verse_api.py NIV  "<Book> <chapter>:<verse>[-<verse2>]"
 python scripts/get_verse_api.py NASB "<Book> <chapter>:<verse>[-<verse2>]"   # e.g. comparison text for Song of Songs
 python scripts/get_verse_api.py --list-bibles --lang eng   # verify ids / what the key can access
@@ -43,8 +42,12 @@ python scripts/get_verse_api.py --list-bibles --lang eng   # verify ids / what t
 - The NIV is the **2011** text. Older verified-corpus encodings may have been built on
   other wording; if a verse's text differs from a corpus encoding being compared, flag the
   difference rather than silently reconciling it.
-- **The key is secret** (the repo is public). If `API_BIBLE_KEY` isn't set, ask the user for
-  it; never store it in the repo, the skill, project docs or memory, and never echo it back.
+- **The key.** In a Claude cloud environment the key is a network secret on the environment
+  (host `rest.api.bible`, header `api-key`): the proxy adds it, so just run the script, no
+  variable needed. Elsewhere, `export API_BIBLE_KEY=<key>` first. The key is secret (the repo
+  is public): never ask for it in chat, never store it in the repo, the skill, project docs or
+  memory, and never echo it back. If the script reports that no key reached API.Bible, tell
+  the user to add the network secret in the environment's settings.
 - A 401/403 means the key isn't licensed for that Bible. A network error means the sandbox
   doesn't allow `rest.api.bible`: say so and ask the user to paste the verse text directly.
   Never reconstruct verse text from memory.
