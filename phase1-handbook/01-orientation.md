@@ -64,7 +64,7 @@ Key idea: **the checker is the loop's judge, but it is not an oracle.** It valid
 
 ## Philosophy in five sentences
 
-1. **Literal first, dynamic as an alternate.** Represent what the text says; add dynamic/implicit versions so a translator can choose.
+1. **Literal first, dynamic as an alternate.** Represent what the text says; offer dynamic/implicit versions, where they differ meaningfully, so a drafter can choose (untagged separate versions, see file 04 §5.1).
 2. **Simple vocabulary.** Words are simple enough that nearly any language has them, or are paired/explicated to simple ones.
 3. **Unambiguous structure.** Every clause has one verb and an explicit agent; every modifier attaches where you put it (relations modify verbs, so noun-modifiers go in relative clauses).
 4. **Don't hide anything the target language might need.** E.g. no passives without an agent (some languages have no passive), no perfect tense unless "recently" and "previously" both work.

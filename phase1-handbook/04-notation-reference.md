@@ -128,6 +128,8 @@ TBTA has several families of alternates. Use as few as possible — "zero is opt
 
 ### 5.1 Literal / dynamic
 
+**Drafting convention (Jeremiah, 2026-12-15):** when drafting from source versions such as NASB or Easy English, do **not** put `(literal)` or `(dynamic)` in front. Give each as its own untagged version, named by its source in a heading outside the encoding. There can be many versions (Alexander generated 7); drafters decide how to use each one. A straightforward narrative verse (e.g. Isaiah 36:13) does not need a literal and a dynamic pair. The notation below still describes tagged text that already exists.
+
 `(literal)` first, `(dynamic)` second. Either or both may be generated depending on the audience switches (e.g. churched adult vs unchurched children).
 
 Example from Proverbs 26:6 (file 02): `(literal) … drinks violence` vs `(dynamic) … causes himself to have trouble.`

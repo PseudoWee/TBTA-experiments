@@ -256,6 +256,10 @@ change. Always hyphenate `Son-of-God` / `Son-of-Man` and similar
 recognized two-word titles; only an arbitrary descriptive phrase that isn't
 itself an ontology entry needs unhyphenating instead.
 
+**Do not add `(literal)` / `(dynamic)` when drafting.** Give source versions
+(NASB, Easy English, ...) as separate untagged encodings
+(`phase1-handbook/04-notation-reference.md` §5.1).
+
 **`(alt)` specifically means you want a complex/simple alternate reading —
 use `(complex) ... (simple) ...`, not `(alt)`.** There is no generic "here's
 an alternate rendering" tag. The two real alternate-sentence pairs are

@@ -46,7 +46,7 @@ For each verse in the batch:
 2. Draft a Phase 1 encoding following `niv-to-phase1`'s full workflow
  (pronoun elimination, apposition/`named X`, one-verb clauses, word
  complexity checks against the ontology, the mechanical pass), then apply
- the reviewer conventions and the literal/dynamic rule in Step 2a below.
+ the reviewer conventions and the versions rule in Step 2a below.
 3. Validate with `tabitha-editor-api`'s `/check` (load that skill for the
  client code and the browser-UA gotcha). Iterate on the checker's actual
  feedback — don't guess. Watch for the case-frame/bracket-adjacency
@@ -72,7 +72,7 @@ For each verse in the batch:
    (`/examples?concept=`, corpus, parallel books); reuse it and note it in the
    verse log so other drafters see it.
 
-## Step 2a — Reviewer conventions and literal/dynamic pairs
+## Step 2a — Reviewer conventions and versions
 
 These come from reviewer feedback (Isa 24:20 draft review). A first draft that
 is structurally strong (clauses, tense, `_adj`, `bad-B`) still gets revised
@@ -87,53 +87,21 @@ and in the recently revised Luke, so usage is **not fully settled**. Default
 to avoiding it; if a verse genuinely seems to need it, flag it in the batch
 `note` for Richard/Mikayla to confirm rather than silently using it.
 
-### Literal vs dynamic pairs (use for poetry and figurative language)
+### Versions (no `(literal)` / `(dynamic)` tags)
 
-TBTA can carry both readings so field translators can choose, like
-NLT vs KJV vs NASB.
+Reviewer feedback (Jeremiah, 2026-12-15): do not put `(literal)` or
+`(dynamic)` in front of anything you draft. See
+`phase1-handbook/04-notation-reference.md` §5.1.
 
-- **(literal)** = what the text actually says. Any figurative clause, or any
-  clause whose predicate only has its physical sense in the ontology, counts
-  as literal. Test: look up the sense in the ontology. If the definition is
-  the physical sense ("to be heavy" = has weight), using it of sins is
-  literal. Same for "the earth will fall" and "the earth will never rise
-  again".
-- **(dynamic)** = an equivalent encoding of the intended meaning with the
-  figure removed. E.g. literal "the earth's sins became too heavy for the
-  earth" becomes dynamic "the sins of earth's people prevent earth's people
-  from doing the work that God wants them to do, just-like a heavy load
-  prevents a person from moving".
-
-When to produce pairs:
-- Mostly poetry/prophecy (nearly all of Isaiah 24; also Job, Song of Songs,
-  Lamentations, Amos, Zechariah, i.e. most current zero-coverage books) and
-  any verse with metaphor, personification, or idiom.
-- Plain narrative/prose verses need no tags. Don't invent a dynamic version
-  when the literal text already is the intended meaning.
-
-Notation (from the reviewer's own draft):
-- Untagged sentences are shared by both readings.
-- A tag **precedes** the sentence it applies to: `(literal) <sentence>`,
-  `(dynamic) <sentence>`.
-- Literal sentences are grouped, followed by the dynamic sentences that
-  replace them. Pairing is by meaning, not strictly one-to-one (two literal
-  sentences may be answered by two dynamic ones, or one).
-- A literal sentence is still fully encoded Phase 1, not a gloss. Each
-  reading must independently follow every `niv-to-phase1` rule.
-
-Example (Isa 24:20, reviewer's HE1 draft, abridged):
-
-```
-The earth is like a man who is-D drunk _adj and who stumbles when-C
-_implicitSituational he walks. ...
-(literal) For _implicit _conj the earth's sins became too heavy for the earth.
-(dynamic) For _conj _implicit the sins of earth's people prevent earth's
-people from doing the work that God wants them to do just-like a heavy load
-prevents a person from moving.
-(literal) So the earth falls. (literal) And the earth will not rise again.
-(dynamic) The plans of earth's people will fail when they work.
-(dynamic) And those people's plans will never succeed.
-```
+- Each version is a complete, standalone Phase 1 encoding that follows every
+  `niv-to-phase1` rule. Name it by its source (NIV, NASB, Easy English, ...) in
+  a heading or field, never inside the encoding.
+- Easy English is one possible version among many. Generate the versions the
+  sources support and let drafters decide how to use them.
+- A straightforward narrative verse (e.g. Isaiah 36:13) needs one draft, not a
+  literal and a dynamic pair. Add versions where the wording or meaning really
+  differs, typically poetry, prophecy, metaphor or idiom. A version that keeps
+  a figure and one that states its meaning are two versions.
 
 ### Similes: "is like" (house form)
 
@@ -188,19 +156,16 @@ Tested live against `/check` (2026-10-02):
   (`_future`), `_adj` marked, `bad-B` for "sin". The points above refine a
   good draft; they do not replace those basics.
 
-### Validating and logging pairs
+### Validating and logging versions
 
-- Run `/check` on each reading **separately**: strip the `(literal)` /
-  `(dynamic)` tags and validate shared + literal sentences as one text, then
-  shared + dynamic sentences as another. Don't send the annotated string
-  unless you've confirmed `/check` tolerates the tags.
-- In the dashboard doc (Step 3), keep `encoding` as the full annotated text
-  (it renders in the current tab) and add an optional `variants` array per
-  verse: `[{"type":"literal|dynamic","encoding","status","back_translation","messages":[...]}]`.
+- Run `/check` on each version **separately**.
+- In the dashboard doc (Step 3), put the main draft in `encoding` and any other
+  versions in the optional `variants` array:
+  `[{"source":"NASB|Easy English|...","encoding","status","back_translation","messages":[...]}]`.
   The existing tab does not render `variants` yet; until the page HTML is
-  updated, mention the pair in the batch `note`.
-- `/ai-assist/generate` output is a single reading (literal-style). Use it
-  only as the comparison column; don't expect pairs from it.
+  updated, mention the extra versions in the batch `note`.
+- `/ai-assist/generate` output is a single reading. Use it only as the
+  comparison column.
 
 ## Step 3 — log the batch to the dashboard
 
