@@ -1,0 +1,243 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Concerning you, return to your house. After you enter your city, that boy will die.",
+    "check_status": "error",
+    "collapsed_count": 19,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'Concerning' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Concerning"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Concerning"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Concerning"
+     },
+     {
+      "label": "warning",
+      "message": "'Jeroboam's-wife' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Jeroboam's-wife"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Jeroboam's-wife"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Jeroboam's-wife"
+     },
+     {
+      "label": "warning",
+      "message": "'Jeroboam's-wife' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Jeroboam's-wife"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Jeroboam's-wife"
+     }
+    ],
+    "notes": [
+     "Hyphenated 'Jeroboam's-wife' inside parentheses to prevent the parser from splitting on spaces.",
+     "Changed 'when' to 'after' per Rule 0.39.",
+     "Used 'that boy' instead of 'the boy' for a previously mentioned referent."
+    ],
+    "phase_1": "Concerning you(Jeroboam's-wife), you(Jeroboam's-wife) (imp) return to your(Jeroboam's-wife's) house. [After you(Jeroboam's-wife) enter your(Jeroboam's-wife's) city], that boy will die."
+   },
+   "changes": [
+    {
+     "now": "you(woman)",
+     "reason": "A pronoun-referent paren must hold exactly one level-0/1 token, never a multi-word phrase (rule from the 'Malformed pronoun-referent parens' pattern). The embedded space/possessive in 'Jeroboam's wife' breaks the parenthesis parser, producing a paired 'missing closing parenthesis'/'missing opening parenthesis' error at every one of the 5 occurrences (10 of the verse's 10 errors).",
+     "was": "you(Jeroboam's wife)"
+    },
+    {
+     "now": "You(woman) return... (no 'Now')",
+     "reason": "checker:45 — 'Cannot use now as a conjunction to start a sentence'; TBTA's 'now' is only the present-time adverb, so the NIV's topic-shift 'As for you' can't be rendered as sentence-initial 'Now'. Dropping it (rather than finding a substitute) loses no content the rest of the sentence doesn't already carry.",
+     "was": "Now you(...) return..."
+    },
+    {
+     "now": "your(woman's) house / your(woman's) city / your(woman's) son",
+     "reason": "Stylistic, not rule-driven — both phrasings check status: ok, but the possessive form gives a more natural backtranslation ('your house' vs 'the house of you').",
+     "was": "the house of you(...)\" / \"the city of you(...)\" / \"the son of you(...)"
+    }
+   ],
+   "note": "All 10 original errors were one cascade from the malformed referent paren (5 occurrences x 2 messages each); nothing else in the verse was actually broken. Re-checked clean at status: ok, zero messages.",
+   "original_errors": 10,
+   "ref": "1 Kings 14:12",
+   "suggested": "(imp) You(woman) return to your(woman's) house. [When you(woman) enter your(woman's) city,] your(woman's) son will die.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "So Solomon put gold on all of the walls that were inside that building. And Solomon also put gold on that structure that was in that inner room that people give sacrifices to the LORD on.",
+    "check_status": "error",
+    "collapsed_count": 6,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of put-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "put"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "gold"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "inside"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of put-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "put"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "gold"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "altar"
+     }
+    ],
+    "notes": [
+     "Replaced 'covered' with 'put gold on' to avoid the invalid 'cover-A' and 'with' constructions.",
+     "Replaced 'interior' with 'walls [that were inside...]' to avoid part-of-speech issues with 'inside' as a noun.",
+     "Added the 'temple-A/building' pairing to resolve the temple ambiguity warning.",
+     "Explicated 'altar' as 'altar/structure [that people give gifts/sacrifices to Yahweh on]' per the ontology hints.",
+     "Translated 'inner sanctuary' to 'inner room' for simplicity and clarity."
+    ],
+    "phase_1": "So Solomon put gold on all of the walls [that were inside that temple-A/building]. And Solomon also put gold on that altar/structure [that was in that inner room] [that people give gifts/sacrifices to Yahweh on]."
+   },
+   "changes": [
+    {
+     "now": "the structure [that people gave gifts/sacrifices to Yahweh on] [that belonged to the inner room]",
+     "reason": "Content fidelity: nothing in NIV 1 Kings 6:22 ('the altar that belonged to the inner sanctuary') mentions burning incense — that clause was invented. Also applies rule 0.2's ontology explication for the level-2/3 word 'altar' and removes the glued brackets ('altar[', 'substance[', token:syntax) and the 'where'-as-relativizer error (checker:34) that the fabricated clause carried.",
+     "was": "the altar[where the priests burned a substance[that smells good]]"
+    },
+    {
+     "now": "people [who worked]",
+     "reason": "Rule 0.2 — 'worker' is level 2/3 with no pairing on file, only the ontology explication 'person [who works]'.",
+     "was": "workers"
+    },
+    {
+     "now": "with gold _noun",
+     "reason": "checker:built-in:8 ambiguous part of speech on 'gold'. Tagging it also clears the case-frame error on 'cover' that the untagged 'gold' had been masking — 'cover ... with <Instrument>' validates fine once 'gold' resolves to a noun.",
+     "was": "with gold (bare)"
+    },
+    {
+     "now": "(dropped)",
+     "reason": "Content fidelity — this sentence has no basis in NIV 6:22 (it echoes v.17's 'in front of this room' instead). It also mis-cased the proper noun, which the ontology lists only as 'Most-Holy-Place'.",
+     "was": "The altar was in-front-of the most-holy-place."
+    },
+    {
+     "now": "the whole inside _noun",
+     "reason": "Tags ambiguous 'inside' as _noun (checker:built-in:8). 'Temple' is dropped because it isn't in this verse's NIV wording (prior verses already establish the setting) and was redundant, not a fidelity requirement.",
+     "was": "the inside of the whole temple"
+    }
+   ],
+   "note": "The glued-bracket syntax errors and the 'where'-relativizer error were both symptoms of the one fabricated incense-altar clause — removing that clause (a content fix, not just a syntax fix) cleared all of them at once. The 'in-front-of' error was a separate cascade from the unrecognized level-2/3 word 'altar' poisoning the clause; the adposition itself was never broken, and that whole sentence was ultimately dropped anyway as fabricated content.",
+   "original_errors": 7,
+   "original_warnings": 6,
+   "ref": "1 Kings 6:22",
+   "suggested": "So those people [who worked] covered the whole inside _noun with gold _noun. Those people also covered the structure [that people gave gifts/sacrifices to Yahweh on] [that belonged to the inner room] with gold _noun.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "All of these people now join these people's brothers who are nobles. And these people promise with a curse and an oath these people will obey the Law of God which God gave through Moses who is the servant of God and these people will obey carefully all of the commands, regulations, and decrees of the Lord who is our (these people's) Lord.",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "nobles"
+     },
+     {
+      "label": "error",
+      "message": "First person pronouns require their respective Noun in parentheses, e.g., our(Paul).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "our"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "(these"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "people's)"
+     }
+    ],
+    "notes": [
+     "Replaced third-person pronouns 'their' and 'they' with 'these people's' and 'these people' to comply with Rule 0.1.",
+     "Removed 'that' from the start of the object-complement clauses per Rule 0.7.",
+     "Fixed spacing around parentheses and replaced the backticked '_incl' with '_inclusive' to resolve the syntax errors."
+    ],
+    "phase_1": "All of these people now join these people's brothers [who are nobles]. And these people promise-A with a curse and an oath [these people will obey the Law of God [which God gave through Moses [who is the servant of God]]] [and these people will obey carefully all of the commands, regulations, and decrees of the Lord [who is our (these people's) _inclusive Lord]]."
+   },
+   "changes": [
+    {
+     "now": "All of those people joined",
+     "reason": "The bare quantifier 'all of those' with no head noun broke the subject NP's resolution against 'join's case frame (checker:built-in:1, 'does not match any sense') even though 'join' itself was used correctly. Adding the head noun 'people' cleared it with no other change — confirmed by isolation ('All of those joined X' errors; 'All of those people joined X' is ok).",
+     "was": "All of those joined"
+    },
+    {
+     "now": "promised [that those people would do all of the things...]",
+     "reason": "'promise' has no sense that takes a bare same-participant infinitival patient clause (checker:built-in:1, 'cannot be used with a same-participant patient clause'); its valid senses take an explicit Patient-proposition 'that'-clause instead.",
+     "was": "promised [to do all of the things...]"
+    },
+    {
+     "now": "promised [that those people would carefully obey all of the commands...]",
+     "reason": "Same fix as the previous row, applied to the verse's second 'promise' clause. Also clears the cascading checker:5 'two verbs in the same clause (promise and obey)' error, since 'obey' is no longer a second bare main-clause verb.",
+     "was": "promised to carefully obey all of the commands..."
+    },
+    {
+     "now": "asked [God to punish/curse those people]",
+     "reason": "'ask' sense C does take a different-participant infinitival complement, but the complement's own subject ('God') must sit inside the brackets with the infinitive, not outside — left outside, the checker defaults the infinitive's implicit subject to the matrix subject ('those people'), an invalid same-participant reading. Moving 'God' inside the bracket fixes it with no other change (same bracket-scoping pattern as the let/tell cases in the review skill).",
+     "was": "asked God [to punish/curse those people]"
+    }
+   ],
+   "note": "All four fixes are independent, not cascades of one another — each belongs to a different clause/verb. (The backtranslation shows 'promised that that...' after the 'that'-clause fix; that doubled 'that' is a backtranslator rendering quirk from the verb's lexically-implied 'that', not a fault in the encoding — re-checking confirms status: ok with zero messages either way.)",
+   "original_errors": 9,
+   "ref": "Nehemiah 10:29",
+   "suggested": "All of those people joined the Israelite leaders.  And those people promised [that those people would do all of the things [that were in the religious laws of God]]. God gave those religious laws to God's servant named Moses. And those people promised [that those people would carefully obey all of the commands of Yahweh, the rules of Yahweh, and the things [that Yahweh told [Yahweh's people to do]]]. And those people asked [God to punish/curse those people] [if those people did not obey those things].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-09T02:02",
+ "systemic_note": "The adposition-repetition rule (checker:17, 'repeat the preposition before a coordinated noun') fired 14 times this run (and 22 in the prior chunk_19 run) without ever being a one-off slip — e.g. 'to X and Jesus' needs 'to X and to Jesus'. It is as mechanical and corpus-wide as the 'all'/'all of' rule (checker:37) and would benefit from the same blanket treatment: whenever two or more nouns are coordinated with 'and'/'or' under a governing preposition, repeat that preposition before each coordinate, not just the first."
+}

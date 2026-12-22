@@ -1,0 +1,26 @@
+{
+ "clean": 0,
+ "coverage": {
+  "chunk": "chunk_12",
+  "chunk_checked_this_round": 200,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 820,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-09-11T13:55",
+ "n": 200,
+ "seed": 20260911135500,
+ "status_counts": {
+  "error": 0,
+  "ok": 0,
+  "warning": 0
+ },
+ "top_rules": [],
+ "total_errors": 0,
+ "total_warnings": 0,
+ "transport_errors": 200,
+ "verses_with_errors": 0,
+ "verses_with_warnings": 0,
+ "worst": []
+}

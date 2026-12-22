@@ -1,0 +1,197 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Rebekah quickly lowered her jar from her shoulder. And Rebekah said to me, \"Drink. And I will give water to your camels also.\" Therefore I drank. And Rebekah gave water to those camels also.",
+    "check_status": "error",
+    "collapsed_count": 2,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Third person pronouns should be replaced with the Noun they represent, e.g., Paul (instead of her).",
+      "rule_id": "pronoun:built-in:1 - Tag valid pronoun referents and check for invalid ones",
+      "token": "her"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "jar"
+     },
+     {
+      "label": "error",
+      "message": "Third person pronouns should be replaced with the Noun they represent, e.g., Paul (instead of her).",
+      "rule_id": "pronoun:built-in:1 - Tag valid pronoun referents and check for invalid ones",
+      "token": "her"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening bracket somewhere in the following sentence.",
+      "rule_id": "clause:syntax",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of drink-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "drank"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "camels"
+     }
+    ],
+    "notes": [
+     "Replaced third-person pronouns with 'Rebekah' and 'those camels'.",
+     "Added referents for first and second-person pronouns ('me(servant)', 'You(servant)', 'I(Rebekah)', 'your(servant's)', 'I(servant)').",
+     "Converted the imperative 'Drink' to 'You(servant) (imp) drink'.",
+     "Used 'give-A water to' to represent the verb 'water' clearly."
+    ],
+    "phase_1": "Rebekah quickly lowered her(Rebekah's) jar from her(Rebekah's) shoulder. And Rebekah said to me(servant), [\"You(servant) (imp) drink. And I(Rebekah) will give-A water to your(servant's) camels also.\"] Therefore I(servant) drank. And Rebekah gave-A water to those camels also."
+   },
+   "changes": [
+    {
+     "now": "the container/jar",
+     "reason": "`jar` is level 2 — rule 0.2 / checker:built-in:4 allows level 2/3 words only inside a pairing, explication, or complex alternate. The ontology's own `/simplification_hints` for `jar` gives the pairing \"container or pot\"; `container/jar` validates clean (pairing order is simple/complex, rule 0.2).",
+     "was": "the jar"
+    },
+    {
+     "now": "to Rebekah's side",
+     "reason": "`hip` is level 2 (\"(complex) part of the body\") with no pairing or explication recorded in the ontology (checker:built-in:4, empty `/simplification_hints` result); `side` is level 0/1 and carries equivalent meaning in this context, and validates with zero messages.",
+     "was": "to Rebekah's hip"
+    },
+    {
+     "now": "And Rebekah allowed / And Rebekah also said / And Rebekah also poured",
+     "reason": "The first word of every sentence must be capitalized (checker:built-in:0).",
+     "was": "and Rebekah allowed / and Rebekah also said / and Rebekah also poured (3 sentence-initial occurrences)"
+    },
+    {
+     "now": "the container/trough",
+     "reason": "`trough` is level 2 with no recorded pairing in the ontology snapshot; `container/trough` validates clean and keeps \"trough\" visible in the backtranslation (checker:built-in:4).",
+     "was": "the trough (2 occurrences)"
+    },
+    {
+     "now": "your(servant's) animals/camels / my(servant's) animals/camels",
+     "reason": "`camel` is level 2 — the ontology's own hint says \"in most cases you can pair with 'animal'\"; `animal/camel` pluralized as `animals/camels` validates clean and preserves the plural in the backtranslation (checker:built-in:4).",
+     "was": "camels / your(servant's) camels (2 occurrences)"
+    }
+   ],
+   "note": "All five fixes are independent, not cascades of one another — each `checker:built-in:4` hit is its own bare level-2/3 word, and the capitalization errors are a separate, unrelated fault. No residual warnings remain; status is clean ok.",
+   "original_errors": 9,
+   "ref": "Genesis 24:46",
+   "suggested": "Rebekah said, [\"Master, you(servant) (imp) drink this water.\"] Then Rebekah quickly moved the container/jar from Rebekah's shoulder to Rebekah's side. And Rebekah allowed [me(servant) to drink some water]. And Rebekah also said, [\"I(Rebekah) will also pour some water into the container/trough [so that your(servant's) animals/camels may drink water].\"]  So I(servant) drank the water.  And Rebekah also poured water into the container/trough [so that my(servant's) animals/camels could drink water].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "After that, that man who tells God's messages to people went to the road. And that man stood near that road while that man was waiting in order to see the king. That man caused the king to not recognize that man because that man tied a cloth around the head of that man so that the cloth covered the eyes of that man.",
+    "check_status": "error",
+    "collapsed_count": 1,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of so-C. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "so-C"
+     }
+    ],
+    "notes": [
+     "Replaced 'prophet' with the explication 'man [who tells God's messages to people]'.",
+     "Replaced 'waiting for the king' with 'waiting [in-order-to see the king]' because 'wait' does not take a beneficiary.",
+     "Explicated 'disguised himself' as 'caused [the king to not recognize that man]'.",
+     "Replaced 'headband' with 'cloth' and described the action of tying it to cover his eyes."
+    ],
+    "phase_1": "After that, that man [who tells God's messages to people] went to the road. And that man stood near that road [while that man was waiting [in-order-to see the king]]. That man caused [the king to not recognize that man] [because that man tied a cloth around the head of that man [so-C that the cloth covered the eyes of that man]]."
+   },
+   "changes": [
+    {
+     "now": "person [who",
+     "reason": "An opening bracket glued directly to the preceding word is read as part of that token, misparsing the relative clause and throwing a `token:syntax` \"Missing a space before [\" error — a pure typo fix, not a semantic change.",
+     "was": "person[who"
+    },
+    {
+     "now": "that person",
+     "reason": "`prophet` is level 2/3 and cannot be used bare (rule 0.2, checker:built-in:4). The verse already explicates it once at first mention (\"the person [who tells God's messages to people]\"); every later reference should use that same level-0/1 referent noun (`person`), per rule 0.36, instead of repeating the bare complex word.",
+     "was": "that prophet (6 later occurrences)"
+    },
+    {
+     "now": "a cloth/bandage",
+     "reason": "`bandage` is level 2 (checker:built-in:4); the ontology's own `/simplification_hints` pairing for `bandage` is `cloth-A`.",
+     "was": "a bandage"
+    }
+   ],
+   "note": "All 8 original errors trace to just these 3 root faults (1 glued bracket, 6 bare `prophet` mentions, 1 bare `bandage`) — none of them cascade from one another, they're simply repeated occurrences of the same two word-level faults plus one typo. Status is clean ok with no residual warnings.",
+   "original_errors": 8,
+   "ref": "1 Kings 20:38",
+   "suggested": "Then the person [who tells God's messages to people] went.  And that person stood by the road.  That person waited [for the king to pass that person]. That person put a cloth/bandage over the eyes of that person [so-that people could not recognize that person].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "After Jesus took the cup, Jesus thanked God. And Jesus said, \"Take this cup. And divide <<the wine>> that is in this cup among you.\"",
+    "check_status": "error",
+    "collapsed_count": 2,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening bracket somewhere in the following sentence.",
+      "rule_id": "clause:syntax",
+      "token": "["
+     }
+    ],
+    "notes": [
+     "Replaced the pronoun 'he' with 'Jesus' and 'you' with 'you(disciples)'.",
+     "Clarified 'this' as 'this cup' and 'it' as 'the wine [that is in this cup]'.",
+     "Marked 'wine' as implicit since they are dividing the contents of the cup.",
+     "Enclosed subordinate and relative clauses in square brackets.",
+     "Added sense suffixes to verbs (took-A, thanked-A, said-A, take-A, divide-A)."
+    ],
+    "phase_1": "[After Jesus took-A the cup], Jesus thanked-A God. And Jesus said-A, [\"You(disciples) (imp) take-A this cup. And you(disciples) (imp) divide-A the wine _implicit [that is in this cup] among you(disciples).\"]"
+   },
+   "changes": [
+    {
+     "now": "pick-up _past",
+     "reason": "A hyphenated particle verb like `pick-up` must stay as the uninflected stem — checker:30 explicitly forbids inflecting it (\"DO NOT inflect the Verb, e.g. NOT picked-up\"); tense is marked separately with the `_past` tag (same pattern confirmed on `come-out _past`).",
+     "was": "picked up"
+    },
+    {
+     "now": "[\"You(representatives)...",
+     "reason": "The clause bracket must sit immediately before the opening quote mark, not after it (checker:21, \"Expect a [ before a quote\"). The misordering was also cascading into a false \"cannot mark complement clauses as imperative\" error on the `(imp)` tag inside the misread clause — fixing the bracket order cleared both at once.",
+     "was": "\"[You(apostles)..."
+    },
+    {
+     "now": "representative/apostles",
+     "reason": "`apostle` is level 3 (rule 0.2, checker:built-in:4); the ontology's own how-to guidance pairs it with `representative` (or `leader`), which also keeps \"apostles\" visible in the backtranslation.",
+     "was": "apostles (3 occurrences)"
+    },
+    {
+     "now": "divide the wine [that is in this cup] among you(representatives)",
+     "reason": "Content-fidelity check, not a checker rule: the NIV has Jesus telling the Twelve to divide the cup's contents among themselves (\"divide it among you\"), not to share it with him. The existing encoding had silently changed both the verb and the addressee. Restoring the literal wording validates with zero messages and matches the source; this run's independently-generated AI-assist draft for the same verse arrived at the same \"divide ... among you(disciples)\" reading, corroborating that the original encoding had drifted.",
+     "was": "share the wine [that is in this cup] with me(Jesus)"
+    }
+   ],
+   "note": "The bracket-order fault (checker:21) was cascading into the separate `(imp)`/complement-clause error — 2 of the verse's 6 errors traced to that one root cause. The `pick-up` and `apostles` fixes were independent. The `with me` → `among you` content fix was not flagged by the checker at all; it only surfaced from reading the backtranslation against the raw NIV, per the review skill's content-fidelity check. Note the backtranslation still prints \"pick up\" rather than \"picked up\" after the fix — a known backtranslator display gap on `_past`-tagged hyphenated verbs, not a sign the tag didn't take effect.",
+   "original_errors": 6,
+   "original_warnings": 3,
+   "ref": "Luke 22:17",
+   "suggested": "Then Jesus pick-up _past a cup. [After Jesus thanked God] Jesus said to the representative/apostles, [\"You(representatives) (imp) take this cup]. And you(representatives) (imp) divide the wine [that is in this cup] among you(representatives).",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-11-30T02:02",
+ "systemic_note": "The 'adposition must be repeated before a coordinated noun' rule (checker:17) fired 17 times across 15 of this run's 200 verses (5th-ranked rule, up from 14 occurrences/7th-ranked last run) but has no entry yet in the phase1-encoding-review skill's recurring-patterns list. The fix is purely mechanical — repeat the preposition before the second conjunct ('between the dead and between the living', not 'between the dead and the living') — and would be easy to sweep corpus-wide with a targeted search for '<adposition> X and (the|a|...)' patterns that are missing a repeated adposition."
+}

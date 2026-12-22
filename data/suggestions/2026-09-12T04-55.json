@@ -1,0 +1,286 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Therefore swear to me by the LORD that you will be kind to the family of me, because I was kind to you. And give a reliable proof to me.",
+    "check_status": "warning",
+    "collapsed_count": 22,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "plural"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "plural"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'B' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "swear-B"
+     },
+     {
+      "label": "warning",
+      "message": "'swear-B' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "swear-B"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "swear-B"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "swear-B"
+     },
+     {
+      "label": "warning",
+      "message": "'plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "plural"
+     }
+    ],
+    "notes": [
+     "Replaced 'spies' with 'you(plural)' since they are the addressees.",
+     "Omitted 'please' and used the imperative marker '(imp)'.",
+     "Changed 'swear-A' to 'swear-B' which is the correct sense for making an oath.",
+     "Removed 'that' from the complement clause as per the checker's instructions.",
+     "Replaced 'show kindness' with 'be-A kind to' to avoid unrecognized words 'show-A' and 'kindness'.",
+     "Replaced 'have shown' with simple past 'was-A' to avoid auxiliary 'have'.",
+     "Replaced 'Rahab's' with 'the family of me(Rahab)'.",
+     "Changed 'give-A' to 'give-B'.",
+     "Replaced 'one sure sign' with 'a reliable-A proof-A' because 'sign' is not a level 0/1 word and 'one' is not recognized in this context."
+    ],
+    "phase_1": "Therefore you(plural) (imp) swear-B to me(Rahab) by Yahweh [you(plural) will be-A kind to the family of me(Rahab)], because I(Rahab) was-A kind to you(plural). And you(plural) (imp) give-B a reliable-A proof-A to me(Rahab)."
+   },
+   "changes": [
+    {
+     "now": "you(men)",
+     "reason": "A pronoun-referent paren must contain a single level-0/1 word, never a simple/complex PAIRING. 'you(men/spies)' (4 occurrences) instead produced 'Missing a closing parenthesis' plus 'Complex pairings should have the form simple/complex, e.g., follower/disciple' on every occurrence, which cascaded into a spurious 'imperative clause must have an explicit subject' (checker:7) and a false case-frame error on 'protect' (built-in:1). This single fix cleared 15 of the verse's 17 errors and 4 of its 6 warnings as cascade — 'spies' alone can't be used bare in the paren either, since it's level 2/3, so 'men' was chosen.",
+     "was": "you(men/spies)"
+    },
+    {
+     "now": "my(Rahab) family",
+     "reason": "A bare possessive 's on a noun inside a pronoun-referent paren is never recognized by the ontology (checker:built-in:7), cascading into an ambiguous-part-of-speech warning (built-in:8). Dropping the redundant 's inside the paren is the documented fix (recurring pattern logged 2026-09-12T03:55) and backtranslates identically.",
+     "was": "my(Rahab's) family"
+    }
+   ],
+   "note": "Of the verse's original 17 errors and 6 warnings, 15 errors + 4 warnings were pure cascade from the single malformed 'you(men/spies)' referent (repeated 4 times), and 1 more warning pair was cascade from the 'Rahab's' possessive. The 2 remaining warnings ('promise-C' and 'be-Y' have no theta grid information) are the standard acceptable-residual category — nothing to fix, the grid is simply missing upstream.",
+   "original_errors": 17,
+   "original_warnings": 6,
+   "ref": "Joshua 2:12",
+   "suggested": "So (imp) you(men) promise me(Rahab) [that you(men) will be kind to my(Rahab) family [just-like I(Rahab) was kind to you(men)]]. And you(men) (imp) promise Yahweh [that you(men) will be kind to me(Rahab)].  You(men) (imp) prove to me(Rahab) [that you(men) will protect me(Rahab)].",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Because you have examined all possessions of Jacob, which thing have you found that that is the possession of the family of Laban? Put that thing at this place in front of the relatives of Laban and the relatives of Jacob, and those relatives (jussive) judge concerning Jacob and Laban.",
+    "check_status": "error",
+    "collapsed_count": 20,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "examined-A"
+     },
+     {
+      "label": "warning",
+      "message": "'examined-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "examined-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "examined-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "examined-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "possessions-A"
+     },
+     {
+      "label": "warning",
+      "message": "'possessions-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "possessions-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "possessions-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "possessions-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'searched-A' with 'examined-A' to use a standard level 0/1 verb.",
+     "Replaced possessive names (Jacob's, Laban's) with 'of Jacob' and 'of Laban' to avoid unrecognized possessive forms.",
+     "Replaced 'what' with 'which thing-A' as required by the checker.",
+     "Replaced 'belongs-A' with 'is-A the possession-A of' to avoid unrecognized senses.",
+     "Replaced 'household' with 'family-A' to use a level 0/1 noun.",
+     "Replaced 'they' with 'those relatives' to avoid third-person pronouns.",
+     "Replaced 'judge-A' with 'judge-B' and 'between' with 'concerning' to match the ontology's argument structure."
+    ],
+    "phase_1": "Because you(Laban) have examined-A all possessions-A of Jacob, which thing-A have you(Laban) found [that is-A the possession-A of the family-A of Laban]? You(Laban) (imp) put that thing-A at this place in-front-of the relatives of Laban and the relatives of Jacob, and those relatives (jussive) judge-B concerning Jacob and Laban."
+   },
+   "changes": [
+    {
+     "now": "all of the things",
+     "reason": "checker:35, P1 Checklist 0.17 — 'all of' is required before a determined/non-generic noun.",
+     "was": "all the things"
+    },
+    {
+     "now": ". But you",
+     "reason": "checker:built-in:0 — the first word of every sentence must be capitalized.",
+     "was": ". but you (lowercase after period)"
+    },
+    {
+     "now": "a thing",
+     "reason": "checker:14, P1 Checklist section 17 — 'any' is not allowed; use 'a' instead.",
+     "was": "any thing (3 occurrences)"
+    },
+    {
+     "now": "show that thing to us(Jacob)",
+     "reason": "checker:0 — third-person pronouns like 'it' must be replaced with the noun they represent. This also cleared a cascade: 'show' had been flagged with 'does not match any sense in the Ontology' (built-in:1) purely because 'it' broke the argument it was attached to — isolating 'show it to us' vs 'show that thing to us' confirmed the verb error disappears once the pronoun is replaced, with no change to 'show' itself.",
+     "was": "show it to us(Jacob)"
+    },
+    {
+     "now": "your(Laban) relatives / my(Jacob) relatives / Our(Jacob) relatives",
+     "reason": "A bare possessive 's on a noun inside a pronoun-referent paren is never recognized by the ontology (built-in:7), cascading into an ambiguous-part-of-speech warning (built-in:8); the 's is redundant there and drops cleanly.",
+     "was": "your(Laban's) relatives / my(Jacob's) relatives / Our(Jacob's) relatives"
+    }
+   ],
+   "note": "One of the verse's original errors ('show does not match any sense') was pure cascade from the pronoun 'it'; the rest (all/all of, any/a, capitalization, the three bare possessives) were independent, mechanical rule violations. Re-checked clean: status ok, zero remaining messages.",
+   "original_errors": 7,
+   "original_warnings": 9,
+   "ref": "Genesis 31:37",
+   "suggested": "You(Laban) looked at all of the things [that I(Jacob) own]. But you(Laban) did not find a thing [that belongs to you(Laban)]. [If you(Laban) found a thing [that belongs to you(Laban)]] you(Laban) (imp) show that thing to us(Jacob) now. You(Laban) (imp) put that thing in-front-of your(Laban) relatives and in-front-of my(Jacob) relatives now. Our(Jacob) relatives will know [that I(Jacob) did not steal a thing from you(Laban)].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "All of the beasts of the earth, all of the birds of the sky, every creature that moves on the ground, and all of the fish of the sea will be very afraid of you plural. I have given all of those animals to you plural.",
+    "check_status": "error",
+    "collapsed_count": 9,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "beasts"
+     },
+     {
+      "label": "warning",
+      "message": "'you-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "you-plural"
+     },
+     {
+      "label": "error",
+      "message": "First person pronouns require their respective Noun in parentheses, e.g., I(Paul).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "I"
+     },
+     {
+      "label": "warning",
+      "message": "'I' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "I"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "I"
+     },
+     {
+      "label": "warning",
+      "message": "'you-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     }
+    ],
+    "notes": [
+     "Replaced 'wild-animals' with 'beasts' to use a standard TBTA noun.",
+     "Replaced 'fear' and 'be-terrified-of' with 'be very afraid of' to avoid unrecognized words and level errors.",
+     "Replaced 'Noah-and-his-sons' with 'you-plural' to use standard pronouns.",
+     "Replaced 'they' with 'all of those animals' to avoid third-person pronoun errors.",
+     "Simplified 'given into your hands' to 'given... to you-plural' to avoid ontology errors with 'into' and 'control'."
+    ],
+    "phase_1": "All of the beasts of the earth, all of the birds of the sky, every creature [that moves on the ground], and all of the fish of the sea will be very afraid of you-plural. I have given all of those animals to you-plural."
+   },
+   "changes": [
+    {
+     "now": "All of the animals / all of the birds / all of the animals / all of the fish / all of these animals",
+     "reason": "checker:35, P1 Checklist 0.17 — 'all of' is required before a determined/non-generic noun; one rule, five separate sites.",
+     "was": "All the animals / all the birds / all the animals / all the fish / all these animals (5 sites)"
+    },
+    {
+     "now": "that move on the ground",
+     "reason": "built-in:4 — 'crawl' is level 2 as a Verb. /simplification_hints gives the explication 'X goes//moves on X's hands and X's knees', which is written for humans and reads oddly for animals in general; the level-1 head verb 'move' from that same explication validates clean and keeps the clause natural.",
+     "was": "that crawl on the ground"
+    },
+    {
+     "now": "will be afraid of you(Noah)",
+     "reason": "built-in:4 — 'fear' is level 2 as a Verb; the ontology's own explication is 'be afraid of X'.",
+     "was": "will fear you(Noah)"
+    },
+    {
+     "now": "the sons/descendants of Noah",
+     "reason": "Two combined fixes: (a) a bare possessive 's inside a pronoun-referent paren is never recognized by the ontology (built-in:7/8); (b) 'descendant' is level 2 and needs the documented 'son/descendant' pairing (P1 Checklist 0.2). Rewriting as 'the sons/descendants of Noah' clears both at once — and, as a third benefit, also avoids a newly-discovered 'give' theta-grid gap (see systemic note): 'give ... to your(Noah) sons/descendants' fails even after the possessive is fixed, while 'give ... to the sons/descendants of Noah' validates.",
+     "was": "your(Noah's) descendants (2 occurrences)"
+    }
+   ],
+   "note": "The 'give' fault on the second sentence was invisible in the original encoding because the bare-possessive cascade on 'your(Noah's)' was already masking every message in that clause — fixing the possessive alone (to 'your(Noah) sons/descendants') would have surfaced a brand-new 'give' error that wasn't part of the original 9. Rewriting the destination as 'the sons/descendants of Noah' (needed anyway for the descendant pairing) avoids that gap entirely, so the final verse reaches status: ok with nothing residual.",
+   "original_errors": 9,
+   "original_warnings": 6,
+   "ref": "Genesis 9:2",
+   "suggested": "All of the animals [that are on earth], all of the birds [that are in the sky], all of the animals [that move on the ground], and all of the fish [that are in the sea] will be afraid of you(Noah) and the sons/descendants of Noah. I(God) have given all of these animals to you(Noah) and to the sons/descendants of Noah.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-12T04:55",
+ "systemic_note": "Fixing Genesis 9:2's bare-possessive cascade uncovered a new, previously-invisible 'give' theta-grid gap: give's destination argument fails whenever it is a common noun modified directly by a pronoun-referent paren ('to your(X) noun'), independent of conjunction or plurality — confirmed by isolation across several nouns (friend, family, sons/descendants). 'to Noun' (bare proper noun) and 'to the noun of Noun' both validate; only the 'your(X) noun' shape fails. This is a corpus-wide risk anywhere a possessive-pronoun-paren sits directly in give's destination slot, and is fixable by a blanket rewrite to '<noun> of <referent>' rather than case-by-case judgment."
+}

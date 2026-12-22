@@ -1,0 +1,744 @@
+{
+ "by_book": {
+  "1 Chronicles": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "1 Corinthians": {
+   "error": 0,
+   "n": 4,
+   "ok": 3,
+   "warning": 1
+  },
+  "1 John": {
+   "error": 0,
+   "n": 2,
+   "ok": 2,
+   "warning": 0
+  },
+  "1 Kings": {
+   "error": 3,
+   "n": 5,
+   "ok": 2,
+   "warning": 0
+  },
+  "1 Samuel": {
+   "error": 9,
+   "n": 12,
+   "ok": 2,
+   "warning": 1
+  },
+  "1 Thessalonians": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "2 Corinthians": {
+   "error": 0,
+   "n": 2,
+   "ok": 1,
+   "warning": 1
+  },
+  "2 John": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "2 Kings": {
+   "error": 4,
+   "n": 7,
+   "ok": 2,
+   "warning": 1
+  },
+  "2 Peter": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "2 Samuel": {
+   "error": 2,
+   "n": 8,
+   "ok": 4,
+   "warning": 2
+  },
+  "2 Timothy": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Acts": {
+   "error": 4,
+   "n": 9,
+   "ok": 4,
+   "warning": 1
+  },
+  "Daniel": {
+   "error": 2,
+   "n": 3,
+   "ok": 1,
+   "warning": 0
+  },
+  "Deuteronomy": {
+   "error": 0,
+   "n": 8,
+   "ok": 5,
+   "warning": 3
+  },
+  "Ephesians": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Esther": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Exodus": {
+   "error": 3,
+   "n": 5,
+   "ok": 1,
+   "warning": 1
+  },
+  "Ezra": {
+   "error": 3,
+   "n": 4,
+   "ok": 1,
+   "warning": 0
+  },
+  "Galatians": {
+   "error": 1,
+   "n": 4,
+   "ok": 2,
+   "warning": 1
+  },
+  "Genesis": {
+   "error": 17,
+   "n": 23,
+   "ok": 4,
+   "warning": 2
+  },
+  "Habakkuk": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Haggai": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Hebrews": {
+   "error": 1,
+   "n": 3,
+   "ok": 2,
+   "warning": 0
+  },
+  "Isaiah": {
+   "error": 4,
+   "n": 5,
+   "ok": 0,
+   "warning": 1
+  },
+  "James": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "John": {
+   "error": 3,
+   "n": 6,
+   "ok": 3,
+   "warning": 0
+  },
+  "Joshua": {
+   "error": 1,
+   "n": 5,
+   "ok": 2,
+   "warning": 2
+  },
+  "Judges": {
+   "error": 5,
+   "n": 9,
+   "ok": 3,
+   "warning": 1
+  },
+  "Luke": {
+   "error": 7,
+   "n": 11,
+   "ok": 3,
+   "warning": 1
+  },
+  "Malachi": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Mark": {
+   "error": 5,
+   "n": 7,
+   "ok": 1,
+   "warning": 1
+  },
+  "Matthew": {
+   "error": 4,
+   "n": 10,
+   "ok": 4,
+   "warning": 2
+  },
+  "Nahum": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "Nehemiah": {
+   "error": 2,
+   "n": 4,
+   "ok": 1,
+   "warning": 1
+  },
+  "Numbers": {
+   "error": 1,
+   "n": 8,
+   "ok": 3,
+   "warning": 4
+  },
+  "Proverbs": {
+   "error": 3,
+   "n": 10,
+   "ok": 5,
+   "warning": 2
+  },
+  "Psalms": {
+   "error": 2,
+   "n": 5,
+   "ok": 2,
+   "warning": 1
+  },
+  "Revelation": {
+   "error": 0,
+   "n": 3,
+   "ok": 3,
+   "warning": 0
+  },
+  "Romans": {
+   "error": 0,
+   "n": 3,
+   "ok": 2,
+   "warning": 1
+  },
+  "Titus": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  }
+ },
+ "clean": 72,
+ "coverage": {
+  "chunk": "chunk_26",
+  "chunk_checked_this_round": 400,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 10657,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-12-17T02:06",
+ "n": 200,
+ "seed": 20261217,
+ "status_counts": {
+  "error": 96,
+  "ok": 72,
+  "warning": 32
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 113
+   },
+   "count": 113,
+   "rule": "checker:built-in:8"
+  },
+  {
+   "by_label": {
+    "error": 71,
+    "warning": 41
+   },
+   "count": 112,
+   "rule": "checker:built-in:1"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 98
+   },
+   "count": 98,
+   "rule": "checker:built-in:7"
+  },
+  {
+   "by_label": {
+    "error": 75,
+    "warning": 0
+   },
+   "count": 75,
+   "rule": "checker:built-in:4"
+  },
+  {
+   "by_label": {
+    "error": 22,
+    "warning": 0
+   },
+   "count": 22,
+   "rule": "checker:built-in:5"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 14
+   },
+   "count": 14,
+   "rule": "checker:built-in:6"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 13
+   },
+   "count": 13,
+   "rule": "checker:17"
+  },
+  {
+   "by_label": {
+    "error": 13,
+    "warning": 0
+   },
+   "count": 13,
+   "rule": "checker:built-in:0"
+  },
+  {
+   "by_label": {
+    "error": 11,
+    "warning": 0
+   },
+   "count": 11,
+   "rule": "checker:37"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 0
+   },
+   "count": 8,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 6,
+    "warning": 1
+   },
+   "count": 7,
+   "rule": "checker:built-in:2"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 5
+   },
+   "count": 5,
+   "rule": "checker:built-in:9"
+  }
+ ],
+ "total_errors": 229,
+ "total_warnings": 293,
+ "transport_errors": 0,
+ "verses_with_errors": 96,
+ "verses_with_warnings": 88,
+ "worst": [
+  {
+   "bt": "The girls answered the girls' father, \"that Some shepherds chased us. But an Egyptian man helped us. The Egyptian man got water from the well for us. And then that Egyptian man put water in the troughs for our sheep.\"",
+   "enc": "The girls answered the girls' father, \"[Some shepherds chased us(girls)]. But an Egyptian man helped us(girls). The Egyptian man got water from the well for us(girls). And then that Egyptian man put water in the troughs for our(girls') sheep.”",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'answer' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "answered"
+    },
+    {
+     "label": "error",
+     "message": "'answer' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "answered"
+    },
+    {
+     "label": "error",
+     "message": "Missing bracket before an opening quote",
+     "rule_id": "checker:21 - Expect a [ before a quote",
+     "severity": 0,
+     "token": "["
+    }
+   ],
+   "ref": "Exodus 2:19",
+   "status": "error",
+   "warnings": 4
+  },
+  {
+   "bt": "(complex) The LORD almighty says, \"The glory that this temple will have in the future will be greater than the glory that this temple has now.\" (simple) The LORD almighty says, \"This temple will be glorious that more than this temple is glorious now.\" The LORD almighty declare, \"And in this place I will give peace <<to people>>.\"",
+   "enc": "(complex) Yahweh-almighty says, [\"The glory [that this house/temple will have in the future] will be greater than the glory [that this house/temple has now].\"] (simple) Yahweh-almighty says, [\"This house/temple will be wonderful/glorious [more than this house/temple is wonderful/glorious now] .\"] Yahweh-almighty says/declare, [\"And in this place I(Yahweh) will give peace to people _implicit.\"]",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 2 or 3",
+     "rule_id": "checker:built-in:5 - Check word complexity level of complex pairings",
+     "severity": 0,
+     "token": "temple"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "greater"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 2 or 3",
+     "rule_id": "checker:built-in:5 - Check word complexity level of complex pairings",
+     "severity": 0,
+     "token": "temple"
+    }
+   ],
+   "ref": "Haggai 2:9",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "While that daughter in law was dying, the woman who was helping that daughter in law said to that daughter in law, \"Do not worry! You birthed a son!\" But that daughter in law did not listen. And that daughter in law did not speak to that woman.",
+   "enc": "[While that daughter-in-law was dying], the woman [who was helping that daughter-in-law] said to that daughter-in-law, [\"You(daughter-in-law) (imp) do not worry]! You(daughter-in-law) birthed a son!\" But that daughter-in-law did not listen. And that daughter-in-law did not speak to that woman.",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "daughter-in-law"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "daughter-in-law"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "daughter-in-law"
+    }
+   ],
+   "ref": "1 Samuel 4:20",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "<<Some scribes were also there.>> The scribes who were Pharisees saw Jesus eating food with people who do bad actions and people who collect taxes. And those scribes said to the people who follow Jesus, \"Why (rhetorical) does Jesus eat <<food>> with people who collect taxes and people who do bad actions?\" \" Jesus (statement) should not eat <<food>> with people who collect taxes and people who do bad actions!\"",
+   "enc": "Some scribes (implicit-situational) were also there. The scribes [who were Pharisees] saw [Jesus eating food with people [who do bad _morally actions] and people [who collect taxes]]. And those people/scribes said to the people [who follow _routinely Jesus], [\"Why (rhetorical) does Jesus eat food _implicit with people [who collect taxes] and people [who do bad _morally actions]?\"] [\"Jesus (statement) should not eat food _implicit with people [who collect taxes] and people [who do bad _morally actions]!\"]",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'scribes' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "scribes"
+    }
+   ],
+   "ref": "Mark 2:16",
+   "status": "error",
+   "warnings": 8
+  },
+  {
+   "bt": "(paragraph) During the first year that king Cyrus was the king in, king Cyrus wrote a decree that was about God's temple that was in Jerusalem. That decree said, \"The temple <<of God>> be built by people again so that the temple <<of God>> would be a place that people will give sacrifices <<to God>> in. That temple be built by people on the bottom layer of stones of the previous temple. That temple should be 27 meters high and 27 meters wide.",
+   "enc": "_paragraph During the first year [that king Cyrus was the king in], king Cyrus wrote a law/decree [that was about God's house/temple [that was in Jerusalem]]. That law/decree said, [\"The house/temple of God _implicit be built _jussive by people _impliicitActiveAgent again [so that the house/temple of God _implicit would be a place [that people will give gifts/sacrifices to God _implicit in]]]. That house/temple be built _jussive by people _impliicitActiveAgent on the bottom layer of stones of the previous house/temple. That house/temple should be 27/90 meters/cubits high and 27/90 meters/cubits wide.",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 2 or 3",
+     "rule_id": "checker:built-in:5 - Check word complexity level of complex pairings",
+     "severity": 0,
+     "token": "temple"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 2 or 3",
+     "rule_id": "checker:built-in:5 - Check word complexity level of complex pairings",
+     "severity": 0,
+     "token": "temple"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 2 or 3",
+     "rule_id": "checker:built-in:5 - Check word complexity level of complex pairings",
+     "severity": 0,
+     "token": "temple"
+    }
+   ],
+   "ref": "Ezra 6:3",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "(paragraph) Then Jehu left <<Jezreel>>. And Jehu went toward Samaria. Jehu came to Beth Eked that that men who care for sheep had a camp at.",
+   "enc": "_paragraph Then Jehu left Jezreel _implicit. And Jehu went toward Samaria. Jehu came to Beth-Eked [that men [who _routinely care for sheep] had a camp at].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Jehu' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Jehu"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Jehu"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Jehu"
+    }
+   ],
+   "ref": "2 Kings 10:12",
+   "status": "error",
+   "warnings": 12
+  },
+  {
+   "bt": "The LORD lifts poor people from the dirt. And the LORD picks up people who need food from the ashes. The LORD causes poor people to sit with princes. And the LORD gives thrones of honor to poor people. The LORD owns the earth's pillars. And the LORD put the earth on those pillars.",
+   "enc": "Yahweh lifts poor people from the dirt. And Yahweh picks up people [who need food] from the ashes. Yahweh causes [poor people to sit with princes].  And Yahweh gives thrones of honor to poor people. Yahweh owns the earth's pillars. And Yahweh put the earth on those pillars.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "'up' must be hyphenated with the Verb (i.e. pick-up). DO NOT inflect the Verb (e.g. NOT picked-up).",
+     "rule_id": "checker:30 - Check for unhyphenated Verbs with 'up'",
+     "severity": 0,
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "'up' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "up"
+    }
+   ],
+   "ref": "1 Samuel 2:8",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "When Abraham arrived in Gerar, Abraham told the people that Abraham's wife named Sarah was Abraham's sister. Abimelech, who was the king of Gerar, heard about Sarah. so Abimelech commanded some servants to bring Sarah to Abimelech.",
+   "enc": "[When Abraham arrived in Gerar] Abraham told the people [that Abraham's wife named Sarah was Abraham's sister]. Abimelech [who was the king of Gerar] heard about Sarah. so Abimelech commanded some servants [to bring Sarah to Abimelech].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Incorrect usage of arrive-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "arrived"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected patient for arrive-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "Gerar"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "so"
+    }
+   ],
+   "ref": "Genesis 20:2",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "But then I said to those people, \"You know that that we have much trouble. Our enemies destroyed this city. And our enemies burned the gates of the city with fire. Let us build the wall of Jerusalem again. Then we will not be ashamed.\"",
+   "enc": "But then I(Nehemiah) said to those people, [\"You(people) know [that we(Nehemiah) have much trouble]]. Our(Nehemiah's) enemies destroyed this city. And our(Nehemiah's) enemies burned the gates of the city with fire. Let us(Nehemiah) build the wall of Jerusalem again. Then we(Nehemiah) will not  be ashamed.\"",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Cannot use two conjunctions. Pick the one that is most meaningful.",
+     "rule_id": "checker:44 - Cannot have two conjunctions to begin a sentence",
+     "severity": 0,
+     "token": "then"
+    },
+    {
+     "label": "error",
+     "message": "An imperative clause must have an explicit subject.",
+     "rule_id": "checker:6 - Check for an Imperative Verb with no subject at the beginning of a sentence",
+     "severity": 0,
+     "token": "You(X) (imp)"
+    },
+    {
+     "label": "error",
+     "message": "Put brackets around the clause after 'let', e.g. 'let [X do Y]'.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "Let"
+    }
+   ],
+   "ref": "Nehemiah 2:17",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "And say to Ahaz, \"Be careful. (literal) Be quiet. (dynamic) Be calm. Do not be afraid. (literal) Do not allow {the heart of} you to faint because of the fierce anger of <<king>> Rezin, of <<Rezin's army of>> Aram and of the son of Remaliah named <<Pekah>>. (dynamic) Do not be afraid of the fierce anger of <<king>> Rezin, of <<Rezin's army of>> Syria and of the son of Remaliah named <<Pekah>>. For Rezin and the son of Remaliah are pieces of wood that smoke comes from <<but that will not continue to burn>>.",
+   "enc": "And you(Isaiah) (imp) say to Ahaz, [\"You(Ahaz) (imp) be careful]. You(Ahaz) (imp) be calm|quiet. You(Ahaz) (imp) do not be afraid. (literal) You(Ahaz) (imp) do not allow [you(Ahaz) of the heart _literalExpansion to fall-B/faint because of the violent/fierce anger of king _implicit Rezin, of Aram-D of Rezin's army _dynamicExpansion and of the son of Remaliah named _modifiesSon Pekah _implicit]. (dynamic) You(Ahaz) (imp) do not be afraid of the violent/fierce anger of king _implicit Rezin, of Syria-B of Rezin's army _dynamicExpansion and of the son of Remaliah named _modifiesSon Pekah _implicit. For Rezin and the son of Remaliah are-X pieces _dual of wood [that smoke comes from] [but (implicit-situational) that will not continue to burn].",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Remaliah' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Remaliah"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Remaliah"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Remaliah"
+    }
+   ],
+   "ref": "Isaiah 7:4",
+   "status": "error",
+   "warnings": 18
+  },
+  {
+   "bt": "Absalom and all the Israelites said, \"Hushai's plan is better than Ahithophel's plan.\" The LORD caused[ the Israelites to listen to Hushai ][ because the LORD was planning to destroy Absalom.",
+   "enc": "Absalom and all the Israelites said, [\"Hushai’s plan is better than Ahithophel’s plan].\" Yahweh caused[the Israelites to listen to Hushai][because Yahweh was planning [to destroy Absalom]].",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "better"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "caused["
+    }
+   ],
+   "ref": "2 Samuel 17:14",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "Lord, you are always righteous. Please stop being angry with the people who live in Jerusalem. Jerusalem is your city. Jerusalem is your holy place. All the people that live near us hate Jerusalem. And those people hate your people. Those people hate us because our fathers did things that you hate. And those people hate us because we have been evil.",
+   "enc": "Lord, you(Lord) are always righteous. You(Lord) (imp) please stop being angry with the people [who live in Jerusalem]. Jerusalem is your(Lord's) city. Jerusalem is your(Lord's) holy place. All the people [that live near us(people)] hate Jerusalem. And those people hate your(Lord's) people. Those people hate us(people) [because our(people's) fathers did things [that you(Lord) hate]]. And those people hate us(people) [because we(people) have been evil].",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "righteous"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "please"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'be' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "being"
+    }
+   ],
+   "ref": "Daniel 9:16",
+   "status": "error",
+   "warnings": 1
+  }
+ ]
+}

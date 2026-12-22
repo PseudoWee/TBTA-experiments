@@ -1,0 +1,843 @@
+{
+ "clean": 68,
+ "date": "2026-09-09",
+ "n": 200,
+ "seed": 20260909,
+ "status_counts": {
+  "error": 97,
+  "ok": 65,
+  "warning": 38
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 95,
+    "warning": 34
+   },
+   "count": 129,
+   "rule": "checker:built-in:1 - Check Verb argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "warning": 97
+   },
+   "count": 97,
+   "rule": "checker:built-in:8 - Check for words with ambiguous parts of speech"
+  },
+  {
+   "by_label": {
+    "error": 85
+   },
+   "count": 85,
+   "rule": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate"
+  },
+  {
+   "by_label": {
+    "error": 4,
+    "warning": 67
+   },
+   "count": 71,
+   "rule": "checker:built-in:7 - Check ontology status"
+  },
+  {
+   "by_label": {
+    "error": 17,
+    "warning": 13
+   },
+   "count": 30,
+   "rule": "checker:built-in:2 - Check argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "warning": 27
+   },
+   "count": 27,
+   "rule": "checker:built-in:3 - Check if a Verb has no theta grid information"
+  },
+  {
+   "by_label": {
+    "error": 15
+   },
+   "count": 15,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "warning": 10
+   },
+   "count": 10,
+   "rule": "checker:built-in:6 - Warn user if the word's complexity is ambiguous"
+  },
+  {
+   "by_label": {
+    "error": 6
+   },
+   "count": 6,
+   "rule": "checker:35 - Use 'all of' rather than 'all' for non-generic Nouns"
+  },
+  {
+   "by_label": {
+    "error": 6
+   },
+   "count": 6,
+   "rule": "checker:32 - Don't allow 'where' as a relativizer"
+  },
+  {
+   "by_label": {
+    "warning": 4
+   },
+   "count": 4,
+   "rule": "clause:nesting_depth"
+  },
+  {
+   "by_label": {
+    "warning": 3
+   },
+   "count": 3,
+   "rule": "checker:built-in:9 - Check for a relative clause that might supposed to be a complement clause"
+  }
+ ],
+ "total_errors": 241,
+ "total_warnings": 262,
+ "transport_errors": 0,
+ "verses_with_errors": 92,
+ "verses_with_warnings": 89,
+ "worst": [
+  {
+   "bt": "Solomon had many ships[ that that carried goods[ that that people traded. Solomon's ships went to sea with Hiram's ships. The ships returned to Solomon every three years. The ships brought gold, silver, ivory, apes, and peacocks.",
+   "enc": "Solomon had many ships[that carried goods[that people traded]]. Solomon's ships went to sea with Hiram's ships.  The ships returned to Solomon every three years. The ships brought gold, silver, ivory, apes, and peacocks.",
+   "errors": 11,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'have' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "had"
+    },
+    {
+     "label": "error",
+     "message": "'have' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "had"
+    },
+    {
+     "label": "error",
+     "message": "'have' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "many"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of much-many-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "many"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "ships["
+    },
+    {
+     "label": "error",
+     "message": "much-many-A cannot be used with a different-participant patient clause. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "ships["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'carry' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "carried"
+    },
+    {
+     "label": "error",
+     "message": "'carry' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "carried"
+    }
+   ],
+   "ref": "1 Kings 10:22",
+   "status": "error",
+   "warnings": 4
+  },
+  {
+   "bt": "Do not want your neighbor's house. Do not want your neighbor's wife, your neighbor's male servant, or your neighbor's female servant. Do not want your neighbor's ox, or your neighbor's donkey, or a thing that belongs to your neighbor.\"",
+   "enc": "You(Israelites) (imp) do not want your(Israelites') neighbor's house. You(Israelites) (imp) do not want your(Israelites') neighbor's wife, your(Israelites') neighbor's male servant, or your(Israelites') neighbor's female servant. You(Israelites) (imp) do not want your(Israelites') neighbor's ox, or your(Israelites') neighbor's donkey, or a thing [that belongs to your(Israelites') neighbor].\"",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "neighbor's"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "neighbor's"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "neighbor's"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "neighbor's"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "neighbor's"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "ox"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "neighbor's"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "donkey"
+    }
+   ],
+   "ref": "Exodus 20:17",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "(complex) But <<many>> sons of the kingdom of heaven will be forced <<by God>> to leave <<the kingdom>>. (simple) But God will refuse to accept <<many>> Jews, who should be God's people, <<and who refused to accept those people's king, who is God,>>. (literal) Those people will be sent <<by God>> to the dark place that where people will weep and that where people will bite those people's teeth <<because of those people's terrible pain>>. (dynamic) Those people will be sent <<by God>> to the dark place that where people will weep and that where people will much suffer.\"",
+   "enc": "(complex) But many _implicit sons of the kingdom-B of heaven will be forced by God _implicitActiveAgent [to leave the kingdom-B _implicit]. (simple) But God will refuse [to accept many _implicit Jews [who should be God's people] [(implicit-situational) and who refused [to accept those people’s king [_descriptive who is God]]]]. (literal) Those people will be sent by God _implicitActiveAgent to the dark place [where people _generic will cry/weep] [and where people _generic will bite those people's teeth because of those people's terrible pain _implicit]. (dynamic) Those people will be sent by God _implicitActiveAgent to the dark place [where people _generic will cry/weep] [and where people _generic will much suffer].\"",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "Clause nesting depth exceeds 3 levels. Consider reworking the sentence for clarity.",
+     "rule_id": "clause:nesting_depth",
+     "severity": 1,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'send' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "sent"
+    },
+    {
+     "label": "error",
+     "message": "'send' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "sent"
+    },
+    {
+     "label": "error",
+     "message": "'send' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Cannot use 'where' as a relativizer. Use 'the place [that...]' instead.",
+     "rule_id": "checker:32 - Don't allow 'where' as a relativizer",
+     "severity": 0,
+     "token": "where"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'send' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "sent"
+    },
+    {
+     "label": "error",
+     "message": "'send' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "sent"
+    },
+    {
+     "label": "error",
+     "message": "'send' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    }
+   ],
+   "ref": "Matthew 8:12",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "(literal) The path of a lazy person is a row of bushes that have sharp points. (dynamic) The life of a lazy person is like a path of bushes that have sharp points. (literal) But the path of good people is a wide road. (dynamic) But the lives of righteous people are like a wide road <<that people easily travel on>>.",
+   "enc": "_paragraphOrIndent1 (literal) The path of a lazy person _1 is-X a row of bushes [that have sharp points]. (dynamic) The life of a lazy person _2 is like a path of bushes [that have sharp points]. (literal) But the path of good-B _/righteous people _3 is-X a wide road. (dynamic) But the lives of righteous people _4 are like a wide road [that people _5 (implicit-situational) easily travel on].",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'wide' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "wide"
+    },
+    {
+     "label": "error",
+     "message": "'wide' cannot be used attributively. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "wide"
+    },
+    {
+     "label": "error",
+     "message": "'wide' cannot be used attributively. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "road"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "righteous"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'wide' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "wide"
+    },
+    {
+     "label": "error",
+     "message": "'wide' cannot be used attributively. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "wide"
+    },
+    {
+     "label": "error",
+     "message": "'wide' cannot be used attributively. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "road"
+    }
+   ],
+   "ref": "Proverbs 15:19",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Some men brought a man that was not able to move the man's legs to Jesus. These men carried the paralyzed man on a mat to the house that where Jesus was teaching people about God. These men tried to carry the paralyzed man into the house so that Jesus could see the man.",
+   "enc": "Some men brought a man [that was not able [to move the man's legs]] to Jesus. These men carried the paralyzed man on a mat to the house [where Jesus was teaching people about God]. These men tried [to carry the paralyzed man into the house] [so that Jesus could see the man].",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'carry' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "carried"
+    },
+    {
+     "label": "error",
+     "message": "'carry' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "carried"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "paralyzed"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "mat"
+    },
+    {
+     "label": "error",
+     "message": "'carry' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Cannot use 'where' as a relativizer. Use 'the place [that...]' instead.",
+     "rule_id": "checker:32 - Don't allow 'where' as a relativizer",
+     "severity": 0,
+     "token": "where"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "paralyzed"
+    }
+   ],
+   "ref": "Luke 5:18",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "For many years, every person[ who came to Solomon brought a gift to Solomon. Those people brought gifts[ that that were made of silver and gifts[ that that were made of gold. Those people brought robes, weapons, and powder that people put in food so that the food would taste good. Those people also brought horses and mules.",
+   "enc": "For many years, every person[who came to Solomon] brought a gift to Solomon. Those people brought gifts[that were made of silver] and gifts[that were made of gold]. Those people brought robes, weapons, and powder [that people put in food [so that the food would taste good]].  Those people also brought horses and mules.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "For"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "person["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'come' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "came"
+    },
+    {
+     "label": "warning",
+     "message": "'bring-D' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+     "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+     "severity": 1,
+     "token": "brought"
+    },
+    {
+     "label": "warning",
+     "message": "'bring-D' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+     "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+     "severity": 1,
+     "token": "brought"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "gifts["
+    },
+    {
+     "label": "warning",
+     "message": "'be-Y' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+     "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+     "severity": 1,
+     "token": "were"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "silver"
+    }
+   ],
+   "ref": "1 Kings 10:25",
+   "status": "error",
+   "warnings": 8
+  },
+  {
+   "bt": "About twenty years later a man named Tiberius was the emperor of the Roman kingdom. Another man named Pilate was the governor of Judea. A man named Herod was the governor of Galilee. And Herod's brother named Philip was the governor of Iturea and Traconitis. And a man named Lysanias was the governor of Abilene.",
+   "enc": "About twenty years later a man named Tiberius was the emperor of the Roman kingdom. Another man named Pilate was the governor of Judea. A man named Herod was the governor of Galilee. And Herod's brother named Philip was the governor of Iturea and Traconitis. And a man named Lysanias was the governor of Abilene.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The Adjective 'twenty' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "twenty"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "named"
+    },
+    {
+     "label": "warning",
+     "message": "'Tiberius' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Tiberius"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Tiberius"
+    },
+    {
+     "label": "warning",
+     "message": "'be-Y' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+     "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+     "severity": 1,
+     "token": "was"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "emperor"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "kingdom"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. kingdom-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": 1,
+     "token": "kingdom"
+    }
+   ],
+   "ref": "Luke 3:1",
+   "status": "error",
+   "warnings": 6
+  },
+  {
+   "bt": "And Joshua said to those men, \"(imp) You go into the river near the place that where the priests are standing. The priests are holding the ark of the covenant. Then (imp) you find 12 large stones. We will get 12 stones because Israel has 12 tribes. Each of you should carry one stone on your shoulder.",
+   "enc": "And Joshua said to those men, [\"(imp) You(men) go into the river near the place [where the priests are standing]].  The priests are holding the ark-of-the-covenant. Then (imp) you(men) find 12 large stones. We(people) will get 12 stones [because Israel has 12 tribes]. Each of you(man) should carry one stone on your(man's) shoulder.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'go' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "go"
+    },
+    {
+     "label": "error",
+     "message": "'go' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "go"
+    },
+    {
+     "label": "error",
+     "message": "'go' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Cannot use 'where' as a relativizer. Use 'the place [that...]' instead.",
+     "rule_id": "checker:32 - Don't allow 'where' as a relativizer",
+     "severity": 0,
+     "token": "where"
+    },
+    {
+     "label": "error",
+     "message": "The Adjective 'large' is not in the Ontology. Hover over the word for hints from the How-To document.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 0,
+     "token": "large"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'carry' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "carry"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "one"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. stone-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": 1,
+     "token": "stone"
+    }
+   ],
+   "ref": "Joshua 4:5",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "(title) The LORD tells people to build again in Jerusalem the big building that Jews worship God in. (paragraph) In the second year that king Darius ruled <<Persia>> in, on the first day of the sixth month, the LORD spoke words to Zerubbabel through the person named Haggai who told God's messages to people. At that time the son of Shealtiel named Zerubbabel ruled Judah. The LORD also spoke words to the son of Jozadak named Joshua, who was the chiefest priest, through the person named Haggai who told God's messages to people.",
+   "enc": "(title) Yahweh tells people [to build again in Jerusalem the big building [that Jews honor/worship God in]]. _paragraph In the second year [that king Darius ruled Persia-B _implicit in,] on the first day of the sixth month, Yahweh spoke words to Zerubbabel through the person [who told God's messages to people _generic] named Haggai. At that time _significantTime the son of Shealtiel named Zerubbabel ruled Judah. Yahweh also spoke words to the son of Jozadak named Joshua [who was the chiefest priest] through the person [who told God's messages to people _generic] named Haggai.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'tell' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "tells"
+    },
+    {
+     "label": "error",
+     "message": "'tell' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "tells"
+    },
+    {
+     "label": "error",
+     "message": "'tell' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'build' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "build"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'speak' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "spoke"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'speak' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "spoke"
+    }
+   ],
+   "ref": "Haggai 1:1",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Then the king of the south region will be angry. That king will go to the north region in order to fight the king of the north region. The king of the north region will gather a big army. But the king of the south region will defeat the army of the king of the north region.",
+   "enc": "Then the king of the south region will be angry. That king will go to the north region [in order to fight the king of the north region]. The king of the north region will gather a big army. But the king of the south region will defeat the army of the king of the north region.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    }
+   ],
+   "ref": "Daniel 11:11",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "But allow the roots of the tree to be in the ground. Tie the tree with chains of iron and chains of bronze. Allow the dew that comes from the sky to be on the tree. Make that the tree live in a field with animals.",
+   "enc": "But you(angels) (imp) allow [the roots of the tree to be in the ground]. You(angels) (imp) tie the tree with chains of iron and chains of bronze. You(angels) (imp) allow [the dew [that comes from the sky] to be on the tree]. You(angels) (imp) make [the tree live in a field with animals].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "angels"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "angels"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "bronze"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "angels"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "dew"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "angels"
+    }
+   ],
+   "ref": "Daniel 4:15",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "And the Philistines also sent five gold rats to the Israelites. The five Philistine rulers owned five towns. Those towns had strong walls. And villages were near those towns. So each town sent one gold rat to the Israelites. The Israelites put the Ark of the Covenant on the big rock. That rock is still at that place today. That rock is in the field of Joshua, who lived in Beth Shemesh.",
+   "enc": "And the Philistines also sent five gold rats to the Israelites. The five Philistine rulers owned five towns.  Those towns had strong walls.  And villages were near those towns. So each town sent one gold rat to the Israelites.  The Israelites put the Ark-of-the-Covenant on the big rock.  That rock is still at that place today. That rock is in the field of Joshua [who lived in Beth-Shemesh].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The Adjective 'five' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "five"
+    },
+    {
+     "label": "warning",
+     "message": "The Adjective 'five' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "five"
+    },
+    {
+     "label": "warning",
+     "message": "The Adjective 'five' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "five"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'send' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "sent"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "one"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of put-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "put"
+    },
+    {
+     "label": "warning",
+     "message": "'Ark-of-the-Covenant' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Ark-of-the-Covenant"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Ark-of-the-Covenant"
+    }
+   ],
+   "ref": "1 Samuel 6:18",
+   "status": "error",
+   "warnings": 7
+  }
+ ]
+}

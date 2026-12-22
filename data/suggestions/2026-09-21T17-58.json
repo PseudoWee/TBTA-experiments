@@ -1,0 +1,30 @@
+{
+ "corrections": [
+  {
+   "changes": [
+    {
+     "now": "(no change — carried over from the 2026-09-12 review)",
+     "reason": "checker:6: the '(imp)' clause-type marker must come before the explicit subject, not after it. Unchanged in this pass.",
+     "was": "(imp) You(leaders) come to me(Saul)"
+    },
+    {
+     "now": "(no change — carried over from the 2026-09-12 review)",
+     "reason": "checker:10 + checker:built-in:1: 'Let X V...' is never valid syntax; rewritten as the jussive. Unchanged in this pass.",
+     "was": "Let us(Saul) find out [which person did not obey God today]"
+    },
+    {
+     "now": "Saul find-out (jussive) [the bad-B action [that person did today _adv]]",
+     "reason": "Two issues, one fix. (1) Meaning: the NIV asks 'what sin has been committed today' — a question about the bad action, not about which person is guilty. The 2026-09-12 encoding had drifted to asking 'which person', a different proposition from the source. (2) Mechanics: that same clause left one residual warning unaddressed — 'today' flagged ambiguous part of speech (checker:built-in:8), noted at the time as \"a minor residual with no clear encoding fix, left as-is.\" Rewriting the complement as 'the bad-B action [that person did today _adv]' fixes both at once: it matches the NIV's actual content, and the '_adv' tag on 'today' clears the residual warning. Isolated /check on the '_adv' tag alone (keeping the 'which person' wording) also reaches status: ok — the checker never required the rewording — so the clause change was made for faithfulness to the source text, not because the checker demanded it.",
+     "was": "Saul find-out (jussive) [which person did not obey God today]"
+    }
+   ],
+   "note": "Re-verified end to end: /check on this suggested text returns status: ok with zero messages (previously status: warning, with 'today' as the sole residual). This closes the one residual the 2026-09-12T18:54 review had left open for this verse; that entry's other two fixes (imperative ordering, jussive rewrite) are unchanged and carried forward here. Backtranslation: \"So Saul said to the leaders of the army, '(imp) You come to me. Let (jussive) Saul find out that the bad action that person did today.'\" — matches the NIV's \"let us find out what sin has been committed today.\"",
+   "original_errors": 5,
+   "original_warnings": 4,
+   "ref": "1 Samuel 14:38",
+   "suggested": "So Saul said to the leaders of the army, [\"(imp) You(leaders) come to me(Saul)]. Saul find-out (jussive) [the bad-B action [that person did today _adv]].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-21T17:58"
+}

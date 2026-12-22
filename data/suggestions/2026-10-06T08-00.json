@@ -1,0 +1,117 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "A person wrote that My house will be a house that people pray to me in. But you have caused my house to be a place that thieves hide in.",
+    "check_status": "ok",
+    "collapsed_count": 0,
+    "messages": [],
+    "notes": [
+     "Converted passive 'It is written' to active 'A person wrote'.",
+     "Avoided 'where' as a relativizer per Rule 0.8, using 'that... in' instead.",
+     "Avoided 'make' for causing a state per Rule 0.45, using 'caused... to be'."
+    ],
+    "phase_1": "A person wrote [My(God's) house will be a house [that people pray to me(God) in]]. But you(people) have caused [my(God's) house to be a place [that thieves hide in]]."
+   },
+   "changes": [
+    {
+     "now": "that people pray in",
+     "reason": "checker:32 (P1 Checklist 0.8) forbids 'where' as a relativizer; rewrite as 'that ... <adposition>', stranding the preposition at the end of the clause. Side effect: this also cleared the cascaded 'be' case-frame error ('This may be caused by where used as a relativizer. Fix that first'), which was not an independent fault.",
+     "was": "where people pray"
+    },
+    {
+     "now": "that people [who steal things from other people] live in",
+     "reason": "Same checker:32 relativizer fix as above. Side effect: cleared the cascaded 'become' case-frame error the same way.",
+     "was": "where people [who steal things from other people] live"
+    },
+    {
+     "now": "[\"God's book says, [\"My(God's) house will be a house [that people pray in]\"]]",
+     "reason": "checker:19 requires a bracket immediately before an opening quote mark, in the order ['...'] not '[... — the original had the quote mark before the bracket at both nesting levels. Also rescoped the outer bracket to close right after the single Scripture-quote sentence (a ['...'] bracket can only wrap one sentence); 'But you have caused...' continues as a separate top-level sentence, still understood as part of Jesus's quote by convention.",
+     "was": "\"[The Scriptures say, \"[My(God's) house will be a house [where people pray]]]"
+    },
+    {
+     "now": "God's book",
+     "reason": "checker:built-in:4 / ontology pairing — 'scripture(s)' is not a recognized word; the handbook's established pairing is 'God's book' (singular; a theta-grid rule renders the plural in back-translation, which still reads 'The Scriptures'). The unrecognized word had been poisoning the case-frame check on the governing verb 'say' ('does not match any sense'), a cascade that cleared once the pairing was applied.",
+     "was": "The Scriptures"
+    }
+   ],
+   "note": "All 5 errors and 7 warnings on the original trace to just 3 root causes — the bracket/quote-mark ordering fault, the 'where' relativizer, and the unrecognized 'Scriptures' noun — none were independent diagnoses once those three were fixed; the 'say'/'be'/'become' case-frame messages were all cascade.",
+   "original_errors": 5,
+   "original_warnings": 7,
+   "ref": "Luke 19:46",
+   "suggested": "Jesus said to these people, [\"God's book says, [\"My(God's) house will be a house [that people pray in]\"]]. But you(people) have caused [this house to become a place [that people [who steal things from other people] live in]].\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "And I give that piece of land that I took from the Amorite people with my sword and my weapon that I use in order to shoot sharp sticks to you, who are more important than your brothers.",
+    "check_status": "ok",
+    "collapsed_count": 1,
+    "messages": [],
+    "notes": [
+     "Replaced 'ridge' with 'piece of land' to resolve the unrecognized word error.",
+     "Explicated 'bow' as 'weapon [that I(Jacob) use [in order to shoot sharp sticks]]' to resolve the level 2/3 word error for 'bow' and 'arrows'.",
+     "Used 'Amorite people' for clarity and proper noun reference.",
+     "The error on 'give' was a cascading error caused by the unrecognized noun 'ridge'; replacing it with 'piece of land' resolves this."
+    ],
+    "phase_1": "And I(Jacob) give that piece of land [that I(Jacob) took from the Amorite people with my(Jacob's) sword and my(Jacob's) weapon [that I(Jacob) use [in order to shoot sharp sticks]]] to you(Joseph) [who are more important than your(Joseph's) brothers]."
+   },
+   "changes": [
+    {
+     "now": "gave land to you(Joseph) and your(Joseph's) brothers / am giving more land to you(Joseph) / am giving the hill [...] to you(Joseph)",
+     "reason": "checker:built-in:1 — 'give' requires its patient to immediately follow the verb, with the destination expressed as 'to X'. All three 'give' instances in the verse had the destination sitting between the verb and the patient; reordering each one (patient first, 'to X' after) cleared all 6 of the verse's 'give'-related errors (3 case-frame + 3 'does not match any sense').",
+     "was": "gave you(Joseph) and your(Joseph's) brothers land / am giving you(Joseph) more land / am giving you(Joseph) the hill [...]"
+    },
+    {
+     "now": "sword and weapon [that I(Jacob) used [in order to shoot weapon/arrows]]",
+     "reason": "checker:built-in:4 — 'bow' is a level 2/3 word; /simplification_hints gives the Noun-sense explication 'weapon [that X uses [in order to shoot arrows]]'. 'arrow' is itself level 2/3 and pairs as 'weapon/arrow' (rule 0.2, simple word first), confirmed by re-checking the explication on its own before use.",
+     "was": "sword and bow"
+    }
+   ],
+   "note": "The six 'give' errors were the same case-frame fault repeated three times, not three independent diagnoses — each 'give' needed the identical patient-then-destination reorder.",
+   "original_errors": 10,
+   "original_warnings": 0,
+   "ref": "Genesis 48:22",
+   "suggested": "I(Jacob) gave land to you(Joseph) and your(Joseph's) brothers. But I(Jacob) am giving more land to you(Joseph). I(Jacob) am giving the hill [that I(Jacob) took from the Amorites] to you(Joseph). I(Jacob) fought the Amorites on that hill with my(Jacob's) sword and weapon [that I(Jacob) used [in order to shoot weapon/arrows]]. And I(Jacob) take-away that hill from the Amorites.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Therefore that man showed the entrance of that city to those soldiers. And (literal) those soldiers put that city to the sword. (dynamic) Those soldiers killed the people who lived in that city with swords. But those soldiers did not kill that man and all of that man's family.",
+    "check_status": "ok",
+    "collapsed_count": 0,
+    "messages": [],
+    "notes": [
+     "Capitalized 'Those' after the (dynamic) notation to resolve the capitalization error.",
+     "Changed 'living' to 'lived' to avoid part-of-speech ambiguity with the participle form."
+    ],
+    "phase_1": "Therefore that man showed the entrance of that city to those soldiers. And (literal) those soldiers put that city to the sword. (dynamic) Those soldiers killed the people [who lived in that city] with swords. But those soldiers did not kill that man and all of that man's family."
+   },
+   "changes": [
+    {
+     "now": "showed a place to those men [who secretly got information [that was about other people]]",
+     "reason": "checker:built-in:1 — 'show' requires its patient to immediately follow the verb, with the destination as 'to X' (same case-frame shape as 'give').",
+     "was": "showed those spies a place"
+    },
+    {
+     "now": "those men [who secretly got information [that was about other people]]",
+     "reason": "checker:built-in:4 — 'spy' is level 2/3; /simplification_hints gives the explication 'person/man/woman [who secretly gets information [that is about other people]]', with no existing pairing. Written out in full at every occurrence per rule 0.2 — collapsing back to the bare word is not allowed, even though it repeats 5 times in this short verse's context.",
+     "was": "spies (5 occurrences)"
+    },
+    {
+     "now": "That man helped those men [...]. But those men [...] allowed [that man to leave that city]",
+     "reason": "clause:nesting_depth warning — embedding the full spy-explication twice inside the 'who helped' relative clause inside the 'allowed [...]' bracket exceeded the checker's 3-level nesting limit. Splitting the 'who helped' relationship into its own preceding sentence and referring back with the plain pronoun 'that man' keeps identical content (the man helped the spies; the spies let him leave) while staying under the limit.",
+     "was": "those spies allowed [that man [who helped those spies] to leave that city]"
+    }
+   ],
+   "note": "The 'show' case-frame error and the five 'spies' level-2/3 errors were independent faults, not a cascade of each other. The nesting-depth warning only surfaced once all five spy-explications were written out in full — it's a structural consequence of correctly applying rule 0.2 here, not a new error introduced by the fix.",
+   "original_errors": 6,
+   "original_warnings": 0,
+   "ref": "Judges 1:25",
+   "suggested": "So that man showed a place to those men [who secretly got information [that was about other people]] [so that those men [who secretly got information [that was about other people]] could enter that city]. [After the men of Joseph's tribes entered that city] the men of Joseph's tribes killed all of the people [who were in Bethel]. That man helped those men [who secretly got information [that was about other people]]. But those men [who secretly got information [that was about other people]] allowed [that man to leave that city]. Those men [who secretly got information [that was about other people]] also allowed [the family of that man to leave that city].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-10-06T08:00",
+ "systemic_note": "The 'give'/'show' destination-ordering fault (patient must immediately follow the verb; destination as 'to X') fired on 6 of this sample's errors across just one verse (Genesis 48:22) and is purely mechanical — every occurrence takes the identical reorder with no judgment call, making it a strong candidate for a scripted pre-pass over the corpus rather than per-verse review."
+}

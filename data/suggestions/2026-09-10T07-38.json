@@ -1,0 +1,214 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "At that time, a prophet who speaks for God came to Ahab, who was the king of Israel. And that prophet said to Ahab, \"The LORD says this, that ' Do you see this very big army? I will cause you to defeat that army today. Then you will know that that I am the LORD. ' \".",
+    "check_status": "error",
+    "collapsed_count": 7,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "prophet"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "prophet"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of say-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "says-A"
+     },
+     {
+      "label": "error",
+      "message": "say-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Unrecognized character.",
+      "rule_id": "token:syntax",
+      "token": "'"
+     },
+     {
+      "label": "warning",
+      "message": "'Do' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Do"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Do"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     }
+    ],
+    "notes": [
+     "Split the sentence to avoid multiple verbs in the same clause (came and said).",
+     "Explicated the level 2 word 'prophet' using only level 1 words ('who speaks for God').",
+     "Replaced 'large' with 'big' since 'large' is not in the ontology.",
+     "Corrected the direct quote bracket syntax and spacing.",
+     "Removed the double conjunction 'and then' to just 'Then'.",
+     "Added the referent to the first-person pronoun 'I(Yahweh)'."
+    ],
+    "phase_1": "At that time, a prophet [who speaks for God] came to Ahab [who was the king of Israel]. And that prophet said-A to Ahab, [ \"Yahweh says-A this, [ ' Do you(Ahab) see-A this very big army? I(Yahweh) will cause [you(Ahab) to defeat that army today]. Then you(Ahab) will know-A [that I(Yahweh) am Yahweh]. ' ] \" ]."
+   },
+   "changes": [
+    {
+     "now": "a person [who tells God's messages to people] came to Ahab [who was the king of Israel]",
+     "reason": "token:syntax 'Missing a space before [.' fires twice — the relativizer bracket must be preceded by a space. This is the root cause of the verse: with the two spaces restored, five further errors disappear untouched (checker:built-in:1 x5 — 'This use of come does not match any sense', 'come cannot be used with an agent clause' x2, 'come cannot be used with a different-participant patient clause' x2, and 'This use of tell does not match any sense'). The glued bracket made the checker read the relative clauses as argument clauses on 'come', so seven of the ten errors clear on this one change.",
+     "was": "a person[who tells God's messages to people] came to Ahab[who was the king of Israel]"
+    },
+    {
+     "now": "That person said,",
+     "reason": "Two independent rules on one span. checker:built-in:0 requires the first word of a sentence to be capitalized ('that' -> 'That'). checker:built-in:4 rejects 'prophet' as a level-2 word outside a complex alternate; rather than repeat the full ontology explication a second time in the same verse, the referent is written as 'That person', matching the 'a person [who tells God's messages to people]' already established in sentence 1 — which also satisfies rule 0.36 (write a given noun the same way throughout).",
+     "was": "that prophet said,"
+    },
+    {
+     "now": "defeat that army today _adv]",
+     "reason": "checker:built-in:8 'The editor cannot determine which part of speech this word is' on 'today'. Tagging the token with a spaced '_adv' resolves it, per the P1 convention that these part-of-speech warnings are fixable rather than noise. This was the verse's only residual warning; with it tagged the encoding reaches status ok.",
+     "was": "defeat that army today]"
+    }
+   ],
+   "note": "Only three of the ten original errors were independent: the two missing spaces and the lowercase 'that'. The remaining five case-frame errors on 'come' and 'tell' were pure cascade from the glued brackets — confirmed by re-checking with the spaces restored and nothing else changed, which left only the capitalization and level-2 errors. The 'be-Y has no theta grid information' warning was dropped along with the reworded relative clause; it would have been acceptable residual in any case.",
+   "original_errors": 10,
+   "original_warnings": 2,
+   "ref": "1 Kings 20:13",
+   "suggested": "During that time a person [who tells God's messages to people] came to Ahab [who was the king of Israel]. That person said, [\"Yahweh says, [\"Do you(Ahab) see this extremely big army]]? I(Yahweh) will help [you(Ahab) defeat that army today _adv]. Then you(Ahab) will know [I(Yahweh) am Yahweh].\"\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Then those bad people will go to the place that God will punish those people in forever. But those good people will go to the place that those people will live in forever.",
+    "check_status": "ok",
+    "collapsed_count": 3,
+    "messages": [],
+    "notes": [
+     "Replaced 'unrighteous' with 'bad' and 'righteous' with 'good' to use level 0/1 words.",
+     "Replaced the relativizer 'where' with 'the place [that... in]' to resolve the relative clause error and the incorrect patient clause parsing of 'go-A'."
+    ],
+    "phase_1": "Then those bad people will go-A to the place [that God will punish those people in forever]. But those good people will go-A to the place [that those people will live-A in forever]."
+   },
+   "changes": [
+    {
+     "now": "the place [that those people will have life [that never ends] in]",
+     "reason": "checker:32 'Cannot use where as a relativizer. Use the place [that...] instead.' The fix is the standard rewrite to 'that ... <adposition>' with the preposition at the end of the clause. Note the same verse already encodes its first clause correctly as 'the place [that those people will be punished ... forever in]' — the two halves were inconsistent, so this also brings the verse in line with itself. The unfixed 'where' was visible in the backtranslation as 'the place that where those people will have life'.",
+     "was": "the place [where those people will have life [that never ends]]"
+    },
+    {
+     "now": "have life _noun [that never ends]",
+     "reason": "checker:built-in:8 could not resolve the part of speech of 'life', and that ambiguity was the actual source of the verse's four verb errors (checker:built-in:1 on 'have' x2, on the bracket, and 'This use of end does not match any sense'). Adding the spaced '_noun' tag clears all of them.",
+     "was": "have life [that never ends]"
+    }
+   ],
+   "note": "Cascade analysis: only two of the six messages were independent — the 'where' relativizer (checker:32) and the unresolved part of speech on 'life' (checker:built-in:8). Isolating each confirmed it: fixing 'where' alone demoted the four 'have'/'end' errors to warnings but did not clear them, while adding 'life _noun' alone (leaving 'where' in place) left the 'where' error as the only remaining message. So the four case-frame errors were cascade from the part-of-speech gap, not from the relativizer, and both fixes are needed.",
+   "original_errors": 5,
+   "original_warnings": 1,
+   "ref": "Matthew 25:46",
+   "suggested": "_paragraph Then those evil _implicit people will enter the place [that those people will be punished by God _implicitActiveAgent forever in]. But the good/righteous people will enter the place [that those people will have life _noun [that never ends] in].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Jesus began that Jesus explain the thing plural that which Moses and all of the prophet person plural wrote about Jesus to the two disciple person plural. Then Jesus explained the thing plural that which people wrote about Jesus in all of the holy book plural to the two disciple person plural.",
+    "check_status": "error",
+    "collapsed_count": 28,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of begin-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "began-A"
+     },
+     {
+      "label": "error",
+      "message": "begin-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of explain-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "explain-A"
+     },
+     {
+      "label": "warning",
+      "message": "'thing-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "thing-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "thing-plural"
+     },
+     {
+      "label": "error",
+      "message": "explain-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "'prophet-person-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "prophet-person-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "prophet-person-plural"
+     }
+    ],
+    "notes": [
+     "Changed 'began-A with' to a same-participant clause structure with 'begin-A'.",
+     "Replaced 'writings' and 'Scriptures' with 'thing-plural [which... wrote-A]' and 'holy book-plural' respectively.",
+     "Replaced 'prophets' and 'disciples' with the level 1 terms 'prophet-person-plural' and 'disciple-person-plural'.",
+     "Changed 'two' to '2' and 'all' to 'all of the'.",
+     "Corrected the arguments of 'explain-A' and 'write-A'."
+    ],
+    "phase_1": "Jesus began-A [Jesus explain-A the thing-plural [which Moses and all of the prophet-person-plural wrote-A about Jesus] to the 2 disciple-person-plural]. Then Jesus explained-A the thing-plural [which people wrote-A about Jesus in all of the holy book-plural] to the 2 disciple-person-plural."
+   },
+   "changes": [
+    {
+     "now": "explained all of the things [that people wrote about Jesus in God's book] to these men [who follow-B _routinely Jesus]",
+     "reason": "Three rules on one span. (1) checker:built-in:1 'This use of explain does not match any sense in the Ontology' — 'explain' requires its Patient to immediately follow the verb, with the Destination 'to X' after it; moving 'all of the things ...' in front of 'to these men' clears it. (2) checker:35 'Use all of, unless the modified Noun is generic. See P1 Checklist 0.17' — 'the things' is non-generic, so bare 'all' becomes 'all of'. (3) checker:built-in:4 — 'disciples' is level 2; replaced with the ontology explication 'men [who follow-B _routinely Jesus]'. The reorder also clears the checker:built-in:9 relative-vs-complement warning on 'that' as a side effect.",
+     "was": "explained to these disciples all the things [that people wrote in the Scriptures about Jesus]"
+    },
+    {
+     "now": "in God's book",
+     "reason": "checker:built-in:7 'Scriptures is not recognized' fired twice, including the 'errors and warnings within the same clause may not be accurate' poisoning warning, and dragged a checker:built-in:2 warning onto the adposition 'in'. The ontology's simplification hint for 'scripture' gives 'God's book' as the explication; substituting it clears all three warnings, and the backtranslation still renders it as 'the Scriptures'.",
+     "was": "in the Scriptures"
+    },
+    {
+     "now": "Then Jesus talked about the things [that the men [who told God's messages to people] said about Jesus]",
+     "reason": "Two rules. checker:42 'Cannot use two conjunctions. Pick the one that is most meaningful.' — 'And then' stacks two conjunctions, so 'And' is dropped and 'Then' kept as the more meaningful sequencer. checker:built-in:4 — 'prophets' is level 2; replaced with the ontology explication 'men [who told God's messages to people]', worded to match the 'person [who tells God's messages to people]' convention used elsewhere in the corpus.",
+     "was": "And then Jesus talked about the things [that the prophets said about Jesus]"
+    }
+   ],
+   "note": "Unlike the other two verses, none of Luke 24:27's five errors were cascade — each was independently reproducible in isolation. Verified specifically: substituting 'God's book' while leaving the argument order alone still produced the 'explain' case-frame error, so that error is a genuine word-order fault and not a side effect of the unrecognized 'Scriptures'. No residual warnings remain.",
+   "original_errors": 5,
+   "original_warnings": 4,
+   "ref": "Luke 24:27",
+   "suggested": "Then Jesus explained all of the things [that people wrote about Jesus in God's book] to these men [who follow-B _routinely Jesus]. And Jesus talked about the things [that Moses said about Jesus]. Then Jesus talked about the things [that the men [who told God's messages to people] said about Jesus].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-10T07:38",
+ "systemic_note": "Twelve of the sample's fourteen capitalization errors (checker:built-in:0) are a single pattern — a sentence-initial lowercase 'and' — and every one of them is in Genesis (9 verses). A regex sweep of `[.!?]\\s+and\\b` -> 'And' across the Genesis rows matches all 12 with no false positives, so this is a blanket fix rather than case-by-case judgment. Two smaller sweeps sit alongside it: bare 'all' before a non-generic Noun (checker:35, 9 hits in 8 verses) and a missing space before '[' (token:syntax, 5 hits in 5 verses), the latter worth prioritising because each occurrence cascades 2-3 false verb case-frame errors."
+}

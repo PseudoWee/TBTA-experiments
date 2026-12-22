@@ -1,0 +1,996 @@
+{
+ "by_book": {
+  "1 Corinthians": {
+   "error": 0,
+   "n": 4,
+   "ok": 2,
+   "warning": 2
+  },
+  "1 John": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "1 Kings": {
+   "error": 5,
+   "n": 8,
+   "ok": 3,
+   "warning": 0
+  },
+  "1 Peter": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "1 Samuel": {
+   "error": 7,
+   "n": 10,
+   "ok": 1,
+   "warning": 2
+  },
+  "1 Thessalonians": {
+   "error": 0,
+   "n": 2,
+   "ok": 2,
+   "warning": 0
+  },
+  "1 Timothy": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "2 Corinthians": {
+   "error": 2,
+   "n": 4,
+   "ok": 2,
+   "warning": 0
+  },
+  "2 Kings": {
+   "error": 4,
+   "n": 6,
+   "ok": 1,
+   "warning": 1
+  },
+  "2 Peter": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "2 Samuel": {
+   "error": 4,
+   "n": 7,
+   "ok": 3,
+   "warning": 0
+  },
+  "Acts": {
+   "error": 3,
+   "n": 9,
+   "ok": 5,
+   "warning": 1
+  },
+  "Colossians": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Daniel": {
+   "error": 2,
+   "n": 3,
+   "ok": 1,
+   "warning": 0
+  },
+  "Deuteronomy": {
+   "error": 3,
+   "n": 8,
+   "ok": 2,
+   "warning": 3
+  },
+  "Ecclesiastes": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "Ephesians": {
+   "error": 0,
+   "n": 2,
+   "ok": 1,
+   "warning": 1
+  },
+  "Esther": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Exodus": {
+   "error": 4,
+   "n": 5,
+   "ok": 1,
+   "warning": 0
+  },
+  "Ezra": {
+   "error": 1,
+   "n": 4,
+   "ok": 2,
+   "warning": 1
+  },
+  "Genesis": {
+   "error": 17,
+   "n": 20,
+   "ok": 3,
+   "warning": 0
+  },
+  "Habakkuk": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Hebrews": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "Isaiah": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "John": {
+   "error": 2,
+   "n": 7,
+   "ok": 4,
+   "warning": 1
+  },
+  "Jonah": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Joshua": {
+   "error": 6,
+   "n": 11,
+   "ok": 2,
+   "warning": 3
+  },
+  "Judges": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "Luke": {
+   "error": 9,
+   "n": 10,
+   "ok": 1,
+   "warning": 0
+  },
+  "Malachi": {
+   "error": 0,
+   "n": 2,
+   "ok": 1,
+   "warning": 1
+  },
+  "Mark": {
+   "error": 0,
+   "n": 5,
+   "ok": 4,
+   "warning": 1
+  },
+  "Matthew": {
+   "error": 9,
+   "n": 13,
+   "ok": 3,
+   "warning": 1
+  },
+  "Nehemiah": {
+   "error": 3,
+   "n": 6,
+   "ok": 2,
+   "warning": 1
+  },
+  "Numbers": {
+   "error": 3,
+   "n": 9,
+   "ok": 4,
+   "warning": 2
+  },
+  "Philemon": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Philippians": {
+   "error": 0,
+   "n": 2,
+   "ok": 0,
+   "warning": 2
+  },
+  "Proverbs": {
+   "error": 5,
+   "n": 12,
+   "ok": 3,
+   "warning": 4
+  },
+  "Psalms": {
+   "error": 1,
+   "n": 4,
+   "ok": 2,
+   "warning": 1
+  },
+  "Revelation": {
+   "error": 0,
+   "n": 2,
+   "ok": 2,
+   "warning": 0
+  },
+  "Romans": {
+   "error": 0,
+   "n": 6,
+   "ok": 3,
+   "warning": 3
+  },
+  "Ruth": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  }
+ },
+ "clean": 67,
+ "coverage": {
+  "chunk": "chunk_21",
+  "chunk_checked_this_round": 400,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 9657,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-12-10T02:07",
+ "n": 200,
+ "seed": 20261210211,
+ "status_counts": {
+  "error": 100,
+  "ok": 65,
+  "warning": 35
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 92,
+    "warning": 27
+   },
+   "count": 119,
+   "rule": "checker:built-in:1 - Check Verb argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 103
+   },
+   "count": 103,
+   "rule": "checker:built-in:8 - Check for words with ambiguous parts of speech"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 88
+   },
+   "count": 88,
+   "rule": "checker:built-in:7 - Check ontology status"
+  },
+  {
+   "by_label": {
+    "error": 84,
+    "warning": 0
+   },
+   "count": 84,
+   "rule": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 15
+   },
+   "count": 15,
+   "rule": "checker:17 - Repeat the adposition before a coordinated noun"
+  },
+  {
+   "by_label": {
+    "error": 13,
+    "warning": 2
+   },
+   "count": 15,
+   "rule": "checker:built-in:2 - Check argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 14,
+    "warning": 0
+   },
+   "count": 14,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 11,
+    "warning": 0
+   },
+   "count": 11,
+   "rule": "checker:built-in:0 - Check capitalization for first word in a sentence or quote"
+  },
+  {
+   "by_label": {
+    "error": 9,
+    "warning": 0
+   },
+   "count": 9,
+   "rule": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 8
+   },
+   "count": 8,
+   "rule": "checker:built-in:6 - Warn user if the word's complexity is ambiguous"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 7
+   },
+   "count": 7,
+   "rule": "checker:33 - Warn about using 'what' instead of 'which thing'"
+  },
+  {
+   "by_label": {
+    "error": 6,
+    "warning": 0
+   },
+   "count": 6,
+   "rule": "checker:5 - Flag two verbs within the same sentence"
+  }
+ ],
+ "total_errors": 246,
+ "total_warnings": 265,
+ "transport_errors": 0,
+ "verses_with_errors": 96,
+ "verses_with_warnings": 87,
+ "worst": [
+  {
+   "bt": "One day, Ahaziah <<that who became the new king of Israel>>, fell through the window that was in Ahaziah's higher room that was in <<the city named>> Samaria. Ahaziah had an injury. So Ahaziah called Ahaziah's messengers. And Ahaziah said to those messengers, \"Go to <<<<the city named>>>> Ekron. And ask Ekron's god named Baal Zebub if I will become healthy again from this injury.\" (footnote) The name Baal Zebub means \" god of flies \".",
+   "enc": "One day, Ahaziah [who became (implicit-background) the new king of Israel], fell-C through the window [that was in Ahaziah's higher room [that was in Samaria named the city _explainName]]. Ahaziah had an injury. So-B Ahaziah called Ahaziah's servants/messengers. And Ahaziah said to those servants/messengers, [\"You(servants) (imp) go to Ekron named the city _explainName _implicit]. And ask Ekron's god named Baal-Zebub [if I(Ahaziah) will become healthy again from this injury].\" (footnote) The name Baal-Zebub means \"god of flies\".",
+   "errors": 12,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Ahaziah' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Ahaziah"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Ahaziah"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "Ahaziah"
+    },
+    {
+     "label": "error",
+     "message": "fall-C cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'become' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "became"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of fall-C. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "fell-C"
+    },
+    {
+     "label": "warning",
+     "message": "'Ahaziah's' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Ahaziah's"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Ahaziah's"
+    }
+   ],
+   "ref": "2 Kings 1:2",
+   "status": "error",
+   "warnings": 27
+  },
+  {
+   "bt": "(title) (complex) Because we have faith <<in God>>, we are confident that we will receive all of the things that God promised to do for us. (title) (simple) Because we trust <<in God>>, we are confident that we will receive all of the things that God promised to do for us. (paragraph) (complex) Because we have faith <<in God>>, we are confident that we will receive the things that we hope to receive. (simple) Because we trust <<in God>>, we are confident that we will receive the things that we hope to receive. (complex) And because we have faith <<in God>>, we know that things that we are not able to see are true. (simple) And because we trust <<in God>>, we know that things that we are not able to see are true.",
+   "enc": "(title) (complex) [Because we(people) _incl have faith in God _implicit] we(people) _incl are confident [we(people) _incl will receive all of the things-B [that God promised [to do for us(people) _incl]]]. (title) (simple) [Because we(people) _incl trust in God _implicit] we(people) _incl are confident [we(people) _incl will receive all of the things-B [that God promised [to do for us(people) _incl]]]. (paragraph) (complex) [Because we(people) _incl have faith in God _implicit] we(people) _incl are confident-B [we(people) _incl will receive the things-C [that we(people) _incl hope [to receive]]]. (simple) [Because we(people) _incl trust in God _implicit] we(people) _incl are confident-B [we(people) _incl will receive the things-C [that we(people) _incl hope [to receive]]]. (complex) And [because we(people) _incl have faith in God _implicit] we(people) _incl know [things [that we(people) _incl are not able [to see]] are true]. (simple) And [because we(people) _incl trust in God _implicit] we(people) _incl know [things [that we(people) _incl are not able [to see]] are true].",
+   "errors": 10,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'confident' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "token": "confident"
+    },
+    {
+     "label": "error",
+     "message": "'confident' cannot be used with a different-participant patient clause. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "token": "confident"
+    },
+    {
+     "label": "error",
+     "message": "'confident' cannot be used with a different-participant patient clause. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "token": "["
+    },
+    {
+     "label": "warning",
+     "message": "This use of 'promise' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "promised"
+    },
+    {
+     "label": "warning",
+     "message": "'promise' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "promised"
+    },
+    {
+     "label": "warning",
+     "message": "'promise' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'confident' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "token": "confident"
+    },
+    {
+     "label": "error",
+     "message": "'confident' cannot be used with a different-participant patient clause. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "token": "confident"
+    }
+   ],
+   "ref": "Hebrews 11:1",
+   "status": "error",
+   "warnings": 6
+  },
+  {
+   "bt": "(paragraph) Joram ordered, \"Prepare my war wagon \". When the war wagon was ready, Joram, who was king of Israel, and Ahaziah who was king of Judah rode war wagons in order to meet Jehu. Each king rode each king's war wagon. Joram and Ahaziah met Jehu at the field that belonged to Naboth that who previously lived in Jezreel.",
+   "enc": "_paragraph Joram ordered, [\"You(man) (imp) prepare my(Joram's) war vehicle/wagon\"]. [When the war vehicle/wagon was ready] Joram [who was king of Israel] and Ahaziah [who was king of Judah] rode war vehicles/wagons [in-order-to meet Jehu]. Each king rode each king's war vehicle/wagon. Joram and Ahaziah met Jehu at the field [that belonged to Naboth [who previously lived in Jezreel]].",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'order' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "ordered"
+    },
+    {
+     "label": "error",
+     "message": "'order' can never be used with direct speech. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "ordered"
+    },
+    {
+     "label": "error",
+     "message": "'order' can never be used with direct speech. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "["
+    },
+    {
+     "label": "warning",
+     "message": "'Ahaziah' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Ahaziah"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Ahaziah"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "Ahaziah"
+    },
+    {
+     "label": "error",
+     "message": "ride-A cannot be used with an agent clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'be' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "was"
+    }
+   ],
+   "ref": "2 Kings 9:21",
+   "status": "error",
+   "warnings": 18
+  },
+  {
+   "bt": "(literal) The Holy Spirit and we decided to not give you many rules that you must obey. (dynamic) The Holy Spirit showed us the right thing that we must do. We do not want to put a heavy load on you. But you must obey the following rules.",
+   "enc": "(literal) The Holy-Spirit and we(Jews) _excl decided [to not give you(people) many rules [that you(people) must obey]]. (dynamic) The Holy-Spirit showed us(Jews) _excl the right thing [that we(Jews) _excl must do]. We(Jews) _excl do not want [to put a heavy load on you(people)]. But you(people) must obey the following rules.",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "rules"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'show' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "showed"
+    },
+    {
+     "label": "warning",
+     "message": "This is being interpreted as a relative clause. If it's supposed to be a complement clause, remove the 'that'.",
+     "rule_id": "checker:built-in:9 - Check for a relative clause that might supposed to be a complement clause",
+     "token": "that"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'obey' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "obey"
+    },
+    {
+     "label": "error",
+     "message": "'obey' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "obey"
+    },
+    {
+     "label": "error",
+     "message": "'obey' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "following"
+    }
+   ],
+   "ref": "Acts 15:28",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "Then Abraham and Abraham's son arrived at the place that God told Abraham about. Then Abraham built an altar at that place. And Abraham put the wood on the altar. then Abraham tied Abraham's son named Isaac. and Abraham put Isaac on the wood that was on the altar.",
+   "enc": "Then Abraham and Abraham's son arrived at the place [that God told Abraham about]. Then Abraham built an altar at that place. And Abraham put the wood on the altar. then Abraham tied Abraham's son named Isaac. and Abraham put Isaac on the wood [that was on the altar].",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Incorrect usage of arrive-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "arrived"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected patient for arrive-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "place"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "altar"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "altar"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "token": "then"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "token": "and"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "altar"
+    }
+   ],
+   "ref": "Genesis 22:9",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Now Onesimus is not only a slave. Onesimus is better than a slave. Onesimus is <<your>> brother. I love Onesimus very much. (literal) And you should love Onesimus that more than I love Onesimus because Onesimus is your slave and your brother who is in the Lord. (dynamic) And you should love Onesimus that more than I love Onesimus because Onesimus is your slave and your brother who is united <<by God>> to the Lord.",
+   "enc": "Now Onesimus is not only a slave. Onesimus is better than a slave. Onesimus is your(Philemon's) _implicit friend/brother-D. I(Paul) love Onesimus very much. (literal) And you(Philemon) should love Onesimus [more-than I(Paul) love Onesimus] [because Onesimus is your(Philemon's) slave and your(Philemon's) friend/brother-D [who is in-H the Lord-B]]. (dynamic) And you(Philemon) should love Onesimus [more-than I(Paul) love Onesimus] [because Onesimus is your(Philemon's) slave and your(Philemon's) friend/brother-D [who is united by God _implicitActiveAgent to the Lord-B]].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "Note TBTA does not have the discourse marker 'now', only the adverb 'now' meaning 'at the present time'.",
+     "rule_id": "checker:45 - Cannot use 'now' as a conjuntion to start a sentence",
+     "token": "Now"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "only"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "better"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'love' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "love"
+    },
+    {
+     "label": "error",
+     "message": "'love' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "love"
+    },
+    {
+     "label": "error",
+     "message": "'love' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "["
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "more-than"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'love' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "love"
+    }
+   ],
+   "ref": "Philemon 1:16",
+   "status": "error",
+   "warnings": 9
+  },
+  {
+   "bt": "The king sent these letters to all the people that lived in the king's kingdom. All the people that lived in Xerxes' kingdom knew about this new law. On that day the Jews will be able to protect themselves from the Jews' enemies.",
+   "enc": "The king sent these letters to all the people [that lived in the king's kingdom]. All the people [that lived in Xerxes' kingdom] knew about this new law. On that day the Jews will be able [to protect themselves(Jews) from the Jews' enemies].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "kingdom"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. kingdom-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "token": "kingdom"
+    },
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "kingdom"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. kingdom-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "token": "kingdom"
+    },
+    {
+     "label": "error",
+     "message": "Third person pronouns should be replaced with the Noun they represent, e.g., Paul (instead of themselves).",
+     "rule_id": "pronoun:built-in:1 - Tag valid pronoun referents and check for invalid ones",
+     "token": "themselves"
+    }
+   ],
+   "ref": "Esther 8:13",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "But the servant said, \"There is a man who tells God's messages to people in this town. The people respect this prophet. All of the things that this prophet says always happen. Let us go into this town. Perhaps that prophet will tell us about the place that the donkeys are at.\"",
+   "enc": "But the servant said, [\"There is a man [who tells God's messages to people] in this town]. The people respect this man/prophet. All of the things [that this man/prophet says] always happen.  Let us(servant) go into this town. Perhaps that man/prophet will tell us(servant) about the place [that the donkeys are at].\"",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "An imperative clause must have an explicit subject.",
+     "rule_id": "checker:6 - Check for an Imperative Verb with no subject at the beginning of a sentence",
+     "token": "You(X) (imp)"
+    },
+    {
+     "label": "error",
+     "message": "Put brackets around the clause after 'let', e.g. 'let [X do Y]'.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "Let"
+    },
+    {
+     "label": "error",
+     "message": "For the jussive write 'servant go (jussive) ...' instead of 'Let servant go...'. Or use '(imp)' for expressing permission. See P1 Checklist section 15.",
+     "rule_id": "checker:10 - Check for 'Let X...'",
+     "token": "Let"
+    },
+    {
+     "label": "warning",
+     "message": "Unexpected patient for let-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "servant"
+    },
+    {
+     "label": "error",
+     "message": "Cannot have multiple verbs in the same clause (let and go). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+     "rule_id": "checker:5 - Flag two verbs within the same sentence",
+     "token": "go"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "donkeys"
+    }
+   ],
+   "ref": "1 Samuel 9:6",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "Then the LORD said to Abram, \"Your descendants will live in a place that your descendants do not own. The people who live in that place will force your descendants to become slaves. and those people will be cruel to your descendants for 400 years.",
+   "enc": "Then Yahweh said to Abram, [\"Your(Abram's) descendants will live in a place [that your(Abram's) descendants do not own]]. The people [who live in that place] will force [your(Abram's) descendants to become slaves]. and those people will be cruel to your(Abram's) descendants for 400 years.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "descendants"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "descendants"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "descendants"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "token": "and"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "descendants"
+    }
+   ],
+   "ref": "Genesis 15:13",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Elisha saw those boys when Elisha turn around. And Elisha prayed that the LORD will cause bad things to happen to those boys. Then two female bears come out from the forest. (primary) And those female bears attacked 42 of those boys by tearing the skin of those boys. (alternate-1) And those female bears attacked 42 of those boys by tearing those boys into pieces.",
+   "enc": "Elisha saw those boys [when Elisha turn-around _past]. And Elisha prayed [Yahweh will cause [bad things to happen to those boys]]. Then-C 2 female bears come-out _past from the forest. (primary) And those female bears attacked-B 42 of those boys [by tearing the skin of those boys]. (alternate-1) And those female bears attacked-B 42 of those boys [by tearing those boys into pieces].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'see' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "saw"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of attack-B. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "attacked-B"
+    },
+    {
+     "label": "error",
+     "message": "attack-B cannot be used with a predicate Adjective. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "42"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of attack-B. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "attacked-B"
+    },
+    {
+     "label": "error",
+     "message": "attack-B cannot be used with a predicate Adjective. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "42"
+    }
+   ],
+   "ref": "2 Kings 2:24",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "The messengers said to Ahab, \"Ben Hadad says, \"Your silver and your gold belong to me. Your best wives and your best children also belong to me.\" \"",
+   "enc": "The messengers said to Ahab, [\"Ben-Hadad says, [\"Your(Ahab's) silver and your(Ahab's) gold belong to me(Ben-Hadad)]]. Your(Ahab's) best wives and your(Ahab's) best children also belong to me(Ben-Hadad).\"\"",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "messengers"
+    },
+    {
+     "label": "warning",
+     "message": "'Ben-Hadad' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Ben-Hadad"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Ben-Hadad"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "Ben-Hadad"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'say' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "says"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "silver"
+    },
+    {
+     "label": "warning",
+     "message": "The adposition should be repeated before 'gold' to coordinate with the preceding noun.",
+     "rule_id": "checker:17 - Repeat the adposition before a coordinated noun",
+     "token": "gold"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of belong-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "belong"
+    }
+   ],
+   "ref": "1 Kings 20:3",
+   "status": "error",
+   "warnings": 11
+  },
+  {
+   "bt": "Your people might do things[ that you hate. And there is not a person[ who does not do some thing[ that you hate. Then you might become angry with your people. And you might allow the enemies of your people to defeat your people. And those enemies might take your people to the land of those enemies. And those enemies might make that your people be prisoners of those enemies. That land might be close. Or that land might be far. The place[ where that land is is not important.",
+   "enc": "Your(Yahweh's) people might do things[that you(Yahweh) hate].  And there is not a person[who does not do some thing[that you(Yahweh) hate]].  Then you(Yahweh) might become angry with your(Yahweh's) people.  And you(Yahweh) might allow [the enemies of your(Yahweh's) people to defeat your(Yahweh's) people].  And those enemies might take your(Yahweh's) people to the land of those enemies.  And those enemies might make [your(Yahweh's) people be prisoners of those enemies].  That land might be close. Or that land might be far.  The place[where that land is] is not important.",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "token": "things["
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "token": "person["
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "token": "thing["
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "close"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "far"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "token": "place["
+    }
+   ],
+   "ref": "1 Kings 8:46",
+   "status": "error",
+   "warnings": 2
+  }
+ ]
+}

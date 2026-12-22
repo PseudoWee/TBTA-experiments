@@ -1,0 +1,219 @@
+{
+ "corrections": [
+  {
+   "changes": [
+    {
+     "now": "Us(Sanballat) meet (jussive) in one village",
+     "reason": "checker:10 requires a cohortative/jussive 'Let X ...' to be rewritten as 'X <verb> (jussive) ...', never left as 'Let X ...'. This single rewrite also cleared checker:6 ('imperative clause must have an explicit subject', which had been firing on the earlier '(imp) come' clause), checker:built-in:1's 'Incorrect usage of let-A' and 'Unexpected patient for let-A', and checker:5's 'multiple verbs in the same clause (let and meet)' -- confirmed by isolation that all 5 of these disappear together the moment 'Let' is replaced, with no other change to the verse. Cascade, not 5 independent faults.",
+     "was": "Let us(Sanballat) meet in one of the villages"
+    },
+    {
+     "now": "in one village",
+     "reason": "checker:built-in:2 -- the partitive 'one of the villages' breaks the locative preposition's case frame regardless of which preposition is used (confirmed 'in' and 'at' both fail against the partitive but both succeed against 'a village' / 'one village'); this also cleared the built-in:8 ambiguous-part-of-speech warning on 'one' as a side effect.",
+     "was": "in one of the villages"
+    }
+   ],
+   "note": "5 of the verse's 6 original errors were one cascade from the unrewritten 'Let X meet' construction; only 2 independent fixes were needed in total (the jussive rewrite and the partitive fix). Re-checked whole-verse: status ok, 0 messages.",
+   "original_errors": 6,
+   "original_warnings": 1,
+   "ref": "Nehemiah 6:2",
+   "suggested": "Sanballat and Geshem sent a message to me(Nehemiah). That message said, [\"You(Nehemiah) (imp) come to us(Sanballat)]. Us(Sanballat) meet (jussive) in one village [that is on the plain named Ono].\" But I(Nehemiah) knew [that Sanballat and Geshem wanted [to hurt me(Nehemiah)]].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Therefore Benaiah, who be the son of Jehoiada, go up. And Benaiah strike Joab. And Benaiah kill Joab. And someone bury Joab in the land of Joab, which be in the desert.",
+    "check_status": "warning",
+    "collapsed_count": 30,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "be-A"
+     },
+     {
+      "label": "warning",
+      "message": "'be-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "be-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "be-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "be-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "son-A"
+     },
+     {
+      "label": "warning",
+      "message": "'son-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "son-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "son-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "son-A"
+     }
+    ],
+    "notes": [
+     "Changed all verbs to their root forms (go-A, strike-A, kill-A, bury-A, be-A) to resolve the unrecognized sense errors.",
+     "Added '-A' to 'up' to make it a recognized adverb.",
+     "Replaced 'on' with 'in-A' for the land location.",
+     "Replaced the possessive 'Joab's' with 'of-A Joab' to avoid apostrophe recognition issues.",
+     "Omitted 'own' as instructed by the checker.",
+     "Converted the passive 'he was buried' to the active 'someone-A bury-A Joab'."
+    ],
+    "phase_1": "Therefore Benaiah [who be-A the son-A of-A Jehoiada] go-A up-A. And Benaiah strike-A Joab. And Benaiah kill-A Joab. And someone-A bury-A Joab in-A the land-A of-A Joab [which be-A in-A the desert-A]."
+   },
+   "changes": [
+    {
+     "now": "Benaiah [who ... / ...house [which",
+     "reason": "token:syntax 'Missing a space before [' -- a bracket glued to the preceding word is read as part of that word and corrupts the clause boundary. Restoring the two spaces (both occurrences) cascaded into clearing the 'go'/'went' case-frame errors ('does not match any sense', 'cannot be used with a different-participant patient clause') and a false checker:built-in:2 error on 'at' in 'at Joab's house' -- 5 of the verse's 7 errors traced to these two glued brackets, confirmed by isolation.",
+     "was": "Benaiah[who ... / ...house[which"
+    },
+    {
+     "now": "go-up",
+     "reason": "checker:28 -- a hyphenated particle verb ('up' hyphenated onto the verb) must stay uninflected; the corpus's tense marking convention for this verb class lives elsewhere, not on the verb form itself. Confirmed: bare 'go-up' validates ok; any sense-lettered form (go-up-A/-B) currently fails (see systemic_note).",
+     "was": "went up"
+    },
+    {
+     "now": "the tent of Yahweh / the house of Joab",
+     "reason": "checker:built-in:7/8 -- a bare possessive 's on any noun, proper or common, is not recognized by the ontology lookup in the current checker and cascades into an ambiguous-part-of-speech warning on the same token (a known systemic pattern, flagged in a prior calibration run). Rewording with 'of X' avoids the construction.",
+     "was": "Yahweh's tent / Joab's house"
+    }
+   ],
+   "note": "5 of 7 errors were cascade from the two glued brackets; the hyphenation and the two possessive rewordings were independent fixes. Re-checked whole-verse: status ok, 0 messages remaining.",
+   "original_errors": 7,
+   "original_warnings": 4,
+   "ref": "1 Kings 2:34",
+   "suggested": "So Benaiah [who was the son of Jehoiada], go-up to the tent of Yahweh. Benaiah hit Joab with a weapon at that place. And Benaiah killed Joab. Joab was buried by people at the house of Joab [which was in the desert].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "And Jesus began with the books which Moses wrote and the books which all of the men who spoke messages which God gave to those men wrote. Then Jesus explained to those two followers the things which men wrote in all of the Holy Scriptures about Jesus.",
+    "check_status": "warning",
+    "collapsed_count": 24,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'B' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "began-B"
+     },
+     {
+      "label": "warning",
+      "message": "'began-B' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "began-B"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "began-B"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "began-B"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "wrote-A"
+     },
+     {
+      "label": "warning",
+      "message": "'wrote-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "wrote-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "wrote-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "wrote-A"
+     }
+    ],
+    "notes": [
+     "Changed 'began-A' to 'began-B' and 'explained-A' to 'explained-B' to use valid ontology senses.",
+     "Explicated the level 2 noun 'prophets' as 'men [who spoke messages [which God gave to those men]]' and avoided the possessive 'God's'.",
+     "Replaced the level 2 noun 'disciples' with 'followers' and the adjective 'two' with the cardinal number '2'.",
+     "Replaced third-person pronouns 'he' and 'him' with 'Jesus'.",
+     "Changed 'all the' to 'all of the' to satisfy the checker's requirement for non-generic nouns.",
+     "Replaced 'holy-writings' with the standard ontology term 'Holy-Scriptures' and specified 'wrote-A' for the verb 'write'."
+    ],
+    "phase_1": "And Jesus began-B with the books [which Moses wrote-A] and the books [which all of the men [who spoke messages [which God gave to those men]] wrote-A]. Then Jesus explained-B to those 2 followers the things [which men wrote-A in all of the Holy-Scriptures about Jesus]."
+   },
+   "changes": [
+    {
+     "now": "explained all of the things [...] to these men [...]",
+     "reason": "checker:built-in:1 -- 'explain' requires its Patient to immediately follow the verb, with the Destination ('to X') afterward; the original order (Destination before Patient) produced 'does not match any sense in the Ontology'. Reordering alone also cleared checker:built-in:9's 'this is being interpreted as a relative clause' warning on 'that' as a cascade -- the parser had been misreading the clause boundary because of the word order, not because of the relative clause itself.",
+     "was": "explained to these disciples all the things"
+    },
+    {
+     "now": "all of the things",
+     "reason": "checker:35 (P1 Checklist 0.17) -- use 'all of' before a determined, non-generic noun.",
+     "was": "all the things"
+    },
+    {
+     "now": "these men [who follow _routinely Jesus]",
+     "reason": "checker:built-in:4 -- 'disciple' is a level-2 ontology word restricted to a pairing, explication, or complex alternate; no ready-made pairing exists, so it takes the ontology's own explication (confirmed via /simplification_hints).",
+     "was": "these disciples"
+    },
+    {
+     "now": "the servants [who tell the messages of God to people]",
+     "reason": "checker:built-in:4 -- same rule as 'disciple' above for the level-2 word 'prophet', using the ontology's own explication, phrased with 'of God' rather than 'God's' to avoid the possessive-recognition gap, and with 'servants' rather than 'men' to keep this group's referent distinct from the disciples named earlier in the same verse.",
+     "was": "the prophets"
+    },
+    {
+     "now": "in the book of God",
+     "reason": "checker:built-in:7 -- 'Scriptures' is not recognized by the ontology; the corpus convention is 'God's book' (singular, handled by a separate theta-grid rule for the plural sense), rewritten here with 'of God' to avoid the possessive gap.",
+     "was": "in the Scriptures"
+    },
+    {
+     "now": "Then Jesus talked",
+     "reason": "checker:42 -- a sentence cannot begin with two conjunctions ('And' + 'then'); dropping 'and' keeps the sequencing marker.",
+     "was": "And then Jesus talked"
+    }
+   ],
+   "note": "The 'explain' case-frame error and the 'that'-clause ambiguity warning were the same underlying fault (word order), not independent. 'Servants' was chosen over 'men' for the prophets' explication purely to avoid a referent collision with 'these men' (the disciples) earlier in the same verse -- a stylistic call, not a rule requirement. Re-checked whole-verse: status ok, 0 messages remaining.",
+   "original_errors": 5,
+   "original_warnings": 3,
+   "ref": "Luke 24:27",
+   "suggested": "Then Jesus explained all of the things [that people wrote in the book of God about Jesus] to these men [who follow _routinely Jesus]. And Jesus talked about the things [that Moses said about Jesus]. Then Jesus talked about the things [that the servants [who tell the messages of God to people] said about Jesus].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-12T08:03",
+ "systemic_note": "This run surfaced a checker-side regression distinct from the already-documented bare-possessive gap: any explicit ontology sense-letter tag (e.g. bad-A, good-B, kill-A, arrive-A, follow-B, Lot-A, go-up-A) is now rejected by /check with \"No sense X was found for this word in any part-of-speech\", even for senses the ontology /search endpoint confirms exist. 9 of 9 spot-checked tags failed identically. The AI-assist model hit the same wall on both of this run's suggested-verse drafts below, tagging nearly every verb with '-A'/'-B' and having each one flagged as unrecognized. Together with the possessive-'s gap, this plausibly explains most of the last two runs' inflated built-in:7/built-in:8 counts (~700+/~450+ vs. the 2026-09-09 baseline's 71/97) and means several of phase1-encoding-review's own documented fixes (anything that adds a sense letter) will currently make a verse worse, not better, until the service is fixed."
+}

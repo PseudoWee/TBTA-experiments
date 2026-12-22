@@ -1,0 +1,264 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "The men of Ephraim gathered their (the men of Ephraim's) soldiers. Then those men crossed the river to the city of Zaphon. And those men said to Jephthah, \"For what reason did you (Jephthah) go in order to fight against the Ammonite people without summoning us (the men of Ephraim) so that we (the men of Ephraim) would go with you (Jephthah)? We (the men of Ephraim) will burn your (Jephthah's) house while you (Jephthah) are in that house.\"",
+    "check_status": "error",
+    "collapsed_count": 20,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of gather-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "gathered-A"
+     },
+     {
+      "label": "error",
+      "message": "Third person pronouns should be replaced with the Noun they represent, e.g., Paul (instead of their).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "their"
+     },
+     {
+      "label": "warning",
+      "message": "'their' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "their"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "their"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "(the"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "Ephraim's)"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "For"
+     },
+     {
+      "label": "warning",
+      "message": "'what' always becomes 'which thing-A'. Consider writing 'which X' if you want something different.",
+      "rule_id": "checker:31 - Warn about using 'what' instead of 'which thing'",
+      "token": "what"
+     }
+    ],
+    "notes": [
+     "Added spaces before parentheses to fix the parsing errors.",
+     "Enclosed the direct speech in brackets and quotes ([\"...\"]) to resolve the clause structure and multiple-verb errors.",
+     "Replaced 'Why' with 'For what reason' as 'Why' is not a recognized question word in this position.",
+     "Replaced 'calling-A' with 'summoning-A' to match the ontology for calling/summoning people.",
+     "Removed 'down' after 'burn-A' since 'down' is not recognized as a particle here.",
+     "Replaced 'inside' with 'in' to avoid part-of-speech recognition issues."
+    ],
+    "phase_1": "The men of Ephraim gathered-A their (the men of Ephraim's) soldiers. Then those men crossed-A the river to the city of Zaphon. And those men said-A to Jephthah, [\"For what reason did you (Jephthah) go-A [in-order-to fight-A against the Ammonite people] [without summoning-A us (the men of Ephraim) [so-that we (the men of Ephraim) would go-A with you (Jephthah)]]? We (the men of Ephraim) will burn-A your (Jephthah's) house [while you (Jephthah) are in that house].\"]"
+   },
+   "changes": [
+    {
+     "now": "us(men) _excl / we(men) _excl / we(men) _excl",
+     "reason": "token:syntax notation rule — first-person exclusive plural must be written as '<pronoun>(referent) _excl', with the tag AFTER the parenthesized referent and separated by a space, not attached to the pronoun stem as '_exclusive'. Fixing the notation let the parser recognize 'us'/'we' as valid arguments, which cleared three separate checker:built-in:1 \"does not match any sense in the Ontology\" errors on call, help, and burn — those were cascade failures from the bad notation, not independent case-frame problems.",
+     "was": "us_exclusive(men) / we_exclusive(men) / we_Exclusive(men)"
+    },
+    {
+     "now": "prepared [in-order-to fight Jephthah and Jephthah's soldiers]",
+     "reason": "checker:built-in:1 (verb argument structure/case frame) — 'prepare' requires its complement bracketed as an explicit same-subject purpose clause ('[in-order-to...]'), not a bare infinitive. This also cleared the separate checker:5 'two verbs in the same clause' error that the unbracketed 'fight' was triggering (cascade).",
+     "was": "prepared to fight Jephthah and Jephthah's soldiers"
+    },
+    {
+     "now": "we(men) _excl will now burn",
+     "reason": "checker:43 — TBTA has no sentence-initial discourse-marker 'now'; moving it to the adverbial position ('will now burn') keeps the meaning while satisfying the rule.",
+     "was": "Now we_Exclusive(men) will burn"
+    }
+   ],
+   "note": "3 of the original 8 errors (call, help, burn) were cascade failures from the single malformed pronoun-notation issue, not independent ontology problems. One residual error remains: 'prepare' still doesn't match any Ontology sense even after correcting its clause structure to [in-order-to...] — this looks like a genuine case-frame/lexical gap in the 'prepare' entry rather than something fixable by re-encoding, so it was left as-is. Two warnings also remain (ambiguous part-of-speech for 'living', and the 'not'-scope-ambiguity warning on the negated question) — both advisory only.",
+   "original_errors": 8,
+   "original_warnings": 4,
+   "ref": "Judges 12:1",
+   "suggested": "(title) Jephthah fights the men [who live in Ephraim].  Then the men [who were living in Ephraim] prepared [in-order-to fight Jephthah and Jephthah's soldiers]. So Those men went across the river. And those men went to Zaphon. Those men said to Jephthah, [\"Why did you(Jephthah) not call us(men) _excl [so that we(men) _excl could help [you(Jephthah) fight the Ammonites]]]? we(men) _excl will now burn your(Jephthah's) house [while you(Jephthah) are in your(Jephthah's) house]!\"",
+   "suggested_status": "error"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Jesus said, \"that You plural (imp) give food to the people so that the people are able to eat.\"",
+    "check_status": "error",
+    "collapsed_count": 5,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of say-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "said-A"
+     },
+     {
+      "label": "error",
+      "message": "Missing bracket before an opening quote",
+      "rule_id": "checker:19 - Expect a [ before a quote",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "say-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "'You-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "You-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "You-plural"
+     },
+     {
+      "label": "error",
+      "message": "Cannot mark complement clauses as imperative.",
+      "rule_id": "checker:8 - Check for an imperative note in a non-quote subordinate clause",
+      "token": "(imp)"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of give-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "give-A"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of eat-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "eat-B"
+     }
+    ],
+    "notes": [
+     "Changed 'replied-A' to 'said-A' and enclosed the quote in brackets to resolve the multiple verbs error.",
+     "Replaced 'You(disciples)' with 'You-plural' to use standard level 0/1 pronouns.",
+     "Replaced 'them' and 'they' with 'the people' to avoid third-person pronouns.",
+     "Replaced 'can' with 'are able [to...]' as instructed.",
+     "Changed 'eat-A' to 'eat-B' because it is used intransitively here."
+    ],
+    "phase_1": "Jesus said-A, \"[You-plural (imp) give-A food to the people [so-that the people are able [to eat-B]]].\""
+   },
+   "changes": [
+    {
+     "now": "the representatives/apostles (first mention) / the representatives (later bare-noun mention) / (representatives) in every pronoun referent",
+     "reason": "checker:built-in:4 — 'apostle' is a level-3 (complex) Ontology sense and can't stand alone; its how-to entry recommends pairing with the level-1 term 'representative' ('representative/apostle'). Per the pronoun-referent convention, once a complex pairing is used, later bare-noun mentions and all pronoun referents should use the simple term ('representatives') rather than repeating 'apostles' — this cleared all 5 flagged instances.",
+     "was": "the apostles / apostles) [5 occurrences: 1 bare-noun mention plus 4 pronoun referents]"
+    },
+    {
+     "now": "for all of these people",
+     "reason": "checker:35 — 'all' must be 'all of' before a non-generic noun ('these people' is a definite reference, not a generic class); P1 Checklist 0.17.",
+     "was": "for all these people"
+    }
+   ],
+   "note": "One error remains: 'have' (sense 'own/possess') still fails its case-frame check (missing_arguments: 'state') even with an explicit object present ('only five loaves of bread and two fish') — the checker appears to want the possessed item tagged specifically as a 'state' argument rather than a plain coordinated object, and there's no documented notation for that here. Left unresolved as a likely checker/ontology gap rather than an encoding mistake. The 'five'/'two'/'only' warnings are the corpus-wide unrecognized-number-word pattern (see systemic_note) and were left alone.",
+   "original_errors": 7,
+   "original_warnings": 3,
+   "ref": "Luke 9:13",
+   "suggested": "But Jesus said to the representatives/apostles, [\"You(representatives) give food to the people.\"] The representatives said to Jesus, [\"We(representatives) have only five loaves of bread and two fish]. Do you(Jesus) want [us(representatives) to go to a village [in order to buy food for all of these people]]?\"",
+   "suggested_status": "error"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "No! We(Reuben-tribe, Gad tribe, and Manasseh-tribe) built this altar because we(Reuben-tribe, Gad tribe, and Manasseh-tribe) feared that that in the future your descendants will perhaps say to our(Reuben-tribe, Gad tribe, and Manasseh-tribe) descendants, \"Do you(our descendants) belong to the LORD, who is the God of Israel? (rhetorical) \" \" You(our descendants) do not belong to the LORD, who is the God of Israel.\" (dynamic).",
+    "check_status": "error",
+    "collapsed_count": 15,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "We(Reuben-tribe"
+     },
+     {
+      "label": "warning",
+      "message": "'Gad-tribe' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Gad-tribe"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Gad-tribe"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "Manasseh-tribe)"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of build-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "built-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "altar"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'because' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "because"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "we(Reuben-tribe"
+     }
+    ],
+    "notes": [
+     "Replaced unrecognized tribe names with standard hyphenated forms (Reuben-tribe, Gad-tribe, Manasseh-tribe).",
+     "Simplified 'were afraid' to the verb 'feared-A' to avoid copula issues.",
+     "Translated the rhetorical question 'What do you have to do with...' dynamically as 'Do you belong to...' to avoid the English idiom and unrecognized words.",
+     "Corrected the bracket placement for the direct quote."
+    ],
+    "phase_1": "No! We(Reuben-tribe, Gad-tribe, and Manasseh-tribe) built-A this altar because we(Reuben-tribe, Gad-tribe, and Manasseh-tribe) feared-A [that in the future your(Israel-people) descendants will perhaps say-A to our(Reuben-tribe, Gad-tribe, and Manasseh-tribe) descendants, [\"Do you(our descendants) belong-A to Yahweh [who is the God of Israel]? (rhetorical)\" \"You(our descendants) do not belong-A to Yahweh [who is the God of Israel].\" (dynamic)]]."
+   },
+   "changes": [
+    {
+     "now": "this structure/altar",
+     "reason": "checker:built-in:4 — 'altar' is a level-2 (complex) sense; the editor's how-to entry gives no single-word simple pairing but the corpus already uses 'structure/altar' as the accepted pairing elsewhere (e.g. Leviticus 1:17), so reusing it clears the level-2/3 restriction.",
+     "was": "this altar"
+    },
+    {
+     "now": "sons/descendants on first mention of each referent group, sons on repeats",
+     "reason": "checker:built-in:4 — 'descendant' is level-2; its how-to entry recommends pairing with 'son' ('person'/'child' also offered), so 'sons/descendants' then 'sons' resolves all 6 flagged instances.",
+     "was": "descendants (6 occurrences, both 'your(Israelites') descendants' and 'our(people's) descendants')"
+    },
+    {
+     "now": "honor/worship the God of the Israelites named Yahweh",
+     "reason": "checker:built-in:4 — 'worship' is also a level-2 complex sense here; its how-to entry lists 'honor' as an accepted pairing partner.",
+     "was": "worship the God of the Israelites named Yahweh"
+    }
+   ],
+   "note": "All 8 original errors were the same underlying pattern — three level-2/3 words ('altar', 'descendants', 'worship') used bare instead of paired with their documented simpler partner — so this is one systematic gap, not 8 independent mistakes (see systemic_note). After pairing all three, the verse re-checks fully clean.",
+   "original_errors": 8,
+   "ref": "Joshua 22:24",
+   "suggested": "We(people) built this structure/altar for your(Israelites’) sons/descendants and our(people’s) sons/descendants. In the future your(Israelites') sons might think [that our(people’s) sons are not part of your(Israelites') nation]. Then your(Israelites’) sons might say to our(people’s) sons, [\"You(people) must not honor/worship the God of the Israelites named Yahweh].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-11T21:06",
+ "systemic_note": "checker:built-in:4 ('level 2/3 words must appear within a complex alternate/pairing') was the single largest error source this run (101 of 253 errors) and every instance inspected had the same shape: a word the Ontology marks level 2 or 3 used bare instead of paired with its documented level-0/1 partner (altar -> structure/altar, descendant -> son/descendant, apostle -> representative/apostle, worship -> honor/worship). Because the editor's own how-to entries name every valid pairing, a blanket pre-processing pass — look up each level-2/3 stem's how-to 'pairing' field and prompt for/insert the paired form automatically — could likely catch this corpus-wide rather than needing case-by-case review."
+}

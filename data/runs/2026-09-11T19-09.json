@@ -1,0 +1,874 @@
+{
+ "clean": 65,
+ "coverage": {
+  "chunk": "chunk_17",
+  "chunk_checked_this_round": 200,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 1057,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-09-11T19:09",
+ "n": 200,
+ "seed": 20260911190900,
+ "status_counts": {
+  "error": 89,
+  "ok": 65,
+  "warning": 46
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 121
+   },
+   "count": 121,
+   "rule": "checker:built-in:7 - Check ontology status"
+  },
+  {
+   "by_label": {
+    "error": 84,
+    "warning": 0
+   },
+   "count": 84,
+   "rule": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate"
+  },
+  {
+   "by_label": {
+    "error": 65,
+    "warning": 17
+   },
+   "count": 82,
+   "rule": "checker:built-in:1 - Check Verb argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 65
+   },
+   "count": 65,
+   "rule": "checker:built-in:8 - Check for words with ambiguous parts of speech"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 17
+   },
+   "count": 17,
+   "rule": "checker:built-in:3 - Check if a Verb has no theta grid information"
+  },
+  {
+   "by_label": {
+    "error": 16,
+    "warning": 0
+   },
+   "count": 16,
+   "rule": "checker:35 - Use 'all of' rather than 'all' for non-generic Nouns"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 8
+   },
+   "count": 16,
+   "rule": "checker:built-in:2 - Check argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 14,
+    "warning": 0
+   },
+   "count": 14,
+   "rule": "checker:built-in:0 - Check capitalization for first word in a sentence or quote"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 10
+   },
+   "count": 10,
+   "rule": "checker:built-in:6 - Warn user if the word's complexity is ambiguous"
+  },
+  {
+   "by_label": {
+    "error": 9,
+    "warning": 0
+   },
+   "count": 9,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 7,
+    "warning": 0
+   },
+   "count": 7,
+   "rule": "checker:built-in:5 - Check word complexity level of complex pairings"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 5
+   },
+   "count": 5,
+   "rule": "checker:48 - Don't allow negatives with 'purpose' adverbial clauses"
+  }
+ ],
+ "total_errors": 228,
+ "total_warnings": 251,
+ "transport_errors": 0,
+ "verses_with_errors": 89,
+ "verses_with_warnings": 98,
+ "worst": [
+  {
+   "bt": "Jeroboam said to Jeroboam's wife, \"(imp) you go. (imp) you put on different clothes. Then people will not know that that you are my wife. (imp) you go to Shiloh that where the Ahijah[ who tells God's messages to the people is. Ahiajh told me that I would be the king of the people of Israel.",
+   "enc": "Jeroboam said to Jeroboam's wife, [\"(imp) you(wife) go]. (imp) you(wife) put-on different clothes.  Then people will not know [that you(wife) are my(Jeroboam's) wife].  (imp) you(wife) go to Shiloh [where the Ahijah[who tells God's messages to the people] is]. Ahiajh told me(Jeroboam) [I(Jeroboam) would be the king of the people of Israel].",
+   "errors": 10,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "you"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "you"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "you"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'go' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "go"
+    },
+    {
+     "label": "error",
+     "message": "'go' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "go"
+    },
+    {
+     "label": "error",
+     "message": "'go' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Cannot use 'where' as a relativizer. Use 'the place [that...]' instead.",
+     "rule_id": "checker:32 - Don't allow 'where' as a relativizer",
+     "severity": 0,
+     "token": "where"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "Ahijah["
+    }
+   ],
+   "ref": "1 Kings 14:2",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "Then these disciples brought this donkey to Jesus. Then the disciples put the disciple's coats onto the donkey's back. And the disciples helped that Jesus go up to the donkey's back. Then Jesus sat on the donkey.",
+   "enc": "Then these disciples brought this donkey to Jesus. Then the disciples put the disciple's coats onto the donkey's back. And the disciples helped [Jesus go up to the donkey's back].  Then Jesus sat on the donkey.",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "donkey"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciple's"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "donkey's"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "'up' must be hyphenated with the Verb (i.e. go-up). DO NOT inflect the Verb (e.g. NOT picked-up).",
+     "rule_id": "checker:28 - Check for unhyphenated Verbs with 'up'",
+     "severity": 0,
+     "token": "up"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "donkey's"
+    }
+   ],
+   "ref": "Luke 19:35",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "So Jacob said to Jacob's family and to all the people who were with Jacob, \"(imp) you destroy the idols that you made. Foreigners worship those idols! (imp) you clean yourselves. Then (imp) you put on clean clothes.",
+   "enc": "So Jacob said to Jacob's family and to all the people [who were with Jacob], [\"(imp) you(people) destroy the idols [that you(people) made]]. Foreigners worship those idols! (imp) you(people) clean yourselves(people). Then (imp) you(people) put on  clean clothes.",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:35 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "you"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "idols"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "Foreigners"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "worship"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "idols"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "you"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of put-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "put"
+    }
+   ],
+   "ref": "Genesis 35:2",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "(title) The LORD gives land to the tribe of Asher. After the Israelites used the lots again, the LORD gave the fifth region to the tribe of Asher. Each group of families that were in that tribe received land.",
+   "enc": "(title) Yahweh gives land to the tribe named Asher. [After the Israelites used the lots again] Yahweh gave the fifth region to the tribe named Asher. Each group of families [that were in that tribe] received land.",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "gives"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "gives"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "Asher"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "lots"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "gave"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "gave"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "Asher"
+    }
+   ],
+   "ref": "Joshua 19:24",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Shishak attacked Jerusalem in the fifth year[ that that Rehoboam was king. Shishak was the king of Egypt.",
+   "enc": "Shishak attacked Jerusalem in the fifth year[that Rehoboam was king]. Shishak was the king of Egypt.",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'attack' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "attacked"
+    },
+    {
+     "label": "error",
+     "message": "'attack' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "attacked"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'in' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "in"
+    },
+    {
+     "label": "error",
+     "message": "'attack' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "fifth"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of fifth-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "fifth"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "year["
+    },
+    {
+     "label": "error",
+     "message": "fifth-A cannot be used with a different-participant patient clause. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "year["
+    },
+    {
+     "label": "warning",
+     "message": "'Shishak' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Shishak"
+    }
+   ],
+   "ref": "1 Kings 14:25",
+   "status": "error",
+   "warnings": 5
+  },
+  {
+   "bt": "While your army was traveling toward those people, I sent hornets that stung those people. Those insects caused those people to leave that region before you arrived at that region. And those hornets also caused the two Amorite kings to leave that region. You did not have to fight those people with your swords and your bows.",
+   "enc": "[While your(Israelites') army was traveling toward those people] I(Yahweh) sent insects/hornets [that stung those people]. Those insects caused [those people to leave that region] [before you(Israelites) arrived at that region]. And those insects/hornets also caused [the two Amorite kings to leave that region].  You(Israelites) did not have to fight those people with your(Israelites') swords and your(Israelites') bows.",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of arrive-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "arrived"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected patient for arrive-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Use 'must' or 'should' instead of 'have to...' to express an obligation.",
+     "rule_id": "checker:41 - Cannot use 'have to {Verb}' as an obligation",
+     "severity": 0,
+     "token": "have"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "bows"
+    },
+    {
+     "label": "warning",
+     "message": "The Adjective 'two' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "two"
+    }
+   ],
+   "ref": "Joshua 24:12",
+   "status": "error",
+   "warnings": 4
+  },
+  {
+   "bt": "(literal) A foolish person refuses to accept the words of a foolish person's father who tells a foolish person about the bad things that a foolish person did. (dynamic) A foolish person refuses to accept the words of a foolish person's parent who tells a foolish person about the bad things that a foolish person did. But a person who accepts the words <of a person who tells a person that the things that a person did are bad> is prudent.",
+   "enc": "_paragraphOrIndent1 (literal) A stupid/foolish person refuses [to accept the words of a foolish person's father [who tells a foolish person about the bad-B things [that a foolish person did]]]. (dynamic) A stupid/foolish person refuses [to accept the words of a foolish person's parent [who tells a foolish person about the bad-B things [that a foolish person did]]]. But a person _2 [who accepts the words of a person _3 _implicitNecessary [who tells a person _2 [the things [that a person _2 did] are bad-B]]] is wise/prudent.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "foolish"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "foolish"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "foolish"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "foolish"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "foolish"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "foolish"
+    },
+    {
+     "label": "warning",
+     "message": "Clause nesting depth exceeds 3 levels. Consider reworking the sentence for clarity.",
+     "rule_id": "clause:nesting_depth",
+     "severity": 1,
+     "token": "["
+    }
+   ],
+   "ref": "Proverbs 15:5",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "That man said to that man's wife, \"(imp) You stand up. We_inclusive(people) will leave now.\" But that woman did not stand up because that woman was dead. So that man put that woman on that man's donkey. And that man began traveling to that man's house.",
+   "enc": "That man said to that man's wife, [\"(imp) You(wife) stand up]. We_inclusive(people) will leave now.\" But that woman did not stand up [because that woman was dead]. So that man put that woman on that man's donkey. And that man began traveling to that man's house.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "'up' must be hyphenated with the Verb (i.e. stand-up). DO NOT inflect the Verb (e.g. NOT picked-up).",
+     "rule_id": "checker:28 - Check for unhyphenated Verbs with 'up'",
+     "severity": 0,
+     "token": "up"
+    },
+    {
+     "label": "error",
+     "message": "Notes notation should have a space before the underscore, e.g., ⎕_implicit.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "We_inclusive(people)"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'leave' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "leave"
+    },
+    {
+     "label": "error",
+     "message": "'up' must be hyphenated with the Verb (i.e. stand-up). DO NOT inflect the Verb (e.g. NOT picked-up).",
+     "rule_id": "checker:28 - Check for unhyphenated Verbs with 'up'",
+     "severity": 0,
+     "token": "up"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "donkey"
+    },
+    {
+     "label": "warning",
+     "message": "'up' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "Avoid using a negative verb outside a clause expressing cause or purpose, as the scope of the 'not' is ambiguous. See P1 Checklist 27 for suggestions.",
+     "rule_id": "checker:48 - Don't allow negatives with 'purpose' adverbial clauses",
+     "severity": 1,
+     "token": "not"
+    }
+   ],
+   "ref": "Judges 19:28",
+   "status": "error",
+   "warnings": 5
+  },
+  {
+   "bt": "Then Saul said, \"The soldiers take away those animals from the Amalekites. The soldiers kept the best sheep and the best cows. The soldiers will sacrifice those animals to your God named the LORD. But we completely destroyed all of the other animals.\"",
+   "enc": "Then Saul said, [\"The soldiers take away those animals from the Amalekites].  The soldiers kept the best sheep and the best cows.  The soldiers will give/sacrifice those animals to your(Samuel's) God named Yahweh. But we(Saul) completely destroyed all of the other animals.\"",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'take' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "take"
+    },
+    {
+     "label": "error",
+     "message": "'away' must be hyphenated with the Verb (i.e. take-away). DO NOT inflect the Verb (e.g. NOT took-away).",
+     "rule_id": "checker:23 - Check for unhyphenated Verbs with 'away'",
+     "severity": 0,
+     "token": "away"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "Yahweh"
+    },
+    {
+     "label": "warning",
+     "message": "'away' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "away"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "away"
+    }
+   ],
+   "ref": "1 Samuel 15:15",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "When the Israelites saw those flakes, the Israelites asked each-other, \"What are these flakes?\" The Israelites did not know that that the Israelites should eat those flakes. So Moses said to the people, \"These flakes are the bread that God gave to you so that you could eat the flakes.",
+   "enc": "[When the Israelites saw those flakes] the Israelites asked each-other(Israelites), [\"What are these flakes?\"] The Israelites did not know [that the Israelites should eat those flakes]. So Moses said to the people, [\"These flakes are the bread [that God gave to you(Israelites) [so that you(Israelites) could eat the flakes]]].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "flakes"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "flakes"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "flakes"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "flakes"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "flakes"
+    },
+    {
+     "label": "warning",
+     "message": "'what' always becomes 'which thing-A'. Consider writing 'which X' if you want something different.",
+     "rule_id": "checker:31 - Warn about using 'what' instead of 'which thing'",
+     "severity": 1,
+     "token": "What"
+    }
+   ],
+   "ref": "Exodus 16:15",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "After Hoshea ruled for 9 years, the king of Assyria defeated Samaria. And the army of that king take away <<the people of>> the Israel to Assyria. That king forced those Israelites to live in <<<<a town named>>>> Halah, <<<<a town, which is beside a river named Habor, named>>>> Gozan, and in the cities of <<the people of>> Media.",
+   "enc": "[After Hoshea ruled for 9 years,] the king of Assyria defeated Samaria. And the army of that king take-away _past the Israel of the people _dynamicExpansion to Assyria. That king forced [those Israelites to live in Halah named a town _implicitExplainName, Gozan named a town _implicitExplainName [_descriptive which is beside a river named Habor], and in the cities of Media of the people _dynamicExpansion].",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'take-away' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "take-away"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected destination for 'take-away'. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "take-away"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected destination for 'take-away'. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "Assyria"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'in' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "in"
+    },
+    {
+     "label": "warning",
+     "message": "'Halah' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Halah"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Halah"
+    },
+    {
+     "label": "warning",
+     "message": "'Gozan' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Gozan"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Gozan"
+    }
+   ],
+   "ref": "2 Kings 17:6",
+   "status": "error",
+   "warnings": 7
+  },
+  {
+   "bt": "Then the demons left the man. and the demons entered the pigs. Then the pigs ran down the hill. And the pigs ran into the lake. Then the pigs died in the water.",
+   "enc": "Then the demons left the man. and the demons entered the pigs. Then the pigs ran down the hill. And the pigs ran into the lake. Then the pigs died in the water.",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "demons"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "and"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "demons"
+    },
+    {
+     "label": "error",
+     "message": "'down' must be hyphenated with the Verb (i.e. run-down). DO NOT inflect the Verb (e.g. NOT ran-down).",
+     "rule_id": "checker:24 - Check for unhyphenated Verbs with 'down'",
+     "severity": 0,
+     "token": "down"
+    },
+    {
+     "label": "warning",
+     "message": "'down' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "down"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "down"
+    }
+   ],
+   "ref": "Luke 8:33",
+   "status": "error",
+   "warnings": 2
+  }
+ ]
+}

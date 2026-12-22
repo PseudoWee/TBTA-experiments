@@ -1,0 +1,273 @@
+{
+ "clean": 4,
+ "coverage": {
+  "chunk": "chunk_05",
+  "chunk_checked_this_round": 200,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 800,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-09-11T07:54",
+ "n": 200,
+ "seed": 20260911110000,
+ "status_counts": {
+  "error": 4,
+  "ok": 4,
+  "warning": 3
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 5
+   },
+   "count": 5,
+   "rule": "checker:built-in:7 - Check ontology status"
+  },
+  {
+   "by_label": {
+    "error": 4,
+    "warning": 0
+   },
+   "count": 4,
+   "rule": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate"
+  },
+  {
+   "by_label": {
+    "error": 2,
+    "warning": 1
+   },
+   "count": 3,
+   "rule": "checker:built-in:1 - Check Verb argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 2
+   },
+   "count": 2,
+   "rule": "checker:built-in:8 - Check for words with ambiguous parts of speech"
+  },
+  {
+   "by_label": {
+    "error": 1,
+    "warning": 0
+   },
+   "count": 1,
+   "rule": "checker:35 - Use 'all of' rather than 'all' for non-generic Nouns"
+  },
+  {
+   "by_label": {
+    "error": 1,
+    "warning": 0
+   },
+   "count": 1,
+   "rule": "checker:built-in:0 - Check capitalization for first word in a sentence or quote"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 1
+   },
+   "count": 1,
+   "rule": "checker:31 - Warn about using 'what' instead of 'which thing'"
+  }
+ ],
+ "total_errors": 8,
+ "total_warnings": 9,
+ "transport_errors": 189,
+ "verses_with_errors": 4,
+ "verses_with_warnings": 5,
+ "worst": [
+  {
+   "bt": "Then many other angels suddenly appeared with this angel. All the angels were praising God.",
+   "enc": "Then many other angels suddenly appeared with this angel. All the angels were praising God.",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "angels"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "angel"
+    },
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:35 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "angels"
+    }
+   ],
+   "ref": "Luke 2:13",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "So we arrived in Jerusalem. And we rested in Jerusalem for three days.",
+   "enc": "So we(Ezra) arrived in Jerusalem. And we(Ezra) rested in Jerusalem for three days.",
+   "errors": 2,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Incorrect usage of arrive-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "arrived"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected patient for arrive-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "Jerusalem"
+    },
+    {
+     "label": "warning",
+     "message": "The Adjective 'three' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "three"
+    }
+   ],
+   "ref": "Ezra 8:32",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "After Jesus fasted <<at that place>> for 40 days and 40 nights, Jesus became hungry.",
+   "enc": "[After Jesus fasted at that place _implicit for 40 days and 40 nights,] Jesus became hungry.",
+   "errors": 1,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "fasted"
+    }
+   ],
+   "ref": "Matthew 4:2",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Abraham was very old when Abraham died. while Abraham was living, Abraham was very happy.",
+   "enc": "Abraham was very old [when Abraham died]. [while Abraham was living] Abraham was very happy.",
+   "errors": 1,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "while"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "living"
+    }
+   ],
+   "ref": "Genesis 25:8",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "Those people also asked \" that What are the names of the people who are building this building?\".",
+   "enc": "Those people also asked \"[What are the names of the people [who are building this building]?\"].",
+   "errors": 0,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'What' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "What"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "What"
+    },
+    {
+     "label": "warning",
+     "message": "'what' always becomes 'which thing-A'. Consider writing 'which X' if you want something different.",
+     "rule_id": "checker:31 - Warn about using 'what' instead of 'which thing'",
+     "severity": 1,
+     "token": "What"
+    }
+   ],
+   "ref": "Ezra 5:4",
+   "status": "warning",
+   "warnings": 3
+  },
+  {
+   "bt": "The number of men that are in the tribe of Zebulun is 57400.",
+   "enc": "The number of men-B [that are-W in-D the tribe named Zebulun] is 57400.",
+   "errors": 0,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "Incorrect usage of be-W. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "are-W"
+    },
+    {
+     "label": "warning",
+     "message": "'57400' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "57400"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "57400"
+    }
+   ],
+   "ref": "Numbers 2:8",
+   "status": "warning",
+   "warnings": 3
+  },
+  {
+   "bt": "But the people who knew Moses' law well and Pharisees did not say a thing to Jesus.",
+   "enc": "But the people [who knew Moses' law well] and Pharisees did not say a thing to Jesus.",
+   "errors": 0,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "well"
+    }
+   ],
+   "ref": "Luke 14:6",
+   "status": "warning",
+   "warnings": 1
+  }
+ ]
+}

@@ -1,0 +1,978 @@
+{
+ "by_book": {
+  "1 Chronicles": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "1 Corinthians": {
+   "error": 0,
+   "n": 2,
+   "ok": 1,
+   "warning": 1
+  },
+  "1 Kings": {
+   "error": 6,
+   "n": 9,
+   "ok": 2,
+   "warning": 1
+  },
+  "1 Samuel": {
+   "error": 6,
+   "n": 9,
+   "ok": 3,
+   "warning": 0
+  },
+  "1 Thessalonians": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "2 Kings": {
+   "error": 7,
+   "n": 9,
+   "ok": 0,
+   "warning": 2
+  },
+  "2 Samuel": {
+   "error": 3,
+   "n": 5,
+   "ok": 1,
+   "warning": 1
+  },
+  "2 Timothy": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Acts": {
+   "error": 7,
+   "n": 14,
+   "ok": 6,
+   "warning": 1
+  },
+  "Colossians": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "Daniel": {
+   "error": 4,
+   "n": 4,
+   "ok": 0,
+   "warning": 0
+  },
+  "Deuteronomy": {
+   "error": 1,
+   "n": 5,
+   "ok": 2,
+   "warning": 2
+  },
+  "Esther": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Exodus": {
+   "error": 4,
+   "n": 8,
+   "ok": 1,
+   "warning": 3
+  },
+  "Ezra": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "Galatians": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Genesis": {
+   "error": 12,
+   "n": 17,
+   "ok": 4,
+   "warning": 1
+  },
+  "Hebrews": {
+   "error": 2,
+   "n": 3,
+   "ok": 1,
+   "warning": 0
+  },
+  "Isaiah": {
+   "error": 2,
+   "n": 6,
+   "ok": 3,
+   "warning": 1
+  },
+  "James": {
+   "error": 0,
+   "n": 3,
+   "ok": 3,
+   "warning": 0
+  },
+  "Joel": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "John": {
+   "error": 2,
+   "n": 10,
+   "ok": 3,
+   "warning": 5
+  },
+  "Joshua": {
+   "error": 3,
+   "n": 9,
+   "ok": 2,
+   "warning": 4
+  },
+  "Judges": {
+   "error": 4,
+   "n": 6,
+   "ok": 2,
+   "warning": 0
+  },
+  "Luke": {
+   "error": 7,
+   "n": 10,
+   "ok": 3,
+   "warning": 0
+  },
+  "Mark": {
+   "error": 6,
+   "n": 11,
+   "ok": 3,
+   "warning": 2
+  },
+  "Matthew": {
+   "error": 7,
+   "n": 11,
+   "ok": 3,
+   "warning": 1
+  },
+  "Nahum": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Nehemiah": {
+   "error": 1,
+   "n": 3,
+   "ok": 1,
+   "warning": 1
+  },
+  "Numbers": {
+   "error": 1,
+   "n": 7,
+   "ok": 2,
+   "warning": 4
+  },
+  "Philemon": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Proverbs": {
+   "error": 3,
+   "n": 11,
+   "ok": 8,
+   "warning": 0
+  },
+  "Psalms": {
+   "error": 1,
+   "n": 3,
+   "ok": 1,
+   "warning": 1
+  },
+  "Revelation": {
+   "error": 3,
+   "n": 8,
+   "ok": 3,
+   "warning": 2
+  },
+  "Romans": {
+   "error": 0,
+   "n": 5,
+   "ok": 2,
+   "warning": 3
+  },
+  "Ruth": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  }
+ },
+ "clean": 64,
+ "coverage": {
+  "chunk": "chunk_12",
+  "chunk_checked_this_round": 400,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 7857,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-12-01T02:04",
+ "n": 200,
+ "seed": 20261201,
+ "status_counts": {
+  "error": 97,
+  "ok": 64,
+  "warning": 39
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 67,
+    "warning": 45
+   },
+   "count": 112,
+   "rule": "checker:built-in:1 - Check Verb argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 4,
+    "warning": 96
+   },
+   "count": 100,
+   "rule": "checker:built-in:7 - Check ontology status"
+  },
+  {
+   "by_label": {
+    "error": 92,
+    "warning": 0
+   },
+   "count": 92,
+   "rule": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 90
+   },
+   "count": 90,
+   "rule": "checker:built-in:8 - Check for words with ambiguous parts of speech"
+  },
+  {
+   "by_label": {
+    "error": 17,
+    "warning": 0
+   },
+   "count": 17,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 15
+   },
+   "count": 15,
+   "rule": "checker:built-in:6 - Warn user if the word's complexity is ambiguous"
+  },
+  {
+   "by_label": {
+    "error": 12,
+    "warning": 0
+   },
+   "count": 12,
+   "rule": "checker:built-in:0 - Check capitalization for first word in a sentence or quote"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 11
+   },
+   "count": 11,
+   "rule": "checker:17 - Repeat the adposition before a coordinated noun"
+  },
+  {
+   "by_label": {
+    "error": 6,
+    "warning": 4
+   },
+   "count": 10,
+   "rule": "checker:built-in:2 - Check argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 7,
+    "warning": 0
+   },
+   "count": 7,
+   "rule": "checker:22 - Expect a , before a quote_begin clause"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 5
+   },
+   "count": 5,
+   "rule": "checker:built-in:9 - Check for a relative clause that might supposed to be a complement clause"
+  },
+  {
+   "by_label": {
+    "error": 4,
+    "warning": 0
+   },
+   "count": 4,
+   "rule": "checker:34 - Don't allow 'where' as a relativizer"
+  }
+ ],
+ "total_errors": 223,
+ "total_warnings": 274,
+ "transport_errors": 0,
+ "verses_with_errors": 92,
+ "verses_with_warnings": 92,
+ "worst": [
+  {
+   "bt": "(paragraph) During the time that Pekah, who was the king of Israel, reigned at, Tiglath Pileser, who was the king of Assyria came <<to Israel>>. And Tiglath Pileser captured <<<<a city named>>>> Ijon, <<<<a city named>>>> Abel Beth Maakah, Janoah named a city <<named>>, <<<<a city, named>>>> Kedesh <<<<a city, named>>>> Hazor <<<<an region, named>>>> Gilead <<<<an region, named>>>> Galilee and all of the land of Naphtali. And the army of Tiglath Pileser take away the people who lived in those places to Assyria.",
+   "enc": "_paragraph During the time [that Pekah, [who was the king of Israel,] ruled/reigned at], Tiglath-Pileser, [who was the king of Assyria] came to Israel _implicit. And Tiglath-Pileser defeated/captured Ijon named a city _implicitExplainName, Abel-Beth-Maakah named a city _implicitExplainName, Janoah named a city named _implicitExplainName, Kedesh named a city _implicitExplainName, Hazor named a city _implicitExplainName, Gilead named an area/region _implicitExplainName, Galilee named an area/region _implicitExplainName, and all of the land of Naphtali-B. And the army of Tiglath-Pileser take-away _past the people [who lived in those places] to Assyria.",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Pekah' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Pekah"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Pekah"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "Pekah"
+    },
+    {
+     "label": "warning",
+     "message": "rule-A cannot be used with an agent clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "["
+    },
+    {
+     "label": "warning",
+     "message": "This use of 'be' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "was"
+    },
+    {
+     "label": "warning",
+     "message": "Incorrect usage of rule-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "ruled"
+    },
+    {
+     "label": "warning",
+     "message": "This use of 'at' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "token": "at"
+    },
+    {
+     "label": "warning",
+     "message": "'Tiglath-Pileser' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Tiglath-Pileser"
+    }
+   ],
+   "ref": "2 Kings 15:29",
+   "status": "error",
+   "warnings": 19
+  },
+  {
+   "bt": "-Implicit But I did not steal your idols. If you find your idols in this place, I will kill the person that stole those idols! Your relatives will witness that that we did not steal any thing that belongs to you. You may look for any thing that belongs to you. And if you find any thing that belongs to you, take that thing.\" But Jacob did not know that that Rachel stole Laban's idols.",
+   "enc": "-Implicit But I(Jacob) did not steal your(Laban's) idols.  [If you(Laban) find your(Laban's) idols in this place] I(Jacob) will kill the person [that stole those idols]! Your(Laban's) relatives will witness [that we(Jacob) did not steal any thing [that belongs to you(Laban)]]. You(Laban) may look for any thing [that belongs to you(Laban)]. And [if you(Laban) find any thing [that belongs to you(Laban)]] you(Laban) (imp) take that thing.\" But Jacob did not know [that Rachel stole Laban's idols].",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'-Implicit' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "-Implicit"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "-Implicit"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "-Implicit"
+    },
+    {
+     "label": "warning",
+     "message": "'But' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "But"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "But"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "But"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "idols"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "idols"
+    }
+   ],
+   "ref": "Genesis 31:32",
+   "status": "error",
+   "warnings": 6
+  },
+  {
+   "bt": "(title) Jesus talks about taxes. (paragraph) After Jesus and Jesus's disciples arrived in Capernaum, tax collectors came to Peter. Those tax collectors collected the tax of two Greek that was for the big building of Jerusalem, that Jews worship God in, silver coins. Those tax collectors asked <<Peter>>, \"Does your teacher pay the tax that is for the big building of Jerusalem, that Jews worship God in?\" (footnote) A Greek silver coin was about the amount of wages that a man received when that man worked for 1 day.",
+   "enc": "(title) Jesus talks about taxes. _paragraph [After Jesus and Jesus's followers/disciples arrived in Capernaum,] tax collectors came to Peter. Those tax collectors collected _routinely the tax [that was for the big building of Jerusalem [that Jews worship God in]] of 2 Greek silver coins. Those tax collectors asked Peter _implicit, [\"Does your(Peter's) master/teacher pay the tax [that is for the big building of Jerusalem [that Jews worship God in]]?\"] (footnote) A Greek silver coin was about the amount of money/wages [that a man received [when that man worked for 1 day]].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Incorrect usage of arrive-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "arrived"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected patient for arrive-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "Capernaum"
+    },
+    {
+     "label": "warning",
+     "message": "'collectors' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "collectors"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "collectors"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "collectors"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'come' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "came"
+    },
+    {
+     "label": "warning",
+     "message": "'collectors' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "collectors"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "collectors"
+    }
+   ],
+   "ref": "Matthew 17:24",
+   "status": "error",
+   "warnings": 10
+  },
+  {
+   "bt": "(title) Jesus tells a parable that is about a seed mustard. (paragraph) And Jesus also said, \"(rhetorical) (complex) How are we able to describe the kingdom of God?\" (rhetorical) (simple) How are we able to explain how that God rules God's people?\" (statement) (complex) I will describe the kingdom of God.\" (statement) (simple) I will explain how that God rules God's people. (rhetorical) (complex) Which parable that explains the kingdom of God will we tell? (rhetorical) (simple) Which parable that explain how that God rules God's people will we tell? (statement) (complex) I will tell a parable that explains the kingdom of God. (statement) (simple) I will tell a parable that explain how that God rules God's people.",
+   "enc": "(title) Jesus tells a parable [that is about a seed-mustard]. (paragraph) And Jesus also said, [\"(rhetorical) (complex) How are we(Jesus) _incl able [to describe the kingdom of God]?] [\"(rhetorical) (simple) How are we(Jesus) _incl able [to explain-how [God rules God's people]]?] [\"(statement) (complex) I(Jesus) will describe the kingdom of God]. [\"(statement) (simple) I(Jesus) will explain-how [God rules God's people]]. (rhetorical) (complex) Which parable [that explains the kingdom of God] will we(Jesus) _incl tell? (rhetorical) (simple) Which parable [that explain-how [God rules God's people]] will we(Jesus) _incl tell? (statement) (complex) I(Jesus) will tell a parable [that explains the kingdom of God]. (statement) (simple) I(Jesus) will tell a parable [that explain-how [God rules God's people]].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "parable"
+    },
+    {
+     "label": "warning",
+     "message": "A simple vocabulary alternate typically directly follows a complex alternate, but no simple alternate was found.",
+     "rule_id": "checker:56 - Warn when there is no clause with (simple) after a clause with (complex)",
+     "token": "(complex)"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. kingdom-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "token": "kingdom"
+    },
+    {
+     "label": "error",
+     "message": "Missing comma before an opening quote",
+     "rule_id": "checker:22 - Expect a , before a quote_begin clause",
+     "token": ","
+    },
+    {
+     "label": "error",
+     "message": "Missing comma before an opening quote",
+     "rule_id": "checker:22 - Expect a , before a quote_begin clause",
+     "token": ","
+    },
+    {
+     "label": "warning",
+     "message": "A simple vocabulary alternate typically directly follows a complex alternate, but no simple alternate was found.",
+     "rule_id": "checker:56 - Warn when there is no clause with (simple) after a clause with (complex)",
+     "token": "(complex)"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. kingdom-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "token": "kingdom"
+    },
+    {
+     "label": "error",
+     "message": "Missing comma before an opening quote",
+     "rule_id": "checker:22 - Expect a , before a quote_begin clause",
+     "token": ","
+    }
+   ],
+   "ref": "Mark 4:30",
+   "status": "error",
+   "warnings": 8
+  },
+  {
+   "bt": "Those workers carved pictures of cherubim, pictures of tree palm, and pictures of flowers on the doors. Those workers covered the doors with gold. And those workers covered the pictures with gold[ that workers caused[ gold to be flat by hitting gold with a hammer.",
+   "enc": "Those workers carved pictures of cherubim, pictures of tree-palm, and pictures of flowers on the doors.  Those workers covered the doors with gold. And those workers covered the pictures with gold[that workers caused[gold to be flat] [by hitting gold with a hammer]].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "workers"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "cherubim"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "workers"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'with' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "token": "with"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "gold"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "token": "gold["
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "token": "caused["
+    }
+   ],
+   "ref": "1 Kings 6:35",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "Therefore my people will be take away <by the armies of my people's enemies to foreign countries> because my people do not have knowledge. (dynamic) Therefore my people will be take away <by the armies of my people's enemies to foreign countries> because my people do not understand my actions. (literal) The leaders of my people who are honored <<by my people>> will be dying because the leaders of my people who are honored <<by my people>> do not have enough food. (literal) And the many <<ordinary>> people will be extremely thirsty because the throats of the many <<ordinary>> people will be dry. (dynamic) The leaders of my people who are honored <<by my people>> and the many <<ordinary>> people will be dying because the leaders of my people who are honored <<by my people>> and the many <<ordinary>> people do not have enough food or water.",
+   "enc": "Therefore my(Yahweh’s) people will be take-away by the armies _implicitNecessary of my(Yahweh’s) people's enemies to other/foreign countries _implicitNecessary [because my(Yahweh’s) people do not have knowledge]. (dynamic) Therefore my(Yahweh’s) people will be take-away by the armies _implicitNecessary of my(Yahweh’s) people's enemies to other/foreign countries _implicitNecessary [because my(Yahweh’s) people do not understand my(Yahweh’s) actions]. (literal) The leaders [who are honored by my(Yahweh’s) people _implicitActiveAgent] of my(Yahweh’s) people will be dying [because the leaders [who are honored by my(Yahweh’s) people _implicitActiveAgent] of my(Yahweh’s) people do not have enough food]. (literal) And the many ordinary _implicit people will be extremely thirsty [because the throats of the many ordinary _implicit people will be dry]. (dynamic) The leaders [who are honored by my(Yahweh’s) people _implicitActiveAgent] of my(Yahweh’s) people and the many ordinary _implicit people will be dying [because the leaders [who are honored by my(Yahweh’s) people _implicitActiveAgent] of my(Yahweh’s) people and the many ordinary _implicit people do not have enough _coordinate food or water].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'take-away' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "take-away"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected destination for 'take-away'. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "take-away"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected destination for 'take-away'. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "countries"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'take-away' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "take-away"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected destination for 'take-away'. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "take-away"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected destination for 'take-away'. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "countries"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "dry"
+    }
+   ],
+   "ref": "Isaiah 5:13",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "(paragraph) Jesus said to Jesus's disciples, \"(rhetorical) Why are you afraid?\" (statement) You should not be afraid. (norhetorical) (complex) Do you still not have faith? (norhetorical) (simple) Do you still not trust <<in me>>? (statement) (complex) You should have faith. (statement) (simple) You should trust <<in me>>.\"",
+   "enc": "(paragraph) Jesus said to Jesus's disciples, [\"(rhetorical) Why are you(disciples) afraid?] [\"(statement) You(disciples) should not be afraid]. (norhetorical) (complex) Do you(disciples) still not have faith? (norhetorical) (simple) Do you(disciples) still not trust in me(Jesus) _implicit ? (statement) (complex) You(disciples) should have faith. (statement) (simple) You(disciples) should trust in me(Jesus) _implicit.\"",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Missing comma before an opening quote",
+     "rule_id": "checker:22 - Expect a , before a quote_begin clause",
+     "token": ","
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "disciples"
+    }
+   ],
+   "ref": "Mark 4:40",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Then these two disciples told the apostles and these other people about the things that had happened while these two disciples were traveling. And these disciples told these other people that these two disciples recognized Jesus after Jesus broke some bread into pieces.",
+   "enc": "Then these two disciples told the apostles and these other people about the things [that had happened [while these two disciples were traveling]]. And these disciples told these other people [that these two disciples recognized Jesus [after Jesus broke some bread into pieces]].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The Adjective 'two' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "two"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "apostles"
+    },
+    {
+     "label": "warning",
+     "message": "The Adjective 'two' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "two"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "disciples"
+    },
+    {
+     "label": "warning",
+     "message": "The Adjective 'two' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "two"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "disciples"
+    }
+   ],
+   "ref": "Luke 24:35",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "While I was dreaming, an angel of God came to me. That angel seek attention me. And I give attention to that angel.",
+   "enc": "[While I(Jacob) was dreaming] an angel of God came to me(Jacob). That angel seek-attention me(Jacob).  And I(Jacob) give-attention to that angel.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "angel"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "angel"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "seek-attention"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "give-attention"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "angel"
+    }
+   ],
+   "ref": "Genesis 31:11",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Then Saul said to certain men, \"Go to those men. And say to those men, \"Bring your cows and your sheep to me. And slaughter your animals on this rock. And eat the animals at this rock. Do not sin against the LORD by eating meat that contains blood.\" \" So the soldiers brought the animals to that rock. And the soldiers slaughtered the animals at that rock.",
+   "enc": "Then Saul said to certain men, [\"You(men) (imp) go to those men]. And you(men) (imp) say to those men, [\"You(men) (imp) bring your(men's) cows and your(men's) sheep to me(Saul)].  And you(men) (imp) kill/slaughter your(men's) animals on this rock. And you(men) (imp) eat the animals at this rock. You(men) (imp) do not sin against Yahweh [by eating meat [that contains blood]].\"\" So the soldiers brought the animals to that rock.  And the soldiers killed/slaughtered the animals at that rock.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "The Noun 'rock' is not in the Ontology. Hover over the word for hints from the How-To document.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "rock"
+    },
+    {
+     "label": "error",
+     "message": "The Noun 'rock' is not in the Ontology. Hover over the word for hints from the How-To document.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "rock"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "sin"
+    },
+    {
+     "label": "error",
+     "message": "The Noun 'rock' is not in the Ontology. Hover over the word for hints from the How-To document.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "rock"
+    },
+    {
+     "label": "error",
+     "message": "The Noun 'rock' is not in the Ontology. Hover over the word for hints from the How-To document.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "rock"
+    }
+   ],
+   "ref": "1 Samuel 14:34",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "(footnote) Most manuscripts of this part of the Scriptures do not include verse four. But some manuscripts of this part of the Scriptures include verse four. Verse four says, \"Those sick people waited the water to move. Sometimes an angel of the Lord came down to the pool. And the angel stirred the water. After the angel did this thing, the first person who went into the pool became healthy.\"",
+   "enc": "(footnote) Most copies/manuscripts of this part of the Scriptures do not include verse 4. But some copies/manuscripts of this part of the Scriptures include verse 4. Verse 4 says, [\"Those sick people waited [the water to move]]. Sometimes an angel of the Lord came down to the pool. And the angel stirred the water. [After the angel did this thing], the first person [who went into the pool] became healthy.\"",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Scriptures' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Scriptures"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Scriptures"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "Scriptures"
+    },
+    {
+     "label": "warning",
+     "message": "'Scriptures' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Scriptures"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Scriptures"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "Scriptures"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "angel"
+    },
+    {
+     "label": "warning",
+     "message": "'down' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "down"
+    }
+   ],
+   "ref": "John 5:4",
+   "status": "error",
+   "warnings": 9
+  },
+  {
+   "bt": "Solomon built the House of the Forest of Lebanon. The house was 45 meters long, 20 meters wide, and 15 meters high. And the house had four lines of pillars. Those pillars were made of tree cedar wood. And those pillars hold up the poles which were made of tree cedar wood.",
+   "enc": "Solomon built the-House-of-the-Forest-of-Lebanon. The house was 45 meters long, 20 meters wide, and 15 meters high. And the house had four lines of pillars. Those pillars were made of tree-cedar wood. And those pillars hold-up the poles [which were made of tree-cedar wood].",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'build' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "built"
+    },
+    {
+     "label": "warning",
+     "message": "'the-House-of-the-Forest-of-Lebanon' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "the-House-of-the-Forest-of-Lebanon"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "the-House-of-the-Forest-of-Lebanon"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "the-House-of-the-Forest-of-Lebanon"
+    },
+    {
+     "label": "warning",
+     "message": "The Adjective 'four' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "four"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "pillars"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "pillars"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "pillars"
+    }
+   ],
+   "ref": "1 Kings 7:2",
+   "status": "error",
+   "warnings": 7
+  }
+ ]
+}

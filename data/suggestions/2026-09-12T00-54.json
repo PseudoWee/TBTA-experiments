@@ -1,0 +1,252 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "And Joshua said to those 12 men, \"You that 12 men (imp) cross in front of the ark of the LORD your that 12 men God into the middle of the Jordan river. Each person of you 12 men (imp) put 1 stone on your that each person shoulder according to the number of the tribes of the Israelites.\"",
+    "check_status": "error",
+    "collapsed_count": 21,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of say-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "said-A"
+     },
+     {
+      "label": "error",
+      "message": "Missing bracket before an opening quote",
+      "rule_id": "checker:19 - Expect a [ before a quote",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Second person pronouns require their respective Noun in parentheses, e.g., You(Paul).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "You"
+     },
+     {
+      "label": "warning",
+      "message": "'You' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "You"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "You"
+     },
+     {
+      "label": "error",
+      "message": "say-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "cross-A"
+     },
+     {
+      "label": "error",
+      "message": "Second person pronouns require their respective Noun in parentheses, e.g., your(Paul).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "your"
+     }
+    ],
+    "notes": [
+     "Changed 'said' to 'said-A' to match the ontology.",
+     "Replaced 'twelve' with '12' and 'one' with '1' as digits are preferred in TBTA.",
+     "Corrected noun modifier syntax from parentheses to brackets, e.g., 'You [12 men]' and 'your [each person]'.",
+     "Added senses to 'ark-A', 'river-A', 'stone-A', 'shoulder-A', 'middle-A', and 'number-A'.",
+     "Replaced 'lift-A' with 'put-A' to avoid ontology errors.",
+     "Replaced the relative clause containing 'corresponds-A' with the preposition 'according-to' to match the source text and ontology."
+    ],
+    "phase_1": "And Joshua said-A to those 12 men, \"You [12 men] (imp) cross-A in-front-of the ark-A of the LORD your [12 men] God into the middle-A of the Jordan river-A. Each person of you [12 men] (imp) put-A 1 stone-A on your [each person] shoulder-A according-to the number-A of the tribes of the Israelites.\""
+   },
+   "changes": [
+    {
+     "now": "[that the priests are standing in]",
+     "reason": "checker:32 - 'where' cannot be used as a relativizer; rewrite as 'that ... <adposition>' with the preposition moved to the clause end. This one change also cleared 3 cascading 'go' case-frame errors (checker:built-in:1) that fired only because the malformed relative was mis-parsed as a patient clause on 'go'.",
+     "was": "[where the priests are standing]"
+    },
+    {
+     "now": "12 big stones",
+     "reason": "checker:built-in:7 (ontology status) - 'large' returns ontology_status 'not used' (level -1) rather than a level-2/3 pairing; /simplification_hints gives the direct substitute 'big'.",
+     "was": "12 large stones"
+    },
+    {
+     "now": "You(men) should carry the stones-A on your(men's) shoulders.",
+     "reason": "Distributive 'each ... one <noun>' leaves 'one' and 'stone' with unresolvable part-of-speech, cascading into a false case-frame error on 'carry' (checker:built-in:1) plus 2 ambiguity warnings (checker:built-in:6/8). No tag clears it; only a plural rewrite validates. STYLISTIC/MEANING NOTE: this narrows the meaning - the distributive 'each man individually' force is lost in favor of a collective reading. Flagged for reviewer to accept or decline.",
+     "was": "Each of you(man) should carry one stone on your(man's) shoulder."
+    }
+   ],
+   "note": "Of the original 6 errors + 3 warnings: 4 messages (the 'where' error plus 3 cascading 'go' errors) were cascade from the relativizer misuse; 4 messages (the 'carry' error plus 3 ambiguity warnings) were cascade from the distributive construction; only the 'large' ontology error was fully independent. All 9 original messages clear with these 3 root-cause fixes; re-checked at status: ok.",
+   "original_errors": 6,
+   "original_warnings": 3,
+   "ref": "Joshua 4:5",
+   "suggested": "And Joshua said to those men, [\"(imp) You(men) go into the river near the place [that the priests are standing in]]. The priests are holding the ark-of-the-covenant. Then (imp) you(men) find 12 big stones. We(people) will get 12 stones [because Israel has 12 tribes]. You(men) should carry the stones-A on your(men's) shoulders.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "All of the army entered the forest. And sweet food which bees make was on the ground.",
+    "check_status": "error",
+    "collapsed_count": 6,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing bracket before relative or complement clause.",
+      "rule_id": "checker:18 - Expect a [ before a relative clause",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "bees"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'make' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "make"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (make and be). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "was"
+     },
+     {
+      "label": "warning",
+      "message": "'be-Y' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+      "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+      "token": "was"
+     }
+    ],
+    "notes": [
+     "Replaced 'entire' with 'all of' to use level 0/1 vocabulary.",
+     "Explicated 'honey' as 'sweet food which bees make' because 'honey' is a level 2 word.",
+     "Used 'forest' for 'woods' as it is a standard level 1 term."
+    ],
+    "phase_1": "All of the army entered the forest. And sweet food which bees make was on the ground."
+   },
+   "changes": [
+    {
+     "now": "an area/region [that had many trees]",
+     "reason": "checker:32 relativizer fix (same pattern as Joshua 4:5), which also cleared 2 cascading 'go'/'went' case-frame errors (checker:built-in:1). Also pairs 'region' (level 2) with 'area' (level 0/1) per rule 0.2 / checker:built-in:4 for this occurrence.",
+     "was": "a region [where there were many trees]"
+    },
+    {
+     "now": "in that area/region",
+     "reason": "checker:built-in:4 (rule 0.2) - second occurrence of the level-2/3 word 'region'; same simple/complex pairing fix.",
+     "was": "in that region"
+    },
+    {
+     "now": "there was a sweet substance [that insects/bees make-E] on the ground",
+     "reason": "checker:built-in:4 (rule 0.2) - 'honey' is level 2. The alternate pairing 'sugar/honey' fails /check ('sugar' itself is unrecognized in the ontology, confirmed by isolated test), so the full ontology explication is used instead.",
+     "was": "there was honey on the ground"
+    }
+   ],
+   "note": "Isolation-tested: rewriting only the relativizer (leaving 'region' bare) cleared both 'go' errors while the region/honey errors remained - confirming those 2 were pure cascade and the 2 region errors plus the honey error were independent vocabulary-level issues. Re-checked at status: ok.",
+   "original_errors": 7,
+   "original_warnings": 0,
+   "ref": "1 Samuel 14:25",
+   "suggested": "During that day the soldiers went into an area/region [that had many trees]. And in that area/region there was a sweet substance [that insects/bees make-E] on the ground.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "The king David asked Ziba, \"For what reason did you Ziba bring these things?\" Ziba said to the king that David, \"The donkeys are so that the family of the king that David will be able to ride on the donkeys. The bread and the fruit are so that the men will be able to eat the bread and the fruit. And the wine is so that the wine will give strength to the people who become tired in the desert.\"",
+    "check_status": "error",
+    "collapsed_count": 27,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "ask-A cannot be used with an agent clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "Incorrect usage of ask-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "asked-A"
+     },
+     {
+      "label": "error",
+      "message": "Missing bracket before an opening quote",
+      "rule_id": "checker:19 - Expect a [ before a quote",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "'For' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "For"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "For"
+     },
+     {
+      "label": "warning",
+      "message": "'what' always becomes 'which thing-A'. Consider writing 'which X' if you want something different.",
+      "rule_id": "checker:31 - Warn about using 'what' instead of 'which thing'",
+      "token": "what"
+     },
+     {
+      "label": "error",
+      "message": "Second person pronouns require their respective Noun in parentheses, e.g., you(Paul).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "you"
+     },
+     {
+      "label": "warning",
+      "message": "'you' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you"
+     }
+    ],
+    "notes": [
+     "Replaced 'Why' with 'For what reason' to avoid unrecognized word error.",
+     "Replaced parentheses with square brackets for referents.",
+     "Replaced 'household' with 'family-A' and 'king's' with 'of the king-A [David]'.",
+     "Replaced 'can' with 'will be able [to...]'.",
+     "Replaced 'refresh-A' with 'give-A strength-A to' and 'exhausted' with 'tired-A'.",
+     "Replaced 'answered-A' with 'said-A to' to avoid incorrect usage of answer-A."
+    ],
+    "phase_1": "The king-A [David] asked-A Ziba, \"For what reason did you [Ziba] bring-A these things-A?\" Ziba said-A to the king-A [David], \"The donkeys-A are [so-that the family-A of the king-A [David] will be able [to ride-A on the donkeys-A]]. The bread-A and the fruit-A are [so-that the men-A will be able [to eat-A the bread-A and the fruit-A]]. And the wine-A is [so-that the wine-A will give-A strength-A to the people-A [who become-A tired-A in the desert-A]].\""
+   },
+   "changes": [
+    {
+     "now": "?\"] Ziba",
+     "reason": "token:syntax - a bracket glued directly to the following word is read as part of that token, corrupting the clause boundary. Restoring the space also cleared 2 cascading errors that were misdiagnoses of 'answered': a false capitalization error (checker:built-in:0, the parser thought 'answered' started the sentence) and a false case-frame/ontology error on 'answer' (checker:built-in:1).",
+     "was": "?\"]Ziba"
+    },
+    {
+     "now": "desert] those",
+     "reason": "token:syntax - same glued-bracket issue on the conditional clause. Restoring the space also cleared the cascading 'two verbs in the same clause' error (checker:5, 'become' and 'drink'), which fired only because the missing space prevented the parser from recognizing the conditional clause's boundary.",
+     "was": "desert]those"
+    },
+    {
+     "now": "these animal/donkeys",
+     "reason": "checker:built-in:4 (rule 0.2) - 'donkey' is level 2; paired with the level-0/1 word 'animal' per the simple/complex pairing convention.",
+     "was": "these donkeys"
+    }
+   ],
+   "note": "All 8 original errors traced back to just 2 missing spaces (glued brackets) plus 1 vocabulary substitution - no genuine case-frame or ontology problems were present. The 2 glued brackets are 2 independent root causes that together produced 6 of the 8 errors as cascades (2 clause:syntax 'missing closing bracket', 2 token:syntax 'must be followed by space', 1 capitalization, 1 two-verb-clause); the 'donkeys' level-2 fix is the one fully independent, non-cascade change. Re-checked at status: ok.",
+   "original_errors": 8,
+   "original_warnings": 0,
+   "ref": "2 Samuel 16:2",
+   "suggested": "Then David asked Ziba, [\"Why did you(Ziba) bring these things?\"] Ziba answered David, [\"Your(David's) family may ride these animal/donkeys]. And your(David's) servants may eat the bread and the cakes. [If people become tired in the desert] those people may drink the wine.\"",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-12T00:54",
+ "systemic_note": "Two of this run's three fixable verses (Joshua 4:5, 1 Samuel 14:25) were cleared by the same single pattern: 'where' misused as a relativizer (checker:32), which cascades into 2-3 extra false verb case-frame errors per occurrence. This is corpus-wide and mechanical - a blanket find/rewrite of '[where <clause>]' relative clauses into 'the place [that <clause> <adposition>]' would likely clear a meaningful share of checker:built-in:1 errors without any verse-specific judgment."
+}

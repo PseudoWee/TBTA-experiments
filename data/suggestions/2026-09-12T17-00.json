@@ -1,0 +1,267 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "In this way, Hiram always give Solomon all of the cedar (which is a type of tree) wood and all of the cypress (which is a type of tree) wood that Solomon desire.",
+    "check_status": "error",
+    "collapsed_count": 11,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "give-A"
+     },
+     {
+      "label": "warning",
+      "message": "'give-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "give-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "give-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "give-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "cedar"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "(which"
+     },
+     {
+      "label": "warning",
+      "message": "'type' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "type"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "type"
+     }
+    ],
+    "notes": [
+     "Replaced 'continually' with 'always' because 'continually' is not in the ontology.",
+     "Changed 'gave-A' to the base form 'give-A' to resolve the unrecognized sense error.",
+     "Explicated 'cedar' and 'pine' (translated as 'cypress') using the standard '(which is a type of tree)' format, and replaced 'logs' with 'wood' since 'logs' is not in the ontology.",
+     "Replaced 'wanted' with 'desire-A' and used 'all of' instead of 'all'."
+    ],
+    "phase_1": "In this way, Hiram always give-A Solomon all of the cedar (which is a type of tree) wood and all of the cypress (which is a type of tree) wood that Solomon desire-A."
+   },
+   "changes": [
+    {
+     "now": "all of the wood-cedar ... all of the wood-juniper",
+     "reason": "checker:35 (P1 Checklist 0.17): 'all' before a determined, non-generic Noun must be 'all of'. Both occurrences in this verse needed the identical fix.",
+     "was": "all the wood-cedar ... all the wood-juniper"
+    }
+   ],
+   "note": "Both original errors were independent instances of the same rule (checker:35), not a cascade — each 'all X' fired its own message. There were no warnings in the original encoding, and the corrected verse re-checks fully clean at status: ok.",
+   "original_errors": 2,
+   "ref": "1 Kings 5:10",
+   "suggested": "So Hiram gave all of the wood-cedar [that Solomon wanted] and all of the wood-juniper [that Solomon wanted] to Solomon.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Do not eat the meat if the meat is raw. And do not eat the meat if a person boiled the meat in water. But roast the whole animal over the fire. Roast the head of the animal, the legs of the animal, and the inner parts of the animal.",
+    "check_status": "warning",
+    "collapsed_count": 6,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "boiled-A"
+     },
+     {
+      "label": "warning",
+      "message": "'boiled-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "boiled-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "boiled-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "boiled-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "roast-A"
+     },
+     {
+      "label": "warning",
+      "message": "'roast-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "roast-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "roast-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "roast-A"
+     }
+    ],
+    "notes": [
+     "Added explicit subject 'You(Israelites)' and the '(imp)' marker for the imperative commands.",
+     "Converted the passive 'cooked in water' to the active clause 'if a person boiled-A the meat in water'.",
+     "Clarified 'it' as 'the whole animal' and specified that the head, legs, and inner parts belong to the animal."
+    ],
+    "phase_1": "You(Israelites) (imp) do not eat the meat [if the meat is raw]. And you(Israelites) (imp) do not eat the meat [if a person boiled-A the meat in water]. But you(Israelites) (imp) roast-A the whole animal over the fire. You(Israelites) (imp) roast-A the head of the animal, the legs of the animal, and the inner parts of the animal."
+   },
+   "changes": [
+    {
+     "now": "cook/roast",
+     "reason": "checker:built-in:4: 'roast' is a level-2 Ontology word; its own pairing is 'Cook' (simple/complex order), so it must appear as 'cook/roast' rather than bare.",
+     "was": "roast (bare, 3 occurrences)"
+    },
+    {
+     "now": "young sheep",
+     "reason": "checker:built-in:4: 'lamb' is level 2 with no pairing, only the ontology explication 'young sheep' (confirmed via /simplification_hints) — level 2/3 words may only appear inside a pairing or explication.",
+     "was": "lamb (bare, in 'that lamb' and 'the whole lamb')"
+    },
+    {
+     "now": "the head, legs and organs of the young sheep",
+     "reason": "Combines the lamb→young sheep fix above with dropping the apostrophe-s possessive, which the checker flags as an unrecognized word (checker:built-in:7) on any noun; the 'of X' construction validates cleanly (see systemic note).",
+     "was": "the lamb's head, legs and organs"
+    },
+    {
+     "now": "do not",
+     "reason": "checker:built-in:7: the contraction 'don't' is not an ontology entry and is flagged unrecognized; spelling it out clears the warning.",
+     "was": "don't"
+    }
+   ],
+   "note": "Two of the original 7 errors ('Incorrect usage of eat-A') were pure cascade from the unrecognized 'don't' — isolating the clause with 'do not' in place of 'don't' cleared the eat-A error with zero change to 'eat' itself, confirming it was never a real case-frame fault. The remaining 5 errors (roast x3, lamb x2) and all 6 warnings were independent, one per flagged word. The corrected verse re-checks clean at status: ok with no residual messages.",
+   "original_errors": 7,
+   "original_warnings": 6,
+   "ref": "Exodus 12:9",
+   "suggested": "You(Israelites) must cook/roast that young sheep. You(Israelites) (imp) do not boil that young sheep in water. And you(Israelites) (imp) do not eat raw meat. You(Israelites) must cook/roast the whole young sheep. You(Israelites) must cook/roast the head, legs and organs of the young sheep.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Then all of the Midianites, the Amalekites, and the other people who lived in the east gathered. They(the Midianites, the Amalekites, and the other people) crossed the Jordan. And they(the Midianites, the Amalekites, and the other people) camped in the valley of Jezreel.",
+    "check_status": "error",
+    "collapsed_count": 8,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'B' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "lived-B"
+     },
+     {
+      "label": "warning",
+      "message": "'lived-B' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "lived-B"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "lived-B"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "lived-B"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'B' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "gathered-B"
+     },
+     {
+      "label": "warning",
+      "message": "'gathered-B' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "gathered-B"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "gathered-B"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "gathered-B"
+     }
+    ],
+    "notes": [
+     "Changed 'all the' to 'all of the' to satisfy the checker's rule.",
+     "Changed 'gathered-A together' to 'gathered-B' because 'together' is not in the ontology and 'gather-B' is the correct intransitive sense.",
+     "Corrected the pronoun reference syntax inside the parentheses.",
+     "Changed 'crossed-A' to 'crossed-B' and 'camped-A' to 'camped-B' as the 'B' senses are the verbs.",
+     "Changed 'the Jordan River' to 'the Jordan' because 'River' is not recognized as part of the proper name in this context.",
+     "Changed 'Valley' to lowercase 'valley' and 'in' is now accepted because 'valley' is recognized."
+    ],
+    "phase_1": "Then all of the Midianites, the Amalekites, and the other people [who lived-B in the east] gathered-B. They(the Midianites, the Amalekites, and the other people) crossed-B the Jordan. And they(the Midianites, the Amalekites, and the other people) camped-B in the valley of Jezreel."
+   },
+   "changes": [
+    {
+     "now": "All of the Midianites",
+     "reason": "checker:35 (P1 Checklist 0.17): 'all' before a non-generic Noun must be 'all of'.",
+     "was": "All the Midianites"
+    },
+    {
+     "now": "eastern area/region",
+     "reason": "checker:built-in:4: 'region' is level 2; the ontology pairing is 'area' or 'place' (simple/complex order), so it must read 'area/region'.",
+     "was": "eastern region"
+    },
+    {
+     "now": "who were living _verb in",
+     "reason": "checker:built-in:8: the checker could not resolve 'living''s part of speech; adding the explicit '_verb' tag resolves it with no change to the wording.",
+     "was": "who were living in"
+    },
+    {
+     "now": "the armies of those people",
+     "reason": "checker:built-in:7: the possessive apostrophe-s on 'people's' is flagged unrecognized exactly like the proper-noun possessives seen throughout this sample; the 'of' phrase validates cleanly (see systemic note).",
+     "was": "those people's armies"
+    }
+   ],
+   "note": "One warning is left unresolved on purpose: 'sign' (checker:built-in:6, ambiguous complexity) suggests adding a sense letter, but every sense that actually exists in the ontology (sign-A/B/C) came back 'No sense X found' when tried, and tagging it even broke an unrelated case-frame check on 'for' — this looks like a gap between the ontology's public sense list and the checker's own word data, not a fixable encoding fault, so it was left as the one residual warning. All four changes above were independent, single-cause fixes; none were cascades.",
+   "original_errors": 2,
+   "original_warnings": 5,
+   "ref": "Judges 6:33",
+   "suggested": "(title) Gideon asks God for a sign. (paragraph) All of the Midianites, the Amalekites, and other people [who were living _verb in the eastern area/region] gathered the armies of those people. And those armies went across the river-Jordan. And those armies camped in the valley-Jezreel.",
+   "suggested_status": "warning"
+  }
+ ],
+ "date": "2026-09-12T17:00",
+ "systemic_note": "Across this run's sample, the single largest driver of warnings (checker:built-in:7 'not recognized', 702 of 1,331 warnings, plus the built-in:8 ambiguous-POS warnings it drags with it) is the encoding's own apostrophe-s possessive notation ('Yahweh's', 'Solomon's', 'people's', even plain 'man's' or 'king's' in isolation testing). Every apostrophe-s form tested — proper noun, common noun, or inside a pronoun referent like 'your(Solomon's)' — comes back unrecognized, while the equivalent 'of X' phrasing ('the book of Solomon', 'the armies of those people') validates cleanly every time. This is corpus-wide and mechanically fixable by a blanket search for the \"'s\" pattern followed by an 'of'-phrase rewrite, rather than a per-verse judgment call — though the referent-in-parens case ('your(Solomon's)') is used so pervasively as an established corpus convention that a full sweep would be a large, coordinated rewrite rather than a quick fix."
+}

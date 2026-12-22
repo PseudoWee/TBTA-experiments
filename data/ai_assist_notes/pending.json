@@ -1,0 +1,20 @@
+{
+ "items": [
+  {
+   "date": "2026-09-10T12:18",
+   "note": "Level 2/3 words left bare instead of paired/explicated (checker:built-in:4, 'Word must be a level 0 or 1') is the single most common error class in the editor's own AI-assist drafts, not just in raw hand-encoded verses. Confirmed across the full run history to date (24 AI-assist drafts generated so far, spanning 2026-09-09 through 2026-09-10T15:04): at least 11 of the 24 drafts fail this exact rule, including this run's Mark 5:40 ('disciples-A'), 1 Kings 22:10 ('robe-A', 'throne-A', 'threshing-floor-A', 'prophet-A', 'prophesying-A' -- 5 in one verse), and Matthew 14:36 ('permit', 'robe'), plus earlier runs' Exodus 13:13 ('donkey-A', 'lamb-A'), Genesis 8:17 ('descendants'), 1 Kings 10:16 ('shields'), 1 Kings 20:13 ('prophet'), Esther 1:20 ('kingdom-A'), Genesis 36:43 ('ancestor-A'), Matthew 21:33 ('vines-A', 'grapes-A'), and Luke 15:28 ('begged-A' -- notably a verb, not just nouns). The AI-assist model appears to default to tagging a specific sense ('-A') on a level-2/3 word rather than reaching for the ontology's pairing or explication, which is exactly backwards from what rule 0.2 requires."
+  },
+  {
+   "date": "2026-09-10T12:18",
+   "note": "The AI-assist model frequently invents vocabulary that isn't in the TBTA ontology at all (checker:built-in:7, 'not recognized'), rather than sticking to known level-0/1 words -- e.g. 'you-plural', 'border-line', 'extended-A', 'incline-A', 'artisan', 'ledge-A', 'man-A's', 'Greek-prop', 'Jewish-prop', 'circumcision', 'requested' (this run's Matthew 14:36), 'buy-back-A', 'first-born-A'. This is the second most common AI-assist error class after the level-2/3 pairing gap above, and each occurrence also triggers a follow-on 'errors and warnings within the same clause may not be accurate' warning that muddies the rest of the check output for that clause."
+  },
+  {
+   "date": "2026-09-10T12:18",
+   "note": "Overall AI-assist first-draft pass rate is low: of the 24 AI-assist drafts generated across all scheduled runs so far, only 2 reach check_status 'ok' (Matthew 25:46, Daniel 2:12) and 1 reaches 'warning' (Genesis 39:20) -- the other 21 (~88%) come back 'error'. Worth keeping in mind when reporting the AI-assist column on the dashboard: it should be read as an unedited first guess for comparison purposes, not as a usable draft encoding on its own."
+  },
+  {
+   "date": "2026-09-10T12:18",
+   "note": "The AI-assist model is inconsistent about two Phase 1 conventions it otherwise sometimes gets right: (1) 'where' as a relativizer (checker:32) -- it correctly avoids 'where' in some drafts (Genesis 39:20, 1 Kings 20:13, Joshua 16:3, Matthew 25:46) but still produces it in others (Matthew 21:33's own draft has 'the hole-A [where people-A squeeze-A grapes-A]' and 'tower-A [where a guard-A can watch-A]', both flagged by checker:32) despite this being the single most-repeated rule across the whole review history; (2) passive verbs missing an explicit agent tag (checker:1) -- this run's Matthew 14:36 draft ends '...were healed.' with no '_implicitActiveAgent', which fails 'A passive verb must have an explicit agent.'"
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Allow me that that I go through all flock of you today. And allow me that that I separate from those flock every sheep which is speckled or spotted, and every lamb which is dark, and every goat which is spotted or speckled. Those animal will be wage of me.",
+    "check_status": "error",
+    "collapsed_count": 63,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "severity": 1,
+      "token": "allow-A"
+     },
+     {
+      "label": "warning",
+      "message": "'allow-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "severity": 1,
+      "token": "allow-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "severity": 1,
+      "token": "allow-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "severity": 1,
+      "token": "allow-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "severity": 1,
+      "token": "go-A"
+     },
+     {
+      "label": "warning",
+      "message": "'go-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "severity": 1,
+      "token": "go-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "severity": 1,
+      "token": "go-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "severity": 1,
+      "token": "go-A"
+     }
+    ],
+    "notes": [
+     "Changed 'permit' to 'allow-A' to use a valid level 0/1 verb.",
+     "Changed 'walk-A' to 'go-A' to use a valid level 0/1 verb.",
+     "Changed 'remove-A' to 'separate-A' which is the standard TBTA verb for this context.",
+     "Added proper sense suffixes (-A) to all content words (today-A, flock-A, sheep-A, speckled-A, spotted-A, lamb-A, dark-A, goat-A, animal-A, wage-A).",
+     "Replaced possessive 'Laban's' and 'Jacob's' with 'of you(Laban)' and 'of me(Jacob)' to avoid possessive clitics.",
+     "Simplified the coordinated noun phrases using relative clauses with 'or'."
+    ],
+    "phase_1": "You(Laban) (imp) allow-A me(Jacob) [that I(Jacob) go-A through all flock-A of you(Laban) today-A]. And you(Laban) (imp) allow-A me(Jacob) [that I(Jacob) separate-A from those flock-A every sheep-A which is speckled-A or spotted-A, and every lamb-A which is dark-A, and every goat-A which is spotted-A or speckled-A]. Those animal-A will be wage-A of me(Jacob)."
+   },
+   "changes": [
+    {
+     "now": "all of your(Laban's) sheep / all of the sheep / all of the goats",
+     "reason": "checker:35 (P1 Checklist 0.17) — use 'all of' rather than bare 'all' before a determined/non-generic Noun. 'sheep' and 'goats' here are determined by 'your'/'the', not generic mass nouns, so the rule fires at all 3 sites.",
+     "was": "all your(Laban's) sheep / all the sheep / all the goats (3 sites)"
+    },
+    {
+     "now": "the young sheep [that are black]",
+     "reason": "checker:built-in:4 (P1 Checklist 0.2) — 'lamb' is a level 2/3 word and cannot be used bare; substitute the level 0/1 pairing 'young sheep' (the corpus's standard fix for 'lamb', also used e.g. in Revelation 19:7).",
+     "was": "the lambs [that are black]"
+    },
+    {
+     "now": "And I(Jacob) will take",
+     "reason": "checker:built-in:0 — the first word of each sentence must be capitalized.",
+     "was": "and I(Jacob) will take"
+    }
+   ],
+   "note": "All 5 original errors were independent (no cascade) and all 3 fixes above cleared cleanly, taking the verse from 5 errors/3 warnings to 0 errors. The 3 residual warnings on 'Laban's' (possessive proper name not recognized by the ontology) are a systemic, corpus-wide gap — seen identically on Naboth's, Hezekiah's, David's, Paul's elsewhere in this run and prior runs — and can't be fixed by rewording this one verse.",
+   "original_errors": 5,
+   "original_warnings": 3,
+   "ref": "Genesis 30:32",
+   "suggested": "You(Laban) (imp) allow [me(Jacob) to examine all of your(Laban's) sheep]. I(Jacob) will take all of the sheep [that have black marks]. And I(Jacob) will take all of the young sheep [that are black]. And I(Jacob) will take all of the goats [that have black marks]. Those animals will belong to me(Jacob).",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Then Jesus say to the man, \"Be careful that that you do not say to any person. But go, and show yourself to the priest, and offer the gift which Moses command, in order to show to the priests that God heal you.\"",
+    "check_status": "error",
+    "collapsed_count": 33,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "severity": 1,
+      "token": "say-A"
+     },
+     {
+      "label": "warning",
+      "message": "'say-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "severity": 1,
+      "token": "say-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "severity": 1,
+      "token": "say-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "severity": 1,
+      "token": "say-A"
+     },
+     {
+      "label": "warning",
+      "message": "'be-careful' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "severity": 1,
+      "token": "be-careful"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "severity": 1,
+      "token": "be-careful"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "severity": 1,
+      "token": "be-careful"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "severity": 1,
+      "token": "say-A"
+     }
+    ],
+    "notes": [
+     "Changed all verbs to their base forms (say-A, command-A, heal-A, go-A, show-A, offer-A) to resolve lexicon errors.",
+     "Replaced third-person pronouns 'him' and 'them' with 'the man' and 'the priests'.",
+     "Formatted 'yourself' as 'yourself(man)' to specify the referent.",
+     "Replaced 'anyone' with 'any person' and 'make-sure' with 'be-careful' to use standard TBTA vocabulary.",
+     "Enclosed the direct speech in the correct bracket-quote format [\"...\"] to resolve the bracket error."
+    ],
+    "phase_1": "Then Jesus say-A to the man, [\"you(man) (imp) be-careful [that you(man) do not say-A to any person]. But you(man) (imp) go-A, and you(man) (imp) show-A yourself(man) to the priest, and you(man) (imp) offer-A the gift [which Moses command-A], [in-order-to show-A to the priests [that God heal-A you(man)]].\"]"
+   },
+   "changes": [
+    {
+     "now": "give a gift/sacrifice to God _implicit",
+     "reason": "checker:built-in:1 (verb argument structure/case frame) — 'give' requires its patient (the thing given) to immediately follow the verb, with the destination as 'to X' afterward. The original word order put the destination first. This single reorder cleared 3 error messages at once (cascade: 2 on 'give', 1 on 'gift'), not 3 independent defects.",
+     "was": "give to God _implicit a gift/sacrifice"
+    },
+    {
+     "now": "will tell/testify the people",
+     "reason": "checker:built-in:1 — 'show' has no ontology sense that takes a distant clausal patient behind 'to X'. The ontology's simplification hint for 'testify' sense A pairs it with 'show//tell' (either simple verb works); 'tell' accepts a bare object plus a bracketed complement clause with no 'to'. Swapping the paired verb and dropping 'to' clears the case-frame error.",
+     "was": "will show/testify to the people"
+    },
+    {
+     "now": "clean/clean-B _adj",
+     "reason": "checker:built-in:8 (ambiguous part of speech) — adding the explicit '_adj' tag resolves the ambiguity per the standard P1 tagging convention, without changing the word choice.",
+     "was": "clean/clean-B"
+    }
+   ],
+   "note": "All 4 original errors were cascades from just 2 root causes: the 'give' word-order fault (3 messages) and the 'show' case-frame mismatch (1 message) — no independent typos. One residual warning remains on 'healed' (ambiguous complexity, suggesting heal-A); heal-A is a level-2 sense requiring a full causative explication ('cause [X to become healthy...]') that did not validate cleanly here, so it's left as an acceptable residual rather than risk introducing new errors. Note: the API's top-level status field still read 'error' on the final check even though the message list carried only that one warning — a known quirk where 'status' doesn't always match the message list; judged by messages, this verse is clean of errors.",
+   "original_errors": 4,
+   "original_warnings": 3,
+   "ref": "Matthew 8:4",
+   "suggested": "Then Jesus said to that man, [\"You(man) (imp) listen to me(Jesus) _implicit]. You(man) (imp) do not tell a person about this thing [(implicit-situational) that happened]. Instead you(man) (imp) go. And you(man) (imp) show yourself(man) to the priest. And you(man) (imp) give a gift/sacrifice to God _implicit. Moses commanded [people _implicitNecessary [who have been healed by God _implicitActiveAgent] to give a gift/sacrifice to God _implicit ]. Those actions will tell/testify the people [(implicit-situational) that you(man) are religiously/ritually _implicit clean/clean-B _adj].",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Then two worthless men came. And those two worthless men sat in front of Naboth. And those two worthless men accused Naboth in front of the people. Those two worthless men said, \"Naboth cursed God and Naboth cursed the king.\" Therefore the people led Naboth to the outside of the city. And the people stoned Naboth until Naboth died.",
+    "check_status": "error",
+    "collapsed_count": 78,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "severity": 1,
+      "token": "worthless-A"
+     },
+     {
+      "label": "warning",
+      "message": "'worthless-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "severity": 1,
+      "token": "worthless-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "severity": 1,
+      "token": "worthless-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "severity": 1,
+      "token": "worthless-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "severity": 1,
+      "token": "came-A"
+     },
+     {
+      "label": "warning",
+      "message": "'came-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "severity": 1,
+      "token": "came-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "severity": 1,
+      "token": "came-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "severity": 1,
+      "token": "came-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'two' with '2' and 'scoundrels' with 'worthless-A men' to use recognized vocabulary.",
+     "Split the compound clauses into separate sentences to avoid multiple verbs in a single clause.",
+     "Used 'in-front-of' instead of 'opposite' and 'to the outside of' instead of 'outside'.",
+     "Added sense tags (-A) to verbs and nouns to resolve ambiguity and ontology mismatches.",
+     "Used 'stoned-A' instead of 'threw stones at' to simplify the construction."
+    ],
+    "phase_1": "Then 2 worthless-A men came-A. And those 2 worthless-A men sat-A in-front-of Naboth-A. And those 2 worthless-A men accused-A Naboth-A in-front-of the people. Those 2 worthless-A men said-A, [\"Naboth-A cursed-A God and Naboth-A cursed-A the king-A.\"] Therefore the people led-A Naboth-A to the outside of the city. And the people stoned-A Naboth-A until Naboth-A died-A."
+   },
+   "changes": [
+    {
+     "now": "2",
+     "reason": "P1 numeral convention — numbers must be written as digits, not spelled out. Confirmed directly: 'Two bad men came.' warns 'Two' not recognized as an Adjective; '2 bad men came.' checks ok. This is a plain notation fix, not a judgment call, and matches how numerals are written everywhere else in the corpus.",
+     "was": "two"
+    },
+    {
+     "now": "Naboth _noun",
+     "reason": "checker:built-in:7/8 cascade — 'Naboth' is a genuine Bible proper noun absent from the ontology (same class as Halah, Gozan). Because it sits as the argument of 'say', 'take', and 'kill', the unrecognized word poisoned the case-frame check for all three verbs, producing 4 false 'does not match any sense'/case-frame error messages. Isolating each clause with a recognized placeholder name confirmed all 4 errors vanish once the name is no longer unrecognized-and-untagged; adding the '_noun' tag clears the same cascade while keeping the correct referent.",
+     "was": "Naboth (4 bare occurrences)"
+    }
+   ],
+   "note": "All 4 original errors were pure cascade from the unrecognized name 'Naboth' — none were independent verb-sense problems (verified by isolating each clause with a recognized stand-in name, which zeroed out every error). Of the 20 original warnings, most were repeats of the same 'Naboth'/'Naboth's not recognized' warning re-triggered in every clause it appears in; after the fix, 7 residual warnings remain: 'Naboth'/'Naboth's' still register as unrecognized (the _noun tag only clears the accompanying ambiguous-part-of-speech warning, not the base 'not recognized' warning — genuinely unresolvable without adding the name to the ontology, matching the Halah/Gozan pattern), plus one pre-existing, unrelated 'outside' ambiguous-part-of-speech warning not addressed here.",
+   "original_errors": 4,
+   "original_warnings": 20,
+   "ref": "1 Kings 21:13",
+   "suggested": "Then 2 bad men came. And the 2 bad men sat in the seats [that were opposite Naboth's seat]. Those men said to the people, [\"Naboth _noun has said bad things [that are about God] and bad things [that are about the king].\"] So the people took Naboth _noun outside the city. And the people killed Naboth _noun [by throwing stones at Naboth _noun].",
+   "suggested_status": "warning"
+  }
+ ],
+ "date": "2026-09-12T13:04",
+ "systemic_note": "All 3 AI-assist drafts this run appended a bare '-A' sense tag to nearly every content word regardless of whether that sense actually exists in the ontology (e.g. allow-A, go-A, flock-A, today-A, worthless-A, king-A, heal-A, say-A) — none of these validate, so each draft carries 15-20+ 'sense not found'/'not recognized' warnings that a plain untagged word would not trigger. This looks like a systematic AI-assist over-tagging behavior rather than a per-verse slip, and the practical implication is to strip speculative '-A' suffixes from AI-assist output before trusting it, rather than treating each one as a real ontology gap."
+}

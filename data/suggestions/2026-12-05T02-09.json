@@ -1,0 +1,245 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "On one Sabbath day, Jesus was walking through some fields of grain. And his disciples started to pick some heads of grain. And those disciples rubbed those heads of grain in their hands. And those disciples ate those kernels.",
+    "check_status": "error",
+    "collapsed_count": 3,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "Sabbath"
+     },
+     {
+      "label": "error",
+      "message": "Third person pronouns should be replaced with the Noun they represent, e.g., Paul (instead of his).",
+      "rule_id": "pronoun:built-in:1 - Tag valid pronoun referents and check for invalid ones",
+      "token": "his"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "disciples"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "disciples"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "disciples'"
+     },
+     {
+      "label": "error",
+      "message": "Third person pronouns should be replaced with the Noun they represent, e.g., Paul (instead of their).",
+      "rule_id": "pronoun:built-in:1 - Tag valid pronoun referents and check for invalid ones",
+      "token": "their"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "disciples"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of eat-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "ate"
+     }
+    ],
+    "notes": [
+     "Split the coordinate verb phrase 'began to pick..., rub..., and eat...' into separate independent clauses to ensure one verb per clause.",
+     "Replaced the pronouns 'his', 'them', and 'their' with explicit referents.",
+     "Used 'fields of grain' for 'grainfields' to use simpler, standard terms."
+    ],
+    "phase_1": "On one Sabbath day, Jesus was walking through some fields of grain. And his(Jesus's) disciples started to pick some heads of grain. And those disciples rubbed those heads of grain in their(disciples') hands. And those disciples ate those kernels."
+   },
+   "changes": [
+    {
+     "now": "day/Sabbath",
+     "reason": "Rule 0.2 / checker:built-in:4 — 'Sabbath' is a level-2 word and can't stand bare; it needs a simple/complex pairing or explication. The ontology's own explication is 'day of rest', so the pairing 'day/Sabbath' is the simplest route in.",
+     "was": "Sabbath"
+    },
+    {
+     "now": "followers/disciples",
+     "reason": "Rule 0.2 / checker:built-in:4 — 'disciple' is level 2; the ontology's own hint offers pairing with 'follower' as an alternative to the longer relative-clause explication. Applied at all four occurrences in the verse, per the rule that a repeating L2/3 word must be fixed everywhere it appears.",
+     "was": "disciples (4 occurrences)"
+    },
+    {
+     "now": "fields [that wheat was growing in]",
+     "reason": "checker:34 — 'where' cannot be used as a relativizer; rewrite as 'that ... <preposition>' with the preposition stranded at the end of the clause. This also cleared the three cascaded case-frame warnings on 'walking' (see note).",
+     "was": "fields [where wheat was growing]"
+    },
+    {
+     "now": "And the followers/disciples take-away",
+     "reason": "Two independent fixes on one span: (1) checker:built-in:0 — the first word of a sentence must be capitalized ('and' → 'And'); (2) 'removed' is not recognized in the ontology — /simplification_hints lists it as 'not used' with the explication 'Use take-away'. The hyphenated particle verb stays uninflected per checker:23 (the tense sits on the whole clause, not on 'take-away' itself).",
+     "was": "and the disciples removed"
+    },
+    {
+     "now": "the covers of grain",
+     "reason": "Rule 0.2 / checker:built-in:4 — 'chaff' is level 2 with no pairing on record; the ontology's own explication ('covers of grain') is used directly as the replacement noun phrase, and 'grain' is left generic/unmodified since it is a mass noun here (same exception documented for 'all my grain').",
+     "was": "the chaff"
+    }
+   ],
+   "note": "The three case-frame warnings on 'walking' in the original ('does not match any sense', 'cannot be used with a different-participant patient clause' x2) were pure cascade from the 'where' relativizer fault, confirmed by isolation — they disappeared once 'where' was rewritten, with no separate fix to 'walk' itself. The capitalization, ontology-word, and chaff fixes were each independent.",
+   "original_errors": 2,
+   "original_warnings": 0,
+   "ref": "Luke 6:1",
+   "suggested": "One day/Sabbath Jesus and Jesus's followers/disciples were walking through some fields [that wheat was growing in]. Jesus's followers/disciples picked some wheat. And the followers/disciples take-away the covers of grain from the wheat. Then the followers/disciples ate the wheat.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Then Jesus said to those Pharisees and Herodians, \"Give the things that belong to Caesar to Caesar. And give the things that belong to God to God.\" And those Pharisees and Herodians were amazed at Jesus.",
+    "check_status": "error",
+    "collapsed_count": 14,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'Herodians' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Herodians"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Herodians"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Herodians"
+     },
+     {
+      "label": "warning",
+      "message": "'Pharisees-and-Herodians' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Pharisees-and-Herodians"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Pharisees-and-Herodians"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Pharisees-and-Herodians"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "give"
+     },
+     {
+      "label": "warning",
+      "message": "'Pharisees-and-Herodians' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Pharisees-and-Herodians"
+     }
+    ],
+    "notes": [
+     "Replaced third-person pronouns 'them', 'they', and 'him' with their explicit referents 'those Pharisees and Herodians' and 'Jesus'.",
+     "Annotated the second-person pronoun 'you' with the hyphenated referent 'Pharisees-and-Herodians' to avoid spaces inside parentheses.",
+     "Corrected bracket nesting so that brackets do not cross sentence boundaries.",
+     "Structured the 'give' clauses to follow the standard 'give [patient] to [recipient]' format."
+    ],
+    "phase_1": "Then Jesus said to those Pharisees and Herodians, [\"You(Pharisees-and-Herodians) (imp) give the things [that belong to Caesar] to Caesar.] And you(Pharisees-and-Herodians) (imp) give the things [that belong to God] to God.\" And those Pharisees and Herodians were amazed at Jesus."
+   },
+   "changes": [
+    {
+     "now": "give the things [that belong to Caesar] to Caesar",
+     "reason": "checker:built-in:1 — 'give' requires its patient to immediately follow the verb; the destination has to come last as 'to X'. A pure word-order fix, applied identically to both the Caesar and God clauses — 'give' itself was never the problem.",
+     "was": "give to Caesar the things [that belong to Caesar] (and the parallel God clause)"
+    },
+    {
+     "now": "those people [who supported the king named Herod]",
+     "reason": "checker:built-in:7 — bare capitalized 'King' sitting next to the proper name is not a recognized ontology item. The rule-0.24 'named X' construction promotes the recognized common noun 'king' to carry the clause, with 'Herod' attached as the name, instead of leaving 'King' as an unrecognized free-standing token.",
+     "was": "those people [who supported King _implicit Herod] (both occurrences)"
+    },
+    {
+     "now": "to those Pharisees and to those people",
+     "reason": "checker:17 — the adposition must be repeated before a coordinated noun phrase.",
+     "was": "to those Pharisees and those people"
+    },
+    {
+     "now": "were extremely surprised/amazed because of Jesus",
+     "reason": "Not a checker-flagged error, but the backtranslation showed a garbled, unsourced fragment ('<<of the words>>') with nothing in the NIV behind it (NIV just says 'they were amazed at him'). Dropped as unforced content drift; the resulting backtranslation now tracks the source sentence-for-sentence.",
+     "was": "were extremely surprised/amazed because of Jesus of the words _implicitType"
+    }
+   ],
+   "note": "The 'give' case-frame errors were independent word-order faults, not a cascade from anything else — they applied the same way to both clauses and cleared the instant the patient and destination were reordered. The verse now validates with zero messages (status: ok), with no residual.",
+   "original_errors": 6,
+   "original_warnings": 3,
+   "ref": "Mark 12:17",
+   "suggested": "(paragraph) Then Jesus said to those Pharisees and to those people [who supported the king named Herod], [\"You(Jews) (imp) give the things [that belong to Caesar] to Caesar]. And you(Jews) (imp) give the things [that belong to God] to God.\" And those Pharisees and those people [who supported the king named Herod] were extremely surprised/amazed because of Jesus.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "After Rehoboam went to the city of Jerusalem, Rehoboam gathered all of the soldiers who belonged to the tribe of Judah and all of the soldiers who belonged to the tribe of Benjamin. Those soldiers were 180000 men. Rehoboam gathered those soldiers in order to fight against the people who belonged to the nation named Israel and in order to cause Rehoboam, who was the son of Solomon, to rule again over those people.",
+    "check_status": "warning",
+    "collapsed_count": 5,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'180000' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "180000"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "180000"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "180000"
+     }
+    ],
+    "notes": [
+     "Replaced 'arrived at Jerusalem' with 'went-A to the city named Jerusalem' to resolve the 'arrive-A' theta grid error.",
+     "Removed the comma from '180,000' to prevent the parser from flagging it as a punctuation spacing error.",
+     "Replaced 'rule-A again as king' with 'rule-A again' to avoid the unsupported adposition 'as'."
+    ],
+    "phase_1": "[After Rehoboam went-A to the city named Jerusalem], Rehoboam gathered all of the soldiers [who belonged to the tribe named Judah] and all of the soldiers [who belonged to the tribe named Benjamin]. Those soldiers were 180000 men. Rehoboam gathered those soldiers [in-order-to fight-A against the people [who belonged to the nation named Israel]] [and in-order-to cause [Rehoboam [who was the son of Solomon] to rule-A again over those people]]."
+   },
+   "changes": [
+    {
+     "now": "arrived to Jerusalem",
+     "reason": "checker:built-in:1 — confirmed 'arrive-A' case-frame bug: its adposition mapping resolves 'in'/'at' to an invalid patient role instead of destination. 'to' is the only preposition that resolves to the verb's real destination role; the verb itself was never at fault.",
+     "was": "arrived in Jerusalem"
+    },
+    {
+     "now": "men [who were from Judah] [or who were from the tribe -name Benjamin] / Rehoboam [who was Solomon's son]",
+     "reason": "token:syntax / clause:syntax — three opening brackets glued directly to the preceding word each threw 'Missing a space before [', and the resulting mis-scoped clauses cascaded into a 'Missing a closing bracket somewhere in the previous sentence' error. Restoring the three spaces alone cleared all four messages with no change to any word choice.",
+     "was": "men[who were from Judah][or who were from the tribe -name Benjamin] / Rehoboam[who was Solomon's son]"
+    }
+   ],
+   "note": "All six original errors cleared from the two fixes above — none of them were a genuine verb-sense or case-frame problem once the bracket spacing and the 'arrive' preposition were corrected. One residual warning remains and was left alone: '180000' is not recognized by the checker's numeral lexicon (1000 validates, 180000 does not, and comma-formatting '180,000' is rejected by the tokenizer on a different rule) — a genuine lexicon gap, not a fixable encoding fault, so the verse is reported at status: warning rather than ok.",
+   "original_errors": 6,
+   "original_warnings": 0,
+   "ref": "1 Kings 12:21",
+   "suggested": "Rehoboam arrived to Jerusalem. Rehoboam gathered 180000 strong young men [who were from Judah] [or who were from the tribe -name Benjamin]. Rehoboam had decided [to fight Israel]. Rehoboam [who was Solomon's son] wanted [Rehoboam's soldiers to defeat Israel [so-that Rehoboam could rule the people of Israel again]].",
+   "suggested_status": "warning"
+  }
+ ],
+ "date": "2026-12-05T02:09",
+ "systemic_note": "The 'give' destination-before-patient word order (Mark 12:17) and the glued-bracket spacing fault (1 Kings 12:21) both recur across the corpus as named, corpus-wide patterns rather than one-off slips — see the skill note filed this run for the newly-confirmed 'pairing'-object nested-message walker gap, which is the more systemic finding from this run."
+}

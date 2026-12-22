@@ -1,0 +1,86 @@
+{
+ "corrections": [
+  {
+   "changes": [
+    {
+     "now": "(no change — carried over from the 2026-09-12 review)",
+     "reason": "token:syntax glued-bracket fix. Unchanged in this pass.",
+     "was": "things[that ... / thing[that ..."
+    },
+    {
+     "now": "(no change — carried over from the 2026-09-12 review)",
+     "reason": "belong-A's Destination theta-grid gap on an unrecognized proper noun, worked around with the rule-0.23 'named X' construction. Unchanged in this pass.",
+     "was": "you(Ben-Hadad), as the destination of belong/belongs"
+    },
+    {
+     "now": "that you(king) [who is named Ben-Hadad] say ... You(king) [who is named Ben-Hadad] are the king of me(Ahab) and the master of me(Ahab)",
+     "reason": "checker:built-in:1 — re-verifying the literal recorded suggested text returned status: error, not the 'warning' on file: 'This use of be does not match any sense in the Ontology' on 'are'. Only 2 of the verse's 4 'Ben-Hadad' occurrences had been converted to the 'named X' workaround; the other 2 left the untagged proper noun poisoning the case-frame check in their own clauses — the same class of cascade already documented for 2 Kings 18:11 and the 'tenth cascade source' entry. Extending the identical workaround already used elsewhere in this verse to the remaining 2 occurrences clears the error, confirmed by isolated /check before and after.",
+     "was": "that you(Ben-Hadad) say ... You(Ben-Hadad) are the king of me(Ahab) and the master of me(Ahab)"
+    }
+   ],
+   "note": "Re-verified end to end: /check on the corrected text returns status: warning with 28 residual messages, all warning/suggest — no errors. The residuals are entirely 'Ben-Hadad'/'named' ambiguous-part-of-speech and not-recognized warnings, repeated at all 4 occurrences — the expected, acceptable residual for a genuine Bible proper noun absent from the ontology (logged on the Missing from Ontology tab).",
+   "original_errors": 7,
+   "original_warnings": 13,
+   "ref": "1 Kings 20:4",
+   "suggested": "The king of Israel answered, [\"The things [that you(king) [who is named Ben-Hadad] say] are true]. You(king) [who is named Ben-Hadad] are the king of me(Ahab) and the master of me(Ahab). I(Ahab) belong to you(king) [who is named Ben-Hadad]. And every thing [that I(Ahab) have] belongs to you(king) [who is named Ben-Hadad].\"",
+   "suggested_status": "warning"
+  },
+  {
+   "changes": [
+    {
+     "now": "(same text)",
+     "reason": "Status update only. This verse's 3 residual warnings were attributed to \"the possessive proper name 's [that] is not recognized by the ontology\", documented at the time as a systemic, uncorrectable gap. Re-running /check on this exact text today returns status: ok with zero messages — 'your(Laban's)' no longer draws any warning. The gap appears to have been fixed upstream in the checker service: isolated tests today (\"Laban's sheep\", \"the man's house\", \"the girl's father\") all validate clean, where they previously failed. See the systemic note above and the Checker-service quirks entry on the Changelog.",
+     "was": "(same text as the 2026-09-12 review — no wording changed)"
+    }
+   ],
+   "note": "The verse's own encoding is unchanged from the 2026-09-12 review — only its checked status has improved, from warning to ok, because the checker-side possessive gap it was blocked on no longer reproduces.",
+   "original_errors": 5,
+   "original_warnings": 3,
+   "ref": "Genesis 30:32",
+   "suggested": "You(Laban) (imp) allow [me(Jacob) to examine all of your(Laban's) sheep]. I(Jacob) will take all of the sheep [that have black marks]. And I(Jacob) will take all of the young sheep [that are black]. And I(Jacob) will take all of the goats [that have black marks]. Those animals will belong to me(Jacob).",
+   "suggested_status": "ok"
+  },
+  {
+   "changes": [
+    {
+     "now": "(same text)",
+     "reason": "Status update only, same cause as Genesis 30:32 above: the residual warning on \"girl's\" (checker:built-in:7) no longer reproduces on re-check. /check on this exact text today returns status: ok with zero messages.",
+     "was": "(same text as the 2026-09-12 review — no wording changed)"
+    }
+   ],
+   "note": "The verse's own encoding is unchanged from the 2026-09-12 review — only its checked status has improved, from warning to ok, for the same upstream checker reason as Genesis 30:32.",
+   "original_errors": 8,
+   "original_warnings": 9,
+   "ref": "Mark 5:40",
+   "suggested": "But those people laughed at Jesus. (paragraph) Then Jesus told [all of those people to go-out from the house _implicit]. Jesus took the girl's father, the girl's mother, and 3 men [who follow _routinely Jesus] into the place [that the girl was at].",
+   "suggested_status": "ok"
+  },
+  {
+   "changes": [
+    {
+     "now": "(no change — carried over from the 2026-09-12 review)",
+     "reason": "Missing relativizer 'who'. Unchanged in this pass.",
+     "was": "[has love] (4 occurrences)"
+    },
+    {
+     "now": "(no change — carried over from the 2026-09-12 review)",
+     "reason": "Subject-verb agreement. Unchanged in this pass.",
+     "was": "does not wants"
+    },
+    {
+     "now": "Love _noun",
+     "reason": "checker:built-in:8 — the 2026-09-12 review's note concluded the remaining 'want'/'speak' case-frame errors were an unfixable structural limit: \"an abstract-noun subject ('Love') cannot fill the Agent role of an ordinary active verb in the ontology.\" That conclusion was wrong. Re-isolating showed the real cause was the same ambiguous-part-of-speech gap documented and fixed elsewhere in the corpus (Exodus 13:13's 'first _adv', 1 Kings 10:16's 'gold _noun'): with 'Love's part of speech unresolved, the checker's case-frame check on the following verb ('is'/'want'/'speak') in each '(literal)' clause was unreliable, not genuinely broken. Tagging every bare 'Love' with a space-preceded '_noun' clears all of it — confirmed by isolated /check before (status: error, errors on 'is'/'want'/'speak') and after (status: ok, zero messages).",
+     "was": "Love (5 bare occurrences, one per '(literal)' clause)"
+    }
+   ],
+   "note": "Corrected understanding, not just a fix: the 2026-09-12 note's claim that 'Love does not want...' is structurally unfixable was incorrect — it was the same fixable ambiguous-part-of-speech gap as everywhere else. Re-verified end to end: /check on the corrected text now returns status: ok with zero messages (previously status: error, with 2 genuine-looking case-frame errors plus cascades). Folded into the Ontology & structure changelog's 'Corrected understanding' section.",
+   "original_errors": 12,
+   "original_warnings": 10,
+   "ref": "1 Corinthians 13:4",
+   "suggested": "_paragraph (literal) Love _noun is patient. (dynamic) A person [who has love] is patient. (literal) Love _noun is kind. (dynamic) A person [who has love] is kind. (literal) Love _noun does not want the things [that other people have]. (dynamic) A person [who has love] does not want the things [that other people have]. (literal) Love _noun does not proudly speak. (dynamic) A person [who has love] does not proudly speak. (literal) Love _noun is not proud/arrogant. (dynamic) A person [who has love] is not proud/arrogant.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-21T18:06",
+ "systemic_note": "Closing out a re-verification pass across the full 28-warning + 7-error queue: every latest recorded suggested_status was re-checked against a fresh /check call on the literal suggested text (not trusted from the record). 31 of 35 already matched their recorded status and needed no change. Four did not, for two distinct reasons. First, a genuine checker-service change: the previously-documented \"bare possessive 's on any noun is never recognized\" gap (Genesis 30:32, Mark 5:40) no longer reproduces for a noun that is otherwise recognized — isolated tests today (\"Laban's sheep\", \"the man's house\", \"your(Solomon's) God\") all return status: ok, where the same shapes failed when originally documented. The gap still reproduces for a noun that is independently absent from the ontology (\"Naboth's field\" still fails, because 'Naboth' itself is unrecognized, not because of the possessive). Second, genuine incomplete fixes: 1 Kings 20:4 had the 'named X' workaround applied to only 2 of its 4 'Ben-Hadad' occurrences, leaving a 'be' case-frame error on the other two; 1 Corinthians 13:4's five bare 'Love' occurrences were never given the '_noun' tag, which the verse's own note had concluded (incorrectly) was an unfixable structural limit rather than the same ambiguous-part-of-speech gap documented and fixed everywhere else in the corpus."
+}

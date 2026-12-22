@@ -1,0 +1,720 @@
+{
+ "by_book": {
+  "1 Corinthians": {
+   "error": 0,
+   "n": 3,
+   "ok": 2,
+   "warning": 1
+  },
+  "1 Kings": {
+   "error": 5,
+   "n": 7,
+   "ok": 0,
+   "warning": 2
+  },
+  "1 Peter": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "1 Samuel": {
+   "error": 7,
+   "n": 11,
+   "ok": 2,
+   "warning": 2
+  },
+  "1 Thessalonians": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "2 Corinthians": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "2 John": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "2 Kings": {
+   "error": 3,
+   "n": 4,
+   "ok": 0,
+   "warning": 1
+  },
+  "2 Samuel": {
+   "error": 5,
+   "n": 5,
+   "ok": 0,
+   "warning": 0
+  },
+  "Acts": {
+   "error": 5,
+   "n": 12,
+   "ok": 5,
+   "warning": 2
+  },
+  "Colossians": {
+   "error": 3,
+   "n": 3,
+   "ok": 0,
+   "warning": 0
+  },
+  "Daniel": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Deuteronomy": {
+   "error": 2,
+   "n": 6,
+   "ok": 2,
+   "warning": 2
+  },
+  "Ephesians": {
+   "error": 0,
+   "n": 2,
+   "ok": 0,
+   "warning": 2
+  },
+  "Esther": {
+   "error": 2,
+   "n": 3,
+   "ok": 1,
+   "warning": 0
+  },
+  "Exodus": {
+   "error": 4,
+   "n": 8,
+   "ok": 3,
+   "warning": 1
+  },
+  "Ezra": {
+   "error": 3,
+   "n": 9,
+   "ok": 3,
+   "warning": 3
+  },
+  "Genesis": {
+   "error": 15,
+   "n": 22,
+   "ok": 5,
+   "warning": 2
+  },
+  "Haggai": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Isaiah": {
+   "error": 0,
+   "n": 3,
+   "ok": 1,
+   "warning": 2
+  },
+  "James": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "John": {
+   "error": 4,
+   "n": 7,
+   "ok": 2,
+   "warning": 1
+  },
+  "Joshua": {
+   "error": 5,
+   "n": 6,
+   "ok": 1,
+   "warning": 0
+  },
+  "Judges": {
+   "error": 6,
+   "n": 9,
+   "ok": 1,
+   "warning": 2
+  },
+  "Luke": {
+   "error": 9,
+   "n": 16,
+   "ok": 5,
+   "warning": 2
+  },
+  "Malachi": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Mark": {
+   "error": 6,
+   "n": 8,
+   "ok": 2,
+   "warning": 0
+  },
+  "Matthew": {
+   "error": 9,
+   "n": 13,
+   "ok": 3,
+   "warning": 1
+  },
+  "Nehemiah": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Numbers": {
+   "error": 1,
+   "n": 7,
+   "ok": 5,
+   "warning": 1
+  },
+  "Philippians": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Proverbs": {
+   "error": 2,
+   "n": 8,
+   "ok": 2,
+   "warning": 4
+  },
+  "Psalms": {
+   "error": 3,
+   "n": 7,
+   "ok": 3,
+   "warning": 1
+  },
+  "Revelation": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "Romans": {
+   "error": 0,
+   "n": 2,
+   "ok": 2,
+   "warning": 0
+  },
+  "Ruth": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "Titus": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  }
+ },
+ "clean": 54,
+ "coverage": {
+  "chunk": "chunk_29",
+  "chunk_checked_this_round": 400,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 11257,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-12-20T02:07",
+ "n": 200,
+ "seed": 20261220,
+ "status_counts": {
+  "error": 111,
+  "ok": 54,
+  "warning": 35
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 75,
+    "warning": 59
+   },
+   "count": 134,
+   "rule": "checker:built-in:1"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 110
+   },
+   "count": 110,
+   "rule": "checker:built-in:8"
+  },
+  {
+   "by_label": {
+    "error": 1,
+    "warning": 108
+   },
+   "count": 109,
+   "rule": "checker:built-in:7"
+  },
+  {
+   "by_label": {
+    "error": 74,
+    "warning": 0
+   },
+   "count": 74,
+   "rule": "checker:built-in:4"
+  },
+  {
+   "by_label": {
+    "error": 19,
+    "warning": 0
+   },
+   "count": 19,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 16,
+    "warning": 0
+   },
+   "count": 16,
+   "rule": "checker:built-in:5"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 13
+   },
+   "count": 13,
+   "rule": "checker:17"
+  },
+  {
+   "by_label": {
+    "error": 9,
+    "warning": 0
+   },
+   "count": 9,
+   "rule": "checker:built-in:0"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 8
+   },
+   "count": 8,
+   "rule": "checker:built-in:6"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 8
+   },
+   "count": 8,
+   "rule": "checker:built-in:9"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 0
+   },
+   "count": 8,
+   "rule": "checker:37"
+  },
+  {
+   "by_label": {
+    "error": 7,
+    "warning": 0
+   },
+   "count": 7,
+   "rule": "checker:built-in:2"
+  }
+ ],
+ "total_errors": 239,
+ "total_warnings": 323,
+ "transport_errors": 0,
+ "verses_with_errors": 111,
+ "verses_with_warnings": 103,
+ "worst": [
+  {
+   "bt": "(title) Jesus warns people about the scribes. (paragraph) While Jesus was teaching <<God's message>>, Jesus <<also>> said, \"(literal) Watch out for the scribes \" (dynamic) Do not act just like the scribes act. <<Those scribes want all people to think that those scribes are important.>> Those scribes like to wear expensive, beautiful clothes while those scribes walk <<in front of people>>. And those scribes like people to greet those scribes respectfully in the markets.",
+   "enc": "(title) Jesus warns-C people about the scribes. (paragraph) [While Jesus was teaching-B God's message _implicit,] Jesus also _implicit said, [\"(literal) You(people) (imp) watch-out for the scribes] [\"(dynamic) You(people) (imp) do not act [just-like the scribes act]]. (implicit-situational) Those people/scribes want [all people to think [those people/scribes are important]]. Those people/scribes like-B [to wear expensive, beautiful clothes [while those people/scribes walk in front of people _implicit]]. And those people/scribes like-C [people _generic to greet those people/scribes respectfully in the markets].",
+   "errors": 10,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Incorrect usage of about-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "about"
+    },
+    {
+     "label": "warning",
+     "message": "'scribes' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    }
+   ],
+   "ref": "Mark 12:38",
+   "status": "error",
+   "warnings": 21
+  },
+  {
+   "bt": "You may buy from me a firstborn donkey that you must give to me by giving a lamb to me. If you do not buy the donkey from me, then you must break the donkey's neck. But you must buy from me every firstborn son.",
+   "enc": "You(Israelites) may buy from me(Yahweh) a firstborn donkey [that you(Israelites) must give to me(Yahweh)] [by giving a lamb to me(Yahweh)]. [If you(Israelites) do not buy the donkey from me(Yahweh)] then you(Israelites) must break the donkey's neck. But you(Israelites) must buy from me(Yahweh) every firstborn son.",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Incorrect usage of buy-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "buy"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "firstborn"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "donkey"
+    }
+   ],
+   "ref": "Exodus 13:13",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "You should not say to your brother, \"Brother, I will take away the small piece of wood that is in your eye.\" You are hypocrites. Take away the big piece of wood that is in your eye first. Then you will be able to see other things easily. And you will be able to take away the small piece of wood that is in the eye of your brother.",
+   "enc": "You(people) should not say to your(people's) brother, [\"Brother, I(person) will take away the small piece of wood [that is in your(brother's) eye].\"] You(people) are hypocrites. You(people) (imp) take away the big piece of wood [that is in your(people's) eye] first. Then you(people) will be able [to see other things] easily. And you(people) will be able [to take away the small piece of wood [that is in the eye of your(people's) brother]].",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'take' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "take"
+    },
+    {
+     "label": "error",
+     "message": "'away' must be hyphenated with the Verb (i.e. take-away). DO NOT inflect the Verb (e.g. NOT took-away).",
+     "rule_id": "checker:25 - Check for unhyphenated Verbs with 'away'",
+     "severity": 0,
+     "token": "away"
+    },
+    {
+     "label": "warning",
+     "message": "'away' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "away"
+    }
+   ],
+   "ref": "Luke 6:42",
+   "status": "error",
+   "warnings": 10
+  },
+  {
+   "bt": "(complex) Let me hear joy and gladness <<again>>. (simple) Let me be joyful and glad <<again>>. (literal) Let the bones that you have crushed be joyful. (dynamic) Let my body that you have punished feel healthy.",
+   "enc": "(complex) You(God) (imp) let [me(David) hear joy and gladness _newComplex again _implicit]. (simple) You(God) (imp) let [me(David) be happy/joyful and glad _blockRejoice again _implicit]. (literal) Let the bones _jussive [that you(God) have crushed] be happy/joyful. (dynamic) Let my(David's) body _jussive [that you(God) have punished] feel healthy.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "An imperative clause must have an explicit subject.",
+     "rule_id": "checker:6 - Check for an Imperative Verb with no subject at the beginning of a sentence",
+     "severity": 0,
+     "token": "You(X) (imp)"
+    },
+    {
+     "label": "error",
+     "message": "Put brackets around the clause after 'let', e.g. 'let [X do Y]'.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "Let"
+    },
+    {
+     "label": "warning",
+     "message": "Unexpected patient for let-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 1,
+     "token": "bones"
+    }
+   ],
+   "ref": "Psalms 51:8",
+   "status": "error",
+   "warnings": 6
+  },
+  {
+   "bt": "So Micah gave the silver -quantity 13 kilograms to Micah's mother. Then Micah's mother said, \"I will give my silver to the LORD for you. I will ask a person to make a silver idol. Then I will give that silver idol to you.\"",
+   "enc": "So Micah gave the silver -quantity 13 kilograms to Micah's mother. Then Micah's mother said, [\"I(mother) will give my(mother's) silver to Yahweh for you(Micah).] I(mother) will ask a person [to make a silver idol]. Then I(mother) will give that silver idol to you(Micah).\"",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "silver"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'ask' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "ask"
+    }
+   ],
+   "ref": "Judges 17:3",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "So the people gave all the idols to Jacob. and the people gave the earrings of the people to Jacob. Then Jacob buried those idols and those earrings under a big tree that was near the city of Shechem.",
+   "enc": "So the people gave all the idols to Jacob. and the people gave the earrings of the people to Jacob. Then Jacob buried those idols and those earrings under a big tree [that was near the city named Shechem].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "idols"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "and"
+    }
+   ],
+   "ref": "Genesis 35:4",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "The next morning Abraham gave food and a bag that contained water to Hagar. and Abraham told Hagar to leave. So Hagar took the food and water. and Hagar and the son of Hagar started to wander in the desert in Beersheba.",
+   "enc": "The next morning Abraham gave food and a bag [that contained water] to Hagar. and Abraham told Hagar [to leave]. So Hagar took the food and water.  and Hagar and the son of Hagar started to wander in the desert in Beersheba.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "and"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'tell' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "told"
+    },
+    {
+     "label": "error",
+     "message": "'tell' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "told"
+    }
+   ],
+   "ref": "Genesis 21:14",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "And that king <<of Aram>> said to Hazael, \"Take a gift to that man of God. And go in order to meet that man of God. (literal) You ask the LORD <<for advice>> through that man of God. (dynamic) Ask that man of God to ask the LORD <<for instruction>>. Ask that man of God to ask the LORD, \"Will I become healthy again \" \".",
+   "enc": "And that king of Aram _implicit said to Hazael, [\" You(Hazael) (imp) take a gift to that man of God]. And you(Hazael) (imp) go [in-order-to meet that man of God]. (literal) You(Hazael) ask Yahweh for advice _implicit through-B that man of God. (dynamic) You(Hazael) (imp) ask [that man of God to ask Yahweh for instruction _implicit]. You(Hazael) (imp) ask [that man of God to ask Yahweh, [\"Will I(king) become healthy again]]\"\".",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Hazael' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Hazael"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Hazael"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Hazael"
+    }
+   ],
+   "ref": "2 Kings 8:8",
+   "status": "error",
+   "warnings": 18
+  },
+  {
+   "bt": "When Boaz and Boaz's workers started eating food, Boaz said to Ruth, \"Come to this place. And eat some bread. You may dip the bread in this vinegar.\" So Ruth sat down beside the harvesters. Then Boaz gave some barley that people roasted to Ruth. Ruth ate that barley until Ruth was full. And Ruth still had more barley that (implicit-info) Ruth did not eat.",
+   "enc": "[When Boaz and Boaz's workers started eating food] Boaz said to Ruth, [\"You(Ruth) (imp) come to this place]. And you(Ruth) (imp) eat some bread. You(Ruth) may dip the bread in this wine/vinegar.\" So Ruth sat down beside the workers/harvesters.  Then Boaz gave some grain/barley [that people cooked/roasted] to Ruth. Ruth ate that grain/barley [until Ruth was full]. And Ruth still had more grain/barley [that (implicit-info) Ruth did not eat].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "workers"
+    },
+    {
+     "label": "error",
+     "message": "'down' must be hyphenated with the Verb (i.e. sit-down). DO NOT inflect the Verb (e.g. NOT ran-down).",
+     "rule_id": "checker:26 - Check for unhyphenated Verbs with 'down'",
+     "severity": 0,
+     "token": "down"
+    },
+    {
+     "label": "warning",
+     "message": "'down' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "down"
+    }
+   ],
+   "ref": "Ruth 2:14",
+   "status": "error",
+   "warnings": 5
+  },
+  {
+   "bt": "So Saul brought Saul's two oxen. And Saul cut those oxen into pieces. Then Saul ordered messengers to carry those pieces throughout Israel. And Saul commanded those messengers to say to the people, \"Saul will cut your oxen into pieces if you do not follow Saul and Samuel.\" Then the people became very afraid of the LORD. And all of the people came to Saul.",
+   "enc": "So Saul brought Saul's 2 oxen. And Saul cut those oxen into pieces. Then Saul ordered [messengers to carry those pieces throughout Israel].  And Saul commanded [those messengers to say to the people, [\"Saul will cut your(people's) oxen into pieces [if you(people) do not follow Saul and Samuel]]].\" Then the people became very afraid of Yahweh. And all of the people came to Saul.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "oxen"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "oxen"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "messengers"
+    }
+   ],
+   "ref": "1 Samuel 11:7",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "The kingdom that Og previously ruled was also in that region. Og was the king of Bashan. Previously Og ruled the people who lived in Ashtaroth and Edrei. (Og was the last descendant of the giants named Rephaites.) Previously Moses defeated those people. And Moses took those people's land.",
+   "enc": "The region/kingdom [that Og previously ruled] was also in that region. Og was the king of Bashan. Previously Og ruled the people [who lived in Ashtaroth and Edrei].  (Og was the last descendant of the giants named Rephaites.) Previously Moses defeated those people.  And Moses took those people’s land.",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "warning",
+     "message": "The adposition should be repeated before 'Edrei' to coordinate with the preceding noun.",
+     "rule_id": "checker:17 - Repeat the adposition before a coordinated noun",
+     "severity": 1,
+     "token": "Edrei"
+    }
+   ],
+   "ref": "Joshua 13:12",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "(paragraph) God chose you to be God's holy people whom God loves. (literal) Therefore you put on the following <<good>> things <<just like a person puts on <<good>> clothes>>. (dynamic) Therefore you do the following <<good>> things just like a person puts on <<good>> clothes. Care for people who are suffering. Treat people kindly. Do not think that you are more important than other people. And be gentle and patient.",
+   "enc": "_paragraph God chose you(people) [to be God's special/holy people [whom God loves]]. (literal) Therefore you(people) put on the following good-B _implicit things-D [(implicit-situational) just like a person puts on good-A _implicit clothes]. (dynamic) Therefore you(people) do the following good-B _implicit things-B [just like a person puts on good-A _implicit clothes]. You(people) (imp) care for people [who are suffering]. You(people) (imp) treat people kindly. You(people) (imp) do not think [you(people) are more important than other people]. And you(people) (imp) be gentle and patient.",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'choose' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "chose"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of put-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "put"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of put-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "puts"
+    }
+   ],
+   "ref": "Colossians 3:12",
+   "status": "error",
+   "warnings": 0
+  }
+ ]
+}

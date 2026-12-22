@@ -1,0 +1,150 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Therefore Abimelech commanded all of those people. And Abimelech said, \"that If a person harms this man who is Isaac or Isaac's wife, that person will certainly be killed <<by a person>>.\"",
+    "check_status": "error",
+    "collapsed_count": 2,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing bracket before an opening quote",
+      "rule_id": "checker:21 - Expect a [ before a quote",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "'If' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "If"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "If"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "If"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (say and kill). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "killed"
+     }
+    ],
+    "notes": [
+     "Replaced 'ordered' with 'commanded' and separated the direct speech using 'said' to avoid ontology errors with 'order'.",
+     "Replaced 'this man(Isaac)' with 'this man [who is Isaac]' and 'wife(Rebekah)' with 'Isaac's wife' to resolve the unrecognized pronoun errors caused by putting parentheses after nouns.",
+     "Replaced the pronoun 'his' with 'Isaac's' to make the referent explicit."
+    ],
+    "phase_1": "Therefore Abimelech commanded all of those people. And Abimelech said, \"[If a person harms this man [who is Isaac] or Isaac's wife], that person will certainly be killed by a person _implicitActiveAgent.\""
+   },
+   "changes": [
+    {
+     "now": "told all of the men [that the men should not touch Rebekah]",
+     "reason": "checker:built-in:1: 'tell' cannot take a same-participant patient clause ([to ...]); its grid wants a finite 'that' clause with its own subject. This one fix cleared all three 'tell' errors (no matching sense on 'told', same-participant clause on 'told' and on '[').",
+     "was": "told all the men [to not touch Rebekah]"
+    },
+    {
+     "now": "all of the men",
+     "reason": "checker:37 / P1 Checklist 0.17: 'all' before a specific noun phrase ('the men') must be 'all of'.",
+     "was": "all the men"
+    }
+   ],
+   "note": "Cascade: the three 'tell' errors came from one root (the [to ...] clause). Independent: the 'all of' error. NIV has 'all the people' and 'Anyone who molests this man or his wife'; the encoding's 'men' and 'touch Rebekah' are a looser paraphrase and may deserve a content review.",
+   "original_errors": 4,
+   "ref": "Genesis 26:11",
+   "suggested": "So Abimelech told all of the men [that the men should not touch Rebekah].  Abimelech said to the men, [\"[If a man touches Isaac or the wife of Isaac] that man will be killed by me(Abimelech).\"]",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Because if that person builds the foundation and if that person is not able to finish that building, all people who see that foundation will ridicule that person,",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "ridicule-A"
+     },
+     {
+      "label": "error",
+      "message": "Each verse must end in a period (or ? and !).",
+      "rule_id": "clause:syntax",
+      "token": "."
+     }
+    ],
+    "notes": [
+     "Replaced third-person pronouns 'he', 'it', 'him' with 'that person', 'that building', 'that foundation' to comply with Rule 0.1.",
+     "Split the conditional 'if' into two coordinate conditional clauses with 'and if' to comply with Rule 0.22.",
+     "Used 'is-V not able [to finish-A...]' to represent 'is not able to finish' with proper clause nesting."
+    ],
+    "phase_1": "Because [if that person builds the foundation-A] [and if that person is-V not able [to finish-A that building]], all people [who see that foundation] will ridicule-A that person,"
+   },
+   "changes": [
+    {
+     "now": ".  And that person",
+     "reason": "checker:built-in:0: the first word of each sentence must be capitalized.",
+     "was": ".  and that person"
+    },
+    {
+     "now": "put other stones on those stones",
+     "reason": "checker:built-in:1: 'top' is not read as a noun here (built-in:8), so 'on' has no matching sense and put-A loses its location argument. Dropping 'top of' gives put-A a plain 'on X' location; this one fix cleared the 'put' error, the 'on' error and the 'top' warning (cascade).",
+     "was": "put other stones on top of those stones"
+    },
+    {
+     "now": "All of the people [that see ...]",
+     "reason": "checker:37 / P1 Checklist 0.17: 'all' before a specific noun phrase must be 'all of'.",
+     "was": "All the people [that see ...]"
+    }
+   ],
+   "note": "Cascade: 'put', 'on' and the 'top' warning came from 'on top of'. Independent: capitalization and 'all of'. The ambiguous-part-of-speech warning on 'first' remains; it is a checker limitation, not an encoding error.",
+   "original_errors": 4,
+   "original_warnings": 2,
+   "ref": "Luke 14:29",
+   "suggested": "[If the person does not calculate the price of the tower first] [and if the person begins building the tower] the person might not be able [to finish building the tower].  That person will put the stones [that are at the bottom of the tower] on the ground.  And that person will put other stones on those stones.  But that person will not be able [to finish building the tower].  All of the people [that see [the person begin building the tower]] will laugh at that person.",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Bring one male animal and one female animal from every kind of animal that is alive to that big boat <<that God told you to build>> in order to cause those animals to live with you.",
+    "check_status": "ok",
+    "collapsed_count": 1,
+    "messages": [],
+    "notes": [
+     "Replaced 'into' with 'to' to match the ontology's destination preposition for 'bring'.",
+     "Replaced 'large-boat/ark' with the recommended explication 'big boat [that (implicit-situational) God told [you(Noah) to build]]'.",
+     "Expressed 'two of all living creatures, male and female' as 'one male animal and one female animal from every kind of animal [that is alive]'."
+    ],
+    "phase_1": "You(Noah) (imp) bring one male animal and one female animal from every kind of animal [that is alive] to that big boat [that (implicit-situational) God told [you(Noah) to build]] [in-order-to cause [those animals to live with you(Noah)]]."
+   },
+   "changes": [
+    {
+     "now": "bring all kinds of animals into the boat",
+     "reason": "checker:built-in:1: 'bring' expects patient before destination; with the object after the PP no sense of 'bring' matches. Putting the object first cleared the error.",
+     "was": "bring into the boat all kinds of animals"
+    },
+    {
+     "now": "You(Noah) (imp) bring one male animal of each kind of animal into the boat. And you(Noah) (imp) bring one female animal of each kind of animal into the boat.",
+     "reason": "checker:built-in:0: 'and' starting a sentence must be capitalized. The fronted 'For all kinds of animals' also raised an ambiguous part-of-speech warning on 'For' (built-in:8); 'of each kind of animal' says the same thing and clears it.",
+     "was": "For all kinds of animals you(Noah) (imp) bring one male animal. and for all kinds of animals you(Noah) (imp) bring one female animal."
+    }
+   ],
+   "note": "Both errors were independent; the 'For' warning was cleared by the rewording. NIV's 'to keep them alive with you' is encoded only loosely as 'will also live'.",
+   "original_errors": 2,
+   "original_warnings": 1,
+   "ref": "Genesis 6:19",
+   "suggested": "You(Noah) must also bring all kinds of animals into the boat.  You(Noah) (imp) bring one male animal of each kind of animal into the boat. And you(Noah) (imp) bring one female animal of each kind of animal into the boat. These animals [that you(Noah) bring into the boat] will also live.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-18T02:07",
+ "systemic_note": "Unbracketed 'let' clauses ('Let a light be ...', 'let _jussive this man come-down ...') fail three rules at once (built-in:1 'Put brackets around the clause after let', checker:5 two verbs, checker:6 imperative subject) in Genesis 1:14, Ezra 10:3 and Matthew 27:42. Bracketing alone did not clear them in a test on Genesis 1:14, so the right encoding for jussive/hortative 'let' needs a ruling rather than a blanket regex."
+}

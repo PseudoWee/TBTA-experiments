@@ -1,0 +1,936 @@
+{
+ "by_book": {
+  "1 Corinthians": {
+   "error": 0,
+   "n": 4,
+   "ok": 3,
+   "warning": 1
+  },
+  "1 John": {
+   "error": 1,
+   "n": 3,
+   "ok": 0,
+   "warning": 2
+  },
+  "1 Kings": {
+   "error": 5,
+   "n": 8,
+   "ok": 3,
+   "warning": 0
+  },
+  "1 Peter": {
+   "error": 0,
+   "n": 3,
+   "ok": 1,
+   "warning": 2
+  },
+  "1 Samuel": {
+   "error": 7,
+   "n": 13,
+   "ok": 1,
+   "warning": 5
+  },
+  "1 Thessalonians": {
+   "error": 0,
+   "n": 2,
+   "ok": 0,
+   "warning": 2
+  },
+  "1 Timothy": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "2 Corinthians": {
+   "error": 1,
+   "n": 3,
+   "ok": 1,
+   "warning": 1
+  },
+  "2 Kings": {
+   "error": 5,
+   "n": 6,
+   "ok": 1,
+   "warning": 0
+  },
+  "2 Samuel": {
+   "error": 7,
+   "n": 11,
+   "ok": 2,
+   "warning": 2
+  },
+  "Acts": {
+   "error": 5,
+   "n": 11,
+   "ok": 4,
+   "warning": 2
+  },
+  "Daniel": {
+   "error": 2,
+   "n": 3,
+   "ok": 1,
+   "warning": 0
+  },
+  "Deuteronomy": {
+   "error": 2,
+   "n": 5,
+   "ok": 3,
+   "warning": 0
+  },
+  "Ephesians": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "Esther": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Exodus": {
+   "error": 6,
+   "n": 8,
+   "ok": 2,
+   "warning": 0
+  },
+  "Ezra": {
+   "error": 2,
+   "n": 4,
+   "ok": 1,
+   "warning": 1
+  },
+  "Galatians": {
+   "error": 0,
+   "n": 2,
+   "ok": 1,
+   "warning": 1
+  },
+  "Genesis": {
+   "error": 13,
+   "n": 15,
+   "ok": 1,
+   "warning": 1
+  },
+  "Hebrews": {
+   "error": 2,
+   "n": 4,
+   "ok": 0,
+   "warning": 2
+  },
+  "Isaiah": {
+   "error": 1,
+   "n": 4,
+   "ok": 3,
+   "warning": 0
+  },
+  "James": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Jeremiah": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "John": {
+   "error": 5,
+   "n": 15,
+   "ok": 6,
+   "warning": 4
+  },
+  "Joshua": {
+   "error": 2,
+   "n": 8,
+   "ok": 5,
+   "warning": 1
+  },
+  "Jude": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Judges": {
+   "error": 3,
+   "n": 3,
+   "ok": 0,
+   "warning": 0
+  },
+  "Luke": {
+   "error": 2,
+   "n": 5,
+   "ok": 2,
+   "warning": 1
+  },
+  "Malachi": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Mark": {
+   "error": 4,
+   "n": 8,
+   "ok": 4,
+   "warning": 0
+  },
+  "Matthew": {
+   "error": 10,
+   "n": 15,
+   "ok": 4,
+   "warning": 1
+  },
+  "Nahum": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Nehemiah": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Numbers": {
+   "error": 3,
+   "n": 9,
+   "ok": 3,
+   "warning": 3
+  },
+  "Philippians": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Proverbs": {
+   "error": 3,
+   "n": 4,
+   "ok": 0,
+   "warning": 1
+  },
+  "Psalms": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Revelation": {
+   "error": 3,
+   "n": 6,
+   "ok": 2,
+   "warning": 1
+  },
+  "Romans": {
+   "error": 2,
+   "n": 5,
+   "ok": 3,
+   "warning": 0
+  }
+ },
+ "clean": 62,
+ "coverage": {
+  "chunk": "chunk_10",
+  "chunk_checked_this_round": 200,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 7457,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-11-29T02:02",
+ "n": 200,
+ "seed": 20261129,
+ "status_counts": {
+  "error": 102,
+  "ok": 62,
+  "warning": 36
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 101
+   },
+   "count": 101,
+   "rule": "checker:built-in:8 - Check for words with ambiguous parts of speech"
+  },
+  {
+   "by_label": {
+    "error": 53,
+    "warning": 38
+   },
+   "count": 91,
+   "rule": "checker:built-in:1 - Check Verb argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 80,
+    "warning": 0
+   },
+   "count": 80,
+   "rule": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 63
+   },
+   "count": 63,
+   "rule": "checker:built-in:7 - Check ontology status"
+  },
+  {
+   "by_label": {
+    "error": 18,
+    "warning": 0
+   },
+   "count": 18,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 15,
+    "warning": 0
+   },
+   "count": 15,
+   "rule": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 14
+   },
+   "count": 14,
+   "rule": "checker:17 - Repeat the adposition before a coordinated noun"
+  },
+  {
+   "by_label": {
+    "error": 7,
+    "warning": 1
+   },
+   "count": 8,
+   "rule": "checker:built-in:2 - Check argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 7,
+    "warning": 0
+   },
+   "count": 7,
+   "rule": "checker:built-in:0 - Check capitalization for first word in a sentence or quote"
+  },
+  {
+   "by_label": {
+    "error": 5,
+    "warning": 0
+   },
+   "count": 5,
+   "rule": "checker:34 - Don't allow 'where' as a relativizer"
+  },
+  {
+   "by_label": {
+    "error": 4,
+    "warning": 0
+   },
+   "count": 4,
+   "rule": "checker:5 - Flag two verbs within the same sentence"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 4
+   },
+   "count": 4,
+   "rule": "clause:nesting_depth"
+  }
+ ],
+ "total_errors": 204,
+ "total_warnings": 234,
+ "transport_errors": 0,
+ "verses_with_errors": 97,
+ "verses_with_warnings": 85,
+ "worst": [
+  {
+   "bt": "The people who built things built the bottom layer of stones of the temple of the LORD. Then the priests put on the priests' robes. And the priests carried trumpets. And people who were in the tribe of Levi and who were Asaph's sons carried cymbals. Those people stood at certain places in order to praise the LORD. Those things happened like David, who was the king of Israel, commanded the people to do these things.",
+   "enc": "The people [who built _routinely things] built the bottom layer of stones of the temple of the LORD. Then the priests put on the priests' robes. And the priests carried trumpets. And people [who were in the tribe of Levi] [and who were Asaph's sons] carried cymbals. Those people stood at certain places [in-order-to praise the LORD]. Those things happened [like David [, who was the king of Israel,] commanded [the people to do these things]].",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. temple-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "token": "temple"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of put-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "put"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "robes"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "trumpets"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "cymbals"
+    },
+    {
+     "label": "error",
+     "message": "'command' cannot be used with an agent clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'be' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "was"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'command' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "commanded"
+    }
+   ],
+   "ref": "Ezra 3:10",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "-Title Lot leaves Sodom. The two angels arrived in Sodom in the evening while Lot was sitting near the city's gate. When Lot saw the two angels, Lot stand up. and Lot went to the two angels. Then Lot bowed to the angels.",
+   "enc": "-Title Lot leaves Sodom. The 2 angels arrived in Sodom in the evening [while Lot was sitting near the city's gate]. [When Lot saw the 2 angels] Lot stand-up. and Lot went to the 2 angels. Then Lot bowed to the angels.",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "angels"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of arrive-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "arrived"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected patient for arrive-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "Sodom"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "angels"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "token": "and"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "angels"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "bowed"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "angels"
+    }
+   ],
+   "ref": "Genesis 19:1",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Those men said, \"We_Exclusive(men) will not kill you. We_Exclusive(men) will tie you with ropes. And then we_exclusive(men) will give you to the Philistines. We_Exclusive(men) certainly will not kill you.\" So those men tied Samson with two new ropes. Then those men led Samson outside that cave.",
+   "enc": "Those men said, [\"We_Exclusive(men) will not kill you(Samson)]. We_Exclusive(men) will tie you(Samson) with ropes. And then we_exclusive(men) will give you(Samson) to the Philistines. We_Exclusive(men) certainly will not kill you(Samson).\" So those men tied Samson with 2 new ropes. Then those men led Samson outside that cave.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Notes notation should have a space before the underscore, e.g., ⎕_implicit.",
+     "rule_id": "token:syntax",
+     "token": "We_Exclusive(men)"
+    },
+    {
+     "label": "error",
+     "message": "Notes notation should have a space before the underscore, e.g., ⎕_implicit.",
+     "rule_id": "token:syntax",
+     "token": "We_Exclusive(men)"
+    },
+    {
+     "label": "error",
+     "message": "Notes notation should have a space before the underscore, e.g., ⎕_implicit.",
+     "rule_id": "token:syntax",
+     "token": "we_exclusive(men)"
+    },
+    {
+     "label": "error",
+     "message": "Notes notation should have a space before the underscore, e.g., ⎕_implicit.",
+     "rule_id": "token:syntax",
+     "token": "We_Exclusive(men)"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "outside"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "cave"
+    }
+   ],
+   "ref": "Judges 15:13",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "The LORD Almighty, you are Israel's God. You showed these things to me. And I am your servant. You said to me, \"I will cause your family to become great.\" ]So I will be brave. And I will ask you to do these things.",
+   "enc": "Yahweh-Almighty, you(Yahweh) are Israel's God. You(Yahweh) showed these things to me(David). And I(David) am your(Yahweh's)  servant. You(Yahweh) said to me(David), [\"I(Yahweh) will cause [your(David's) family to become great.\"]]So I(David) will be brave. And I(David) will ask you(Yahweh) [to do these things].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Missing a closing bracket somewhere in the previous sentence.",
+     "rule_id": "clause:syntax",
+     "token": "]"
+    },
+    {
+     "label": "error",
+     "message": "] must be followed by a space or punctuation.",
+     "rule_id": "token:syntax",
+     "token": "]So"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'ask' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "ask"
+    },
+    {
+     "label": "error",
+     "message": "'ask' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "ask"
+    },
+    {
+     "label": "error",
+     "message": "'ask' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "["
+    }
+   ],
+   "ref": "2 Samuel 7:27",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "God Almighty will bless you and the descendants you just like God Almighty blessed Abraham. God Almighty will give this land that we are foreigners in to you and to the descendants of you. God gave this land to Abraham.\"",
+   "enc": "God-Almighty will bless you(Jacob) and the descendants you(Jacob) [just-like God-Almighty blessed Abraham]. God-Almighty will give this land [that we(Isaac) are foreigners in] to you(Jacob) and to the descendants of you(Jacob). God gave this land to Abraham.\"",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "bless"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "descendants"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "blessed"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "foreigners"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "descendants"
+    }
+   ],
+   "ref": "Genesis 28:4",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Then some Pharisees said to the disciples, \"you must not harvest wheat on the Sabbath. The law says that that people must not work on the Sabbath.\"",
+   "enc": "Then some Pharisees said to the disciples, [\"you(disciples) must not harvest wheat on the Sabbath]. The law says [that people must not work on the Sabbath].\"",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "harvest"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "Sabbath"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "Sabbath"
+    }
+   ],
+   "ref": "Luke 6:2",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "that When Jehu entered the gate Jezebel said, \"Do you come peacefully? You are like Zimri because you murdered your master \". (footnote) See 1 Kings 16:8-20.",
+   "enc": "[When Jehu entered the gate] Jezebel said, [\"Do you(Jehu) come peacefully?] You(Jehu) are-U like Zimri [because you(Jehu) killed/murdered your(Jehu's) master]\". (footnote) You(people) (imp) see 1-Kings 16:8-20.",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "When"
+    },
+    {
+     "label": "warning",
+     "message": "'Jehu' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Jehu"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Jehu"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "Jehu"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'enter' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "entered"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'say' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "said"
+    },
+    {
+     "label": "warning",
+     "message": "'Jehu' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Jehu"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Jehu"
+    }
+   ],
+   "ref": "2 Kings 9:31",
+   "status": "error",
+   "warnings": 17
+  },
+  {
+   "bt": "Later three days the men were still feeling much pain because the men were circumcised by a person. A man named Simeon and a man named Levi were two of Subgroup sons of Jacob. Simeon and Levi were the brothers of Dinah. Simeon and Levi picked up the swords of Simeon and Levi. Then Simeon and Levi went to that town. Then Simeon and Levi attacked all the men who lived in that city. Simeon and Levi killed all those men.",
+   "enc": "Later 3 days the men were still feeling much pain [because the men were circumcised by a person]. A man named Simeon and a man named Levi were 2 of-Subgroup sons of Jacob. Simeon and Levi were the brothers of Dinah.  Simeon and Levi picked up the swords of Simeon and Levi.  Then Simeon and Levi went to that town. Then Simeon and Levi attacked all the men [who lived in that city].  Simeon and Levi killed all those men.",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "Later"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "circumcised"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "circumcised"
+    },
+    {
+     "label": "warning",
+     "message": "'of-Subgroup' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "of-Subgroup"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "of-Subgroup"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "of-Subgroup"
+    },
+    {
+     "label": "error",
+     "message": "'up' must be hyphenated with the Verb (i.e. pick-up). DO NOT inflect the Verb (e.g. NOT picked-up).",
+     "rule_id": "checker:30 - Check for unhyphenated Verbs with 'up'",
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "'up' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "up"
+    }
+   ],
+   "ref": "Genesis 34:25",
+   "status": "error",
+   "warnings": 8
+  },
+  {
+   "bt": "and Abimelech said, \"You may live in any place that is in my kingdom \". Choose a place that where you want to live.",
+   "enc": "and Abimelech said, [\"You(Abraham) may live in any place [that is in my(Abimelech's) kingdom]\"]. You(Abraham) (imp) choose a place [where you(Abraham) want [to live]].",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "token": "and"
+    },
+    {
+     "label": "error",
+     "message": "Cannot use 'any'. Simply use 'a' instead. See P1 Checklist section 17.",
+     "rule_id": "checker:14 - Cannot use 'any'",
+     "token": "any"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "kingdom"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. kingdom-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "token": "kingdom"
+    },
+    {
+     "label": "warning",
+     "message": "This may be caused by 'where' used as a relativizer. Fix that first.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "choose"
+    },
+    {
+     "label": "warning",
+     "message": "This use of 'choose' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "choose"
+    },
+    {
+     "label": "error",
+     "message": "Cannot use 'where' as a relativizer. Use 'the place [that...]' instead.",
+     "rule_id": "checker:34 - Don't allow 'where' as a relativizer",
+     "token": "where"
+    }
+   ],
+   "ref": "Genesis 20:15",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "Later these people were not able to pay Joseph for grain because these people did not have money. So these people went to Joseph. and the people said to Joseph, \"Please give food to us although We do not have money. if we do not eat, we will die in front of you.\"",
+   "enc": "Later these people were not able [to pay Joseph for grain] [because these people did not have money].  So these people went to Joseph. and the people said to Joseph, [\"Please you(Joseph) (imp) give food to us(people) [although We(people) do not have money]]. [if we(people) do not eat] we(people) will die in-front-of you(Joseph).\"",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Incorrect usage of later-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "token": "Later"
+    },
+    {
+     "label": "warning",
+     "message": "Avoid using a negative verb outside a clause expressing cause or purpose, as the scope of the 'not' is ambiguous. See P1 Checklist 27 for suggestions.",
+     "rule_id": "checker:50 - Don't allow negatives with 'purpose' adverbial clauses",
+     "token": "not"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "token": "and"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "Please"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "token": "if"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of eat-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "eat"
+    }
+   ],
+   "ref": "Genesis 47:15",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "Now you are a foreigner that is living in Canaan. but I will give this land to you and to your descendants. You will own this land forever. And I will be the God of your descendants.",
+   "enc": "Now you(Abram) are a foreigner [that is living in Canaan]. but I(God) will give this land to you(Abram) and to your(Abram's) descendants. You(Abraham) will own this land forever.  And I(God) will be the God of your(Abram's) descendants.",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "Note TBTA does not have the discourse marker 'now', only the adverb 'now' meaning 'at the present time'.",
+     "rule_id": "checker:45 - Cannot use 'now' as a conjuntion to start a sentence",
+     "token": "Now"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "foreigner"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "living"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "token": "but"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "descendants"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "descendants"
+    }
+   ],
+   "ref": "Genesis 17:8",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "and Ephron said, \"My master, no. I will not sell the land to you. I will give the land and the cave that is on the land to you. These people witness that that I give the land to you. Bury your wife in that cave.\"",
+   "enc": "and Ephron said, [\"My(Ephron's) master, no].  I(Ephron) will not sell the land to you(Abraham).  I(Ephron) will give the land and the cave [that is on the land] to you(Abraham). These people witness [that I(Ephron) give the land to you(Abraham)]. You(Abraham) (imp) bury your(Abraham's) wife in that cave.\"",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "token": "and"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "cave"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "witness"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "cave"
+    }
+   ],
+   "ref": "Genesis 23:11",
+   "status": "error",
+   "warnings": 0
+  }
+ ]
+}

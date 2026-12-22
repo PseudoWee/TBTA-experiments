@@ -1,0 +1,201 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Let (jussive) god who is our Father and the Lord Jesus Christ give grace to you. And let (jussive) God who is our Father and the Lord Jesus Christ give peace to you.",
+    "check_status": "error",
+    "collapsed_count": 17,
+    "messages": [
+     {
+      "label": "error",
+      "message": "First person pronouns require their respective Noun in parentheses, e.g., our(Paul).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "our"
+     },
+     {
+      "label": "warning",
+      "message": "'our' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "our"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "our"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "our"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "grace-A"
+     },
+     {
+      "label": "error",
+      "message": "Second person pronouns require their respective Noun in parentheses, e.g., you(Paul).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "you"
+     },
+     {
+      "label": "warning",
+      "message": "'you' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you"
+     }
+    ],
+    "notes": [
+     "Replaced 'show kindness-A' with 'give-A grace-A' to use valid ontological senses.",
+     "Removed the non-level-0/1 word 'believers' and simplified the possessive to 'our'.",
+     "Specified senses for Father-A, Lord-A, Jesus-A, Christ-A, and give-A.",
+     "Ensured the patient ('grace-A' / 'peace-A') immediately follows the verb 'give-A' to satisfy the verb's argument structure."
+    ],
+    "phase_1": "God [who is our Father-A] and the Lord-A Jesus-A Christ-A (jussive) give-A grace-A to you. And God [who is our Father-A] and the Lord-A Jesus-A Christ-A (jussive) give-A peace-A to you."
+   },
+   "changes": [
+    {
+     "now": "our(Paul's) Father [who is named God] and the Lord-B [who is named Jesus Christ]",
+     "reason": "checker:built-in:1 (verb argument structure/case frame) — a compound subject with two bare 'named X' postmodifiers immediately before 'give' breaks give's case-frame validation ('does not match any sense', 'patient must immediately follow the verb', even though the patient already does). This is an undocumented sibling of the phase1-encoding-review skill's documented 'named X inside give's destination NP' bug — here the postmodifier sits in the subject instead of the destination. Wrapping each title as a bracketed relative clause '[who is named X]' instead of the bare construction clears it. Applied at both occurrences (the (complex) sentence's 'give grace and peace' and the (simple) sentence's 'give peace') — the same fix pattern repeated, not one occurrence cascading into the other.",
+     "was": "our(Paul's) Father named God and the Lord-B named Jesus Christ"
+    }
+   ],
+   "note": "All 6 original errors trace to this one construction, occurring independently in each of the verse's two rule-0.2 alternate sentences (3 error messages per occurrence: the verb 'does not match any sense' plus 'patient must follow' flagged on both the destination noun and the verb itself). Confirmed by isolation that a single-name subject ('Father named God will give...') validates fine — the fault needs two coordinated 'named X' phrases before give specifically.",
+   "original_errors": 6,
+   "ref": "1 Corinthians 1:3",
+   "suggested": "_paragraph (complex) I(Paul) pray-hope [our(Paul's) Father [who is named God] and the Lord-B [who is named Jesus Christ] will give grace and peace to you(friends)]. (simple) I(Paul) pray [our(Paul's) Father [who is named God] and the Lord-B [who is named Jesus Christ] will be kind/gracious to you(friends)] [and our(Paul's) Father [who is named God] and the Lord-B [who is named Jesus Christ] will give peace to you(friends)].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Regarding a foreign person who that not belong to your people Israel but that who come from a far land because of your name.",
+    "check_status": "error",
+    "collapsed_count": 6,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'Regarding' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Regarding"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Regarding"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Regarding"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "foreign"
+     },
+     {
+      "label": "warning",
+      "message": "Incorrect usage of belong-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "belong-A"
+     }
+    ],
+    "notes": [
+     "Changed 'Concerning' to 'Regarding' to avoid unrecognized word warning.",
+     "Changed 'foreigner' to 'foreign person' to use level 0/1 vocabulary.",
+     "Removed auxiliary verbs 'does' and 'has' to avoid multiple verb errors in the clauses.",
+     "Changed 'distant' to 'far' to use a recognized level 0/1 adjective.",
+     "Changed 'name-B' to 'name-A' to use a valid sense.",
+     "Added a period at the end of the sentence."
+    ],
+    "phase_1": "Regarding a foreign person [who [not belong-A to your(God's) people Israel]] but [who [come-A from a far land because of your(God's) name-A]]."
+   },
+   "changes": [
+    {
+     "now": "land [",
+     "reason": "token:syntax — a glued opening bracket (no space before '[') makes the parser misattach the following relative clause to the noun token. Purely mechanical; occurs twice in the verse.",
+     "was": "land["
+    },
+    {
+     "now": "(dynamic) ... (literal) ...",
+     "reason": "token:syntax — '(alt)' is not a recognized clause-alternate tag; only the paired tags '(literal)/(dynamic)' and '(complex)/(simple)' are valid. The verse gives two renderings of 'because of your name': 'have heard about you' is the meaning-based paraphrase (tagged (dynamic)), 'have heard about your name' is the more literal rendering (tagged (literal)). Properly pairing both sentences (not just relabeling the one that had '(alt)') also cleared 2 'Cannot have multiple verbs in the same clause (have and hear)' errors on 'heard' as a side effect — confirmed by isolation that those were pure cascade from the unpaired/invalid tag, not independent case-frame faults; retagging only the second sentence and leaving the first untagged did not clear them, so both sentences needed valid tags together.",
+     "was": "(no tag) ... (alt) ..."
+    },
+    {
+     "now": "another/foreign",
+     "reason": "checker:built-in:4 (rule 0.2) — 'foreign' is a level-2 ontology word and can't be used bare; the ontology's own how-to hint gives the pairing 'another/foreign'. Applied at all 4 occurrences.",
+     "was": "foreign"
+    }
+   ],
+   "note": "Of the 9 original errors, 3 (the '(alt)' syntax error plus both 'multiple verbs' cascade errors) cleared from the single retagging fix; the 2 glued-bracket errors and 4 'foreign' level-2/3 errors were independent, mechanical fixes unrelated to the tag or to each other.",
+   "original_errors": 9,
+   "ref": "1 Kings 8:41",
+   "suggested": "(dynamic) People [who are from another/foreign country] might come from a land [that is far-away-from this place] [because people [who are from another/foreign country] have heard about you(Yahweh)].  (literal) People [who are from another/foreign country] might come from a land [that is far-away-from this place] [because people [who are from another/foreign country] have heard about your(Yahweh's) name].  And people [who are not your(Yahweh's) people -name Israel].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "But many people who saw Jesus and the followers leave recognized Jesus and the followers. And those people ran on foot from all of the towns. And those people reached that place before Jesus and the followers reached that place.",
+    "check_status": "warning",
+    "collapsed_count": 1,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'reach' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+      "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+      "token": "reached"
+     },
+     {
+      "label": "warning",
+      "message": "'reach' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+      "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+      "token": "reached"
+     }
+    ],
+    "notes": [
+     "Replaced 'disciples' with 'followers' to use a level 1 noun.",
+     "Changed 'all the towns' to 'all of the towns' per the checklist rule.",
+     "Replaced 'arrive-A' with 'reach-A' to avoid the preposition/patient parsing issue with 'arrive-A at that place'."
+    ],
+    "phase_1": "But many people [who saw [Jesus and the followers leave-A]] recognized Jesus and the followers. And those people ran on foot from all of the towns. And those people reached that place [before Jesus and the followers reached that place]."
+   },
+   "changes": [
+    {
+     "now": "all of the towns",
+     "reason": "checker:35 (P1 Checklist 0.17) — 'towns' is a determined, non-generic noun, so 'all' must be 'all of'.",
+     "was": "all the towns"
+    },
+    {
+     "now": "area/region",
+     "reason": "checker:built-in:4 (rule 0.2) — 'region' is a level-2 ontology word and can't be used bare; paired with the level-0/1 word 'area'.",
+     "was": "region"
+    },
+    {
+     "now": "arrived to that place",
+     "reason": "checker:built-in:1 — arrive-A's case frame maps 'in'/'at' to an invalid patient role instead of a destination role, so 'arrived at X' fails even though the verb is otherwise used correctly; only 'arrived to X' resolves to the verb's real destination argument. A known theta-grid mapping quirk specific to this verb, not a general case-frame gap. Applied at both occurrences.",
+     "was": "arrived at that place"
+    }
+   ],
+   "note": "All 3 fixes are independent of each other — none is a cascade from another. The AI-assist draft below sidesteps the arrive-A quirk differently, by swapping to 'reach-A' instead of fixing the preposition.",
+   "original_errors": 6,
+   "ref": "Mark 6:33",
+   "suggested": "But many people saw [Jesus and those men/apostles leaving]. And those people recognized Jesus and those men/apostles. Those people ran from all of the towns [(implicit-situational) that were in that area/region] to the place _implicit [that Jesus was going to]. And those people arrived to that place [before Jesus and those men/apostles arrived to that place _implicit].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-23T03:12",
+ "systemic_note": "The 'named X' postmodifier case-frame break (documented for give's destination NP) also happens when the postmodifier sits in give's SUBJECT, as long as two such phrases are coordinated there (1 Corinthians 1:3) — worth adding to the skill's known-gaps list. Separately, the arrive-A 'in'/'at' vs 'to' destination-mapping quirk (Mark 6:33) recurred exactly as this skill already documents it, and the '(alt)' invalid-tag cascade (1 Kings 8:41) is now confirmed to require pairing BOTH sentences with valid tags, not just relabeling the one that has '(alt)' — a detail the skill's existing note doesn't spell out."
+}

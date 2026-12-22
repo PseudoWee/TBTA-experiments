@@ -1,0 +1,207 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Lot looked. And Lot saw the whole plain of the river which is named Jordan. Much water was on that plain. That plain was just like the garden of the LORD. That plain was just like the country which is named Egypt toward the city which is named Zoar. (This situation happened before the LORD destroyed the city which is named Sodom and the city which is named Gomorrah.)",
+    "check_status": "error",
+    "collapsed_count": 8,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "("
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": ")"
+     }
+    ],
+    "notes": [
+     "Changed 'Lot' to 'Lot-A' to specify the sense.",
+     "Removed 'up' from 'looked up' as 'look-A' is sufficient.",
+     "Changed 'saw-A [that...]' to 'saw-A the whole plain...' because 'see-A' cannot take a clause as its patient.",
+     "Replaced 'River' with 'river-A' and 'had much water' with 'Much water was-C on that plain' to resolve ontology errors.",
+     "Used 'be-C' as the copula for the comparisons.",
+     "Added spaces around the parentheses to fix the tokenization and capitalization errors."
+    ],
+    "phase_1": "Lot-A looked-A. And Lot-A saw-A the whole plain of the river-A [which is named Jordan]. Much water was-C on that plain. That plain was-C just-like the garden of Yahweh. That plain was-C just-like the country [which is named Egypt] toward the city [which is named Zoar]. ( This situation happened-A [before Yahweh destroyed-A the city [which is named Sodom] and the city [which is named Gomorrah]] . )"
+   },
+   "changes": [
+    {
+     "now": "Lot-A",
+     "reason": "checker:built-in:6 - 'Lot' collides with the common noun 'lot' (stones/sticks used like dice, also level 2). Tagging the sense clears the ambiguous-complexity warning; confirmed with an isolated /check call (`Lot-A looked at all of the places.` -> status ok).",
+     "was": "Lot"
+    },
+    {
+     "now": "all of the places",
+     "reason": "checker:35 - 'all' before a non-generic (determined) Noun must be 'all of'. See P1 Checklist 0.17.",
+     "was": "all the places"
+    },
+    {
+     "now": "area/region",
+     "reason": "checker:built-in:4 - 'region' is a level-2 Ontology word and cannot stand bare; /simplification_hints gives the pairing 'area or place', and 'area/region' clears the error (confirmed by isolated check).",
+     "was": "region"
+    },
+    {
+     "now": "the plain [that the Jordan is in]",
+     "reason": "checker:32 - 'where' is not allowed as a relativizer; P1 requires 'the place [that... <preposition>]'. This single fix is a cascade root: isolated testing showed the malformed 'where' clause was also the sole cause of no further verb errors here (no other verbs sat on this clause), matching the pattern documented for checker:32 elsewhere in the corpus.",
+     "was": "the plain [where the Jordan is]"
+    },
+    {
+     "now": "(footnote)",
+     "reason": "token/notation - '-Footnote' is not a recognized notation; the corpus convention is the parenthetical '(footnote)' (matches usage elsewhere, e.g. 1 Kings 6:23). This was a cascade root: fixing it alone also cleared the two 'At' ontology-status warnings that followed it (confirmed by isolated /check: the unrecognized '-Footnote' token poisoned diagnosis of the next word in its clause, exactly as checker:built-in:7 warns).",
+     "was": "-Footnote"
+    },
+    {
+     "now": "2 cities",
+     "reason": "checker:built-in:7 - the Adjective 'two' (spelled out) is not recognized; the corpus convention is the numeral form ('2'), which resolved the warning.",
+     "was": "two cities"
+    }
+   ],
+   "note": "Two of the six fixes were cascades rather than independent faults: the 'where'->'that...in' rewrite and the '-Footnote'->'(footnote)' fix each cleared their own error plus the warnings chained after them in the same clause (the 'At' ontology warnings followed directly from the broken '-Footnote' token). The 'Lot-A' sense tag, 'all of', 'area/region', and '2 cities' fixes were independent. Re-checking the full corrected verse returns status ok with zero error/warning messages.",
+   "original_errors": 4,
+   "original_warnings": 6,
+   "ref": "Genesis 13:10",
+   "suggested": "Lot-A looked at all of the places [that were in that area/region]. And Lot-A saw that [much water was in the plain [that the Jordan is in]]. That place was like Yahweh's garden. That place was like the beautiful places in Egypt. (footnote) At that time Yahweh had not destroyed Sodom and Gomorrah [which are 2 cities [that were in this plain]].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "A young man who was a descendant of Levi who was from Bethlehem, which was in the land of the tribe of Judah, who had been dwelling among the family group of Judah departed from that town because the man wanted that that the man find another place that the man was able to dwell in. While the man was traveling, the man arrived at the house of Micah, which was in the hill country of Ephraim.",
+    "check_status": "error",
+    "collapsed_count": 27,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "descendant"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "dwelling-A"
+     },
+     {
+      "label": "warning",
+      "message": "'departed-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "departed-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "departed-A"
+     },
+     {
+      "label": "warning",
+      "message": "'be-Y' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+      "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+      "token": "was"
+     },
+     {
+      "label": "warning",
+      "message": "This use of 'able' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "able"
+     },
+     {
+      "label": "warning",
+      "message": "'able' cannot be used attributively. Consult the Adjective's Theta Grid usage.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "able"
+     },
+     {
+      "label": "warning",
+      "message": "'able' cannot be used attributively. Consult the Adjective's Theta Grid usage.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "GAP_REL"
+     }
+    ],
+    "notes": [
+     "Replaced 'Levite' with 'descendant of Levi' to use level 1 terms.",
+     "Replaced 'territory' with 'land' and 'clan' with 'family group' to resolve level 0/1 errors.",
+     "Replaced 'left-A' with 'departed-A from' to avoid incorrect usage of leave-A.",
+     "Replaced 'living-A' with 'dwelling-A' for residing.",
+     "Replaced 'within' with 'among'.",
+     "Replaced pronouns 'he' and 'his' with 'the man'.",
+     "Replaced 'where' with 'that... in' relative clause structure.",
+     "Replaced 'could' with 'was able to' to follow the P1 guidelines."
+    ],
+    "phase_1": "A young man [who was a descendant of Levi] [who was from Bethlehem [which was in the land of the tribe of Judah]] [who had been dwelling-A among the family group of Judah] departed-A from that town [because the man wanted [that the man find-A another place [that the man was able [to dwell-A in]]]] . While the man was traveling-A , the man arrived-A at the house of Micah [which was in the hill country of Ephraim] ."
+   },
+   "changes": [
+    {
+     "now": "another place [that that man will live in]",
+     "reason": "checker:32 - 'where' is not allowed as a relativizer; rewritten as 'the place [that... in]' per P1 Checklist convention.",
+     "was": "another place [where that man will live]"
+    }
+   ],
+   "note": "This is a pure-cascade case: isolating the original clause (`... look for another place [where that man will live].`) showed all three original messages together - both 'look'/search-A case-frame errors plus the checker:32 'where' error. Rewriting only the relativizer, with no change to 'look' itself, cleared all three at once (confirmed: isolated fixed clause -> status ok, 0 messages). The two case-frame errors on 'look' were misdiagnosis cascading from the malformed relative clause, exactly as the phase1-encoding-review guidance describes - not an independent verb-sense problem. Re-checking the full corrected verse returns status ok with zero error/warning messages.",
+   "original_errors": 3,
+   "original_warnings": 0,
+   "ref": "Judges 17:8",
+   "suggested": "That man left Bethlehem [in-order-to look for another place [that that man will live in]]. [While that man was traveling] that man came to Micah's house. Micah's house was in the mountains [that belonged to the tribe of Ephraim].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "While the people were listening to these words, Jesus also told the people a story because Jesus was near Jerusalem and that the people believed that that God's kingdom would appear immediately.",
+    "check_status": "error",
+    "collapsed_count": 8,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of believe-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "believed-A"
+     },
+     {
+      "label": "error",
+      "message": "believe-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "kingdom-A"
+     }
+    ],
+    "notes": [
+     "Changed 'told-A a parable to the people' to 'told-A the people a story-A' to correct the theta grid of tell-A and use the level 1 word 'story-A'.",
+     "Corrected 'near-A to Jerusalem' to 'near-A Jerusalem' because 'near-A' is a preposition.",
+     "Changed 'thought-A' to 'believed-A' because 'think-A' cannot take a different-participant patient clause.",
+     "Specified 'kingdom-A' to resolve the ambiguity warning."
+    ],
+    "phase_1": "[While the people were listening-A to these words], Jesus also told-A the people a story-A [because Jesus was near-A Jerusalem] and [the people believed-A [that God's kingdom-A would appear-A immediately]]."
+   },
+   "changes": [
+    {
+     "now": "the country/kingdom of God",
+     "reason": "checker:built-in:4 / checker:built-in:6 - bare 'kingdom' is level 2 and also has ambiguous complexity; /simplification_hints gives the pairing 'country/kingdom' (also valid: land/kingdom, area/kingdom). One fix clears both the level-2/3 error and the ambiguous-complexity warning on the same token, confirmed by isolated /check.",
+     "was": "the kingdom of God"
+    },
+    {
+     "now": "near Jerusalem",
+     "reason": "checker:built-in:2 - 'near-A' does not take a 'to X' complement in the Ontology's case frame; dropping 'to' clears the 'Incorrect usage of near-A' error, confirmed by isolated /check.",
+     "was": "near to Jerusalem"
+    }
+   ],
+   "note": "Both fixes are independent, single-token corrections - neither cascades into the other or into anything else in the verse. A residual 'be-Y has no theta grid information' warning appeared when 'near Jesus was...' was tested in isolation, but did not recur once the clause was checked in the full verse context, so nothing was left unresolved. Re-checking the full corrected verse returns status ok with zero error/warning messages.",
+   "original_errors": 2,
+   "original_warnings": 2,
+   "ref": "Luke 19:11",
+   "suggested": "[While these people were hearing these things [that Jesus said]] these people were thinking [that the country/kingdom of God would come immediately] [because Jesus was near Jerusalem]. So Jesus told these people a story [that teaches a lesson].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-10T15:14",
+ "systemic_note": "The 'all' -> 'all of' fix (checker:35) and the 'X [where...]' -> 'X [that... <preposition>]' relativizer rewrite (checker:32) both fired again this run (14 and 4 hits respectively) and are both fully mechanical - a determined/possessed Noun before bare 'all', or a relative clause headed by 'where', can be corrected by the same regex-like rule every time with no per-verse judgment call, exactly as the phase1-encoding-review skill's reference notes already document. A blanket pre-check for these two patterns before submission would likely prevent a meaningful share of this run's errors without touching anything else in a verse."
+}

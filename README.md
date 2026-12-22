@@ -29,12 +29,15 @@ tools/                   Standalone scripts the skills' instructions describe, k
   build_suggestions.py       Assemble a "suggestions" collection document
   examples/                  Isolated before/after checks used to verify specific fixes
 
-data/                    One calibration run's raw output, kept as a worked example
+data/                    Mirror of the dashboard's run data, plus one run's raw output as a worked example
+  runs/<run-id>.json         One file per sampling run (":" in the id becomes "-")
+  suggestions/<run-id>.json  Proposed corrections per run, without the quoted NIV text
+  ai_assist_notes/pending.json  Notes on the editor's AI-assist endpoint
   runs/2026-09-10T12-18/    run.json, suggestions.json, summary.json, sampled_verses.json, per_verse_results.json
   runs/skill_notes_pending_snapshot.json
   corpus-sample/chunk_36.json  One 471-verse slice of the corpus (see "Corpus data" below)
 
-dashboard/index.html     Static snapshot of the "Phase 1 Encoding Watch" dashboard artifact
+dashboard/index.html     Static snapshot of the live dashboard artifact (see below)
 docs/scheduled-task-prompt.md  The exact prompt the scheduled task runs every ~3 hours
 ```
 
@@ -65,6 +68,9 @@ worked example rather than a redundant copy of the whole corpus.
   regardless of how it's obtained. `skills/niv-to-phase1/scripts/get_verse.py`
   is included because it's just a lookup utility with no Bible text
   embedded in it; point it at your own licensed copy of the docx.
+- **The NIV text quoted beside each correction.** The live dashboard's
+  suggestions carry a `niv` field per verse; it is dropped from
+  `data/suggestions/` for the same reason.
 - **Full batch-check output** from the 12:18 run (`check_results.json`,
   ~18 MB of raw per-verse API responses) is summarized instead, via
   `per_verse_results.json` and `summary.json` — the aggregated shapes

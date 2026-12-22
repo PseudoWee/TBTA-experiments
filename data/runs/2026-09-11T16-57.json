@@ -1,0 +1,27 @@
+{
+ "clean": 0,
+ "coverage": {
+  "chunk": "chunk_15",
+  "chunk_checked_this_round": 0,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 857,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-09-11T16:57",
+ "n": 0,
+ "note": "Total transport blockage this run, same failure mode as the 2026-09-11T15:57 run (and worse than the partial flakiness seen at 07:54/09:55/14:55 earlier today): every attempt to reach editor.tabitha.bible was rejected at the egress-proxy/organization-policy level (HTTP 403 on the CONNECT tunnel, error class connect_rejected), confirmed via a direct curl showing 'CONNECT tunnel failed, response 403' before any request reached the TaBiThA API itself. 0/200 sampled verses from chunk_15 could be checked. Per the precedent set by the 15:57 run, the per-slice coverage ledger and cross-slice coverage_summary were NOT advanced for chunk_15 (the speculative ledger write was reverted) so these 200 verses remain eligible for sampling once connectivity is restored, rather than being falsely marked checked.",
+ "seed": 20260911151,
+ "status_counts": {
+  "error": 0,
+  "ok": 0,
+  "warning": 0
+ },
+ "top_rules": [],
+ "total_errors": 0,
+ "total_warnings": 0,
+ "transport_errors": 200,
+ "verses_with_errors": 0,
+ "verses_with_warnings": 0,
+ "worst": []
+}

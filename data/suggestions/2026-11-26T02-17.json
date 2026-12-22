@@ -1,0 +1,148 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "After that, the Pharaoh said to Joseph, \"because God caused you to know all of these things, no other person is wise and intelligent just like you.\"",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "The first word of each sentence should be capitalized.",
+      "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+      "token": "because"
+     }
+    ],
+    "notes": [
+     "Paired 'Pharaoh' with 'king' to resolve the level 2 word error.",
+     "Corrected the quote bracket placement to be before the opening quote.",
+     "Replaced 'discerning' with 'intelligent' to use a valid level 1 adjective.",
+     "Replaced 'as' with 'just-like' to use a valid ontology preposition.",
+     "Simplified 'has caused' to 'caused' to avoid unnecessary perfect tense."
+    ],
+    "phase_1": "After that, the king/Pharaoh said to Joseph, [\"[because God caused [you(Joseph) to know all of these things]], no other person is wise and intelligent just-like you(Joseph).\"]"
+   },
+   "changes": [
+    {
+     "now": "all of these things",
+     "reason": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns (P1 Checklist 0.17): 'these things' is a determined (demonstrative) noun phrase, not generic, so 'all' must be 'all of'.",
+     "was": "all these things"
+    }
+   ],
+   "note": "Single, independent fix — the only message the verse had. Re-checked and validates at status ok with zero residual messages.",
+   "original_errors": 1,
+   "ref": "Genesis 41:39",
+   "suggested": "So the king said to Joseph, [\"God showed all of these things to you(Joseph)]. You(Joseph) are the wisest person [that lives in Egypt].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "On this day, you cast out me from this land. And I will hide from you. I will be a person who walks on the earth who does not have a purpose and who is not able to rest. And each person who finds me will kill me.",
+    "check_status": "error",
+    "collapsed_count": 3,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "cast-out"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of hide-B. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "hide-B"
+     },
+     {
+      "label": "error",
+      "message": "Unexpected source for hide-B. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "Yahweh"
+     }
+    ],
+    "notes": [
+     "Replaced 'Today' with 'On this day' to resolve the part-of-speech warning.",
+     "Replaced 'drive-out' with 'cast-out' as suggested by the ontology.",
+     "Used intransitive 'hide-B' instead of passive 'be hidden' to avoid passive agent complexity.",
+     "Explicated 'wanderer' as 'a person who walks on the earth who does not have a purpose' to resolve the 'wanders-A' level-2/3 error.",
+     "Explicated 'restless' as 'who is not able to rest-A'."
+    ],
+    "phase_1": "On this day, you(Yahweh) cast-out me(Cain) from this land. And I(Cain) will hide-B from you(Yahweh). I(Cain) will be a person [who walks on the earth] [who does not have a purpose] [and who is not able [to rest-A]]. And each person [who finds me(Cain)] will kill me(Cain)."
+   },
+   "changes": [
+    {
+     "now": "I(Cain) must hide",
+     "reason": "checker:45 - Cannot use 'now' as a conjunction to start a sentence: TBTA's lexicon only has 'now' as the adverb meaning 'at the present time', not as a sentence-initial discourse marker. The checker's own message names dropping it as the fix.",
+     "was": "Now I(Cain) must hide"
+    },
+    {
+     "now": "will walk/wander",
+     "reason": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate (P1 rule 0.2): 'wander' is a level-2 verb. Paired with its level-0/1 near-synonym per the ontology's own simplification hint for 'wander' (pairing: \"walk or travel\").",
+     "was": "will wander"
+    },
+    {
+     "now": "a person",
+     "reason": "checker:14 - Cannot use 'any' (P1 Checklist section 17): 'any' is disallowed; the rule's own message says to simply use 'a' instead.",
+     "was": "any person"
+    }
+   ],
+   "note": "The three fixes are independent of one another, not a cascade — isolating each confirmed the other two messages persisted untouched. Dropping 'Now' slightly narrows the verse's transitional framing (NIV's 'Today... I will be hidden'); flagged here as a judgment call rather than applied silently.",
+   "original_errors": 2,
+   "original_warnings": 1,
+   "ref": "Genesis 4:14",
+   "suggested": "You(God) forced [me(Cain) to stop working in the fields].  I(Cain) must hide from you(God).  I(Cain) will walk/wander on the earth.  But a person [who finds me(Cain)] will kill me(Cain).\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "After that, Abraham stand up from near Abraham's wife who had died. And Abraham talk to the Hittite people. Abraham say to those people.",
+    "check_status": "error",
+    "collapsed_count": 7,
+    "messages": [
+     {
+      "label": "error",
+      "message": "This use of 'say' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "say"
+     }
+    ],
+    "notes": [
+     "Replaced the third-person pronoun 'his' with 'Abraham's' and 'He' with 'Abraham'.",
+     "Ensured the verse ends with a period instead of a comma.",
+     "Used 'stand-up' as a non-inflected hyphenated verb."
+    ],
+    "phase_1": "After that, Abraham stand-up from near Abraham's wife [who had died]. And Abraham talk to the Hittite people. Abraham say to those people."
+   },
+   "changes": [
+    {
+     "now": "the place [that the body of Sarah was in]",
+     "reason": "checker:34 - Don't allow 'where' as a relativizer: rewrite as 'that ... <adposition>', stranding the preposition at the end of the clause.",
+     "was": "the place [where the body of Sarah was]"
+    },
+    {
+     "now": "the place [that the Hittites live in]",
+     "reason": "checker:34 - Don't allow 'where' as a relativizer: same fix shape, second occurrence in the verse.",
+     "was": "the place [where the Hittites live]"
+    },
+    {
+     "now": "And Abraham went",
+     "reason": "checker:built-in:0 - Check capitalization for first word in a sentence or quote.",
+     "was": "and Abraham went"
+    },
+    {
+     "now": "Later _adv",
+     "reason": "checker:built-in:8 - Check for words with ambiguous parts of speech: 'Later' parses as more than one part of speech; tagging it _adv (the rule's own suggested fix) disambiguates it without changing meaning.",
+     "was": "Later"
+    }
+   ],
+   "note": "The two 'where'-relativizer errors were cascading: fixing both cleared 8 additional case-frame warnings on 'leave' and 'go' ('cannot be used with a different-participant patient clause', 'does not match any sense in the Ontology') that were not real verb-sense problems — isolating the verb arguments confirmed the cascade. The capitalization and part-of-speech tag are independent, minor fixes. The verse now validates at status ok with zero residual messages.",
+   "original_errors": 3,
+   "original_warnings": 9,
+   "ref": "Genesis 23:3",
+   "suggested": "Later _adv Abraham stand-up.  Then Abraham left the place [that the body of Sarah was in].  And Abraham went to the place [that the Hittites live in] [in-order-to Abraham talk to the Hittites].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-11-26T02:17",
+ "systemic_note": "Across this run's worst verses, the dominant pattern is checker:built-in:4 (level 2/3 words used bare outside a pairing/alternate) spiking to the #1 error source (123 messages, above built-in:1's 114) — a jump from being the #4 rule two runs ago. That is a corpus-wide vocabulary-discipline gap rather than a one-off slip, and it is partly blanket-fixable: many instances are a single word (e.g. 'livestock', 'descendants', 'wander') that just needs its ontology-recorded pairing or explication substituted in, which a lookup-table pass against complex-terms.md could catch mechanically before a human ever opens the verse."
+}

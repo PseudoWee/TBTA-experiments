@@ -1,0 +1,202 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "10 cattle which people fed inside barns, and 20 cattle which ate grass in fields, and 100 sheep and goats, and wild animals which have horns, and wild animals which run fast, and other wild animals, and birds which were very good.",
+    "check_status": "error",
+    "collapsed_count": 3,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "inside"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "barns"
+     },
+     {
+      "label": "warning",
+      "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. fast-A).",
+      "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+      "token": "fast"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "fast"
+     }
+    ],
+    "notes": [
+     "Replaced 'stalls' with 'barns' (level 1) and 'pastures' with 'fields' (level 0).",
+     "Explicated the level 2/unrecognized animal terms 'deer', 'gazelles', and 'roebucks' using level 0 and 1 terms ('wild animals [which have horns]', 'wild animals [which run fast]', and 'other wild animals')."
+    ],
+    "phase_1": "10 cattle [which people fed inside barns], and 20 cattle [which ate grass in fields], and 100 sheep and goats, and wild animals [which have horns], and wild animals [which run fast], and other wild animals, and birds [which were very good]."
+   },
+   "changes": [
+    {
+     "now": "10 cows [that people fed with grain]",
+     "reason": "token:syntax — missing a space before '['. This one added space cleared 5 cascading errors: two checker:built-in:2 case-frame messages that had been misreading '10' as an adjective ('10-A') taking a patient clause, plus the 'need ... predicate adjective' and 'eat' ontology-mismatch errors that only appeared because the clause was mis-scoped as an argument of 'need' rather than a relative clause on 'cows'.",
+     "was": "10 cows[that people fed with grain]"
+    },
+    {
+     "now": "20 cows [that ate grass in the fields]",
+     "reason": "Same rule, second occurrence — cleared the matching '20-A' case-frame cascade.",
+     "was": "20 cows[that ate grass in the fields]"
+    },
+    {
+     "now": "3 kinds of animals/deer",
+     "reason": "checker:built-in:4 — 'deer' is level 2/3 and needs a level 0/1 pairing partner; pairing order matters here (simple/complex), 'deer/animals' still errors, 'animals/deer' clears it.",
+     "was": "3 kinds of deer"
+    }
+   ],
+   "note": "10 of the verse's original 11 errors were cascade from the two missing spaces before '[' — none of the 'need', '10-A'/'20-A', or 'eat' case-frame errors were independent defects; they all cleared the moment the bracket spacing was fixed. Only the 'deer' level-word pairing was a genuinely separate, independent fix. Verse re-checks fully clean (ok).",
+   "original_errors": 11,
+   "original_warnings": 1,
+   "ref": "1 Kings 4:23",
+   "suggested": "Solomon needed 10 cows [that people fed with grain], 20 cows [that ate grass in the fields], 100 other animals [that included sheep and goats], 3 kinds of animals/deer, and the best birds.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "And those soldiers said to Jesus, \"if you are the king of the Jewish people, save yourself.\"",
+    "check_status": "error",
+    "collapsed_count": 2,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of say-B. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "said-B"
+     },
+     {
+      "label": "error",
+      "message": "say-B cannot be used with direct speech. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "The first word of each sentence should be capitalized.",
+      "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+      "token": "if"
+     }
+    ],
+    "notes": [
+     "Changed say-A to say-B because say-B is the correct verb for introducing a direct quote (patient clause).",
+     "Corrected the bracket and quote order to [ \" ... \" ] to properly enclose the direct quote.",
+     "Lowercased 'if' so that the parser recognizes the conditional conjunction.",
+     "Nested the conditional clause [ if ... ] inside the direct quote to resolve the multiple-verbs-in-one-clause error."
+    ],
+    "phase_1": "And those soldiers said-B to Jesus, [ \" [ if you(Jesus) are the king of the Jewish people ], you(Jesus) (imp) save-A yourself(Jesus). \" ]"
+   },
+   "changes": [
+    {
+     "now": "said, [\"[If you(Jesus) are the King of the Jews] you(Jesus) (imp) save yourself(Jesus)!]\"",
+     "reason": "checker:19 (Expect a [ before a quote) — the outer bracket marking the whole quote as the complement of 'said' was missing before the opening quote mark; the verse had two '[' after the quote instead of one before and one after. Moving one bracket to before the quote restores the standard 'X said, [\"...\"]' pattern used throughout the corpus. This single fix also cleared checker:8 ('(imp) cannot mark complement clauses as imperative') — with the bracket in the right place, the '(imp) save yourself' clause is read as the direct quoted imperative it actually is, not as a wrongly-nested complement clause (cascade).",
+     "was": "said, \"[[If you(Jesus) are the King of the Jews] you(Jesus) (imp) save yourself(Jesus)!]\""
+    }
+   ],
+   "note": "1 of the 2 originally-flagged structural/case-frame error groups was cascade (checker:8 cleared as a side effect of the checker:19 bracket fix, along with the 2 'save cannot be used with a different-participant patient clause' case-frame errors that were also mis-scoped by the same missing bracket) — effectively the whole error set traced back to the one missing bracket. One residual warning remains: 'King' is not a recognized ontology entry in this form, which is a lexicon gap, not an encoding logic error, so it was left alone. Status improved from error to warning.",
+   "original_errors": 5,
+   "original_warnings": 3,
+   "ref": "Luke 23:37",
+   "suggested": "Then another soldier said, [\"[If you(Jesus) are the King of the Jews] you(Jesus) (imp) save yourself(Jesus)!]\"",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Which that of you plural remain that who see this house when this house was beautiful previously? How does this house look to you plural now? Does this house not seem to you plural to be worthless?",
+    "check_status": "error",
+    "collapsed_count": 10,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'you-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "'remain-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "remain-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "remain-A"
+     },
+     {
+      "label": "warning",
+      "message": "Incorrect usage of see-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "see-A"
+     },
+     {
+      "label": "warning",
+      "message": "'you-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "worthless-A"
+     }
+    ],
+    "notes": [
+     "Changed 'you(plural)' to 'you-plural' to match TBTA pronoun conventions.",
+     "Changed 'remains-A' to the base form 'remain-A'.",
+     "Changed 'saw-A' to the base form 'see-A'.",
+     "Replaced 'glorious' with 'beautiful-A' and 'long-ago' with 'previously' to use recognized level 0/1 words.",
+     "Replaced 'like nothing' with 'worthless-A' to avoid the unrecognized word 'nothing' and simplify the comparison."
+    ],
+    "phase_1": "Which [of you-plural] remain-A [who see-A this house [when this house was beautiful-A previously]]? How does this house look-A to you-plural now? Does this house not seem-A to you-plural [to be worthless-A]?"
+   },
+   "changes": [
+    {
+     "now": "Do you(people) think [this house/temple is not valuable]?",
+     "reason": "checker:5 (two verbs in the same clause) / checker:built-in:1 ('think' cannot take a predicate adjective) — 'think X is Y' left 'is' unbracketed as a second matrix verb. Bracketing it as think's complement clause resolves both messages at once (cascade: one bracket, two error types cleared).",
+     "was": "Do you(people) think this house/temple is not valuable?"
+    },
+    {
+     "now": "You(people) think [this house/temple is not valuable].",
+     "reason": "Same rule, second occurrence — same cascade.",
+     "was": "You(people) think this house/temple is not valuable."
+    },
+    {
+     "now": "Which thing-A do you(people) think about this house/temple now?",
+     "reason": "checker:31 — 'what' always resolves to 'which thing-A'; writing it explicitly avoids the warning.",
+     "was": "What do you(people) think about this house/temple now?"
+    }
+   ],
+   "note": "After all three changes, re-checking returns zero error or warning messages in the message list, but the top-level status field still reads 'error' — this matches a quirk already on record in this dashboard's changelog ('the top-level status field can read error even with no error or warning messages actually present in the response — judge by the message list, not the status string alone'). Reported here as 'error' to reflect exactly what /check returned, but by message count the verse is effectively clean.",
+   "original_errors": 5,
+   "original_warnings": 4,
+   "ref": "Haggai 2:3",
+   "suggested": "(rhetorical) You(Haggai) _implicitNecessary (imp) ask _implicitNecessary, [\"Which person [who is among you(people)] previously saw this house/temple [when this house/temple was great]?] (statement) You(Haggai) _implicitNecessary (imp) say _implicitNecessary, [\"Some people [who are among you(people)] previously saw this house/temple [when this house/temple was great]]. (rhetorical) Which thing-A do you(people) think about this house/temple now? (statement) You(people) (imp) think about this house/temple now. (yesrhetorical) Do you(people) think [this house/temple is not valuable]? (statement) You(people) think [this house/temple is not valuable].\"",
+   "suggested_status": "error"
+  }
+ ],
+ "date": "2026-09-10T15:23",
+ "systemic_note": "A second cascade shape showed up three times in this run's sample, distinct from the 'where'-relativizer cascade noted at 15:04: a missing structural token (a space before '[', or a bracket before an opening quote, or brackets around an unbracketed complement clause) makes the parser mis-scope an adjacent clause as an argument of the wrong verb, which then throws several unrelated-looking case-frame/ontology errors on that verb. In all three verses fixed this run, correcting the one structural token cleared every other error in the verse with no separate change needed. This mirrors what the changelog's 'Cascade sources' group already calls out for glued brackets and 'let' — worth treating as one general principle ('check structural bracket/space/quote mechanics before touching any verb's case-frame errors') rather than three separate one-off cascade patterns."
+}

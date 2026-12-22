@@ -1,0 +1,1148 @@
+{
+ "by_book": {
+  "1 Corinthians": {
+   "error": 0,
+   "n": 3,
+   "ok": 3,
+   "warning": 0
+  },
+  "1 John": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "1 Kings": {
+   "error": 5,
+   "n": 8,
+   "ok": 2,
+   "warning": 1
+  },
+  "1 Peter": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "1 Samuel": {
+   "error": 5,
+   "n": 9,
+   "ok": 4,
+   "warning": 0
+  },
+  "1 Thessalonians": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "1 Timothy": {
+   "error": 1,
+   "n": 3,
+   "ok": 1,
+   "warning": 1
+  },
+  "2 Corinthians": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "2 Kings": {
+   "error": 3,
+   "n": 7,
+   "ok": 3,
+   "warning": 1
+  },
+  "2 Samuel": {
+   "error": 4,
+   "n": 5,
+   "ok": 1,
+   "warning": 0
+  },
+  "2 Thessalonians": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "2 Timothy": {
+   "error": 0,
+   "n": 2,
+   "ok": 1,
+   "warning": 1
+  },
+  "Acts": {
+   "error": 5,
+   "n": 12,
+   "ok": 6,
+   "warning": 1
+  },
+  "Daniel": {
+   "error": 8,
+   "n": 8,
+   "ok": 0,
+   "warning": 0
+  },
+  "Deuteronomy": {
+   "error": 0,
+   "n": 5,
+   "ok": 5,
+   "warning": 0
+  },
+  "Ephesians": {
+   "error": 0,
+   "n": 2,
+   "ok": 2,
+   "warning": 0
+  },
+  "Esther": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Exodus": {
+   "error": 6,
+   "n": 10,
+   "ok": 2,
+   "warning": 2
+  },
+  "Ezra": {
+   "error": 3,
+   "n": 4,
+   "ok": 1,
+   "warning": 0
+  },
+  "Genesis": {
+   "error": 9,
+   "n": 15,
+   "ok": 6,
+   "warning": 0
+  },
+  "Haggai": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "Hebrews": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "Isaiah": {
+   "error": 0,
+   "n": 2,
+   "ok": 2,
+   "warning": 0
+  },
+  "James": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Jeremiah": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "Joel": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "John": {
+   "error": 1,
+   "n": 6,
+   "ok": 3,
+   "warning": 2
+  },
+  "Joshua": {
+   "error": 4,
+   "n": 5,
+   "ok": 1,
+   "warning": 0
+  },
+  "Judges": {
+   "error": 6,
+   "n": 12,
+   "ok": 4,
+   "warning": 2
+  },
+  "Leviticus": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Luke": {
+   "error": 7,
+   "n": 11,
+   "ok": 3,
+   "warning": 1
+  },
+  "Malachi": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "Mark": {
+   "error": 3,
+   "n": 5,
+   "ok": 2,
+   "warning": 0
+  },
+  "Matthew": {
+   "error": 6,
+   "n": 9,
+   "ok": 1,
+   "warning": 2
+  },
+  "Nehemiah": {
+   "error": 2,
+   "n": 4,
+   "ok": 1,
+   "warning": 1
+  },
+  "Numbers": {
+   "error": 1,
+   "n": 7,
+   "ok": 4,
+   "warning": 2
+  },
+  "Philemon": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Philippians": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "Proverbs": {
+   "error": 1,
+   "n": 3,
+   "ok": 1,
+   "warning": 1
+  },
+  "Psalms": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Revelation": {
+   "error": 3,
+   "n": 9,
+   "ok": 5,
+   "warning": 1
+  },
+  "Romans": {
+   "error": 3,
+   "n": 9,
+   "ok": 2,
+   "warning": 4
+  },
+  "Titus": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  }
+ },
+ "clean": 71,
+ "coverage": {
+  "chunk": "chunk_23",
+  "chunk_checked_this_round": 400,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 10057,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-12-14T02:09",
+ "n": 200,
+ "seed": 20261214100,
+ "status_counts": {
+  "error": 98,
+  "ok": 71,
+  "warning": 31
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 116,
+    "warning": 0
+   },
+   "count": 116,
+   "rule": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate"
+  },
+  {
+   "by_label": {
+    "error": 68,
+    "warning": 35
+   },
+   "count": 103,
+   "rule": "checker:built-in:1 - Check Verb argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 91
+   },
+   "count": 91,
+   "rule": "checker:built-in:8 - Check for words with ambiguous parts of speech"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 58
+   },
+   "count": 58,
+   "rule": "checker:built-in:7 - Check ontology status"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 20
+   },
+   "count": 20,
+   "rule": "checker:built-in:6 - Warn user if the word's complexity is ambiguous"
+  },
+  {
+   "by_label": {
+    "error": 13,
+    "warning": 0
+   },
+   "count": 13,
+   "rule": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 4
+   },
+   "count": 12,
+   "rule": "checker:built-in:2 - Check argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 10
+   },
+   "count": 10,
+   "rule": "checker:17 - Repeat the adposition before a coordinated noun"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 0
+   },
+   "count": 8,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 7
+   },
+   "count": 7,
+   "rule": "clause:nesting_depth"
+  },
+  {
+   "by_label": {
+    "error": 7,
+    "warning": 0
+   },
+   "count": 7,
+   "rule": "checker:built-in:0 - Check capitalization for first word in a sentence or quote"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 5
+   },
+   "count": 5,
+   "rule": "checker:built-in:9 - Check for a relative clause that might supposed to be a complement clause"
+  }
+ ],
+ "total_errors": 242,
+ "total_warnings": 235,
+ "transport_errors": 0,
+ "verses_with_errors": 92,
+ "verses_with_warnings": 87,
+ "worst": [
+  {
+   "bt": "(title) The glory of God leaves Israel. Eli's daughter in law who was the wife of Phinehas was pregnant. That daughter in law was almost ready to birth the baby. That daughter in law heard that that the Philistines captured the Ark of the Covenant. And that daughter in law also heard that that that daughter in law's father in law named Eli was dead. And that daughter in law also heard that that that daughter in law's husband named Phinehas was dead. Then that daughter in law began to birth that daughter in law's baby. While that daughter in law was birthing the baby, that daughter in law had much pain.",
+   "enc": "(title) The glory of God leaves Israel.  Eli’s daughter-in-law [who was the wife of Phinehas] was pregnant.  That daughter-in-law was almost ready [to birth the baby].  That daughter-in-law heard [that the Philistines captured the Ark-of-the-Covenant]. And that daughter-in-law also heard [that that daughter-in-law's father-in-law named Eli was dead]. And that daughter-in-law also heard [that that daughter-in-law's husband named Phinehas was dead]. Then that daughter-in-law began to birth that daughter-in-law's baby. [While that daughter-in-law was birthing the baby], that daughter-in-law had much pain.",
+   "errors": 15,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "glory"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "daughter-in-law"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "pregnant"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "daughter-in-law"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "almost"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "daughter-in-law"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "captured"
+    },
+    {
+     "label": "warning",
+     "message": "'Ark-of-the-Covenant' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": "warning",
+     "token": "Ark-of-the-Covenant"
+    }
+   ],
+   "ref": "1 Samuel 4:19",
+   "status": "error",
+   "warnings": 4
+  },
+  {
+   "bt": "Then the angel of the LORD said, \"that Even If I stay with you I will not eat your food. But you may burn a gift for the LORD.\" (Manoah did not know that that man was the angel of the LORD ]).",
+   "enc": "Then the angel of Yahweh said, [\"[Even If I(angel) stay with you(Manoah)] I(angel) will not eat your(Manoah's) food.] But you(Manoah) may burn a gift for Yahweh.\" (Manoah did not know [that that man was the angel of Yahweh]).",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "angel"
+    },
+    {
+     "label": "error",
+     "message": "eat-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Cannot use 'even'. Simply omit it or reword the sentence to get the right emphasis. See P1 Checklist section 17.",
+     "rule_id": "checker:13 - Cannot use 'even'",
+     "severity": "error",
+     "token": "Even"
+    },
+    {
+     "label": "warning",
+     "message": "'If' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": "warning",
+     "token": "If"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": "warning",
+     "token": "If"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "If"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "angel"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "angel"
+    }
+   ],
+   "ref": "Judges 13:16",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "Lot said to the two angels, \"Please come to my house. Sleep at my house tonight. You will be able to wash your feet. Then tomorrow you will continue traveling.\" The two angels answered Lot, \"No. We will sleep in the place that where the people who live in this city meet.",
+   "enc": "Lot said to the 2 angels, [\"Please you(angels) (imp) come to my(Lot's) house.] You(angels) (imp) sleep at my(Lot's) house tonight. You(angels) will be able [to wash your(angels’) feet]. Then tomorrow you(angels) will continue traveling.\" The 2 angels answered Lot, [\"No.]  We(angels) will sleep in the place [where the people [who live in this city] meet].",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "angels"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "Please"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "angels"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "angels"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "angels"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "angels'"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "tomorrow"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "angels"
+    }
+   ],
+   "ref": "Genesis 19:2",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "This command is for all the holy angels. The angels have told all the people about the plan of God. So now all people will know that that God rules the kingdoms of men. God is able to give kingdoms to any person. And God is able to make that men who are not important become kings.",
+   "enc": "This command is for all the holy angels. The angels have told all the people about the plan of God. So now all people will know [that God rules the kingdoms of men]. God is able [to give kingdoms to any person]. And God is able [to make [men [who are not important] become kings]].",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": "error",
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "holy"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "angels"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "angels"
+    },
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": "error",
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "kingdoms"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. kingdom-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": "warning",
+     "token": "kingdoms"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "kingdoms"
+    }
+   ],
+   "ref": "Daniel 4:17",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "While the disciples were untieing the rope that was on that donkey, the people who owned that donkey said to the disciples, \"that Why are you untieing the rope that is on our donkey?\"",
+   "enc": "[While the disciples were untieing the rope [that was on that donkey]] the people [who owned that donkey] said to the disciples, \"[Why are you(disciples) untieing the rope [that is on our(people's) donkey]?]\"",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "disciples"
+    },
+    {
+     "label": "warning",
+     "message": "'untieing' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": "warning",
+     "token": "untieing"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": "warning",
+     "token": "untieing"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "untieing"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "donkey"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "donkey"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Missing bracket before an opening quote",
+     "rule_id": "checker:21 - Expect a [ before a quote",
+     "severity": "error",
+     "token": "["
+    }
+   ],
+   "ref": "Luke 19:33",
+   "status": "error",
+   "warnings": 9
+  },
+  {
+   "bt": "We are not rebelling against the LORD. We want to obey the LORD. So we will not give sacrifices to the LORD on this altar. We know that that the LORD has only one altar. And that altar is in front of the LORD's tabernacle.\"",
+   "enc": "We(people) are not sinning/rebelling against Yahweh. We(people) want [to obey Yahweh]. So we(people) will not give sacrifices to Yahweh on this altar. We(people) know that [Yahweh has only one altar].  And that altar is in front of Yahweh's tabernacle.\"",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "sinning"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "sacrifices"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "altar"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'have' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "has"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "only"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "altar"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "altar"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "tabernacle"
+    }
+   ],
+   "ref": "Joshua 22:29",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "One day the LORD commanded a man of God to go from Judah to Bethel. When that man arrived at Bethel, Jeroboam stood by the structure that where people burn animals in order to give an gift to god so that Jeroboam could kill that gift.",
+   "enc": "One day Yahweh commanded a man of God [to go from Judah to Bethel]. [When that man arrived at Bethel,] Jeroboam stood by the structure [where people burn animals] [in-order-to give an gift to god [so-that Jeroboam could kill that gift]].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'command' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "commanded"
+    },
+    {
+     "label": "error",
+     "message": "'command' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "commanded"
+    },
+    {
+     "label": "error",
+     "message": "'command' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of arrive-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "arrived"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected patient for arrive-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "Bethel"
+    },
+    {
+     "label": "warning",
+     "message": "This may be caused by 'where' used as a relativizer. Fix that first.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "warning",
+     "token": "stood"
+    },
+    {
+     "label": "warning",
+     "message": "Incorrect usage of stand-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "warning",
+     "token": "stood"
+    },
+    {
+     "label": "warning",
+     "message": "stand-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "warning",
+     "token": "["
+    }
+   ],
+   "ref": "1 Kings 13:1",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "The people chose new gods. (literal) So war came to the gates of the city. (dynamic) So enemies came to the gates of the city. (literal) But a shield or a spear were not seen <<by people>> among the 40000 men of Israel. (dynamic) The 40000 men of Israel did not have a shield or a spear.",
+   "enc": "The people chose new gods. (literal) So war came to the gates of the city. (dynamic) So enemies came to the gates of the city. (literal) But a shield or a spear were not seen by people _implicitActiveAgent among the 40000 men of Israel. (dynamic) The 40000 men of Israel did not have a shield or a spear.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. war-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": "warning",
+     "token": "war"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "war"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'come' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "came"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "shield"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "spear"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "shield"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "spear"
+    }
+   ],
+   "ref": "Judges 5:8",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "While I am writing to you, I am confident because I know that you will obey me. And I know that you will do more things that than I asked <<you to do>>.",
+   "enc": "[While I(Paul) am writing to you(Philemon)] I(Paul) am confident [because I(Paul) know [you(Philemon) will obey-B me(Paul)]]. And I(Paul) know [you(Philemon) will do more things [than I(Paul) asked [you(Philemon) (implicit-situational) to do]]].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'write' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "writing"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of do-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "do"
+    },
+    {
+     "label": "error",
+     "message": "do-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'ask' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "asked"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of do-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "do"
+    }
+   ],
+   "ref": "Philemon 1:21",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "But now the LORD will take away your kingdom from you. The LORD looked for another man who will obey the LORD. And the LORD looked for a man who will love the LORD. The LORD appointed that man to rule the LORD's people. The LORD chose that man because you did not obey the LORD's command.\"",
+   "enc": "But now Yahweh will take away your(Saul's) kingdom from you(Saul). Yahweh looked for another man [who will obey Yahweh].  And Yahweh looked for a man [who will love Yahweh].  Yahweh chose/appointed that man [to rule Yahweh's people]. Yahweh chose that man [because you(Saul) did not obey Yahweh's command].\"",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'take' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "take"
+    },
+    {
+     "label": "error",
+     "message": "'away' must be hyphenated with the Verb (i.e. take-away). DO NOT inflect the Verb (e.g. NOT took-away).",
+     "rule_id": "checker:25 - Check for unhyphenated Verbs with 'away'",
+     "severity": "error",
+     "token": "away"
+    },
+    {
+     "label": "warning",
+     "message": "'away' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": "warning",
+     "token": "away"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": "warning",
+     "token": "away"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "away"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": "error",
+     "token": "kingdom"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. kingdom-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": "warning",
+     "token": "kingdom"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'choose' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "chose"
+    }
+   ],
+   "ref": "1 Samuel 13:14",
+   "status": "error",
+   "warnings": 4
+  },
+  {
+   "bt": "Ezra came from Babylon. Ezra taught the law <<to people>>. And Ezra knew well the law of Moses, that the LORD, who is the God of Israel, gave <<to the Israelites>>. The king gave to Ezra all of the things that Ezra asked <<the king>> for. (literal) For the hand of Ezra's God named the LORD was on Ezra. (dynamic) For Ezra's God named the LORD was with Ezra.",
+   "enc": "Ezra came from Babylon. Ezra taught the law-B to people _implicit . And Ezra knew well the law of Moses [that Yahweh [who is the God of Israel] gave to the Israelites _implicit ]. The king gave to Ezra all of the things [that Ezra asked the king _implicit for]. (literal) For the hand of Ezra's God named Yahweh was on Ezra. (dynamic) For Ezra's God named Yahweh was with Ezra.",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'know' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "knew"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "well"
+    },
+    {
+     "label": "warning",
+     "message": "This is being interpreted as a relative clause. If it's supposed to be a complement clause, remove the 'that'.",
+     "rule_id": "checker:built-in:9 - Check for a relative clause that might supposed to be a complement clause",
+     "severity": "warning",
+     "token": "that"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "gave"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "gave"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "things"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "For"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "For"
+    }
+   ],
+   "ref": "Ezra 7:6",
+   "status": "error",
+   "warnings": 4
+  },
+  {
+   "bt": "I know about your actions and your love. (complex) I know about your faith <<in God>>. (simple) I know that that you believe <<in God>>. I know that you serve <<well>>, and that you <<continue following>> God. And I know that you are doing <<good>> things now that more than you did <<good>> things at the time that you started believing at.",
+   "enc": "I(Jesus) know about your(followers') actions and your(followers') love. (complex) I(Jesus) know about your(followers') faith in God _implicit. (simple) I(Jesus) know [that you(followers) believe in God _implicit]. I(Jesus) know [you(followers) serve well _implicit], [and you(followers) continue following _implicit God]. And I(Jesus) know [you(followers) are doing good-B _implicit things now [more-than you(followers) did good-B _implicit things at the time [that you(followers) started believing at]]].",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The adposition should be repeated before 'love' to coordinate with the preceding noun.",
+     "rule_id": "checker:17 - Repeat the adposition before a coordinated noun",
+     "severity": "warning",
+     "token": "love"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'serve' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "serve"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "well"
+    },
+    {
+     "label": "error",
+     "message": "Cannot have a nested independent clause. Instead, split the sentence into two.",
+     "rule_id": "checker:53 - Check for nested independent clauses with \"and\" or \"but\", when not preceded by a clause",
+     "severity": "error",
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of do-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "doing"
+    },
+    {
+     "label": "error",
+     "message": "do-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "error",
+     "token": "["
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": "warning",
+     "token": "more-than"
+    },
+    {
+     "label": "warning",
+     "message": "This use of 'believe' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": "warning",
+     "token": "believing"
+    }
+   ],
+   "ref": "Revelation 2:19",
+   "status": "error",
+   "warnings": 4
+  }
+ ]
+}

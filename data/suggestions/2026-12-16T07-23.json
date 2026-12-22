@@ -1,0 +1,189 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "If Laban said, \"Those speckled animals will be your payment \", then all of those flocks gave birth to speckled offspring. And if Laban said, \"Those streaked animals will be your payment \", then all of those flocks gave birth to streaked offspring.",
+    "check_status": "error",
+    "collapsed_count": 14,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'speckled' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "speckled"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "speckled"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "speckled"
+     },
+     {
+      "label": "warning",
+      "message": "The Noun 'flocks' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "flocks"
+     },
+     {
+      "label": "warning",
+      "message": "'gave-birth-to' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "gave-birth-to"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "gave-birth-to"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "gave-birth-to"
+     },
+     {
+      "label": "warning",
+      "message": "'speckled' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "speckled"
+     }
+    ],
+    "notes": [
+     "Replaced 'he' with 'Laban' and 'your' with 'your(Jacob's)' to identify the referents.",
+     "Used 'payment-A' for 'wages'.",
+     "Used 'all of' instead of bare 'all' per Rule 0.17.",
+     "Enclosed conditional clauses and direct quotes in brackets."
+    ],
+    "phase_1": "[If Laban said, [\"Those speckled animals will be your(Jacob's) payment-A\"]], then all of those flocks gave-birth-to speckled offspring. And [if Laban said, [\"Those streaked animals will be your(Jacob's) payment-A\"]], then all of those flocks gave-birth-to streaked offspring."
+   },
+   "changes": [
+    {
+     "now": "all of the babies (x2), all of the animals",
+     "reason": "checker:37 / P1 Checklist 0.17: 'all' before a specific (non-generic) noun must be 'all of'. Three independent sites, each fixed directly.",
+     "was": "all the babies (x2), all the animals"
+    },
+    {
+     "now": "But at another time Laban said",
+     "reason": "checker:44: 'But' and 'then' are two conjunctions on one clause. 'at another time' keeps the time shift as a prepositional phrase ('later' was tried and raises a built-in:8 part-of-speech warning).",
+     "was": "But then Laban said"
+    },
+    {
+     "now": "[that have lines] ... [that had lines]",
+     "reason": "checker:built-in:4: 'stripe' is level 2/3 with no pairing hint in the ontology; 'lines' is level 0/1 and carries NIV's 'streaked'.",
+     "was": "[that have stripe] ... [that had stripe]"
+    },
+    {
+     "now": "to you(Jacob)\"]",
+     "reason": "Typographic closing quote replaced with a plain quote to match the first quotation (not flagged by the checker, cleanup only).",
+     "was": "to you(Jacob)”]"
+    }
+   ],
+   "note": "All six errors were independent; none were cascades. NIV contrasts 'speckled' and 'streaked'; the encoding's existing 'black marks' for speckled was kept as is.",
+   "original_errors": 6,
+   "ref": "Genesis 31:8",
+   "suggested": "On one day Laban said to me(Jacob), [\"[After the animals birth the animals' babies] I(Laban) will give all of the babies of the animals [that have black marks] to you(Jacob)\"]. [After Laban said those words] the animals birthed babies [that had black marks]. But at another time Laban said, [\"[After the animals birth the animals' babies] I(Laban) will give all of the babies of the animals [that have lines] to you(Jacob)\"]. Then all of the animals birthed babies [that had lines].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "And this action became a bad action that offended God. The people went to the town of Dan in order to honor the young cow that was at that place.",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "worship"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 2 or 3",
+      "rule_id": "checker:built-in:5 - Check word complexity level of complex pairings",
+      "token": "honor"
+     }
+    ],
+    "notes": [
+     "Replaced 'sin-A' with 'bad-B action [that offended God]' to use level 0/1 vocabulary.",
+     "Replaced 'worship-A' with the pairing 'worship/honor'.",
+     "Replaced 'calf' with the explication 'young cow'.",
+     "Removed 'even' per Rule 0.16."
+    ],
+    "phase_1": "And this action became a bad-B action [that offended God]. The people went to the town named Dan [in-order-to worship/honor the young cow [that was at that place]]."
+   },
+   "changes": [
+    {
+     "now": "things [ , statue [",
+     "reason": "token:syntax 'Missing a space before ['. Five independent sites.",
+     "was": "things[ (x3), statue[ (x2)"
+    },
+    {
+     "now": "bad-B/sinful",
+     "reason": "checker:built-in:4: 'sinful' is level 2/3; ontology hint pairs it with evil//bad-B//wrong.",
+     "was": "sinful"
+    },
+    {
+     "now": "honor/worship",
+     "reason": "checker:built-in:4: ontology hint pairs 'worship' with honor//praise//thank//love//serve.",
+     "was": "worship (x2)"
+    },
+    {
+     "now": "object/statue",
+     "reason": "checker:built-in:4: ontology explication for 'statue' is 'object that has the shape/form of X'; paired as object/statue.",
+     "was": "statue (x2)"
+    },
+    {
+     "now": "Other people went to Dan [...]. Dan is far from Bethel.",
+     "reason": "checker:13 / P1 Checklist: 'even' is not allowed; the emphasis ('as far as Dan') moves into its own sentence, which also clears the built-in:8 part-of-speech warning on 'far'.",
+     "was": "Other people even went far to Dan [...]"
+    }
+   ],
+   "note": "Reverse cascade: the five syntax errors hid the rest of the verse from the checker. Once the spaces were fixed, six more errors (sinful, worship x2, statue x2, even) and one warning (far) surfaced; all were fixed. All were independent of each other.",
+   "original_errors": 5,
+   "ref": "1 Kings 12:30",
+   "suggested": "The things [that Jeroboam did] were bad-B/sinful. And the things [that Jeroboam did] caused [Israel to do things [that Yahweh hates]]. Some people went to Bethel [in-order-to honor/worship the object/statue [that was in that place]]. Other people went to Dan [in-order-to honor/worship the object/statue [that was in that place]]. Dan is far from Bethel.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "After those servants who take messages to people came to the town of Gibeah, which belonged to Saul, and after those servants who take messages to people told those words to the people, all of those people cried loudly.",
+    "check_status": "ok",
+    "collapsed_count": 0,
+    "messages": [],
+    "notes": [
+     "Replaced 'messengers' with the explication 'servants [who take messages to people]'.",
+     "Replaced 'wept' with the level 1 pairing 'cried'.",
+     "Replaced 'Gibeah of Saul' with 'the town named Gibeah [which belonged to Saul]'.",
+     "Replaced 'these terms' with 'those words'."
+    ],
+    "phase_1": "[After those servants [who take messages to people] came to the town named Gibeah [which belonged to Saul]] [and after those servants [who take messages to people] told those words to the people], all of those people cried loudly."
+   },
+   "changes": [
+    {
+     "now": "people [who take messages to people _generic] ... those people",
+     "reason": "checker:built-in:4: 'messenger' is level 2; ontology explication is 'person//servant [who takes messages to people _generic]'.",
+     "was": "messengers ... those messengers"
+    },
+    {
+     "now": "to Gibeah. Saul lived in Gibeah.",
+     "reason": "checker:34: 'where' cannot be a relativizer. The location became its own sentence, and 'lived' replaces 'was living', which raised a built-in:8 part-of-speech warning.",
+     "was": "to Gibeah [where Saul was living]"
+    }
+   ],
+   "note": "Cascade: the four built-in:1 warnings on 'went' (no matching sense, different-participant patient clause) came from the 'where' relativizer, as the checker's own note says, and cleared with it. 'messengers' (x2) and the 'living' warning were independent.",
+   "original_errors": 3,
+   "original_warnings": 5,
+   "ref": "1 Samuel 11:4",
+   "suggested": "So people [who take messages to people _generic] went from Jabesh to Gibeah. Saul lived in Gibeah. [After those people told the people about Nahash's plan], the people cried loudly.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-16T07:23"
+}

@@ -1,0 +1,204 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "And when God destroyed the cities that were in that plain, God remembered Abraham. And God rescued Lot while God destroyed those cities that Lot previously lived in.",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "rescued"
+     }
+    ],
+    "notes": [
+     "Replaced third-person pronouns 'he' with 'God'.",
+     "Replaced unrecognized 'brought-out' and 'destruction' with 'rescued' and a 'while' clause.",
+     "Avoided 'where' as a relativizer by using 'that Lot previously lived in'."
+    ],
+    "phase_1": "And [when God destroyed the cities [that were in that plain]], God remembered Abraham. And God rescued Lot [while God destroyed those cities [that Lot previously lived in]]."
+   },
+   "changes": [
+    {
+     "now": "But God remembered... / But God completely destroyed...",
+     "reason": "checker:built-in:0 (Check capitalization for first word in a sentence or quote) — the first word of each sentence must be capitalized. Fires twice on the two sentence-initial 'but's; combined into one row since it's the same fix applied at two sites.",
+     "was": "but God remembered... / but God completely destroyed..."
+    },
+    {
+     "now": "asked [God to save Lot]",
+     "reason": "checker:built-in:1 (Check Verb argument structure/case frame) — 'ask' cannot be used with a same-participant patient clause. The original bracket wrapped only the infinitive, excluding the subject 'God', so the checker read '[to save Lot]' as same-participant with 'Abraham' (nonsensical — Abraham doesn't save Lot). Moving the subject inside the bracket ('[God to save Lot]') scopes it as a different-participant clause, matching the documented tell/order/ask bracket-scoping pattern. This single fix clears all three 'ask'-related error messages (the 'does not match any sense' message and both same-participant-clause messages) at once — they were one cascade, not three separate faults.",
+     "was": "asked God [to save Lot]"
+    },
+    {
+     "now": "the cities [that Lot lived in]",
+     "reason": "checker:32 (Don't allow 'where' as a relativizer) — rewrite as 'that ... <adposition>', stranding the preposition at the end of the clause.",
+     "was": "the cities [where Lot lived]"
+    }
+   ],
+   "note": "All 6 original errors resolve to 3 independent root causes, not one chain: the capitalization fix (2 sites), the ask-bracket-scope fix (which itself collapses 3 messages into 1 fix — a genuine within-fix cascade), and the where-relativizer fix. No residual warnings.",
+   "original_errors": 6,
+   "ref": "Genesis 19:29",
+   "suggested": "Thus God destroyed the cities [that were in the valley]. But God remembered [that Abraham asked [God to save Lot]]. So God saved Lot. But God completely destroyed the cities [that Lot lived in].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "And the king gave a great banquet which was Esther's banquet for all of the king's nobles and all of the king's officials. The king proclaimed a holiday throughout all of the provinces. And the king distributed many gifts because the king was very generous.",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "The Noun 'banquet' is not in the Ontology. Hover over the word for hints from the How-To document.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "banquet"
+     },
+     {
+      "label": "error",
+      "message": "The Noun 'banquet' is not in the Ontology. Hover over the word for hints from the How-To document.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "banquet"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "nobles"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "proclaimed"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "provinces"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "distributed"
+     }
+    ],
+    "notes": [
+     "Replaced the appositive 'Esther's banquet' with a relative clause to comply with Rule 0.40.",
+     "Replaced third-person pronouns ('his', 'He') with 'the king's' and 'The king' to comply with Rule 0.1.",
+     "Expanded 'all his nobles and officials' to 'all of the king's nobles and all of the king's officials' to comply with Rule 0.17.",
+     "Rendered 'with royal liberality' as a subordinate clause '[because the king was very generous]' to avoid complex abstract nouns."
+    ],
+    "phase_1": "And the king gave a great banquet [which was Esther's banquet] for all of the king's nobles and all of the king's officials. The king proclaimed a holiday throughout all of the provinces. And the king distributed many gifts [because the king was very generous]."
+   },
+   "changes": [
+    {
+     "now": "invited [all of the officials and all of the important people to come to this party]",
+     "reason": "checker:built-in:1 — 'invite' cannot be used with a same-participant patient clause when the bracket excludes the subject, the same tell/order/ask bracket-scoping gap as Genesis 19:29's 'ask' above. Bracketing subject+infinitive together clears all 3 'invite'-related messages (one root cause, one fix).",
+     "was": "invited all the officials and all the important people [to come to this party]"
+    },
+    {
+     "now": "all of the officials / all of the important people / all of the people",
+     "reason": "checker:35 / P1 Checklist 0.17 — use 'all of' before a determined, non-generic noun. Fires independently at 3 sites in this verse; combined into one row since it's the same mechanical fix each time.",
+     "was": "all the officials / all the important people / all the people"
+    },
+    {
+     "now": "said/declared",
+     "reason": "checker:built-in:4 — 'declare' is a level-2 word and rule 0.2 only allows level 2/3 words inside a pairing, explication, or complex alternate. The ontology's own how-to hint for declare-A pairs it with 'say' (simple/complex order, simple word uninflected convention doesn't apply here since this isn't a hyphenated particle verb — tense goes on the complex side: 'said/declared').",
+     "was": "declared"
+    }
+   ],
+   "note": "The 'invite' fix clears 3 of the 7 original errors as one cascade (same root cause, not 3 independent bugs). The 3 'all of' fixes and the 'declare' pairing are each independent of the others and of the 'invite' fix. No residual warnings.",
+   "original_errors": 7,
+   "ref": "Esther 2:18",
+   "suggested": "Then the king had another party for Esther. The king invited [all of the officials and all of the important people to come to this party]. The king said/declared [that the day was a holiday for all of the people]. And the king gave gifts to many people. The king was very generous.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "After Ahijah heard the sound of the feet of the wife of Jeroboam who was at the door of the house of Ahijah, Ahijah said, \"You(wife of Jeroboam) (imp) enter this house. (rhetorical) Why you(wife of Jeroboam) pretend you(wife of Jeroboam) are another woman? (statement) You(wife of Jeroboam) should not pretend you(wife of Jeroboam) are another woman. <<God>> sent me to you(wife of Jeroboam) in order to tell bad news to you(wife of Jeroboam).\"",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "You(wife"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "Jeroboam)"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "you(wife"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "Jeroboam)"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "you(wife"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "Jeroboam)"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "You(wife"
+     }
+    ],
+    "notes": [
+     "Avoided possessive apostrophe in 'Jeroboam's wife' by using 'wife of Jeroboam' to prevent parser errors.",
+     "Bracketed the entire direct quotation as a complement clause of 'said'.",
+     "Removed auxiliary 'do' from the rhetorical question to avoid multiple verbs in a single clause.",
+     "Converted the passive 'I have been sent' to active 'God sent me' to avoid the auxiliary 'be' and clarify the implicit agent."
+    ],
+    "phase_1": "[After Ahijah heard the sound of the feet of the wife of Jeroboam [who was at the door of the house of Ahijah]], Ahijah said, [\"You(wife of Jeroboam) (imp) enter-A this house. (rhetorical) Why you(wife of Jeroboam) pretend [you(wife of Jeroboam) are another woman]? (statement) You(wife of Jeroboam) should not pretend [you(wife of Jeroboam) are another woman]. God _implicitActiveAgent sent me(Ahijah) to you(wife of Jeroboam) [in-order-to tell bad news to you(wife of Jeroboam)].\"]"
+   },
+   "changes": [
+    {
+     "now": "you(wife)",
+     "reason": "Malformed pronoun-referent paren — a referent tag must be exactly one level-0/1 token, never a multi-word phrase. \"Jeroboam's wife\" (two words, joined by a possessive) breaks the parenthesis parser, which reads the apostrophe/space as splitting the tag. This single fix, applied at all 4 occurrences, clears all 10 of the verse's original errors: 8 'missing closing/opening parenthesis' messages, a false 'first word must be capitalized' flag, and a false 'two verbs in the same clause (be and pretend)' flag — all of it was one cascade from the one malformed referent, documented in this skill's 'Malformed pronoun-referent parens' section.",
+     "was": "you(Jeroboam's wife)  — 4 occurrences"
+    },
+    {
+     "now": "(imp) You(wife) enter",
+     "reason": "checker:built-in:0 — the first word of a quoted imperative clause must be capitalized. This is a genuine, independent issue that never appeared in the original error list at all — the referent-paren cascade above broke parsing before the checker ever reached this token, so the capitalization fault was invisible until the cascade was cleared.",
+     "was": "(imp) you(wife) enter"
+    }
+   ],
+   "note": "All 10 original errors were cascade from the single malformed-referent bug (fix #1) — none were independent of each other. Fix #2 addresses a genuine issue that the cascade had been masking; it contributed 0 of the original 10 error messages but surfaces as a new requirement once the cascade clears. No residual warnings.",
+   "original_errors": 10,
+   "ref": "1 Kings 14:6",
+   "suggested": "Ahijah heard the sound of the step of the wife of Jeroboam [when the wife of Jeroboam was at the door]. Ahijah said, [\"(imp) You(wife) enter my(Ahijah's) house]. I(Ahijah) know [that you(wife) are Jeroboam's wife]. Why are you(wife) pretending [to be a different person]? I(Ahijah) have bad news for you(wife).",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-10-02T09:50",
+ "systemic_note": "The AI-assist model made the same malformed multi-word pronoun-referent-paren mistake on 1 Kings 14:6 that the hand review found and fixed — it wrote 'you(wife of Jeroboam)', still two words inside the parens (just 'of'-genitive instead of a possessive), which cascades into the identical bracket-parsing errors. This is a single-token-referent rule the AI-assist function doesn't seem to apply; worth keeping an eye on across future AI-assist drafts rather than treating this as a one-off."
+}

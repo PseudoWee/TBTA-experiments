@@ -1,0 +1,271 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Lead every kind of creature that is alive that is with you out. Those creatures are birds, animals, and all creatures that move on the ground. You do this so that those creatures are able to produce many descendants on the earth. Also, you do this so that those creatures are able to produce many descendants. Also, you do this so that those creatures are able to increase on the earth.",
+    "check_status": "error",
+    "collapsed_count": 11,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'out' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "out"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "out"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "so-that"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "descendants"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "so-that"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "descendants"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "so-that"
+     }
+    ],
+    "notes": [
+     "Replaced 'bring-out' with 'lead-A ... out' to use a recognized verb.",
+     "Replaced 'living' with 'alive-A' to avoid ontology errors with 'live'.",
+     "Replaced 'can' with 'be able [to...]' as required by the checklist.",
+     "Replaced 'multiply' and 'offspring' with 'produce-A many descendants' to use level 0/1 words.",
+     "Replaced 'become' with 'increase-A' to avoid ontology errors.",
+     "Split the purpose clauses into separate sentences to avoid nested independent clause errors."
+    ],
+    "phase_1": "You(Noah) (imp) lead-A every kind of creature [that is alive-A] [that is with you(Noah)] out. Those creatures are birds, animals, and all creatures [that move-A on the ground]. You(Noah) do this so-that those creatures are able [to produce-A many descendants on the earth]. Also, you(Noah) do this so-that those creatures are able [to produce-A many descendants]. Also, you(Noah) do this so-that those creatures are able [to increase-A on the earth]."
+   },
+   "changes": [
+    {
+     "now": "all of the animals / all of the birds / all of these animals",
+     "reason": "checker:35 — P1 Checklist 0.17 requires 'all of' unless the modified Noun is generic. A definite ('the') or demonstrative ('these') determiner makes it non-generic, so 'of' is obligatory at every one of the five sites. One rule, five separate tokens — the checker reports each individually.",
+     "was": "all the animals / all the birds / all these animals (5×)"
+    },
+    {
+     "now": "[that move on the ground]",
+     "reason": "built-in:4 — 'crawl-A' is level 2. /simplification_hints gives the explication \"X goes//moves on X's hands and X's knees\"; the anatomical explication is wrong for animals generally, so the level-1 head verb 'move' from that same explication is used directly. This is a slight generalization — it loses the manner of locomotion; the alternative (full explication per animal type) is heavy for a list clause, flagged for review.",
+     "was": "[that crawl on the ground]"
+    }
+   ],
+   "note": "Residual warnings: none.",
+   "original_errors": 6,
+   "ref": "Genesis 8:17",
+   "suggested": "You(Noah) (imp) bring all of the animals with you(Noah).  You(Noah) (imp) bring all of the birds, all of the animals, and all of the animals [that move on the ground].  You(Noah) (imp) allow [all of these animals to live] [so-that the animals will have many children].\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "The border line extended to the west to the land of the Japhletite people to the town of Lower Beth Horon. And the border line extended to Gezer. And the border line ended at the sea.",
+    "check_status": "error",
+    "collapsed_count": 7,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'border-line' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "border-line"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "border-line"
+     },
+     {
+      "label": "warning",
+      "message": "'extended-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "extended-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "extended-A"
+     },
+     {
+      "label": "warning",
+      "message": "'border-line' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "border-line"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "border-line"
+     },
+     {
+      "label": "warning",
+      "message": "'extended-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "extended-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "extended-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'boundary' with 'border-line' which is the standard ontology term.",
+     "Replaced 'went-down' and 'continued-A' with 'extended-A' to describe the path of the border-line.",
+     "Replaced 'westward' with 'to the west'.",
+     "Replaced 'territory' with 'land' and 'region' with 'town' (since Beth-Horon is a town).",
+     "Hyphenated 'Lower-Beth-Horon' as a single proper noun.",
+     "Replaced 'as far as' with 'to'.",
+     "Replaced 'Mediterranean Sea' with 'sea'."
+    ],
+    "phase_1": "The border-line extended-A to the west to the land of the Japhletite people to the town of Lower-Beth-Horon. And the border-line extended-A to Gezer. And the border-line ended-A at the sea."
+   },
+   "changes": [
+    {
+     "now": "[that the Japhletites were living _verb in]",
+     "reason": "checker:32 — 'where' is not a legal relativizer; the rule requires the 'that … <adposition>' form with the preposition clause-final.",
+     "was": "[where the Japhletites were living]"
+    },
+    {
+     "now": "the area/region",
+     "reason": "built-in:4 — 'region-A' is level 2. /simplification_hints gives pairing 'area or place'; pairing order is simple/complex, so 'area/region'.",
+     "was": "the region"
+    },
+    {
+     "now": "living _verb",
+     "reason": "built-in:8 — the editor could not resolve the part of speech; the '_verb' tag (a separate, space-preceded token) resolves it.",
+     "was": "living"
+    }
+   ],
+   "note": "Four of the five original errors were cascade: the malformed 'where' relative was parsed as a patient clause on 'go', producing two 'different-participant patient clause' errors plus a bracket-level repeat — all three cleared on the relativizer fix alone, with no change to the verb. The backtranslation was the tell: \"the region that where the Japhletites were living\". Residual warnings: none.",
+   "original_errors": 5,
+   "original_warnings": 1,
+   "ref": "Joshua 16:3",
+   "suggested": "Then the border went to the area/region [that the Japhletites were living _verb in]. Then the border went to Lower-Beth-Horon, Gezer, and the sea-Mediterranean.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "King Solomon made 200 big armor from gold that which an worker beat. An worker used 600 beka that literalunits (3.4 kilogram that modernunits ]) of gold in order to make each armor.",
+    "check_status": "error",
+    "collapsed_count": 16,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of make-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "made-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "shields"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "gold-A"
+     },
+     {
+      "label": "error",
+      "message": "make-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "'artisan' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "artisan"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "artisan"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of beat-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "beat-A"
+     },
+     {
+      "label": "warning",
+      "message": "'artisan' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "artisan"
+     }
+    ],
+    "notes": [
+     "Replaced 'large' with 'big-A' because 'large' is not in the ontology.",
+     "Paired 'shield' as 'shield/armor-A' because 'shield' is not a level 0 or 1 word.",
+     "Replaced 'craftsman' with 'artisan/worker-A' and 'hammered' with 'beat-A' to resolve ontology errors.",
+     "Replaced the slash '/' in the literal/modern units with parentheses to avoid the complex pairing error.",
+     "Added senses to 'make', 'gold', 'use', 'beka', and 'kilogram'."
+    ],
+    "phase_1": "King Solomon made-A 200 big-A shields/armor-A from gold-A [which an artisan/worker-A beat-A]. An artisan/worker-A used-A 600 beka-A [literalunits] (3.4 kilogram-A [modernunits]) of gold-A [in-order-to make-A each shield/armor-A]."
+   },
+   "changes": [
+    {
+     "now": "gold _noun [that people had hit",
+     "reason": "token:syntax — missing a space before '['. The unspaced token also left 'gold''s part of speech unresolved (built-in:8), so the '_noun' tag is added in the same fix.",
+     "was": "gold[that people had hit"
+    },
+    {
+     "now": "big",
+     "reason": "built-in:7 — /simplification_hints returns ontology_status: not used, level: -1, explication \"Use 'big'\". A straight substitution, not a pairing — the word simply isn't in the ontology.",
+     "was": "large"
+    },
+    {
+     "now": "Each board-A/shield",
+     "reason": "built-in:4 — 'shield-A' is level 2; the hint says \"Or pair with 'board-A'\", so the pairing (simple/complex) is used.",
+     "was": "Each shield"
+    },
+    {
+     "now": "for the king named Solomon",
+     "reason": "built-in:7 — capitalized 'King' is not an ontology Noun. Rule 0.23's 'named' form with a generic head noun resolves it.",
+     "was": "for King Solomon"
+    },
+    {
+     "now": "(no change)",
+     "reason": "Both the 'make' case-frame and 'with' argument-structure errors were cascade from the unspaced 'gold[' token and disappeared untouched once that token was fixed — not a genuine theta-grid fault. The Source-vs-Instrument rewrite ('from gold') the errors seemed to call for would have been a wrong, meaning-changing fix; isolating before re-picking a verb sense caught this.",
+     "was": "made ... with gold (left untouched)"
+    }
+   ],
+   "note": "Residual warnings: none.",
+   "original_errors": 5,
+   "original_warnings": 1,
+   "ref": "1 Kings 10:16",
+   "suggested": "The people [who worked for the king named Solomon] made 200 big pieces of metal [that soldiers hold [in order to protect those soldiers]] with gold _noun [that people had hit with a hammer]. Each board-A/shield weighed 7 kilograms.  (footnote) The amount of gold is 600 shekels in Hebrew.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-10",
+ "systemic_note": "The 'all'/'all of' gap and the missing-space-before-'[' gap both look corpus-wide rather than verse-local — 5 and 14 verses respectively in this 200-verse sample. Both are detectable with a regex sweep over all 18,830 rows and fixable without judgment calls."
+}

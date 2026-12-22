@@ -1,0 +1,208 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Messengers announce that decision. And holy angels declare that verdict so that people who are alive will know God who is the Most High rules over the kingdoms that people rule and will know God(Most High) gives those kingdoms to each person whom God(Most High) chooses and will know God(Most High) appoints the person who has the lowest status to rule over those kingdoms.",
+    "check_status": "error",
+    "collapsed_count": 3,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "Messengers"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "announce"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "God(Most"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "High)"
+     },
+     {
+      "label": "warning",
+      "message": "Clause nesting depth exceeds 3 levels. Consider reworking the sentence for clarity.",
+      "rule_id": "clause:nesting_depth",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "God(Most"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "High)"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "God(Most"
+     }
+    ],
+    "notes": [
+     "Replaced 'the living' with 'people [who are alive]' to avoid nominalized adjectives.",
+     "Replaced 'the Most High' with 'God [who is the Most High]'.",
+     "Replaced 'sovereign' with 'rules-A' to use a simpler verb.",
+     "Replaced 'kingdoms of men' with 'kingdoms [that people rule]'.",
+     "Replaced 'any' with 'each' to comply with Rule 0.16.",
+     "Replaced 'lowliest of men' with 'the person [who has the lowest status]'.",
+     "Split the coordinate clauses under 'know' into separate parallel complement clauses to maintain the one-verb-per-clause rule."
+    ],
+    "phase_1": "Messengers announce that decision. And holy angels declare that verdict [so-C that people [who are alive] will know [God [who is the Most High] rules-A over the kingdoms [that people rule]] [and will know [God(Most High) gives those kingdoms to each person [whom God(Most High) chooses]]] [and will know [God(Most High) appoints the person [who has the lowest status] [to rule over those kingdoms]]]]."
+   },
+   "changes": [
+    {
+     "now": "all of the special/holy servants/messengers [who come from God]",
+     "reason": "Two fixes combined: checker:37 requires 'all of' (not bare 'all') before a determined noun like 'the ... angels' (P1 Checklist 0.17); and rule 0.2 bars the level 2/3 words 'holy' and 'angel' outside a pairing/explication, fixed with the ontology's recorded pairings (special/holy, servant/messenger) plus the 'who come from God' explication for 'angel'.",
+     "was": "all the holy angels"
+    },
+    {
+     "now": "The servants/messengers [who come from God]",
+     "reason": "Same rule 0.2 pairing as above, repeated for consistency (rule 0.36 — refer to a given noun the same way everywhere in the verse).",
+     "was": "The angels"
+    },
+    {
+     "now": "all of the people",
+     "reason": "checker:37 — 'the people' is a determined noun, so 'all' must be 'all of'.",
+     "was": "all the people"
+    },
+    {
+     "now": "the countries/kingdoms of men ... give countries/kingdoms to",
+     "reason": "Rule 0.2 — 'kingdom' is level 2/3 and also flagged checker:built-in:6 (ambiguous complexity); pairing with 'country' clears both the level error and the complexity warning at both occurrences.",
+     "was": "the kingdoms of men ... give kingdoms to"
+    },
+    {
+     "now": "to a person",
+     "reason": "checker:14 — 'any' is disallowed outright; the rule says to simply use 'a' instead (P1 Checklist section 17).",
+     "was": "to any person"
+    }
+   ],
+   "note": "All 8 original errors and both warnings cleared; none were cascade from each other — 'all of', 'any'->'a', and the holy/angel/kingdom pairings are five independent fixes that each clear only their own messages (confirmed by re-checking after each change individually). 'all people' (no 'the') was correctly left as bare 'all' since it's generic, not determined — the exception noted in the review skill.",
+   "original_errors": 8,
+   "original_warnings": 2,
+   "ref": "Daniel 4:17",
+   "suggested": "This command is for all of the special/holy servants/messengers [who come from God]. The servants/messengers [who come from God] have told all of the people about the plan of God. So now all people will know [that God rules the countries/kingdoms of men]. God is able [to give countries/kingdoms to a person]. And God is able [to make [men [who are not important] become kings]].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Because the Lord commanded that man who served God to go, that man came from the region of Judah to the town of Bethel while Jeroboam was standing near the altar in order to give an offering.",
+    "check_status": "error",
+    "collapsed_count": 1,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "region"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "altar"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "offering"
+     }
+    ],
+    "notes": [
+     "Translated 'by the word of the Lord' as a causal clause: 'Because the Lord commanded [that man... to go]'.",
+     "Translated 'man of God' as 'man [who served God]'.",
+     "Used 'give an offering' instead of 'make/offer an offering' per Rule 0.50.",
+     "Specified 'region named Judah' and 'town named Bethel' to clarify the geographical entities."
+    ],
+    "phase_1": "[Because the Lord commanded [that man [who served God] to go]], that man came from the region named Judah to the town named Bethel [while Jeroboam was standing near the altar [in-order-to give an offering]]."
+   },
+   "changes": [
+    {
+     "now": "commanded a man of God [in-order-to go from Judah to Bethel]",
+     "reason": "checker:built-in:1 — 'command' has no sense that takes a same-participant [to Verb] patient clause; the checker's own message names the fix ('This likely should be [in-order-to...] or [so-that...] instead').",
+     "was": "commanded a man of God [to go from Judah to Bethel]"
+    },
+    {
+     "now": "arrived to Bethel",
+     "reason": "checker:built-in:1 — arrive-A's theta grid only maps the preposition 'to' onto its Destination role; both 'at' and 'in' fail as an unexpected extra patient. This is a documented verb-specific gap, not a genuine word-order fault.",
+     "was": "arrived at Bethel"
+    },
+    {
+     "now": "the structure [that people burn animals on]",
+     "reason": "checker:34 — 'where' cannot be used as a relativizer; rewrite as 'that ... <adposition>', stranding the preposition at the end of the clause.",
+     "was": "the structure [where people burn animals]"
+    },
+    {
+     "now": "a gift",
+     "reason": "Article-agreement typo ('gift' starts with a consonant sound) — not tied to a specific checker rule, but cleaned up alongside the rule-driven fixes since it is part of the same clause.",
+     "was": "an gift"
+    }
+   ],
+   "note": "The 'where' fix cleared three cascade warnings on 'stood' for free (one of them explicitly says so: 'This may be caused by where used as a relativizer. Fix that first.') — confirmed by isolating the 'where' change alone, which took the verse from error status straight to ok with the stand-A warnings gone and no separate change to 'stood'. The 'command' and 'arrive' fixes are independent of the 'where' fix and of each other: each was isolated and cleared only its own 1-2 messages.",
+   "original_errors": 6,
+   "original_warnings": 3,
+   "ref": "1 Kings 13:1",
+   "suggested": "One day Yahweh commanded a man of God [in-order-to go from Judah to Bethel]. [When that man arrived to Bethel,] Jeroboam stood by the structure [that people burn animals on] [in-order-to give a gift to god [so-that Jeroboam could kill that gift]].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "And a voice that came from heaven said, \"This man is my Son whom I love. And I am very pleased with Jesus.\"",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening bracket somewhere in the following sentence.",
+      "rule_id": "clause:syntax",
+      "token": "["
+     }
+    ],
+    "notes": [
+     "Enclosed the direct quotation in square brackets to resolve the missing bracket error and prevent clause verb conflicts.",
+     "Replaced the demonstrative pronoun 'This' with 'This man(Jesus)' and the third-person pronoun 'him' with 'Jesus'.",
+     "Kept first-person pronouns 'my' and 'I' with their referents in parentheses."
+    ],
+    "phase_1": "And a voice [that came from heaven] said, [\"This man(Jesus) is my(God's) Son [whom I(God) love]. And I(God) am very pleased with Jesus.\"]"
+   },
+   "changes": [
+    {
+     "now": "A voice from heaven said",
+     "reason": "checker:built-in:1 — none of 'say's seven ontology senses (A-G) include a Source role, so 'from heaven' cannot attach to 'said' as a verb argument (confirmed against the ontology's categories list for 'say'). Moving 'from heaven' to modify 'voice' instead — a locative noun-phrase modifier, not a verb argument — clears all 3 messages at once. This is also the NIV's own literal word order ('a voice from heaven said'), so the fix is a word-order correction, not a paraphrase.",
+     "was": "A voice said from heaven"
+    }
+   ],
+   "note": "All 3 original errors (one 'does not match any sense' plus two 'unexpected source') trace to the single 'said ... from heaven' structure, not three separate faults — confirmed by testing the isolated clause alone.",
+   "original_errors": 3,
+   "original_warnings": 0,
+   "ref": "Matthew 3:17",
+   "suggested": "A voice from heaven said, [\"This person is my(God's) Son [whom I(God) love]]. I(God) am very pleased with my(God's) Son.\"",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-14T02:09",
+ "systemic_note": "The bare-'all'-before-a-determined-noun fault (checker:37) is almost entirely mechanical and keeps recurring at a similar rate every run (13 of this run's 242 error messages; 12-14 per 200 verses has held across every calibration sample so far) — it is a strong candidate for a corpus-wide regex pre-pass ('all the|all these|all my/your/his/her/our/their' + noun -> insert 'of'), though the generic/mass-noun exception (e.g. 'all my grain') means a blind regex would need a short stoplist of mass nouns to avoid over-firing."
+}

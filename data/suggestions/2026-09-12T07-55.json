@@ -1,0 +1,276 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Some seeds fall on stone. And that when those plants grow, those plants wither that because those plants do not have water.",
+    "check_status": "warning",
+    "collapsed_count": 20,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "seeds-A"
+     },
+     {
+      "label": "warning",
+      "message": "'seeds-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "seeds-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "seeds-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "seeds-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "fall-A"
+     },
+     {
+      "label": "warning",
+      "message": "'fall-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "fall-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "fall-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "fall-A"
+     }
+    ],
+    "notes": [
+     "Changed inflected verbs 'fell', 'grew', 'withered', and 'had' to their base forms 'fall-A', 'grow-A', 'wither-A', and 'have-A'.",
+     "Replaced 'rock-A' with 'stone-A' and 'moisture-A' with 'water-A' as they are the standard ontology terms.",
+     "Added senses to 'on', 'when', and 'because'."
+    ],
+    "phase_1": "Some seeds-A fall-A on-A stone-A. And [when-A those plants grow-A], those plants wither-A [because-A those plants do not have-A water-A]."
+   },
+   "changes": [
+    {
+     "now": "scattered ... on the ground",
+     "reason": "checker:built-in:1 / checker:built-in:2 (word/case-frame): 'drop' has no matching sense for this argument structure, and the bare 'ground' (no article) breaks 'on's case frame at the same time. Switching to 'scatter' picks a verb with the right theta grid, and adding the definite article clears the 'on' error and the ambiguous-part-of-speech warning on 'ground' together — 3 messages, one root cause (missing article).",
+     "was": "dropped ... on ground"
+    },
+    {
+     "now": "the ground [that many stones were on]",
+     "reason": "checker:32 — 'where' is never a valid relativizer; rewrite as 'that ... <adposition>' with the preposition moved to the end of the clause. This is the documented where-relativizer cascade: the malformed relative had been read as a patient clause on the main verb, so this one fix also helped clear the 'dropped' cascade above.",
+     "was": "ground [where many stones were]"
+    },
+    {
+     "now": "But those plants died",
+     "reason": "checker:42 — cannot use two conjunctions ('but' and 'then') to begin a sentence. Dropping the redundant 'then' (the sequencing sense is already carried by the narrative order) clears the error with no loss of meaning.",
+     "was": "But then those plants died"
+    }
+   ],
+   "note": "All 6 original errors trace back to 3 independent root causes (word choice, missing article, and the 'where' relativizer) plus 1 unrelated conjunction fix — none were pure duplicates, but 'dropped''s 3 error messages (2 on 'dropped' + 1 on the opening bracket) collapsed once the verb was replaced. Re-checked clean: status ok, 0 errors, 0 warnings.",
+   "original_errors": 6,
+   "original_warnings": 1,
+   "ref": "Luke 8:6",
+   "suggested": "The man scattered some of these seeds on the ground [that many stones were on]. Those plants began to grow. But those plants died [because water was not in the ground].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Long ago in Israel, when a person redeemed property or when a person gave property to another person, in order to confirm that agreement, one man removed the shoe of that man, and that man gave that shoe to the other man. This custom was the way that people in Israel confirmed agreements.",
+    "check_status": "error",
+    "collapsed_count": 20,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Long"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of ago-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "ago"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "redeemed-A"
+     },
+     {
+      "label": "warning",
+      "message": "'redeemed-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "redeemed-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "redeemed-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "redeemed-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "gave-A"
+     },
+     {
+      "label": "warning",
+      "message": "'gave-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "gave-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'In earlier times' with 'Long ago' to avoid part-of-speech and preposition errors.",
+     "Replaced 'bought-back-A' with 'redeemed-A' which is the standard TBTA term.",
+     "Replaced 'transferred' with 'gave-A property to another person' to use recognized vocabulary.",
+     "Replaced 'final' and 'legalizing' with 'confirm-A' to represent making agreements legally binding.",
+     "Replaced 'took-off-A' with 'removed-A'.",
+     "Replaced 'sandal' with 'shoe-A' because sandal is a level 2 word.",
+     "Replaced the third-person pronoun 'his' with 'of that man' to specify the referent clearly."
+    ],
+    "phase_1": "Long ago in Israel, [when a person redeemed-A property] or [when a person gave-A property to another person], [in-order-to confirm-A that agreement], one man removed-A the shoe-A of that man, and that man gave that shoe-A to the other man. This custom was the way [that people in Israel confirmed-A agreements]."
+   },
+   "changes": [
+    {
+     "now": "At that time ... that land].",
+     "reason": "Structural cascade (matches the documented 'clause wrapped in round parens instead of square brackets' pattern): round parentheses are reserved for short special-notation tags like '(literal)'/'(imp)', not for wrapping an entire multi-sentence clause. The mis-bracketing alone produced 4 of the verse's 6 errors at once — 'Missing a closing parenthesis' on the opening '(At', 'Missing an opening parenthesis' on the closing '.)', a false 'first word of sentence must be capitalized' flag on 'that' right after the first bracket, and a false 'must end in a period' (clause:syntax) error. Removing the outer parens (this passage is ordinary narrative, not a special tag) cleared all 4 with no other change.",
+     "was": "(At that time ... that land].)"
+    },
+    {
+     "now": "take-off ... shoe/sandal",
+     "reason": "checker:25 — 'off' must be hyphenated with the verb ('take-off'), and the hyphenated form must stay UNINFLECTED even in past-tense context (the tense is understood from context, not marked on the particle verb). Fixing the hyphenation clears the case-frame error on 'took' plus 3 cascading 'off is not recognized' / ambiguous-part-of-speech warnings, since the unhyphenated 'off' was being read as its own unrecognized word.",
+     "was": "took off ... shoe/sandal"
+    },
+    {
+     "now": "the shoe/sandal of that person",
+     "reason": "Recurring pattern — a bare possessive 's on a common noun ('person's') is never recognized by the ontology lookup (checker:built-in:7), which cascades into an ambiguous-part-of-speech warning (built-in:8) on the same token. Rewording with 'of X' (rather than dropping the referent's possessive marker, which only applies inside a pronoun paren) clears all 3 messages.",
+     "was": "that person's shoe/sandal"
+    }
+   ],
+   "note": "All 6 original errors were cascade from the parens fault (4 messages) and the take-off hyphenation fault (2 messages); the 3 person's warnings were an independent, separate fix. Re-checked: the corrected text carries zero error or warning messages — only one advisory 'suggest' about a redundant complementizer 'that' remains. The API's top-level status field still reports 'error' on this corrected text despite the empty message list; this is a known status-field quirk noted in the review skill ('status can read error on a sentence with no error or warning messages') and not a residual defect — verified by inspecting the full message list, which is empty of anything above 'suggest'.",
+   "original_errors": 6,
+   "original_warnings": 6,
+   "ref": "Ruth 4:7",
+   "suggested": "At that time the people [that lived in Israel] had a custom. [If one person allowed [another person to buy/redeem land]] [or if one person gave/transferred land to another person] that person take-off the shoe/sandal of that person. And that person gave that shoe/sandal to the other person. Then other people knew [that the other person owned that land].",
+   "suggested_status": "error"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "But I did not believe these reports until I come to this place and that I see these things. People did not tell me half of these things. You have much more wisdom and that you have much more wealth than the report that which I hear.",
+    "check_status": "error",
+    "collapsed_count": 40,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "queen-A"
+     },
+     {
+      "label": "warning",
+      "message": "'queen-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "queen-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "queen-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "queen-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'B' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "believe-B"
+     },
+     {
+      "label": "warning",
+      "message": "'believe-B' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "believe-B"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "believe-B"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "believe-B"
+     }
+    ],
+    "notes": [
+     "Changed 'Queen' to lowercase 'queen-A'.",
+     "Changed 'believe-A' to 'believe-B' as 'believe-A' is not in the ontology.",
+     "Used root forms 'come-A', 'see-A', 'tell-A', and 'hear-A' instead of past-tense forms.",
+     "Omitted 'with my own eyes' and 'even' to resolve checker errors.",
+     "Omitted 'Indeed' and split the second sentence into two separate sentences to avoid nested independent clauses.",
+     "Rewrote 'you have far exceeded... in wisdom and wealth' using 'have-A much more wisdom-A [and you have-A much more wealth-A]' to avoid the unrecognized comparative adjective 'wealthier' and the unrecognized verb 'are-A'."
+    ],
+    "phase_1": "But I(queen-A) did not believe-B these reports [until I(queen-A) come-A to this place] [and I(queen-A) see-A these things]. People did not tell-A me(queen-A) half-A of these things. You(Solomon-A) have-A much more wisdom-A [and you(Solomon-A) have-A much more wealth-A] than the report-A [which I(queen-A) hear-A]."
+   },
+   "changes": [
+    {
+     "now": "The report [that I(queen) heard]",
+     "reason": "Glued-bracket cascade (checker's own message: 'Missing a space before ['): an opening bracket flush against the preceding word gets read as part of that word, corrupting the clause boundary. Restoring the single space cleared all 5 downstream messages at once — the syntax error itself plus 2 false case-frame errors on 'say' (misread as governing the whole malformed token) and 2 on 'heard'/'said' further down the sentence.",
+     "was": "The report[that I(queen) heard]"
+    },
+    {
+     "now": "my(queen) eyes",
+     "reason": "Bare possessive 's inside a pronoun-referent paren is redundant and unrecognized by the ontology (checker:built-in:7) — the outer 'my' already carries the possession, so the referent itself doesn't need its own 's. Dropping it clears the 'not recognized' and ambiguous-part-of-speech warnings with an identical back-translation.",
+     "was": "my(queen's) eyes"
+    },
+    {
+     "now": "all of those things",
+     "reason": "checker:35 / P1 Checklist 0.17 — use 'all of' rather than bare 'all' before a determined (non-generic) noun. 'those things' is determined, so it takes 'all of'.",
+     "was": "all those things"
+    },
+    {
+     "now": "you(Solomon) are greater _adj",
+     "reason": "checker:built-in:8 — the checker cannot resolve the part of speech of a bare comparative adjective at the end of a clause with no following noun; tagging it '_adj' (as the checker itself suggests) resolves the ambiguity.",
+     "was": "you(Solomon) are greater"
+    }
+   ],
+   "note": "3 of the verse's 6 original errors (report[, and the say/heard cascade) came from the single glued-bracket typo; the queen's possessive and 'all of' fixes were independent. Re-checked clean: status ok, 0 errors and 0 warnings after also tagging 'greater' per the checker's own suggestion (that one was upgraded from a residual warning, not a starting error).",
+   "original_errors": 6,
+   "original_warnings": 4,
+   "ref": "1 Kings 10:7",
+   "suggested": "But I(queen) did not believe those things. So I(queen) came to you(Solomon) [so-that I(queen) could see those things with my(queen) eyes]. And now I(queen) believe all of those things! People said [that you(Solomon) were very wise]. But you(Solomon) are wiser. And people said [that you(Solomon) had much wealth]. But you(Solomon) have more wealth. The report [that I(queen) heard] said great things about you(Solomon). But you(Solomon) are greater _adj.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-12T07:55",
+ "systemic_note": "The AI-assist model's own first drafts (see ai_assist below for all 3 verses) systematically append a bare ontology sense letter (-A, -B, ...) to nearly every verb and several nouns without checking whether that sense exists, e.g. 'seeds-A', 'fall-A', 'redeemed-A', 'queen-A', 'believe-B'. Every one of these came back 'not recognized' / 'no sense found' / ambiguous-part-of-speech, cascading through the whole draft (40, 31, and 77 error/warning messages respectively on these 3 short verses, versus 0-6 in the hand-reviewed fixes). This looks like a systemic AI-assist behavior rather than a per-verse slip, and is fixable with a blanket post-process: strip any auto-appended sense letter that the ontology lookup doesn't confirm before presenting the draft, or validate each sensed word against /simplification_hints before finalizing."
+}

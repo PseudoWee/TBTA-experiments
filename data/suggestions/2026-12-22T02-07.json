@@ -1,0 +1,194 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Let (jussive) The LORD cause us to turn to the LORD so that we will walk in all of the LORD's ways and so that we will obey the commands, decrees, and regulations that the LORD commanded to our ancestors.",
+    "check_status": "error",
+    "collapsed_count": 6,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of turn-D. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "turn-D"
+     },
+     {
+      "label": "error",
+      "message": "Unexpected destination for turn-D. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "Yahweh"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 2 or 3",
+      "rule_id": "checker:built-in:5 - Check word complexity level of complex pairings",
+      "token": "regulations"
+     },
+     {
+      "label": "warning",
+      "message": "'regulations' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "regulations"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "regulations"
+     },
+     {
+      "label": "warning",
+      "message": "This use of 'command' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "commanded"
+     },
+     {
+      "label": "warning",
+      "message": "Unexpected destination for 'command'. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "commanded"
+     },
+     {
+      "label": "warning",
+      "message": "Unexpected destination for 'command'. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "fathers"
+     }
+    ],
+    "notes": [
+     "Replaced 'turn our hearts to him' with 'cause us to turn-D to Yahweh' to resolve the turn-C and heart errors.",
+     "Replaced 'so-C' with 'so-that'.",
+     "Used pairings 'laws/decrees', 'rules/regulations', and 'fathers/ancestors' to resolve level 2/3 word errors.",
+     "Replaced 'gave' with 'commanded' for laws.",
+     "Replaced all third-person pronouns with 'Yahweh' or 'Yahweh's'."
+    ],
+    "phase_1": "Yahweh (jussive) cause [us(Israelites) _incl to turn-D to Yahweh] [so-that we(Israelites) _incl will walk-B in all of Yahweh's ways] [and so-that we(Israelites) _incl will obey the commands, laws/decrees, and rules/regulations [that Yahweh commanded to our(Israelites') _incl fathers/ancestors]]."
+   },
+   "changes": [
+    {
+     "now": "(alternate-1)",
+     "reason": "token:syntax: '(alt)' is not a recognized clause notation; the checker lists (alternate-1), (alternate-2) and so on. Independent.",
+     "was": "(alt)"
+    },
+    {
+     "now": "things [that",
+     "reason": "token:syntax: a space is required before '['. Two independent errors. Fixing them lets the checker parse the relative clause, which exposed a hidden built-in:4 error on 'commandments'.",
+     "was": "things[that (2 sites)"
+    },
+    {
+     "now": "Yahweh's commands/commandments",
+     "reason": "checker:built-in:4: commandment is level 2. This error only appeared once the bracket spacing was fixed (it was masked, not cascade). Pairing it with 'commands' clears it.",
+     "was": "Yahweh's commandments"
+    },
+    {
+     "now": "our(people's) fathers/ancestors",
+     "reason": "checker:built-in:4: ancestor-A is level 2; the ontology suggests father/ancestor. Independent.",
+     "was": "our(people's) ancestors"
+    },
+    {
+     "now": "cause [us(people) to …]; Yahweh said",
+     "reason": "Not flagged by the checker, but the back-translation read 'cause our to love' and 'the LORD's said'. Object pronoun and typo fixed.",
+     "was": "cause [our(people) to …] (2 sites); Yahweh's said"
+    }
+   ],
+   "note": "All 4 original errors were independent. The syntax errors hid one more error (commandments), which is fixed too. Re-checked: ok.",
+   "original_errors": 4,
+   "ref": "1 Kings 8:58",
+   "suggested": "I(Solomon) pray-hope [that Yahweh will cause [us(people) to love Yahweh with all our(people's) hearts]]. (alternate-1) I(Solomon) pray-hope [that Yahweh will cause [us(people) to follow Yahweh completely]].  Then we(people) will live [just-like Yahweh wants [us(people) to live]].  We(people) will do all of the things [that Yahweh's commands/commandments and Yahweh's rules say].  We(people) will do all of the things [that Yahweh said with authority].  Yahweh said these things to our(people's) fathers/ancestors.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Then those people who search signs that are in the sky answered that king in the language named Aramaic. Those people who search signs that are in the sky said, \"king, live always! Tell that dream to your servants. And we will explain the meaning of that dream.\"",
+    "check_status": "error",
+    "collapsed_count": 2,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "Incorrect usage of search-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "search"
+     },
+     {
+      "label": "warning",
+      "message": "Incorrect usage of search-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "search"
+     },
+     {
+      "label": "error",
+      "message": "The first word of each sentence should be capitalized.",
+      "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+      "token": "king"
+     }
+    ],
+    "notes": [
+     "Translated 'astrologers' to 'people [who search signs-B [that are in the sky-B]]' using the ontology explication hint.",
+     "Used 'language named Aramaic' to avoid the English-specific 'Aramaic language' construction.",
+     "Used 'always' instead of 'forever' to ensure level 0/1 vocabulary.",
+     "Annotated all pronouns with their referents: you(king), your(king's), we(people).",
+     "Formatted the direct quote with proper complement clause brackets and imperative notations."
+    ],
+    "phase_1": "Then those people [who search signs-B [that are in the sky-B]] answered that king in the language named Aramaic. Those people [who search signs-B [that are in the sky-B]] said, [\"king, you(king) (imp) live always]! You(king) (imp) tell that dream to your(king's) servants. And we(people) will explain the meaning of that dream.\""
+   },
+   "changes": [
+    {
+     "now": "the men [who searched for signs-B [that are in the sky-B]] … Those men; we/us(men)",
+     "reason": "checker:built-in:4: astrologer-A is level 2 and the ontology gives no pairing, only the explication 'person [who searches signs-B [that are in the sky-B]]'. people/astrologers was tested and still failed. All 5 errors are the same word, so this is one fix; 'for' after 'searched' avoids a search-A case-frame warning.",
+     "was": "the astrologers (2 sites); we/us(astrologers)"
+    }
+   ],
+   "note": "All 5 errors came from the one unpaired word 'astrologers' (2 in the text, 3 in participant labels). Re-checked: ok, 0 warnings.",
+   "original_errors": 5,
+   "ref": "Daniel 2:4",
+   "suggested": "Then the men [who searched for signs-B [that are in the sky-B]] spoke to the king with the Aramaic language. Those men said to the king, [\"We(men) hope [that you(king) will live forever]]. [If you(king) will tell us(men) about the dream] then we(men) will tell you(king) about the meaning of the dream.\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "After Tamar left, Tamar take off Tamar's cloth that covered Tamar's face. And Tamar put on Tamar's clothes that a woman who had a husband who died wears again.",
+    "check_status": "ok",
+    "collapsed_count": 0,
+    "messages": [],
+    "notes": [
+     "Replaced 'she' and 'her' with 'Tamar' and 'Tamar's'.",
+     "Used base forms 'take-off' and 'put-on' to avoid inflecting hyphenated words.",
+     "Explicated 'veil' as 'cloth [that covered Tamar's face]'.",
+     "Explicated 'widow' as 'woman [who had a husband [who died]]' per ontology guidelines.",
+     "Split the coordinate clauses into two sentences to maintain simple clause structures."
+    ],
+    "phase_1": "[After Tamar left], Tamar take-off Tamar's cloth [that covered Tamar's face]. And Tamar put-on Tamar's clothes [that a woman [who had a husband [who died]] wears] again."
+   },
+   "changes": [
+    {
+     "now": "take-off",
+     "reason": "checker:27: 'off' must be hyphenated with the verb, and the verb is not inflected ('NOT took-off'; tense comes from the features). This clears the 'take' sense error and the 3 'off' warnings as a cascade.",
+     "was": "took off"
+    },
+    {
+     "now": "cloth",
+     "reason": "checker:built-in:4: veil is level 2 and has no ontology hint, so the simple word 'cloth' is used; the relative clause keeps the meaning.",
+     "was": "veil"
+    },
+    {
+     "now": "wore",
+     "reason": "checker:built-in:1: 'put on' fails put-A's case frame. 'wore' says the same thing without a phrasal verb.",
+     "was": "put on"
+    },
+    {
+     "now": "women [who had husbands [who died]]",
+     "reason": "checker:built-in:4: widow-A is level 2 with no pairing; this is the ontology's explication. 'whose husbands died' was tested and fails checker:36.",
+     "was": "widows"
+    }
+   ],
+   "note": "5 errors: 'took off' was 1 root with the 'take' sense error as cascade (and 3 cascade warnings); veil, put and widows were independent. Re-checked: ok. The AI-assist draft also passes, with 'put-on' hyphenated.",
+   "original_errors": 5,
+   "original_warnings": 3,
+   "ref": "Genesis 38:19",
+   "suggested": "[When Tamar returned to Tamar's house] Tamar take-off the cloth [that covered Tamar's face]. Then Tamar wore the clothes [that women [who had husbands [who died]] wear].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-22T02:07",
+ "systemic_note": "Missing space before '[' (token:syntax) can hide later errors: in 1 Kings 8:58 fixing 'things[that' exposed a level-2 'commandments'. Level-2 participant labels (we(astrologers)) count as separate built-in:4 errors, so one unpaired noun can produce 5 errors."
+}
