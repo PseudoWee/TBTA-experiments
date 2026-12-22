@@ -315,7 +315,7 @@ def build():
     ps = psalms_fragment(key)
     isa = isaiah_fragment(key)
     side = ('<aside class="side" aria-label="Books"><div class="t">Book</div>'
-            '<a href="#sos-ch1" data-book="sos">Song of Songs</a><a href="#ps-ch1" data-book="ps">Psalms</a><a href="#is-ch36" data-book="is">Isaiah</a></aside>')
+            '<a href="#sos-ch1" data-book="sos">Song of Songs</a><a href="#ps-ch1" data-book="ps">Psalms</a><a href="#is-ch36" data-book="is">Isaiah</a><div class="t">Review</div><a href="corrections.html">Suggested changes</a></aside>')
     foot = ('<footer id="scripture-credits"><div id="credits-body">Scripture text is loaded live from <a href="https://api.bible">API.Bible</a> and is not stored on this site. Copyright notices appear here once the text has loaded.</div></footer>')
     scripts = ('<script src="https://pkg.api.bible/fumsV3.min.js"></script>'
                '<script>window.fums=window.fums||function(){(window.fums.q=window.fums.q||[]).push(arguments)};</script>'

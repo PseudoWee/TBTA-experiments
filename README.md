@@ -27,6 +27,8 @@ tools/                   Standalone scripts the skills' instructions describe, k
   aggregate.py               Turn batch-check results into the run/suggestions JSON shapes
   build_run_doc.py           Assemble a "runs" collection document
   build_suggestions.py       Assemble a "suggestions" collection document
+  build_site.py              Build docs/index.html (Song of Songs, Psalms, Isaiah)
+  build_corrections.py       Build docs/corrections.html from data/suggestions/
   examples/                  Isolated before/after checks used to verify specific fixes
 
 data/                    Mirror of the dashboard's run data, plus one run's raw output as a worked example
@@ -38,6 +40,7 @@ data/                    Mirror of the dashboard's run data, plus one run's raw 
   corpus-sample/chunk_36.json  One 471-verse slice of the corpus (see "Corpus data" below)
 
 dashboard/index.html     Static snapshot of the live dashboard artifact (see below)
+docs/corrections.html    Suggested changes on GitHub Pages (rebuild with tools/build_corrections.py)
 docs/scheduled-task-prompt.md  The exact prompt the scheduled task runs every ~3 hours
 ```
 
@@ -70,7 +73,8 @@ worked example rather than a redundant copy of the whole corpus.
   embedded in it; point it at your own licensed copy of the docx.
 - **The NIV text quoted beside each correction.** The live dashboard's
   suggestions carry a `niv` field per verse; it is dropped from
-  `data/suggestions/` for the same reason.
+  `data/suggestions/` for the same reason. `docs/corrections.html` loads each
+  verse live from API.Bible instead, with its copyright notice and FUMS reporting.
 - **Full batch-check output** from the 12:18 run (`check_results.json`,
   ~18 MB of raw per-verse API responses) is summarized instead, via
   `per_verse_results.json` and `summary.json` — the aggregated shapes
