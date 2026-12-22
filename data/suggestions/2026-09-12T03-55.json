@@ -1,0 +1,301 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Then king Nebuchadnezzar command that that the important ruler, the officer, the ruler, the wise man that who give advice to king Nebuchadnezzar, the official that who keep money, the judge, the other judge, and all of the other official that who rule the region must come in order to celebrate the image that king Nebuchadnezzar make.",
+    "check_status": "warning",
+    "collapsed_count": 57,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "king-A"
+     },
+     {
+      "label": "warning",
+      "message": "'king-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "king-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "king-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "king-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "command-A"
+     },
+     {
+      "label": "warning",
+      "message": "'command-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "command-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "command-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "command-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'King' with 'king-A' to match the ontology.",
+     "Replaced 'satraps', 'prefects', and 'governors' with 'important-A ruler-A', 'officer-A', and 'ruler-A' respectively to use level 0/1 terms.",
+     "Replaced 'advisers' with 'wise-A man-A [who-A give-A advice-A to-B king-A Nebuchadnezzar]'.",
+     "Replaced 'treasurers' with 'official-A [who-A keep-A money-A]'.",
+     "Replaced 'magistrates' with 'other judge-A'.",
+     "Replaced 'provincial officials' with 'official-A [who-A rule-A the region-A]' because 'province' is level 2.",
+     "Replaced 'dedicate' with 'celebrate-A' and 'statue' with 'image-A'.",
+     "Replaced 'set-up' with 'make-A' and corrected the verb form of 'ruled-A' to 'rule-A'."
+    ],
+    "phase_1": "Then king-A Nebuchadnezzar command-A [that the important-A ruler-A, the officer-A, the ruler-A, the wise-A man-A [who-A give-A advice-A to-B king-A Nebuchadnezzar], the official-A [who-A keep-A money-A], the judge-A, the other judge-A, and all of the other official-A [who-A rule-A the region-A] must come-A [in order to celebrate-A the image-A [king-A Nebuchadnezzar make-A]]]."
+   },
+   "changes": [
+    {
+     "now": "all of the princes / all of the rulers / ... (\"all of\" throughout)",
+     "reason": "checker:35 (P1 Checklist 0.17) — 'all of' is required before a determined, non-generic Noun. All six instances used a bare 'all the X', firing the same rule six times; one rule, six tokens.",
+     "was": "all the princes / all the rulers / all the captains / all the officials / all the lawyers / all the people (6x)"
+    },
+    {
+     "now": "sons/princes of the king",
+     "reason": "checker:built-in:4 — 'prince' is level 2. /simplification_hints gives the structure-specific explication 'son of the king of X'; here there's no 'of X', so the plain pairing 'sons/princes of the king' was used and confirmed to validate.",
+     "was": "princes"
+    },
+    {
+     "now": "leaders/captains",
+     "reason": "checker:built-in:4 — 'captain' is level 2. /simplification_hints gives the pairing 'leader' (simple word first: 'leader/captain').",
+     "was": "captains"
+    },
+    {
+     "now": "model/statue",
+     "reason": "checker:built-in:4 — 'statue' is level 2. /simplification_hints gives 'model' as the pairing partner.",
+     "was": "statue"
+    },
+    {
+     "now": "king Nebuchadnezzar",
+     "reason": "checker:built-in:7 — capitalized 'King' used as a title mid-sentence is not itself a recognized ontology Noun (only the lowercase common noun is); lowercasing it while keeping 'Nebuchadnezzar' capitalized clears the 'not recognized' warning with an identical back-translation. Not needed at the very start of a sentence, where capitalization is separately required by rule 0.1/built-in:0.",
+     "was": "King Nebuchadnezzar (mid-sentence)"
+    }
+   ],
+   "note": "None of the 9 original errors were cascade from each other — they were 6 independent 'all of' instances plus 3 independent level-2/3 word instances (princes, captains, statue), each firing its own rule on its own token. The pre-existing 'King' warning (not counted in the original error tally, since it was a warning) was cleared as a bonus in the same pass. Re-checking the full corrected verse returns status: ok with zero messages of any kind.",
+   "original_errors": 9,
+   "original_warnings": 1,
+   "ref": "Daniel 3:2",
+   "suggested": "Then king Nebuchadnezzar called all of the sons/princes of the king, all of the rulers, and all of the leaders/captains. Nebuchadnezzar also called all of the officials, all of the lawyers, and all of the people [that collect taxes]. Nebuchadnezzar wanted [these people to see the model/statue [that Nebuchadnezzar had made]].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "And you must obey the thing that which the LORD, who is your God, command. You must live according to the law that which the LORD command. And you must obey the decree of the LORD, the command of the LORD, the law of the LORD, and the requirement of the LORD that just as Moses write those law in the book of the law of Moses so that you will succeed when you do all thing and at each place that where you go.",
+    "check_status": "error",
+    "collapsed_count": 52,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "obey-A"
+     },
+     {
+      "label": "warning",
+      "message": "'obey-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "obey-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "obey-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "obey-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "thing-A"
+     },
+     {
+      "label": "warning",
+      "message": "'thing-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "thing-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "thing-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "thing-A"
+     }
+    ],
+    "notes": [
+     "Removed the invalid '(imp)' marker and used 'must' to represent the imperative.",
+     "Replaced 'requires-A' with 'command-A' and used the base form.",
+     "Translated the metaphorical 'walk in his ways' to 'live-A according-to the law-A [which Yahweh command-A]' to avoid unrecognized senses and prepositions.",
+     "Replaced third-person possessives like 'his(Yahweh's)' with 'of Yahweh' to comply with TBTA pronoun and possessive rules.",
+     "Converted all plural nouns (decrees, commands, laws, requirements) to their singular base forms (decree-A, command-A, law-A, requirement-A).",
+     "Changed 'wrote-A' to the base form 'write-A'.",
+     "Lowercased 'Book-A' and 'Law-A' to 'book-A' and 'law-A'.",
+     "Replaced 'prosper-A' with 'succeed-A' and 'everything' with 'all thing-A'.",
+     "Replaced 'to-which' with 'where' to avoid unrecognized relative pronouns."
+    ],
+    "phase_1": "And you(Israelites) must obey-A the thing-A [which Yahweh [who is your(Israelites) God] command-A]. You(Israelites) must live-A according-to the law-A [which Yahweh command-A]. And you(Israelites) must obey-A the decree-A of Yahweh, the command-A of Yahweh, the law-A of Yahweh, and the requirement-A of Yahweh [just as Moses write-A those law-A in the book-A of the law-A of Moses] [so-that you(Israelites) will succeed-A [when you(Israelites) do-A all thing-A] and at each place [where you(Israelites) go-A]]."
+   },
+   "changes": [
+    {
+     "now": "all of the things / all of the places",
+     "reason": "checker:35 (P1 Checklist 0.17) — 'all of' is required before a determined Noun; 4 separate tokens, one rule.",
+     "was": "all the things (x3) / all the places"
+    },
+    {
+     "now": "Yahweh [ / things [ (x2) / places [",
+     "reason": "token:syntax — 'Missing a space before ['. This was the root cause of most of the case-frame errors on 'do' and 'at': the glued bracket made the checker misparse the clause boundary. Fixing the three glued brackets alone (together with the 'all of' fixes) cleared every case-frame error on 'do' and the 'at' error on its own, with no change to either verb — a textbook glued-bracket cascade.",
+     "was": "Yahweh[ / things[ (x2) / places["
+    },
+    {
+     "now": "the laws of Yahweh say",
+     "reason": "checker:built-in:7 — a bare possessive 's' on a proper noun ('Yahweh's') is never recognized by the ontology lookup, which then poisons the surrounding clause's diagnostics. Rewording as 'the laws of Yahweh' keeps the same meaning and clears the warning.",
+     "was": "Yahweh's laws say"
+    },
+    {
+     "now": "your(Solomon) God",
+     "reason": "checker:built-in:7 — the same possessive-'s' gap applies inside a pronoun-referent paren; the 's' is redundant there (the referent's only job is to disambiguate 'you'), so dropping it clears the warning with an identical back-translation.",
+     "was": "your(Solomon's) God"
+    }
+   ],
+   "note": "Cascade: the 4 case-frame messages on 'do' ('Incorrect usage of do-A', 'cannot be used with a predicate Adjective', 'cannot be used with a different-participant patient clause' x2) and the 'at' case-frame error were all cascade from the three glued brackets and the 'all'/'all of' errors garbling the clause parse — fixing the brackets and 'all of' cleared all five with no change to 'do' or 'at' themselves. Independent fixes: the two possessive-'s' rewordings. Residual: one warning remains on the first clause ('do all of the things [that Yahweh ... tells [you to do]]') — 'Incorrect usage of do-A' — most likely a genuine case-frame nuance from 'do' taking a relative clause with a null object referring back to 'things'; isolating the other two 'do' clauses confirmed they check clean, so this residual is specific to that one nested construction and was left as an honest residual rather than force-fitted.",
+   "original_errors": 11,
+   "original_warnings": 12,
+   "ref": "1 Kings 2:3",
+   "suggested": "You(Solomon) (imp) do all of the things [that Yahweh [who is your(Solomon) God] tells [you(Solomon) to do]].  You(Solomon) (imp) live [just-like Yahweh wants [you(Solomon) to live]].  You(Solomon) (imp) do all of the things [that the laws of Yahweh say].  And You(Solomon) (imp) do all of the things [that are in the law of Moses].  Then you(Solomon) will always succeed.  At all of the places [that you(Solomon) go to] you(Solomon) will succeed.",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Laban said, \"You whom the LORD blessed, come (imp). Why are you standing outside here? I prepared the house and a place for the camel A-s.\"",
+    "check_status": "error",
+    "collapsed_count": 24,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "said-A"
+     },
+     {
+      "label": "warning",
+      "message": "'said-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "said-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "said-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "said-A"
+     },
+     {
+      "label": "error",
+      "message": "Missing bracket before an opening quote",
+      "rule_id": "checker:19 - Expect a [ before a quote",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "blessed-A"
+     },
+     {
+      "label": "warning",
+      "message": "'blessed-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "blessed-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "blessed-A"
+     }
+    ],
+    "notes": [
+     "Changed 'said' to 'said-A' to match the ontology and resolve the clause-splitting error.",
+     "Changed 'blessed' to 'blessed-A' (level 1).",
+     "Removed auxiliary 'have' and changed 'prepared-B' to 'prepared-A'.",
+     "Changed 'outside' to 'outside-A' and 'camels' to 'camel-A-s' to use valid ontology senses."
+    ],
+    "phase_1": "Laban said-A, \"You(servant) [whom Yahweh blessed-A], come-A (imp). Why are you(servant) standing-A outside-A here-A? I(Laban) prepared-A the house-A and a place-A for the camel-A-s.\""
+   },
+   "changes": [
+    {
+     "now": "a room [that you(servant) may stay in] / a place [that your(servant) animal/camels may stay in]",
+     "reason": "checker:32 — 'where' is not a legal relativizer; P1 Checklist rule 0.8 requires the 'that ... <adposition>' form with the preposition moved to the end of the clause.",
+     "was": "a room [where you(servant) may stay] / a place [where your(servant's) camels may stay] (x2)"
+    },
+    {
+     "now": "God did many good things for you(servant)",
+     "reason": "checker:built-in:4 — 'blessed' is level 2. /simplification_hints (sense B, God/Yahweh blessing X) gives the explication 'does (many) good things for X'; the plain, unsuffixed 'good things' form was the one that validated (an ontology-suggested 'good-A' sense tag did not exist and errored).",
+     "was": "God blessed you(servant) much"
+    },
+    {
+     "now": "animal/camels",
+     "reason": "checker:built-in:4 — 'camel' is level 2; /simplification_hints says to pair with 'animal' in most cases (simple word first: 'animal/camel').",
+     "was": "camels"
+    },
+    {
+     "now": "our(Laban) house / your(servant) animal/camels",
+     "reason": "checker:built-in:7 — the possessive 's' inside a pronoun-referent paren is never recognized by the ontology lookup and is redundant there; dropping it backtranslates identically and clears the warning.",
+     "was": "our(Laban's) house / your(servant's) camels"
+    },
+    {
+     "now": "[... may stay in]. And we(Laban) also have",
+     "reason": "checker:built-in:0 — a stray period inside the first relative clause made 'and' the first word of a new sentence, which then has to be capitalized.",
+     "was": "[... may stay.] and we(Laban) also have"
+    }
+   ],
+   "note": "Cascade: all four 'have' case-frame errors (two per clause: 'does not match any sense' and 'cannot be used with a different-participant patient clause') were cascade from the two malformed 'where' relatives — fixing the relativizer cleared all four with no change to 'have' itself, the same pattern documented for Genesis 36:43. Independent fixes: the 'blessed' explication, the 'camel' pairing, the two possessive-'s' drops, and the capitalization. Residual: one warning remains on 'outside' ('ambiguous part of speech') — both suggested tags were tried and rejected (`_adv` still leaves 'outside' unrecognized as an adverb; `_adp` introduces a new case-frame error), so it was left untagged as a genuine residual rather than force-fitted.",
+   "original_errors": 11,
+   "original_warnings": 8,
+   "ref": "Genesis 24:31",
+   "suggested": "Laban said, [\"You(servant) (imp) come into our(Laban) house]. You(servant) (imp) do not  stand outside. I(Laban) know [that God did many good things for you(servant)]. We(Laban) have a room [that you(servant) may stay in]. And we(Laban) also have a place [that your(servant) animal/camels may stay in]\".",
+   "suggested_status": "warning"
+  }
+ ],
+ "date": "2026-09-12T03:55",
+ "systemic_note": "318 of this run's 657 built-in:7 'not recognized' messages (roughly half) are a bare possessive 's' on a noun — proper (Yahweh's, God's, Jesus's, David's, Paul's, Solomon's, Laban's) or common (people's, person's, servant's, king's, man's). It is fixable corpus-wide by a simple rule rather than case-by-case judgment: drop the 's inside a pronoun-referent paren (it's redundant there), or reword with 'of X' everywhere else. See this run's skill note and the Changelog's Ontology & structure tab."
+}

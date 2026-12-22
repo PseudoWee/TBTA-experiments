@@ -1,0 +1,164 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Midday passed. And those prophets of Baal continued to prophesy frantically until the time that priests give the sacrifice in the evening. But no person responded. No person answered. And no person paid attention.",
+    "check_status": "error",
+    "collapsed_count": 13,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'Midday' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Midday"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Midday"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Midday"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'pass' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "passed"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "prophets"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "prophesy"
+     },
+     {
+      "label": "warning",
+      "message": "'frantically' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "frantically"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "frantically"
+     }
+    ],
+    "notes": [
+     "Replaced 'they' and 'their' with 'those prophets of Baal' for clarity.",
+     "Converted 'evening sacrifice' to a relative clause 'the sacrifice [that priests give in the evening]' using 'give' instead of 'offer' per Rule 0.50.",
+     "Used 'no person' instead of 'no one' to avoid indefinite pronouns.",
+     "Hyphenated 'paid-attention' as a multi-word concept."
+    ],
+    "phase_1": "Midday passed. And those prophets of Baal continued to prophesy frantically until the time [that priests give the sacrifice in the evening]. But no person responded. No person answered. And no person paid-attention."
+   },
+   "changes": [
+    {
+     "now": "people [who ... / time [that ...",
+     "reason": "token:syntax — 'Missing a space before [.' A '[' typed flush against the preceding word is read as part of that word, corrupting the clause boundary. Two occurrences, one row.",
+     "was": "people[who ... / time[that ..."
+    },
+    {
+     "now": "Those men/prophets (x3)",
+     "reason": "checker:built-in:4 — 'prophet' is level 2, so the bare word can't stand outside a pairing/explication/complex alternate (handbook rule 0.2). 'men/prophets' is the standard pairing once the group has already been described in-clause ('the people [who tell messages of Baal to people]').",
+     "was": "Those prophets ... (x3: 'those prophets', 'those prophets', 'those prophets')"
+    },
+    {
+     "now": "the gift/sacrifice",
+     "reason": "checker:built-in:4 — 'sacrifice' (Noun) is level 2; pairs with 'gift' or 'animal' per the ontology's simplification hint.",
+     "was": "the sacrifice"
+    },
+    {
+     "now": "no answer _noun",
+     "reason": "checker:built-in:8 — ambiguous part of speech on 'answer'. Tagging it _noun clears the warning AND the 'be' case-frame error ('This use of be does not match any sense') that was cascading from it — the false 'was' error disappears with no change to 'was' itself.",
+     "was": "no answer"
+    },
+    {
+     "now": "In the afternoon",
+     "reason": "checker:built-in:0 — first word of sentence must be capitalized. This fault was NOT in the original error list; it only surfaced after the glued-bracket fix above was applied. The glued bracket had been corrupting the parser's sentence boundaries badly enough that it never got far enough to flag the capitalization issue in the first place — fixing the mechanical bracket fault unmasked a second, independent mechanical fault.",
+     "was": "in the afternoon"
+    }
+   ],
+   "note": "Of the original 6 messages, only the 'be'/was case-frame error was true cascade (from the 'answer' POS warning) — the two glued brackets, the 3 'prophets' occurrences, and the 'sacrifice' word are each independent faults. The capitalization fix was not visible in the original check result at all; it was unmasked by fixing the glued bracket first. No residual warnings remain — status is clean ok.",
+   "original_errors": 5,
+   "original_warnings": 1,
+   "ref": "1 Kings 18:29",
+   "suggested": "In the afternoon the people [who tell messages of Baal to people] continued to shout. Those men/prophets did this thing until the time [that the priests offered the gift/sacrifice to God in the evening]. But there was no answer _noun. No god answered the prayers of those men/prophets. No god did a thing because of the actions of those men/prophets.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "After those apostles returned, those apostles told Jesus about the things that those apostles did. Then Jesus took those apostles with Jesus. And those apostles went alone to a town that was named Bethsaida.",
+    "check_status": "warning",
+    "collapsed_count": 1,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "alone"
+     }
+    ],
+    "notes": [
+     "Replaced 'apostles' with the pairing 'representatives/apostles' to resolve the level 2/3 ontology error.",
+     "Replaced 'privately' with 'alone' to resolve the level 2/3 ontology error.",
+     "Replaced third-person pronouns with their referents ('those representatives/apostles', 'Jesus').",
+     "Structured 'what they had done' as a relative clause '[that those representatives/apostles did]'.",
+     "Structured 'called Bethsaida' as '[that was named Bethsaida]'."
+    ],
+    "phase_1": "[After those representatives/apostles returned], those representatives/apostles told Jesus about the things [that those representatives/apostles did]. Then Jesus took those representatives/apostles with Jesus. And those representatives/apostles went alone to a town [that was named Bethsaida]."
+   },
+   "changes": [
+    {
+     "now": "those men (x5)",
+     "reason": "checker:built-in:4 — 'apostle' is level 3 and can't stand bare. The ontology guidance for apostle-A explicitly notes 'people have been using \"men\" in Acts for the 12 apostles'; since this verse is pure reference-back to a group already called apostles earlier in the chapter, the short referring token is appropriate rather than re-explicating in every verse.",
+     "was": "the apostles (x5)"
+    },
+    {
+     "now": "all of the things",
+     "reason": "checker:37 — 'Use all of, unless the modified Noun is generic.' 'the things [that those men had done]' is a determined, relativized noun, not generic, so it takes 'all of'.",
+     "was": "all the things"
+    }
+   ],
+   "note": "No cascade here — the 5 'apostles' flags and the 1 'all of' flag are independent, mechanical fixes. Status is clean ok with zero residual messages.",
+   "original_errors": 5,
+   "original_warnings": 0,
+   "ref": "Luke 9:10",
+   "suggested": "[When those men returned to Jesus] those men told Jesus about all of the things [that those men had done]. Then Jesus and those men went to a town named Bethsaida [so that Jesus and those men could rest].",
+   "suggested_status": "ok"
+  },
+  {
+   "changes": [
+    {
+     "now": "the gift/sacrifice",
+     "reason": "checker:built-in:4 — 'sacrifice' (Noun) is level 2; pairs with 'gift' or 'animal' per the ontology's simplification hint.",
+     "was": "the sacrifice"
+    },
+    {
+     "now": "will take-away the meat",
+     "reason": "checker:25 — 'away' must be hyphenated with the Verb (take-away), and the verb must stay uninflected on the hyphenated side. Hyphenating this one word cleared 3 other messages as a side effect (cascade): the false 'this use of take does not match any sense' error (the checker had been evaluating bare 'take', not 'take-away', against the wrong theta grid), plus both of 'away's own 'not recognized'/'ambiguous part of speech' flags, which only existed because 'away' was being parsed as a separate unrecognized word instead of part of the verb.",
+     "was": "will take away the meat"
+    }
+   ],
+   "note": "Of the original 6 messages, 4 were a single cascade from the missing hyphen on 'take-away'; only 'sacrifice' and the hyphenation itself were independent root causes. Status is clean ok with zero residual messages.",
+   "original_errors": 3,
+   "original_warnings": 3,
+   "ref": "1 Samuel 2:16",
+   "suggested": "Perhaps the man [who was giving the gift/sacrifice to Yahweh] might say, [\"You(servant) (imp) let [me(man) burn the fat]]. Then you(servant) may take all of the meat [that you(servant) want].\" Then the servant said, [\"No]. You(man) (imp) give the meat to me(servant) now. [If you(man) do not give the meat to me(servant)] I(servant) will take-away the meat from you(man).\"",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-04T02:38",
+ "systemic_note": "Glued brackets (a '[' typed with no preceding space, e.g. 'people[who') showed up independently in 3 of this run's 200 verses (1 Kings 4:10, 1 Kings 10:27, 1 Kings 18:29) and reliably corrupt sentence/clause parsing, producing cascaded case-frame and capitalization errors that have nothing to do with word choice. This is purely mechanical and could be caught corpus-wide with a regex pass that flags any '[' not preceded by whitespace, a line start, or another bracket."
+}

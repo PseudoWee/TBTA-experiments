@@ -1,0 +1,151 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Take a pot. And put one omer of manna in that pot. Then place that pot in front of the LORD so that your descendants who will live in the future will preserve that manna.",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "jar"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "jar"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "jar"
+     }
+    ],
+    "notes": [
+     "Paired 'jar' with 'pot' to resolve the level 2 word error.",
+     "Paired 'descendants' with 'children' to resolve the level 2 word error.",
+     "Replaced 'keep' with 'preserve' to avoid ontology sense mismatch and corrected the bracket nesting so that the noun phrase is not bracketed."
+    ],
+    "phase_1": "You(Aaron) (imp) take a jar/pot. And you(Aaron) (imp) put one omer of manna in that jar/pot. Then you(Aaron) (imp) place that jar/pot in-front-of Yahweh [so-that your(Aaron's) children/descendants [who will live in the future] will preserve that manna]."
+   },
+   "changes": [
+    {
+     "now": "the place [that we(Israelites) honor/worship Yahweh in]",
+     "reason": "checker:32/34 — 'where' cannot be used as a relativizer; rewrite as 'that ... <adposition>' with the preposition stranded at the end of the clause (phase1-encoding-review playbook, 'where/when as a relativizer').",
+     "was": "the place [where we(Israelites) worship Yahweh]"
+    },
+    {
+     "now": "container/jar",
+     "reason": "rule 0.2 / checker:built-in:4 — 'jar' is a level-2 ontology word and cannot stand bare; /simplification_hints gives the pairing 'container or pot', so 'container/jar' (simple word first) satisfies rule 0.2.",
+     "was": "jar (bare, 3 occurrences)"
+    },
+    {
+     "now": "honor/worship",
+     "reason": "rule 0.2 / checker:built-in:4 — 'worship' is level 2; /simplification_hints lists the pairing options honor//praise//thank//love//serve, and 'honor' fits this context (worshiping Yahweh at a place of worship).",
+     "was": "worship (bare)"
+    },
+    {
+     "now": "people/descendants",
+     "reason": "rule 0.2 / checker:built-in:4 — 'descendants' is level 2; /simplification_hints gives person//son//child as pairing options, used here in the plural as 'people/descendants' for 'our descendants' generically.",
+     "was": "descendants (bare)"
+    },
+    {
+     "now": "2 liters",
+     "reason": "checker:built-in:7 — the Adjective 'two' is not recognized by the ontology lookup in this numeral+unit construction; the numeral form '2' resolves cleanly (confirmed: 'two liters' warns, '2 liters' is silent).",
+     "was": "two liters"
+    }
+   ],
+   "note": "This verse is a clean example of the documented 'where'-as-relativizer cascade: the single 'where' fault was absorbing the checker's attention and had NOT induced false case-frame errors on 'put' in this particular verse (no put-A errors were present even before the fix, unlike the Joshua 4:5/Luke 5:18 cases in the playbook) — so all 7 errors and 4 warnings here were independent faults (1 relativizer + 3x2/3-word level errors across 3 words with repeats + 1 numeral-recognition warning), not a cascade collapsing into fewer root causes. Re-checked clean at status: ok with zero residual messages.",
+   "original_errors": 7,
+   "original_warnings": 4,
+   "ref": "Exodus 16:33",
+   "suggested": "So Moses said to Aaron, [\"You(Aaron) (imp) get a container/jar]. And you(Aaron) (imp) put 2 liters of manna into that container/jar. Then you(Aaron) (imp) put that container/jar in the place [that we(Israelites) honor/worship Yahweh in]. We(Israelites) will keep that container/jar in that place [so that our(Israelites’) people/descendants could see this bread].\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "After all of the water that was in the container which was made <<by a person>> from the skin of an animal was no longer in that container, Hagar put Ishmael under one of those bushes.",
+    "check_status": "warning",
+    "collapsed_count": 3,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'no-longer' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "no-longer"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "no-longer"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "no-longer"
+     }
+    ],
+    "notes": [
+     "Replaced 'she(Hagar)' with 'Hagar' to avoid third-person pronoun notation.",
+     "Replaced 'the boy(Ishmael)' with 'Ishmael' to avoid unrecognized pronoun error.",
+     "Replaced 'was finished' with 'was no-longer in that container' to avoid invalid use of 'finish' without another verb.",
+     "Used 'made-A' with the explicit agent 'by a person _implicitActiveAgent' to satisfy the passive agent requirement."
+    ],
+    "phase_1": "[After all of the water [that was in the container [which was made-A by a person _implicitActiveAgent from the skin of an animal]] was no-longer in that container], Hagar put Ishmael under one of those bushes."
+   },
+   "changes": [
+    {
+     "now": "all of the water",
+     "reason": "checker:37 (P1 Checklist 0.17) — 'Use all of, unless the modified Noun is generic.' 'water' here is a specific, determined referent (the water in the skin), not a generic mass use, so 'all of' is required.",
+     "was": "all the water"
+    }
+   ],
+   "note": "Single, independent mechanical fix — the most common rule in the corpus (built-in top rule every calibration run). No cascade and no residual warnings after the fix.",
+   "original_errors": 1,
+   "original_warnings": 0,
+   "ref": "Genesis 21:15",
+   "suggested": "[After Hagar and Ishmael drank all of the water] Hagar put Hagar's son under a big bush.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Wisdom is the most important thing. Therefore, get wisdom. Although you must give all of the things that you have in order to get understanding, get understanding.",
+    "check_status": "ok",
+    "collapsed_count": 0,
+    "messages": [],
+    "notes": [
+     "Paired 'understanding' with 'knowledge' to resolve the level 0/1 ontology constraint.",
+     "Used 'in-order-to' to clearly mark the purpose clause.",
+     "Added explicit 'you(people)' subject for the imperatives with the (imp) notation."
+    ],
+    "phase_1": "Wisdom is the most important thing. Therefore, you(people) (imp) get wisdom. [Although you(people) must give all of the things [that you(people) have] [in-order-to get knowledge/understanding]], you(people) (imp) get knowledge/understanding."
+   },
+   "changes": [
+    {
+     "now": "all of the things [that you(Solomon) have]",
+     "reason": "checker:37 (P1 Checklist 0.17) — 'things' is a determined, non-generic noun here (the specific things Solomon has), so 'all of' is required rather than bare 'all'.",
+     "was": "all the things [that you(Solomon) have]"
+    },
+    {
+     "now": "learn-how [to understand things _implicit]",
+     "reason": "checker:built-in:1 — none of 'learn's ontology senses (A/B/C) take a bare bracketed infinitival complement; the checker explicitly flags it as 'cannot be used with a same-participant patient clause' and suggests '[in-order-to...]'/'[so-that...]', but isolation testing showed even 'in-order-to' still fails this verb's case frame — only the distinct sense 'learn-how', which does take a Patient-proposition bracket complement, validates clean with the same meaning.",
+     "was": "learn [to understand things _implicit]"
+    }
+   ],
+   "note": "Two independent fixes, not a cascade: isolating 'learn [to...]' alone (with no 'all of' present) still failed identically, confirming the verb-sense gap is a separate, genuine fault from the 'all of' rule rather than downstream of it. Both verified individually before combining.",
+   "original_errors": 4,
+   "original_warnings": 0,
+   "ref": "Proverbs 4:7",
+   "suggested": "Wisdom is the most important characteristic [(implicit-situational) that you(Solomon) should have]. So you(Solomon) (imp) get wisdom. [Even-if you(Solomon) need [to pay all of the things [that you(Solomon) have]]] you(Solomon) (imp) learn-how [to understand things _implicit].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-11-28T09:00",
+ "systemic_note": "The level-2/3 bare-word rule (checker:built-in:4) and the 'all of' rule (checker:37) remain the two most mechanical, highest-volume fixes in this sample (62 and 10 error messages respectively) — both are look-up-and-substitute fixes with no judgment call once the ontology pairing is known, and both are strong candidates for a pre-pass/regex sweep before manual review, as already noted in prior runs."
+}

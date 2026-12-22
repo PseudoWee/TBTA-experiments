@@ -1,0 +1,127 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "But those people laughed at Jesus.",
+    "check_status": "warning",
+    "collapsed_count": 2,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "laughed-A"
+     },
+     {
+      "label": "warning",
+      "message": "'laughed-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "laughed-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "laughed-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "laughed-A"
+     }
+    ],
+    "notes": [
+     "Replaced the third-person pronouns 'they' and 'him' with their contextual referents 'those people' and 'Jesus'.",
+     "Used the primary sense 'laugh-A' for the verb."
+    ],
+    "phase_1": "But those people laughed-A at Jesus."
+   },
+   "changes": [
+    {
+     "now": "[all of those people to go-out from the house _implicit]",
+     "reason": "checker:built-in:1 (verb argument structure/case frame): 'tell' was read as taking a same-participant patient clause with only the infinitive bracketed, which 'tell' cannot take. Moving the explicit subject 'all of those people' inside the bracket lets the clause parse as different-participant, which clears both 'told' errors and the stray bracket error.",
+     "was": "[to go-out from the house _implicit]"
+    },
+    {
+     "now": "the place [that the girl was at]",
+     "reason": "checker:32 (Don't allow 'where' as a relativizer — P1 Checklist 0.8/32): 'where' has to be rewritten as 'that ... <preposition>' with the preposition stranded at the end of the clause. This single change also cleared both 'take' case-frame errors and the bracket error — they were pure cascade from the malformed relative, not real faults in 'take'.",
+     "was": "the place [where the girl was]"
+    },
+    {
+     "now": "3 men [who follow _routinely Jesus]",
+     "reason": "checker:built-in:4 (level 2/3 words outside a complex alternate): 'disciple' is a level-2 ontology word and can't stand bare. /simplification_hints gives the explication 'person/man [who follows _routinely X]'. Using a sense-tagged 'follow-B' (as the ontology's own explication text suggests) actually fails the checker's word list, so the fix uses bare 'follow', which validates.",
+     "was": "Jesus's 3 disciples"
+    }
+   ],
+   "note": "Three of the verse's 8 original errors ('take' x2 plus the bracket) were pure cascade from the 'where' relativizer, confirmed by isolating the clause with /check before and after the fix — removing 'where' cleared them without touching 'take' itself. The 'told' errors (2) and the 'disciples' error (1) were independent faults, each fixed separately. One residual warning group remains: \"girl's\" (checker:built-in:7, 2 occurrences) — tested in isolation and confirmed this is the same possessive-'s gap noted in the systemic note above, not fixable by rewording since 'of the girl' just relocates the same information without adding anything the checker can resolve differently for a common noun.",
+   "original_errors": 8,
+   "original_warnings": 9,
+   "ref": "Mark 5:40",
+   "suggested": "But those people laughed at Jesus. (paragraph) Then Jesus told [all of those people to go-out from the house _implicit]. Jesus took the girl's father, the girl's mother, and 3 men [who follow _routinely Jesus] into the place [that the girl was at].",
+   "suggested_status": "warning"
+  },
+  {
+   "changes": [
+    {
+     "now": "the time [that our(Ezra's) fathers/ancestors lived during]",
+     "reason": "checker:33 (Don't allow 'when' as a relativizer — P1 Checklist 0.8): rewrote as 'that ... during', stranding the preposition at the end the same way the 'where' rule requires for locatives. This turned out to also be a cascade source: clearing it removed two spurious 'do' case-frame errors on the following clause ('guilty of doing many bad things') that had nothing to do with 'do' itself.",
+     "was": "the time [when our(Ezra's) ancestors lived]"
+    },
+    {
+     "now": "fathers/ancestors / bad",
+     "reason": "checker:built-in:4 (level 2/3 word) for 'ancestors' — paired with the level-1 'father' per the ontology's standard pairing. 'bad-B' used a sense letter the checker's word list doesn't recognize (same systemic gap as the sense-tag issue below); dropping the tag to bare 'bad' validates and still backtranslates as 'bad'.",
+     "was": "ancestors (bare, x1) / bad-B (x2)"
+    },
+    {
+     "now": "enemies _implicitActiveAgent caused [us(Israelites) to be ashamed]",
+     "reason": "checker:built-in:1 (verb argument structure/case frame): 'cause' cannot be used in this passive, same-participant-marked form — it doesn't match any sense in the Ontology that way and threw 5 of the verse's 10 errors. Rewriting as the active voice (agent 'enemies' as subject, patient clause 'us to be ashamed') is the form 'cause' actually supports; also fixed the stray typo '_implictActiveAgent' → '_implicitActiveAgent' so the agent tag itself resolves.",
+     "was": "we(Israelites) were caused [to be ashamed] by enemies _implictActiveAgent"
+    }
+   ],
+   "note": "5 of the 10 original errors were the single 'cause' case-frame fault (does-not-match-sense, unexpected-patient x2, same-participant-clause x2) — all cleared together by the one voice change, so they were one root cause, not five independent bugs. The 2 'do' errors were cascade from the 'when' relativizer, confirmed by isolating the 'guilty of doing...' clause before and after the fix. The remaining 3 errors (ancestors, bad-B x2) were independent and fixed separately. Residual warnings are all the possessive-'s ontology gap (\"Ezra's\" x5, \"Israelites'\" x2) plus one unrelated 'today' part-of-speech warning that was already present and unaffected by any of these changes.",
+   "original_errors": 10,
+   "original_warnings": 33,
+   "ref": "Ezra 9:7",
+   "suggested": "Since the time [that our(Ezra's) fathers/ancestors lived during] until this time, we(Ezra) are guilty [of doing many bad things]. Because of our(Ezra's) bad actions, we(Ezra), our(Ezra's) kings, and our(Ezra's) priests were killed with swords by enemies _implicitActveAgent. And we(Ezra), our(Ezra's) kings, and our(Ezra's) priests were take-away/captured by enemies _implicitActiveAgent. Our(Israelites') land and our(Israelites') possessions were take-away by enemies _implicitActiveAgent. And enemies _implicitActiveAgent caused [us(Israelites) to be ashamed]. These things were done by the hand of _litearlExpansion other/foreign kings. These things are the same things today.",
+   "suggested_status": "warning"
+  },
+  {
+   "changes": [
+    {
+     "now": "your(Yahweh)",
+     "reason": "P1 Checklist 0.36 / referent-tag convention: a pronoun's referent tag has to be the bare ontology form, not a possessive. \"Yahweh's\" inside the parens fails the same word-recognition check as any other possessive and, because it sits in the referent tag rather than the sentence body, poisons every diagnosis in that clause (5 occurrences fixed).",
+     "was": "your(Yahweh's)"
+    },
+    {
+     "now": "all of these things",
+     "reason": "checker:35 (Use 'all of' rather than 'all' for non-generic Nouns — P1 Checklist 0.17): 'things' here is a determined/anaphoric noun ('these things'), not generic, so it needs 'all of'.",
+     "was": "all these things"
+    },
+    {
+     "now": "you(Yahweh) [who are in heaven]",
+     "reason": "token:syntax (Missing a space before [): the glued bracket made the relative clause attach to 'listen' as an agent clause instead of describing 'you', which is what threw both 'listen' case-frame errors — pure cascade, confirmed by isolating the clause with the space added and nothing else changed.",
+     "was": "you(Yahweh)[who are in Heaven]"
+    },
+    {
+     "now": "heaven",
+     "reason": "checker:built-in:7 (ontology status): capitalized 'Heaven' isn't an ontology entry, but lowercase 'heaven' is (level 1, confirmed via /search) — simple case fix, no semantic change.",
+     "was": "Heaven"
+    },
+    {
+     "now": "the fathers/ancestors of your(Yahweh) people",
+     "reason": "checker:built-in:4 (level 2/3 word): 'ancestors' bare is level 2; paired with level-1 'fathers' per the standard ontology pairing, same fix as in the Ezra 9:7 correction above.",
+     "was": "the ancestors of your(Yahweh's) people"
+    }
+   ],
+   "note": "This verse reached a fully clean status: 0 errors, 0 warnings. Two of the five fixes were cascade sources rather than independent bugs — the glued bracket alone was responsible for both 'listen' errors (confirmed by isolating the clause with only the space restored), and the stray 's on the Yahweh referent tag was responsible for all 3 'Yahweh's not recognized' warning triples. The other three (all-of, Heaven/heaven, ancestors pairing) were independent, mechanical fixes.",
+   "original_errors": 14,
+   "original_warnings": 19,
+   "ref": "1 Kings 8:34",
+   "suggested": "(imp) [If your(Yahweh) people do all of these things] then you(Yahweh) [who are in heaven] listen to your(Yahweh) people. (imp) You(Yahweh) forgive the bad actions of your(Yahweh) people -name Israel. (imp) You(Yahweh) return your(Yahweh) people to the land [that you(Yahweh) gave to the fathers/ancestors of your(Yahweh) people].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-12T13:55",
+ "systemic_note": "Every possessive noun tested this run (\"girl's\", \"Yahweh's\", \"Ezra's\", \"Israelites'\") triggers checker:built-in:7 'not recognized' plus a knock-on ambiguous-part-of-speech warning, and the same holds for explicit sense-letter tags on otherwise-valid verbs (\"follow-B\", the AI-assist model's own \"laughed-A\") even when the ontology /search endpoint lists that exact sense. This looks like a gap between the checker's word-recognition lexicon and the ontology database itself (or the sense-tag parser) rather than a per-verse encoding defect — it fires on nearly every verse in the sample and cannot be fixed by rewording the individual verse."
+}

@@ -1,0 +1,718 @@
+{
+ "clean": 64,
+ "coverage": {
+  "chunk": "chunk_04",
+  "chunk_checked_this_round": 200,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 6257,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-09-23T03:12",
+ "n": 200,
+ "seed": 20260923231800,
+ "status_counts": {
+  "error": 101,
+  "ok": 57,
+  "warning": 42
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 123
+   },
+   "count": 123,
+   "rule": "checker:built-in:8 - Check for words with ambiguous parts of speech"
+  },
+  {
+   "by_label": {
+    "error": 75,
+    "warning": 30
+   },
+   "count": 105,
+   "rule": "checker:built-in:1 - Check Verb argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 1,
+    "warning": 93
+   },
+   "count": 94,
+   "rule": "checker:built-in:7 - Check ontology status"
+  },
+  {
+   "by_label": {
+    "error": 66,
+    "warning": 0
+   },
+   "count": 66,
+   "rule": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 12
+   },
+   "count": 20,
+   "rule": "checker:built-in:2 - Check argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 16,
+    "warning": 0
+   },
+   "count": 16,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 14
+   },
+   "count": 14,
+   "rule": "checker:built-in:6 - Warn user if the word's complexity is ambiguous"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 10
+   },
+   "count": 10,
+   "rule": "checker:built-in:3 - Check if a Verb has no theta grid information"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 8
+   },
+   "count": 8,
+   "rule": "checker:48 - Don't allow negatives with 'purpose' adverbial clauses"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 0
+   },
+   "count": 8,
+   "rule": "checker:35 - Use 'all of' rather than 'all' for non-generic Nouns"
+  },
+  {
+   "by_label": {
+    "error": 6,
+    "warning": 0
+   },
+   "count": 6,
+   "rule": "checker:5 - Flag two verbs within the same sentence"
+  },
+  {
+   "by_label": {
+    "error": 5,
+    "warning": 0
+   },
+   "count": 5,
+   "rule": "checker:built-in:0 - Check capitalization for first word in a sentence or quote"
+  }
+ ],
+ "total_errors": 195,
+ "total_warnings": 297,
+ "transport_errors": 0,
+ "verses_with_errors": 91,
+ "verses_with_warnings": 97,
+ "worst": [
+  {
+   "bt": "People who are from a foreign country might come from a land[ that is far away from this place because people who are from a foreign country have heard about you. (alt) People who are from a foreign country might come from a land[ that is far away from this place because people who are from a foreign country have heard about your name. And people who are not your people -name Israel.",
+   "enc": "People [who are from a foreign country] might come from a land[that is far-away-from this place] [because people [who are from a foreign country] have heard about you(Yahweh)].  (alt) People [who are from a foreign country] might come from a land[that is far-away-from this place] [because people [who are from a foreign country] have heard about your(Yahweh's) name].  And people [who are not your(Yahweh's) people -name Israel].",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "foreign"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "token": "land["
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "foreign"
+    },
+    {
+     "label": "error",
+     "message": "Cannot have multiple verbs in the same clause (have and hear). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+     "rule_id": "checker:5 - Flag two verbs within the same sentence",
+     "token": "heard"
+    },
+    {
+     "label": "error",
+     "message": "This clause notation is not recognized.",
+     "rule_id": "token:syntax",
+     "token": "(alt)"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "foreign"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "token": "land["
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "foreign"
+    }
+   ],
+   "ref": "1 Kings 8:41",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "And the tree grew taller. The tree also became stronger. The tree grew very tall. All the people who live on the earth were able to see this tree.",
+   "enc": "And the tree grew taller. The tree also became stronger. The tree grew very tall. All the people [who live on the earth] were able [to see this tree].",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'grow' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "grew"
+    },
+    {
+     "label": "error",
+     "message": "'grow' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "grew"
+    },
+    {
+     "label": "error",
+     "message": "'grow' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "taller"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'grow' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "grew"
+    },
+    {
+     "label": "error",
+     "message": "'grow' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "grew"
+    },
+    {
+     "label": "error",
+     "message": "'grow' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "tall"
+    },
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:35 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "token": "of"
+    }
+   ],
+   "ref": "Daniel 4:11",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "(paragraph) (complex) I pray hope that our Father named God and the Lord named Jesus Christ will give grace and peace to you. (simple) I pray that our Father named God and the Lord named Jesus Christ will be gracious to you and that our Father named God and the Lord named Jesus Christ will give peace to you.",
+   "enc": "_paragraph (complex) I(Paul) pray-hope [our(Paul's) Father named God and the Lord-B named Jesus Christ will give grace and peace to you(friends)]. (simple) I(Paul) pray [our(Paul's) Father named God and the Lord-B named Jesus Christ will be kind/gracious to you(friends)] [and our(Paul's) Father named God and the Lord-B named Jesus Christ will give peace to you(friends)].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "God"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "God"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "give"
+    }
+   ],
+   "ref": "1 Corinthians 1:3",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "But many people saw Jesus and those apostles leaving. And those people recognized Jesus and those apostles. Those people ran from all the towns <<that were in that region to the place that Jesus was going to>>. And those people arrived at that place before Jesus and those apostles arrived <<at that place>>.",
+   "enc": "But many people saw [Jesus and those men/apostles leaving]. And those people recognized Jesus and those men/apostles. Those people ran from all the towns [(implicit-situational) that were in that region] to the place _implicit [that Jesus was going to]. And those people arrived at that place [before Jesus and those men/apostles arrived at that place _implicit].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:35 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of arrive-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "arrived"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected patient for arrive-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "place"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of arrive-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "arrived"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected patient for arrive-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "place"
+    }
+   ],
+   "ref": "Mark 6:33",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Then Pilate said to these people, \"that You brought this man to me. And you said that that this man caused the people to do bad things. Listen to me. While you were with us, I talked to this man and other people. I wanted to find out whether this man broke a law. I do not think that that this man broke any of the laws that you say that this man broke.",
+   "enc": "Then Pilate said to these people, \"[You(people) brought this man to me(Pilate)]. And you(people) said [that this man caused [the people to do bad things]]. You(people) (imp) listen to me(Pilate). [While you(people) were with us(Pilate)] I(Pilate) talked to this man and other people.  I(Pilate) wanted [to find out [whether this man broke a law]]. I(Pilate) do not think [that this man broke any of the laws [that you(people) say [this man broke]]].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Missing bracket before an opening quote",
+     "rule_id": "checker:19 - Expect a [ before a quote",
+     "token": "["
+    },
+    {
+     "label": "warning",
+     "message": "'out' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "out"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "out"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "out"
+    },
+    {
+     "label": "warning",
+     "message": "The Adposition 'whether' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "whether"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'break' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "broke"
+    },
+    {
+     "label": "error",
+     "message": "'break' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "broke"
+    },
+    {
+     "label": "error",
+     "message": "'break' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "any"
+    }
+   ],
+   "ref": "Luke 23:14",
+   "status": "error",
+   "warnings": 4
+  },
+  {
+   "bt": "(paragraph) Elijah said to Elisha, \"You please (imp) stay at this place. For the LORD has sent <<only>> me to Bethel <<named the town>> \". (literal) But Elisha replied, \"I will not leave you is true just like that the LORD is alive and you are alive is true \". (dynamic) But Elisha replied, \"I swear that I will not leave you. (dynamic) You know that this thing is true because you know that the LORD is alive and that you are alive \". So Elijah and Elisha went to Bethel.",
+   "enc": "_paragraph Elijah said to Elisha, [\" You(Elisha) please (imp) stay at this place]. For Yahweh has sent only _implicit me(Elijah) to Bethel named the town _implicitexplainName\". (literal) But Elisha replied, [\" [I(Elisha) will not leave you(Elijah)] is-V true [just-like [Yahweh is alive] [and you(Elijah) are alive] is-V true]\"]. (dynamic) But Elisha replied, [\" I(Elisha) promise/swear [I(Elisha) will not leave you(Elijah)]]. (dynamic) You(Elijah) know [this thing is true [because you(Elijah) know [Yahweh is alive] [and you(Elijah) are alive]]]\". So Elijah and Elisha went to Bethel.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "please"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "For"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'send' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "sent"
+    },
+    {
+     "label": "error",
+     "message": "'send' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "sent"
+    },
+    {
+     "label": "error",
+     "message": "'send' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "town"
+    },
+    {
+     "label": "error",
+     "message": "be-V cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of be-V. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "is-V"
+    }
+   ],
+   "ref": "2 Kings 2:2",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "Hiram put bronze pomegranates in two horizontal lines on the chains so that those pomegranates would cover the tops of the pillars. Hiram did this thing to the tops of both pillars.",
+   "enc": "Hiram put bronze pomegranates in two horizontal lines on the chains [so-that those pomegranates would cover the tops of the pillars]. Hiram did this thing to the tops of both pillars.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "bronze"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "pomegranates"
+    },
+    {
+     "label": "warning",
+     "message": "The Adjective 'two' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "two"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "pomegranates"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "pillars"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "pillars"
+    }
+   ],
+   "ref": "1 Kings 7:18",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "But I tell you that that a man who divorces a woman causes that woman to do adultery <<later>>. But a man who divorce a woman who <<already>> did adultery does not cause that woman to do adultery. And a man who marries a woman whom a man divorce does adultery.",
+   "enc": "But I(Jesus) tell you(people) [that a man [who divorces a woman] causes [that woman to do adultery later _implicit]]. But a man [who leaves/divorce a woman [who already _implicit did adultery]] does not cause [that woman to do adultery]. And a man [who marries a woman [whom a man left/divorce]] does adultery.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "divorces"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "adultery"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "later"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "adultery"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "adultery"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "adultery"
+    }
+   ],
+   "ref": "Matthew 5:32",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "(literal) When the <<second>> letter arrived, those leaders of Samaria took the king's sons. (dynamic) When the <<second>> letter arrived, the leaders of Samaria cut off the king's sons' heads. And the leaders killed all of the king's 70 sons. And the leaders put the heads of the king's sons into baskets. Then the leaders sent the king's sons' heads to Jehu that who was in Jezreel.",
+   "enc": "(literal) [When the second _implicit letter arrived], those leaders of Samaria took the king's sons. (dynamic) [When the second _implicit letter arrived], the leaders of Samaria cut-off the king's sons' heads. And the leaders killed all of the king's 70 sons. And the leaders put the heads of the king's sons into-B baskets. Then the leaders sent the king's sons' heads to Jehu [who was in Jezreel].",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'send' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "sent"
+    },
+    {
+     "label": "error",
+     "message": "'send' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "sent"
+    },
+    {
+     "label": "warning",
+     "message": "'Jehu' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Jehu"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "Jehu"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "Jehu"
+    },
+    {
+     "label": "error",
+     "message": "'send' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'be' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "was"
+    }
+   ],
+   "ref": "2 Kings 10:7",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "But God will throw away all evil people just like farmers throw away thorns. People are not able to pick up thorns with people's hands.",
+   "enc": "But God will throw-away all evil people [just like farmers throw-away thorns].  People are not able [to pick up thorns with people's hands].",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "farmers"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "thorns"
+    },
+    {
+     "label": "error",
+     "message": "'up' must be hyphenated with the Verb (i.e. pick-up). DO NOT inflect the Verb (e.g. NOT picked-up).",
+     "rule_id": "checker:28 - Check for unhyphenated Verbs with 'up'",
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "'up' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "up"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "token": "thorns"
+    }
+   ],
+   "ref": "2 Samuel 23:6",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "(title) Christ gave Christ to God 1 times for all of time. (paragraph) The Law is only a shadow of the good things that will happen. That Law is not actually those things. The Law requires people to give the same sacrifices to God at each year repeatedly. For this reason the Law never is able to cause the people that worship God to become perfect <<by giving sacrifices>>.",
+   "enc": "(title) Christ gave Christ to God 1 times for all of time. _paragraph The law-B/Law is-X only a shadow of the good things [that will happen]. That law-B/Law is not actually those things. The law-B/Law orders/requires [people to give the same gifts/sacrifices to God at each year repeatedly]. For-B this reason the law-B/Law never is able [to cause [the people [that serve/worship God] to become perfect [by (implicit-situational) giving gifts/sacrifices]]].",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "gave"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "gave"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "times"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of be-X. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "token": "is-X"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "only"
+    },
+    {
+     "label": "warning",
+     "message": "This is being interpreted as a relative clause. If it's supposed to be a complement clause, remove the 'that'.",
+     "rule_id": "checker:built-in:9 - Check for a relative clause that might supposed to be a complement clause",
+     "token": "that"
+    }
+   ],
+   "ref": "Hebrews 10:1",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "Previously the LORD commanded Joshua to give some of Judah's land to Caleb. Caleb was the son of Jephunneh. So Joshua obeyed the LORD. Joshua gave the town named Kiriath Arba to Caleb. People also called that town Hebron. (Arba was the father of Anak.)",
+   "enc": "Previously Yahweh commanded [Joshua to give some of Judah's land to Caleb].  Caleb was the son of Jephunneh. So Joshua obeyed Yahweh. Joshua gave the town named Kiriath-Arba to Caleb.  People also called that town Hebron. (Arba was the father of Anak.)",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "token": "named"
+    },
+    {
+     "label": "error",
+     "message": "Missing a closing parenthesis.",
+     "rule_id": "token:syntax",
+     "token": "(Arba"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "token": "was"
+    },
+    {
+     "label": "error",
+     "message": "Missing an opening parenthesis.",
+     "rule_id": "token:syntax",
+     "token": ".)"
+    },
+    {
+     "label": "error",
+     "message": "Each verse must end in a period (or ? and !).",
+     "rule_id": "clause:syntax",
+     "token": "."
+    }
+   ],
+   "ref": "Joshua 15:13",
+   "status": "error",
+   "warnings": 1
+  }
+ ]
+}

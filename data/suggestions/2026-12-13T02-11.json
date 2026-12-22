@@ -1,0 +1,249 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "(begin-poetry) Let (jussive) God curse the anger of Simeon and Levi, which is very fierce, and the fury of Simeon and Levi, which is very cruel. I (primary) will scatter the descendants of Simeon and Levi among the other descendants of Jacob. And I (primary) will scatter those descendants among the other people of Israel. (end-poetry)",
+    "check_status": "error",
+    "collapsed_count": 6,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "curse"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "fierce"
+     },
+     {
+      "label": "warning",
+      "message": "'fury' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "fury"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "fury"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "fury"
+     },
+     {
+      "label": "warning",
+      "message": "The adposition should be repeated before 'Levi' to coordinate with the preceding noun.",
+      "rule_id": "checker:17 - Repeat the adposition before a coordinated noun",
+      "token": "Levi"
+     }
+    ],
+    "notes": [
+     "Replaced the third-person pronoun 'their' with 'of Simeon and Levi' to comply with Rule 0.1.",
+     "Replaced 'descendants' with the approved ontology pairing 'children/descendants'.",
+     "Replaced the unrecognized verb 'disperse' with 'scatter'.",
+     "Resolved the parenthesis parsing errors by removing the invalid third-person pronoun referent syntax."
+    ],
+    "phase_1": "(begin-poetry) God (jussive) curse the anger of Simeon and Levi [which is very fierce] and the fury of Simeon and Levi [which is very cruel]. I(Jacob) (primary) will scatter the children/descendants of Simeon and Levi among the other children/descendants of Jacob. And I(Jacob) (primary) will scatter those children/descendants among the other people of Israel. (end-poetry)"
+   },
+   "changes": [
+    {
+     "now": "punish/curse",
+     "reason": "checker:built-in:4 / P1 Checklist rule 0.2: level 2/3 words may only appear in a pairing, an explication, or a (complex) alternate. 'curse' is level 2; the ontology's curse-B sense (\"God/Yahweh/Jesus causes bad things to happen to Y\") lists 'punish' or 'harm' as the pairing partner. Verified both 'punish/curse' and 'harm/curse' clear the error; chose 'punish/curse' as the closer match to a judicial/punitive curse.",
+     "was": "curse (bare, 2 occurrences)"
+    },
+    {
+     "now": "sons/descendants",
+     "reason": "Same rule 0.2; descendant-A is level 2. Paired with 'son' per the complex-terms reference's repeat-offender table for 'descendant'.",
+     "was": "descendants (bare, 2 occurrences)"
+    },
+    {
+     "now": "to walk [without having a purpose]",
+     "reason": "Same rule 0.2; wander-A is level 2 with no recorded pairing, only the ontology's own explication, \"walk [without having a purpose]\".",
+     "was": "to wander"
+    }
+   ],
+   "note": "All three fixes are independent corrections for the same rule (0.2, level-2/3 words used bare) on three different words -- none is a cascade of another. Open item, not fixed here: the corpus's pre-existing encoding addresses the whole verse to 'you(Simeon)' alone, but the NIV's 'their anger'/'their fury' (Genesis 49:5-7 is Jacob's joint blessing on Simeon and Levi) refers to both brothers -- the AI-assist draft for this verse independently also catches this and encodes 'the anger of Simeon and Levi'. That's a structural question about which participant(s) the verse addresses, not a rule violation, so it's flagged rather than changed in this pass.",
+   "original_errors": 5,
+   "ref": "Genesis 49:7",
+   "suggested": "God will punish/curse you(Simeon) [because you(Simeon) are violent]. God will punish/curse you(Simeon) [because you(Simeon) are cruel]. God will scatter your(Simeon's) sons/descendants among Jacob's tribes. God will cause [your(Simeon's) sons/descendants to walk [without having a purpose] among Israel's people].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Gideon replied, \"Sir, if the LORD is with us, why has all of this happened to us? Where are all of his wonders that our ancestors told us about at the time that those ancestors said, \"(rhetorical) Did not the LORD bring us out of Egypt? (statement) The LORD brought us out of Egypt.\"? But now the LORD has abandoned us. And the LORD has put us into the power of the Midianite people.\"",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'C' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "this-C"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     },
+     {
+      "label": "error",
+      "message": "Third person pronouns should be replaced with the Noun they represent, e.g., Paul (instead of his).",
+      "rule_id": "pronoun:built-in:1 - Tag valid pronoun referents and check for invalid ones",
+      "token": "his"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening bracket somewhere in the following sentence.",
+      "rule_id": "clause:syntax",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening bracket somewhere in the following sentence.",
+      "rule_id": "clause:syntax",
+      "token": "["
+     }
+    ],
+    "notes": [
+     "Replaced 'our fathers' with 'our(Israelites') ancestors' to clarify the referent and avoid gender-exclusive language.",
+     "Replaced 'they' with 'those ancestors' to avoid third-person pronouns.",
+     "Formatted the rhetorical question 'Did not the LORD bring us up out of Egypt?' with (rhetorical) and (statement) tags.",
+     "Used 'at the time [that...]' to translate the temporal 'when' clause.",
+     "Translated 'hand of Midian' as 'hand/power of the Midianite-people' to resolve the metaphor and specify the people group.",
+     "Split the final coordinate clause into two independent sentences to ensure one verb per clause."
+    ],
+    "phase_1": "Gideon replied, [\"Sir, [if the LORD is with us(Israelites)], why has all of this-C happened to us(Israelites)? Where are all of his(LORD's) wonders [that our(Israelites') ancestors told us(Israelites) about] [at the time [that those ancestors said, [\"(rhetorical) Did not the LORD bring us(Israelites) out-of Egypt? (statement) The LORD brought us(Israelites) out-of Egypt.\"]]]? But now the LORD has abandoned us(Israelites). And the LORD has put us(Israelites) into the hand/power of the Midianite-people.\"]"
+   },
+   "changes": [
+    {
+     "now": "all of these bad",
+     "reason": "checker:37, P1 Checklist 0.17/handbook rule 0.18: use 'all of' before a determined or possessed Noun unless it's generic or mass; 'things' here is a specific determined noun, not generic.",
+     "was": "all these bad"
+    },
+    {
+     "now": "the great/wonderful things",
+     "reason": "checker:built-in:4 / rule 0.2: 'wonderful' is level 2 (wonderful-A); paired with level-0/1 'great' per the complex-terms reference.",
+     "was": "the wonderful things (2 occurrences)"
+    },
+    {
+     "now": "us(Gideon) _exclusive, [\" (rhetorical)...  and  ...Egypt?\"], [\" (statement)...",
+     "reason": "checker:22, \"Expect a , before a quote_begin clause\": a quoted-speech clause's opening bracket must be preceded by a comma; added before both quote-begin brackets.",
+     "was": "us(Gideon) _exclusive [\" (rhetorical)...  and  ...Egypt?\"] [\" (statement)..."
+    }
+   ],
+   "note": "These three fixes are independent of each other -- no cascade relationship. One residual warning remains: 'please' triggers checker:built-in:8 (ambiguous part of speech). Tried both the '_adv' and '_interj' sense tags per the review skill's 'tag it, don't dismiss it' guidance; neither cleared the warning, so this is a judgment-call residual to revisit, not confirmed-unfixable.",
+   "original_errors": 5,
+   "original_warnings": 1,
+   "ref": "Judges 6:13",
+   "suggested": "Gideon replied, [\"My(Gideon's) master/lord, please [if Yahweh is with us(Gideon) _exclusive] why did all of these bad _implicit things happen to us(Gideon) _exclusive?] (rhetorical) Where are the great/wonderful things [that our(Gideon's) fathers/ancestors told us(Gideon) about]? (statement) The great/wonderful things [that our(Gideon's) fathers/ancestors told us(Gideon) about] are not at this place. And our(Gideon's) fathers/ancestors told us(Gideon) _exclusive, [\" (rhetorical) Did Yahweh brings us(Gideon) from Egypt?\"], [\" (statement) Yahweh brought us(Gideon) from Egypt\"]. But Yahweh left/abandoned us(Gideon) _exclusive. (literal) And Yahweh put us(Gideon) into the hands of the Midianites. (dynamic) And Yahweh allowed [the Midianites to defeat us(Gideon) _exclusive].",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "The lowest floor measured five cubits wide. And the middle floor measured 6 cubits wide. And the third floor measured 7 cubits wide. Solomon made shelves on all sides of the outer part of the building so that <<a person>> would not put the beams of the floors into the walls of the building.",
+    "check_status": "error",
+    "collapsed_count": 16,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of make-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "made-A"
+     },
+     {
+      "label": "warning",
+      "message": "'shelves' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "shelves"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "shelves"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "shelves"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "beams"
+     }
+    ],
+    "notes": [
+     "Replaced 'five', 'six', 'seven' with digits '5', '6', '7' to avoid unrecognized adjective warnings.",
+     "Replaced 'was' with 'measured-A' to avoid invalid 'be' verb senses.",
+     "Replaced 'He' with 'Solomon'.",
+     "Replaced 'around the outside of the temple' with 'on all sides of the outer-A part-A of the temple-A/building' to resolve unrecognized words and incorrect preposition usage.",
+     "Converted the passive 'nothing would be inserted' to active 'a person _implicitActiveAgent would not put-A the beams of the floors' to avoid the unrecognized word 'inserted' and the banned word 'any'."
+    ],
+    "phase_1": "The lowest floor-A measured-A 5 cubits wide-A. And the middle floor-A measured-A 6 cubits wide-A. And the third floor-A measured-A 7 cubits wide-A. Solomon made-A shelves on all sides of the outer-A part-A of the temple-A/building [so-C that a person _implicitActiveAgent would not put-A the beams of the floors into the walls of the temple-A/building]."
+   },
+   "changes": [
+    {
+     "now": "rooms [ / beams [ (space restored)",
+     "reason": "token:syntax, \"Missing a space before [\": an opening bracket glued to the preceding word is read as part of that word, corrupting the clause boundary -- a documented cascade source (phase1-encoding-review's 'Glued bracket' section), not a semantic fault.",
+     "was": "rooms[ (x3), beams[ (x1) -- glued opening brackets"
+    },
+    {
+     "now": "pole/beams",
+     "reason": "checker:built-in:4 / rule 0.2: beam-A is level 2; paired with level-0/1 'pole' per the complex-terms reference.",
+     "was": "beams (bare)"
+    },
+    {
+     "now": "supports / support",
+     "reason": "checker:built-in:7: 'hold-up' is not an ontology entry at all (not a level issue -- genuinely absent). The ontology's support-B sense (\"hold something up\", e.g. \"those beams support the roof\") is level 1 and fits this meaning exactly.",
+     "was": "hold-up (x2)"
+    },
+    {
+     "now": "In",
+     "reason": "checker:built-in:0: the first word of every sentence must be capitalized.",
+     "was": "in (sentence-initial, lowercase, in the footnote)"
+    },
+    {
+     "now": "temple-A",
+     "reason": "checker:built-in:6: 'temple' has multiple ontology senses with ambiguous complexity, so the sense must be tagged explicitly.",
+     "was": "temple (bare)"
+    }
+   ],
+   "note": "Two messages survive every fix attempted and trace to a single word: 'ledge' has no ontology entry under any name and no recorded pairing or explication (confirmed live against /simplification_hints, which returned nothing). Its 'not recognized' status poisons the case-frame check on the following 'be' verb ('was') and makes the checker misparse the adjective 'flat' as a noun head -- both effects are the documented behavior of an unrecognized word inside a clause, not independent faults. This is a genuine ontology gap (fixing it means adding 'ledge' to the ontology, outside the scope of an encoding change), so it's left as residual rather than re-worded around. A minor checker:17 warning also remains on the footnote's repeated cubit measurements ('these distances are 5 cubits wide, 6 cubits wide, and 7 cubits wide') -- cosmetic, left as acceptable residual.",
+   "original_errors": 7,
+   "original_warnings": 5,
+   "ref": "1 Kings 6:6",
+   "suggested": "The rooms [that were on the first floor] were 230 centimeters wide. The rooms [that were on the second floor] were 275 centimeters wide. And the rooms [that were on the third floor] were 320 centimeters wide. The walls of the high rooms were thinner than the walls of the low rooms. So a flat ledge was at the top of each low wall. The flat ledge supports the pole/beams [that support the floor]. So the pole/beams were not in the temple-A walls. (footnote) In Hebrew, these distances are 5 cubits wide, 6 cubits wide, and 7 cubits wide.",
+   "suggested_status": "error"
+  }
+ ],
+ "date": "2026-12-13T02:11",
+ "systemic_note": "The glued-bracket cascade (missing space before '[') showed up twice more in this slice (1 Kings 6:6, plus 1 Kings 8:64 in the same sample) on top of its usual rank in the top-12 rule list (token:syntax, 21 messages) -- it's mechanical and a simple pre-pass regex for '\\w\\[' / '\\]\\w' insertions before any semantic review would likely clear a chunk of the token:syntax and cascaded case-frame errors corpus-wide."
+}

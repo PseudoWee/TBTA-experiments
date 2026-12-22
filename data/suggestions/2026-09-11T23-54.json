@@ -1,0 +1,228 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "But after that I die just like my ancestor A-plural died, carry me from Egypt. And bury me at the place that people buried my ancestor A-plural at.\" Joseph said, \"that I will do the thing that you say.\"",
+    "check_status": "error",
+    "collapsed_count": 13,
+    "messages": [
+     {
+      "label": "error",
+      "message": "This use of 'after' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "after"
+     },
+     {
+      "label": "error",
+      "message": "carry-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "'ancestor-A-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "ancestor-A-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "ancestor-A-plural"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of die-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "died-A"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of carry-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "carry-A"
+     },
+     {
+      "label": "warning",
+      "message": "Incorrect usage of bury-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "buried-A"
+     },
+     {
+      "label": "warning",
+      "message": "'ancestor-A-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "ancestor-A-plural"
+     }
+    ],
+    "notes": [
+     "Replaced 'when' with 'after' and bracketed the subordinate clause to avoid multiple verbs in the main clause.",
+     "Replaced 'rest with my fathers' with 'die-A [just-like my(Jacob's) ancestor-A-plural died-A]'.",
+     "Replaced 'ancestors' with 'ancestor-A-plural'.",
+     "Replaced 'out-of' with 'from'.",
+     "Replaced 'where they are buried' with 'at the place [that people buried-A my(Jacob's) ancestor-A-plural at]'.",
+     "Replaced 'what you say' with 'the thing [that you(Jacob) say-A]'.",
+     "Corrected direct speech punctuation to use the standard '\"[...]\"' format."
+    ],
+    "phase_1": "But after [I(Jacob) die-A [just-like my(Jacob's) ancestor-A-plural died-A]], you(Joseph) (imp) carry-A me(Jacob) from Egypt. And you(Joseph) (imp) bury-A me(Jacob) at the place [that people buried-A my(Jacob's) ancestor-A-plural at].\" Joseph said, \"[I(Joseph) will do-A the thing [that you(Jacob) say-A]].\""
+   },
+   "changes": [
+    {
+     "now": "in the place [that people buried the bodies of my(Jacob's) ancestors in]",
+     "reason": "checker:32 forbids 'where' as a relativizer; the P1 Checklist requires 'the place [that...]', with the locative preposition ('in') moved to the end of the clause instead of staying attached to 'where'.",
+     "was": "in the place [where people buried the bodies of my(Jacob's) ancestors]"
+    },
+    {
+     "now": "all of the things",
+     "reason": "checker:35 (P1 Checklist 0.17) — 'all' must be written as 'all of' when the modified noun is not generic.",
+     "was": "all the things"
+    }
+   ],
+   "note": "Both fixes are independent of each other, and of the one residual error. 'ancestors' still gets flagged as a level 2/3 word (checker:built-in:4), and 'commanded'/'do' still draw ontology-sense warnings (checker:built-in:1) — these are word-complexity/ontology gaps that would need a specific defining-vocabulary substitute or Ontology sense tag to resolve, which isn't determinable from the checker's message alone, so they were left unfixed rather than guessed at.",
+   "original_errors": 3,
+   "original_warnings": 3,
+   "ref": "Genesis 47:30",
+   "suggested": "You(Joseph) (imp) promise me(Jacob) [that [after I(Jacob) die] you(Joseph) will carry my(Jacob's) body from Egypt to Canaan]. Then you(Joseph) (imp) bury my(Jacob's) body in the place [that people buried the bodies of my(Jacob's) ancestors in].\"  Joseph said, [\"I(Joseph)  will do all of the things [that you(Jacob) commanded [me(Joseph) to do]]].\"",
+   "suggested_status": "error"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "(The people plural of Benjamin heard that that the people plural of Israel had gone to Mizpah._ And the people plural of Israel said, \"tell us that how this very bad thing happened.\"",
+    "check_status": "error",
+    "collapsed_count": 11,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "(The"
+     },
+     {
+      "label": "error",
+      "message": "The first word of each sentence should be capitalized.",
+      "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+      "token": "people-plural"
+     },
+     {
+      "label": "warning",
+      "message": "'people-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "people-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "people-plural"
+     },
+     {
+      "label": "warning",
+      "message": "'people-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "people-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "people-plural"
+     },
+     {
+      "label": "error",
+      "message": ". must be followed by a space or punctuation.",
+      "rule_id": "token:syntax",
+      "token": "._"
+     },
+     {
+      "label": "warning",
+      "message": "'And' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "And"
+     }
+    ],
+    "notes": [
+     "Changed 'Benjamites' to 'people-plural of Benjamin' and 'Israelites' to 'people-plural of Israel' to use recognized TBTA terms.",
+     "Changed 'heard' to 'heard-B' because it refers to receiving news/information rather than perceiving sound.",
+     "Replaced 'Then' with 'And' because 'Then' is not a recognized conjunction in this context.",
+     "Removed the nested brackets around the direct speech and the parenthetical 'us(Israelites)' to simplify the clause structure and avoid parsing errors."
+    ],
+    "phase_1": "(The people-plural of Benjamin heard-B [that the people-plural of Israel had gone-A to Mizpah]._ And the people-plural of Israel said-A, \"You(plural) (imp) tell-A us [how this very bad thing happened-A].\""
+   },
+   "changes": [
+    {
+     "now": "[At that time the people [who were in the tribe of Benjamin] heard [that the Israelites were gathering in Mizpah]].",
+     "reason": "token:syntax — parentheses are reserved for short special-notation tags (e.g. '(title)', '(imp)'), not a full clause; that needs square brackets. This one mis-bracketing cascaded into three other messages: 'Missing a closing parenthesis' on '(At', 'Missing an opening parenthesis' on '])', and 'Missing a closing bracket somewhere in the previous sentence' (clause:syntax) — plus a false 'first word of sentence must be capitalized' flag on 'that', since the parser thought a new sentence started there. All four clear once brackets replace the parens.",
+     "was": "(At that time the people [who were in the tribe of Benjamin] heard [that the Israelites were gathering in Mizpah])."
+    },
+    {
+     "now": "us(Israelites) _exclusive",
+     "reason": "token:syntax — the exclusive-pronoun tag must follow the noun's parenthetical gloss with a space, not attach directly onto the pronoun (matching the pattern used elsewhere in this corpus, e.g. Judges 6:13's 'us(Gideon) _exclusive'). Fixing the notation also cleared a separate 'tell' case-frame error, which turned out to be a side effect of the checker treating the malformed pronoun as unrecognized and consequently misreading tell's argument structure.",
+     "was": "us_exclusive(Israelites)"
+    }
+   ],
+   "note": "All 6 original errors were cascade from just these 2 root causes: the parenthesis/bracket mix-up (4 errors) and the malformed exclusive-pronoun notation (2 errors, including the seemingly unrelated 'tell' case-frame error). No residual errors or warnings remain — the corrected verse checks clean.",
+   "original_errors": 6,
+   "ref": "Judges 20:3",
+   "suggested": "[At that time the people [who were in the tribe of Benjamin] heard [that the Israelites were gathering in Mizpah]]. Then the Israelites said to that man, [\"(imp) You(man) tell us(Israelites) _exclusive about this evil thing.\"]",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Then the soldiers of the governor took Jesus into the Praetorium. And those soldiers assembled the entire group of soldiers around Jesus.",
+    "check_status": "error",
+    "collapsed_count": 3,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "governor-A"
+     },
+     {
+      "label": "warning",
+      "message": "'assembled' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "assembled"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "assembled"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "entire"
+     }
+    ],
+    "notes": [
+     "Changed 'governor's soldiers' to 'soldiers of the governor-A' to avoid the possessive noun form.",
+     "Replaced 'gathered' with 'assembled' (assemble-A) to use a valid transitive verb that accepts a locative modifier.",
+     "Replaced 'the whole company of soldiers' with 'the entire group of soldiers' to avoid the unrecognized word 'company'."
+    ],
+    "phase_1": "Then the soldiers of the governor-A took-A Jesus into the Praetorium. And those soldiers assembled the entire group of soldiers around Jesus."
+   },
+   "changes": [
+    {
+     "now": "all of the other",
+     "reason": "checker:35 (P1 Checklist 0.17) — 'all' must be 'all of' before a non-generic noun.",
+     "was": "all the other"
+    },
+    {
+     "now": "called all of the other _implicit soldiers. Those soldiers came to that place [so that the whole group of soldiers would stand around Jesus].",
+     "reason": "checker:built-in:1 — every Ontology sense of 'call' rejects a destination argument ('to that place'); the two separate 'Unexpected destination for call' messages were the same underlying case-frame problem, not two independent bugs, and both clear once the destination is moved into its own clause with 'came'.",
+     "was": "called all the other _implicit soldiers to that place [so that the whole group of soldiers would stand around Jesus]."
+    }
+   ],
+   "note": "The two 'call' destination errors were cascade from one root cause (call's case frame can't take a destination); the all-of fix is unrelated and independent. Corrected verse checks clean.",
+   "original_errors": 4,
+   "ref": "Matthew 27:27",
+   "suggested": "(title) The Roman soldiers _frameInferable laugh/mock at Jesus. _paragraph Then the ruler's/governor soldiers took Jesus into the Praetorium named Pilate's royal house _ExplainName. Those soldiers called all of the other _implicit soldiers. Those soldiers came to that place [so that the whole group of soldiers would stand around Jesus].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-11T23:54",
+ "systemic_note": "The 'all' -> 'all of' rule (checker:35, P1 Checklist 0.17) keeps firing across the sample (10 error messages this run, in verses like Luke 4:35, Matthew 27:27, Genesis 47:30) and every instance found so far is a mechanical, context-free substitution: 'all the/that/these/those X' -> 'all of the/that/these/those X' whenever X is a non-generic noun. This looks like a candidate for a blanket pre-pass regex/rule in the encoding pipeline rather than case-by-case review."
+}

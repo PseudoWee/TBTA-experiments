@@ -1,0 +1,916 @@
+{
+ "clean": 20,
+ "coverage": {
+  "chunk": "chunk_39",
+  "chunk_checked_this_round": 200,
+  "chunk_total": 461,
+  "corpus_checked_distinct": 5457,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-09-12T17:00",
+ "n": 200,
+ "seed": 20260912,
+ "status_counts": {
+  "error": 123,
+  "ok": 18,
+  "warning": 59
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 3,
+    "warning": 702
+   },
+   "count": 705,
+   "rule": "checker:built-in:7 - Check ontology status"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 427
+   },
+   "count": 427,
+   "rule": "checker:built-in:8 - Check for words with ambiguous parts of speech"
+  },
+  {
+   "by_label": {
+    "error": 125,
+    "warning": 34
+   },
+   "count": 159,
+   "rule": "checker:built-in:1 - Check Verb argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 115
+   },
+   "count": 115,
+   "rule": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense"
+  },
+  {
+   "by_label": {
+    "error": 92,
+    "warning": 0
+   },
+   "count": 92,
+   "rule": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate"
+  },
+  {
+   "by_label": {
+    "error": 23,
+    "warning": 5
+   },
+   "count": 28,
+   "rule": "checker:built-in:2 - Check argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 24
+   },
+   "count": 24,
+   "rule": "checker:built-in:3 - Check if a Verb has no theta grid information"
+  },
+  {
+   "by_label": {
+    "error": 10,
+    "warning": 0
+   },
+   "count": 10,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 9,
+    "warning": 0
+   },
+   "count": 9,
+   "rule": "checker:built-in:0 - Check capitalization for first word in a sentence or quote"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 0
+   },
+   "count": 8,
+   "rule": "checker:35 - Use 'all of' rather than 'all' for non-generic Nouns"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 8
+   },
+   "count": 8,
+   "rule": "checker:built-in:6 - Warn user if the word's complexity is ambiguous"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 5
+   },
+   "count": 5,
+   "rule": "checker:built-in:9 - Check for a relative clause that might supposed to be a complement clause"
+  }
+ ],
+ "total_errors": 294,
+ "total_warnings": 1331,
+ "transport_errors": 0,
+ "verses_with_errors": 114,
+ "verses_with_warnings": 163,
+ "worst": [
+  {
+   "bt": "Solomon needed 10 cows[ that that people fed with grain, 20 cows[ that that ate grass in the fields, 100 other animals that included sheep and goats, three kinds of deer, and the best birds.",
+   "enc": "Solomon needed 10 cows[that people fed with grain], 20 cows[that ate grass in the fields], 100 other animals [that included sheep and goats], 3 kinds of deer, and the best birds.",
+   "errors": 11,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'need' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "needed"
+    },
+    {
+     "label": "error",
+     "message": "'need' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "needed"
+    },
+    {
+     "label": "error",
+     "message": "'need' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "10"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of 10-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "10"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "cows["
+    },
+    {
+     "label": "error",
+     "message": "10-A cannot be used with a different-participant patient clause. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "cows["
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of 20-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "20"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "cows["
+    }
+   ],
+   "ref": "1 Kings 4:23",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "But I am <<also>> writing a new command to you. (literal) The command's truth is seen <<by people>> in Christ and in you. (dynamic) The way that Christ lived Christ's life and you lived your lives shows <<people that the new command is true>>. (literal) For the darkness is ending. (dynamic) For the evil things become less in your <<life>>. (literal) And <<God's>> true light is already shining. (dynamic) And you understand God's truth just like people see light.",
+   "enc": "But I(John) am also _implicit writing a new command to you(friends). (literal) The command's truth is seen by people _implicitActiveAgent in Christ and in you(friends). (dynamic) The way [Christ lived Christ's life] [and you(friends) lived your(friends') lives] shows people _implicit [that the new command is true]. (literal) For the darkness is ending. (dynamic) For the evil things-D become less in your(friends') life _implicit. (literal) And God's _implicit true light-C is already shining. (dynamic) And you(friends) understand God's truth [just-like people see light-C].",
+   "errors": 10,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'command's' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "command's"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "command's"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "command's"
+    },
+    {
+     "label": "warning",
+     "message": "'Christ's' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Christ's"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Christ's"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Christ's"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "life"
+    },
+    {
+     "label": "error",
+     "message": "'show' cannot be used with an agent clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    }
+   ],
+   "ref": "1 John 2:8",
+   "status": "error",
+   "warnings": 34
+  },
+  {
+   "bt": "I will give flat stones that that I will write on to you. The law of the special agreement <<that is between me and the Israelites>> is written on those tablets <<by me>>. Tell the people to put those tablets in the ark.",
+   "enc": "I(Yahweh) will give flat stones-A [that I(Yahweh) will write on] to you(Moses). The law of the special agreement [that (implicit-situational) is between me(Yahweh) and the Israelites] is written on those stones/tablets by me(Yahweh) _implicitActiveAgent. You(Moses) (imp) tell [the people to put those stones/tablets in the ark-B].",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "flat"
+    },
+    {
+     "label": "warning",
+     "message": "No sense 'A' was found for this word in any part-of-speech.",
+     "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+     "severity": 1,
+     "token": "stones-A"
+    },
+    {
+     "label": "warning",
+     "message": "'stones-A' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "stones-A"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "stones-A"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "stones-A"
+    }
+   ],
+   "ref": "Exodus 25:16",
+   "status": "error",
+   "warnings": 8
+  },
+  {
+   "bt": "(literal) But the Word gave to all the people who received the Word and who believe in the Word's Name the right so that those people could become children of God. (dynamic) But the Word caused all people who trust the Word completely to be able to become people whom God cares for like a father cares for the father's children.",
+   "enc": "(literal) But the Word gave to all the people [who received-B the Word] [and who believe _presentDesired in the Word's Name ] the right [so that those people could [become children of God]]. (dynamic) But the Word caused [all people [who trust the Word completely] to be able [to become people [whom God cares for [like a father cares for the father's children]]]].",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "Word"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "gave"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "gave"
+    },
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:35 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "warning",
+     "message": "No sense 'B' was found for this word in any part-of-speech.",
+     "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+     "severity": 1,
+     "token": "received-B"
+    },
+    {
+     "label": "warning",
+     "message": "'received-B' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "received-B"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "received-B"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "received-B"
+    }
+   ],
+   "ref": "John 1:12",
+   "status": "error",
+   "warnings": 11
+  },
+  {
+   "bt": "The young men[ who served Ahab's governors marched first. Ben Hadad had sent people toward the city so that people could watch the city. Those people returned to Ben Hadad. And those people said, \"Men are marching toward us(army of Ben-Hadad) from Samaria.\"",
+   "enc": "The young men[who served Ahab's governors] marched first.  Ben-Hadad had sent people toward the city [so-that people could watch the city]. Those people returned to Ben-Hadad.  And those people said, [\"Men are marching toward us(army of Ben-Hadad) from Samaria].\"",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "men["
+    },
+    {
+     "label": "warning",
+     "message": "'Ahab's' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Ahab's"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Ahab's"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Ahab's"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "governors"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "marched"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "first"
+    },
+    {
+     "label": "warning",
+     "message": "'Ben-Hadad' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Ben-Hadad"
+    }
+   ],
+   "ref": "1 Kings 20:17",
+   "status": "error",
+   "warnings": 10
+  },
+  {
+   "bt": "Then Jesus said to the disciples, \"that You should not be sleeping. Stand up. You will be tested by Satan soon. So pray that that God will help that you not do bad things.\"",
+   "enc": "Then Jesus said to the disciples, \"[You(disciples) should not be sleeping]. You(disciples) (imp) stand up. You(disciples) will be tested by Satan soon. So you(disciples) (imp) pray [that God will help [you(disciples) not do bad things]].\"",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Missing bracket before an opening quote",
+     "rule_id": "checker:19 - Expect a [ before a quote",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "'up' must be hyphenated with the Verb (i.e. stand-up). DO NOT inflect the Verb (e.g. NOT picked-up).",
+     "rule_id": "checker:28 - Check for unhyphenated Verbs with 'up'",
+     "severity": 0,
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "'up' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "up"
+    }
+   ],
+   "ref": "Luke 22:46",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "You are a great leader who lives among us. We will give the best tomb that is in our region to you so you will be able that to you bury your wife. You may choose any tomb. We will not prevent that you burying your wife.\"",
+   "enc": "You(Abraham) are a great leader [who lives among us(Hittites)]. We(Hittites) will give the best tomb [that is in our(Hittites') region] to you(Abraham) [so you(Abraham) will be able [to you(Abraham) bury your(Abraham's) wife]]. You(Abraham) may choose any tomb. We(Hittite) will not prevent [you(Abraham) burying your(Abraham's) wife].\"",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "tomb"
+    },
+    {
+     "label": "warning",
+     "message": "'Hittites'' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Hittites'"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Hittites'"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Hittites'"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'able' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "able"
+    },
+    {
+     "label": "error",
+     "message": "'able' cannot be used with a different-participant patient clause. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "able"
+    },
+    {
+     "label": "error",
+     "message": "'able' cannot be used with a different-participant patient clause. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    }
+   ],
+   "ref": "Genesis 23:6",
+   "status": "error",
+   "warnings": 9
+  },
+  {
+   "bt": "You must roast that lamb. Do not boil that lamb in water. And don't eat raw meat. You must roast the whole lamb. You must roast the lamb's head, legs and organs.",
+   "enc": "You(Israelites) must roast that lamb. You(Israelites) (imp) do not boil that lamb in water. And you(Israelites) (imp) don't eat raw meat. You(Israelites) must roast the whole lamb. You(Israelites) must roast the lamb's head, legs and organs.",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "roast"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "lamb"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "lamb"
+    },
+    {
+     "label": "warning",
+     "message": "'don't' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "don't"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "don't"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "don't"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of eat-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "eat"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "roast"
+    }
+   ],
+   "ref": "Exodus 12:9",
+   "status": "error",
+   "warnings": 6
+  },
+  {
+   "bt": "Those people did to Jesus all of the actions that were written about <<by those prophets many years ago>>. <<Those people killed Jesus by putting Jesus on a cross.>> Then other people took Jesus's body from the cross <<that soldiers put Jesus on>>. And those people put Jesus's body in a cave that people put bodies into.",
+   "enc": "Those people did to Jesus all of the actions [that were written about by those men/prophets _implicitActiveAgent many years ago _implicit]. (implicit-situational) Those people killed Jesus [by putting Jesus on-C a cross]. Then other people took Jesus's body-A from the cross [that (implicit-situational) soldiers put Jesus on ]. And those people put Jesus's body-A in a cave [that people _generic put bodies-A into].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Incorrect usage of do-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "did"
+    },
+    {
+     "label": "warning",
+     "message": "Incorrect usage of about-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 1,
+     "token": "about"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of put-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "putting"
+    },
+    {
+     "label": "warning",
+     "message": "No sense 'C' was found for this word in any part-of-speech.",
+     "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+     "severity": 1,
+     "token": "on-C"
+    },
+    {
+     "label": "warning",
+     "message": "'on-C' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "on-C"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "on-C"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "on-C"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'take' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "took"
+    }
+   ],
+   "ref": "Acts 13:29",
+   "status": "error",
+   "warnings": 24
+  },
+  {
+   "bt": "(literal) For in the past you did the things that people who are not Jews choose to do for enough time. (dynamic) For in the past you did the things that people who are not Jews choose to do. You did bad sexual things. You lusted the <<bad>> things <<that your bodies wanted>>. And you often became drunk. You had parties that you ate too much food at and that you drank too much alcohol at. And you also worshiped detestable objects that represent gods.",
+   "enc": "(literal) For in the past you(friends) did the things [that people [who are not Jews] choose [to do]] for enough time. (dynamic) For in the past you(friends) did the things [that people [who are not Jews] choose [to do]]. You(friends) did bad-B sexual things. You(friends) wanted/lusted the bad-B _implicit things [that (implicit-situational) your(friends') bodies wanted]. And you(friends) often became drunk. You(friends) had parties [that you(friends) ate too much food at] [and that you(friends) drank too much alcohol at]. And you(friends) also served/worshiped terrible/detestable objects [that represent gods].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "For"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'in' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "in"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "past"
+    },
+    {
+     "label": "warning",
+     "message": "This use of 'choose' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 1,
+     "token": "choose"
+    },
+    {
+     "label": "warning",
+     "message": "Incorrect usage of do-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 1,
+     "token": "do"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "For"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'in' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "in"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "past"
+    }
+   ],
+   "ref": "1 Peter 4:3",
+   "status": "error",
+   "warnings": 21
+  },
+  {
+   "bt": "The LORD said, \"Manasseh, who is the king of Judah, did those detestable bad actions. And Manasseh did more evil things than all of the Amorites, who lived in the land before Manasseh lived in the land. And Manasseh also caused <<the people of>> Judah to do bad things by worshiping Manasseh's idols.",
+   "enc": "Yahweh said, [\"Manasseh, [who is the king of Judah,] did those terrible/detestable bad-B actions _blockSinV]. And Manasseh did more evil things than all of the Amorites [who lived in the land [before Manasseh lived in the land]]. And Manasseh also caused [Judah of the people _dynamicExpansion to do bad-B things [by serving/worshiping Manasseh's objects/idols]].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Incorrect usage of do-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "did"
+    },
+    {
+     "label": "error",
+     "message": "do-A cannot be used with a predicate Adjective. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "terrible"
+    },
+    {
+     "label": "warning",
+     "message": "No sense 'B' was found for this word in any part-of-speech.",
+     "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+     "severity": 1,
+     "token": "bad-B"
+    },
+    {
+     "label": "warning",
+     "message": "'bad-B' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "bad-B"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "bad-B"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "bad-B"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of do-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "did"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "more"
+    }
+   ],
+   "ref": "2 Kings 21:11",
+   "status": "error",
+   "warnings": 12
+  },
+  {
+   "bt": "Say to Ahab, \"The LORD says, \"You murdered a man. And you took that man's property.\" \" Also, say to Ahab, \"The LORD says, \"In the place that where dogs tasted Naboth's blood dogs will taste your blood.\" \" \"",
+   "enc": "You(Elijah) (imp) say to Ahab, [\"Yahweh says, [\"You(Ahab) murdered a man].] And you(Ahab) took that man's property.\"\" Also, you(Elijah) (imp) say to Ahab, [\"Yahweh says, [\"In the place [where dogs tasted Naboth's blood] dogs will taste your(Ahab's) blood].\"\"]\"",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "murdered"
+    },
+    {
+     "label": "warning",
+     "message": "'man's' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "man's"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "man's"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "man's"
+    },
+    {
+     "label": "error",
+     "message": "'taste' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Cannot use 'where' as a relativizer. Use 'the place [that...]' instead.",
+     "rule_id": "checker:32 - Don't allow 'where' as a relativizer",
+     "severity": 0,
+     "token": "where"
+    },
+    {
+     "label": "warning",
+     "message": "'Naboth's' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Naboth's"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Naboth's"
+    }
+   ],
+   "ref": "1 Kings 21:19",
+   "status": "error",
+   "warnings": 9
+  }
+ ]
+}

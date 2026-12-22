@@ -1,0 +1,56 @@
+{
+ "corrections": [
+  {
+   "changes": [
+    {
+     "now": "arrived to Jerusalem",
+     "reason": "checker:built-in:1 (Verb argument structure/case frame). arrive-A's theta grid is Agent, (Source), (Destination) -- no Patient -- but its adposition mapping treats 'in' and 'at' as the (invalid) patient role rather than destination. 'to' correctly maps to the destination role. Confirmed via the ontology (arrive-A categories) and by comparing /check results for 'in' (invalid), 'at' (invalid), and 'to' (valid) on the same clause -- see the systemic note above.",
+     "was": "arrived in Jerusalem"
+    },
+    {
+     "now": "3 days",
+     "reason": "checker:built-in:7 (ontology status). Spelled-out number words like 'three' are not in the ontology; only digit-form numerals (e.g. '3', '4', '40') are recognized as Adjective number entries. This has no effect on the back-translation, which still renders as 'three days'.",
+     "was": "three days"
+    }
+   ],
+   "note": "Both faults are independent, not cascade -- fixing one does not touch the other's error message.",
+   "original_errors": 2,
+   "original_warnings": 1,
+   "ref": "Ezra 8:32",
+   "suggested": "So we(Ezra) arrived to Jerusalem. And we(Ezra) rested in Jerusalem for 3 days.",
+   "suggested_status": "ok"
+  },
+  {
+   "changes": [
+    {
+     "now": "While Abraham was alive",
+     "reason": "checker:built-in:0 (capitalization) required 'while' to be capitalized as the first word of its sentence -- fixed as 'While'. Separately, 'living' as a predicate Adjective is not in the Ontology at all (per /simplification_hints and checker:built-in:8's ambiguous-part-of-speech warning); the ontology's own entry for 'alive' ('living, not dead') is the direct level-1 replacement, so 'was living' became 'was alive' rather than just tagging 'living _adj'.",
+     "was": "while Abraham was living"
+    }
+   ],
+   "note": "The capitalization fix and the living->alive fix are independent errors, not cascade. Re-checked clean (status ok, zero messages) after both changes.",
+   "original_errors": 1,
+   "original_warnings": 1,
+   "ref": "Genesis 25:8",
+   "suggested": "Abraham was very old [when Abraham died]. [While Abraham was alive] Abraham was very happy.",
+   "suggested_status": "ok"
+  },
+  {
+   "changes": [
+    {
+     "now": "did not eat food",
+     "reason": "checker:built-in:4 (level 2/3 words outside an alternate). 'fast' is a level-2 (complex) Verb and cannot stand bare; the ontology's own how-to entry for fast-A gives the generic explication 'X does not eat food [so that X could pray]'. Used the shorter 'did not eat food' form, which already validates clean -- the optional purpose clause '[so that Jesus could pray]' could be added back if the reviewer wants the fuller explication.",
+     "was": "fasted"
+    }
+   ],
+   "note": "Also dropped the '_implicit' location note ('at that place', inferred from the wilderness setting in the preceding verse) when reworking the clause. While testing, that specific combination -- an 'eat food' explication together with the '_implicit' tag inside this bracketed adverbial clause -- reproducibly made the checker return a degenerate empty parse instead of real messages (a variant of the parse-crash bug noted above), so it was dropped to get a clean, verifiable result. The location reference is lost as a result; a reviewer may want to restore it by hand once that checker issue is fixed.",
+   "original_errors": 1,
+   "original_warnings": 0,
+   "ref": "Matthew 4:2",
+   "suggested": "[After Jesus did not eat food for 40 days and 40 nights,] Jesus became hungry.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-11T07:54",
+ "systemic_note": "arrive-A's adposition case frame accepts 'to' for its destination role but maps both 'in' and 'at' to an invalid 'patient' role instead (confirmed directly against the ontology and /check: 'arrived to Jerusalem' validates, 'arrived in/at Jerusalem' does not) -- worth a corpus-wide sweep for 'arrived in'/'arrived at' wherever arrive-A is used. Separately, this run found the checker can return a degenerate empty {status:'ok', tokens:[]} parse for a whole verse (instead of real messages) when an identical or near-identical bracketed relative-clause explication is repeated within one API call -- a real checker bug, not a content issue, worth flagging to the tool's maintainers."
+}

@@ -1,0 +1,1013 @@
+{
+ "by_book": {
+  "1 Corinthians": {
+   "error": 2,
+   "n": 4,
+   "ok": 2,
+   "warning": 0
+  },
+  "1 Kings": {
+   "error": 7,
+   "n": 8,
+   "ok": 1,
+   "warning": 0
+  },
+  "1 Peter": {
+   "error": 1,
+   "n": 5,
+   "ok": 0,
+   "warning": 4
+  },
+  "1 Samuel": {
+   "error": 5,
+   "n": 12,
+   "ok": 6,
+   "warning": 1
+  },
+  "1 Thessalonians": {
+   "error": 0,
+   "n": 3,
+   "ok": 1,
+   "warning": 2
+  },
+  "2 Corinthians": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "2 Kings": {
+   "error": 1,
+   "n": 4,
+   "ok": 1,
+   "warning": 2
+  },
+  "2 Samuel": {
+   "error": 4,
+   "n": 6,
+   "ok": 0,
+   "warning": 2
+  },
+  "2 Timothy": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Acts": {
+   "error": 5,
+   "n": 13,
+   "ok": 7,
+   "warning": 1
+  },
+  "Colossians": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Daniel": {
+   "error": 4,
+   "n": 4,
+   "ok": 0,
+   "warning": 0
+  },
+  "Deuteronomy": {
+   "error": 2,
+   "n": 7,
+   "ok": 3,
+   "warning": 2
+  },
+  "Ecclesiastes": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Esther": {
+   "error": 2,
+   "n": 3,
+   "ok": 1,
+   "warning": 0
+  },
+  "Exodus": {
+   "error": 7,
+   "n": 10,
+   "ok": 2,
+   "warning": 1
+  },
+  "Galatians": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Genesis": {
+   "error": 12,
+   "n": 15,
+   "ok": 2,
+   "warning": 1
+  },
+  "Habakkuk": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Hebrews": {
+   "error": 1,
+   "n": 4,
+   "ok": 1,
+   "warning": 2
+  },
+  "Isaiah": {
+   "error": 1,
+   "n": 4,
+   "ok": 2,
+   "warning": 1
+  },
+  "James": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "John": {
+   "error": 3,
+   "n": 13,
+   "ok": 4,
+   "warning": 6
+  },
+  "Joshua": {
+   "error": 5,
+   "n": 6,
+   "ok": 1,
+   "warning": 0
+  },
+  "Jude": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Judges": {
+   "error": 1,
+   "n": 3,
+   "ok": 1,
+   "warning": 1
+  },
+  "Luke": {
+   "error": 14,
+   "n": 16,
+   "ok": 2,
+   "warning": 0
+  },
+  "Mark": {
+   "error": 5,
+   "n": 8,
+   "ok": 2,
+   "warning": 1
+  },
+  "Matthew": {
+   "error": 6,
+   "n": 9,
+   "ok": 3,
+   "warning": 0
+  },
+  "Nahum": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Nehemiah": {
+   "error": 3,
+   "n": 7,
+   "ok": 2,
+   "warning": 2
+  },
+  "Numbers": {
+   "error": 3,
+   "n": 5,
+   "ok": 0,
+   "warning": 2
+  },
+  "Philippians": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "Proverbs": {
+   "error": 2,
+   "n": 6,
+   "ok": 3,
+   "warning": 1
+  },
+  "Psalms": {
+   "error": 0,
+   "n": 3,
+   "ok": 3,
+   "warning": 0
+  },
+  "Revelation": {
+   "error": 0,
+   "n": 3,
+   "ok": 2,
+   "warning": 1
+  },
+  "Romans": {
+   "error": 1,
+   "n": 5,
+   "ok": 2,
+   "warning": 2
+  },
+  "Ruth": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  }
+ },
+ "clean": 59,
+ "coverage": {
+  "chunk": "chunk_14",
+  "chunk_checked_this_round": 200,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 8257,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-12-03T02:08",
+ "n": 200,
+ "seed": 20261203,
+ "status_counts": {
+  "error": 104,
+  "ok": 59,
+  "warning": 37
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 82,
+    "warning": 37
+   },
+   "count": 119,
+   "rule": "checker:built-in:1 - Check Verb argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 90
+   },
+   "count": 90,
+   "rule": "checker:built-in:8 - Check for words with ambiguous parts of speech"
+  },
+  {
+   "by_label": {
+    "error": 89,
+    "warning": 0
+   },
+   "count": 89,
+   "rule": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 56
+   },
+   "count": 56,
+   "rule": "checker:built-in:7 - Check ontology status"
+  },
+  {
+   "by_label": {
+    "error": 12,
+    "warning": 3
+   },
+   "count": 15,
+   "rule": "checker:built-in:2 - Check argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 13
+   },
+   "count": 13,
+   "rule": "checker:built-in:6 - Warn user if the word's complexity is ambiguous"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 13
+   },
+   "count": 13,
+   "rule": "checker:17 - Repeat the adposition before a coordinated noun"
+  },
+  {
+   "by_label": {
+    "error": 12,
+    "warning": 0
+   },
+   "count": 12,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 11,
+    "warning": 0
+   },
+   "count": 11,
+   "rule": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns"
+  },
+  {
+   "by_label": {
+    "error": 10,
+    "warning": 0
+   },
+   "count": 10,
+   "rule": "checker:built-in:0 - Check capitalization for first word in a sentence or quote"
+  },
+  {
+   "by_label": {
+    "error": 9,
+    "warning": 0
+   },
+   "count": 9,
+   "rule": "checker:5 - Flag two verbs within the same sentence"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 8
+   },
+   "count": 8,
+   "rule": "clause:nesting_depth"
+  }
+ ],
+ "total_errors": 241,
+ "total_warnings": 229,
+ "transport_errors": 0,
+ "verses_with_errors": 100,
+ "verses_with_warnings": 87,
+ "worst": [
+  {
+   "bt": "(paragraph) Some Jews traveled to many towns in order to force evil spirits to leave people. <<Then>> those Jews tried to force evil spirits to leave people by saying the name of the Lord Jesus. Those Jews said to those evil spirits <<,>> \" (literal) In the name of Jesus, whom Paul proclaims people about, I command you to come out <<from that person and to stop controlling that person>> \" \" (dynamic) Through the authority of Jesus, whom Paul proclaims people about, I command you to come out <<from that person and to stop controlling that person>> \".",
+   "enc": "_paragraph Some Jews traveled to many towns [in order to force [evil spirits-B to leave people]]. Then _implicit those Jews tried to force [evil spirits-B to leave people] [by saying the name of the Lord-B Jesus]. Those Jews said to those evil spirits-B, _implicit [\"(literal) In-H the name of Jesus [whom Paul tells-C/proclaims people about] I(Jew) command [you(spirits) to come-out from that person _implicit [and (implicit-situational) to stop controlling that person]\"]] [\"(dynamic) Through the authority of Jesus [whom Paul tells-C/proclaims people about] I(Jew) command [you(spirits) to come-out from that person _implicit ] [and (implicit-situational) to stop controlling that person]\"].",
+   "errors": 10,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Incorrect usage of try-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "tried"
+    },
+    {
+     "label": "error",
+     "message": "Cannot have multiple verbs in the same clause (try and force). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+     "rule_id": "checker:5 - Flag two verbs within the same sentence",
+     "severity": 0,
+     "token": "force"
+    },
+    {
+     "label": "error",
+     "message": "try-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of come-out-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "come-out"
+    },
+    {
+     "label": "error",
+     "message": "come-out-A cannot be used with a same-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Cannot have a nested independent clause. Instead, split the sentence into two.",
+     "rule_id": "checker:53 - Check for nested independent clauses with \"and\" or \"but\", when not preceded by a clause",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Missing comma before an opening quote",
+     "rule_id": "checker:22 - Expect a , before a quote_begin clause",
+     "severity": 0,
+     "token": ","
+    },
+    {
+     "label": "error",
+     "message": "This use of 'command' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "command"
+    }
+   ],
+   "ref": "Acts 19:13",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "Those other people have very much money. But the amount of money that those people put into the containers was much smaller that than the amount of money that those people have. This poor widow had very little money that the widow bought food with. But this poor widow gave all the widow's money to God.",
+   "enc": "Those other people have very much money. But the amount of money [that those people put into the containers] was much smaller [than the amount of money [that those people have]].  This poor widow had very little money [that the widow bought food with].  But this poor widow gave all the widow's money to God.",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Incorrect usage of small-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "smaller"
+    },
+    {
+     "label": "error",
+     "message": "small-A cannot be used with a different-participant patient clause. Consult the Adjective's Theta Grid usage.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "widow"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "widow"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "widow"
+    },
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "widow's"
+    }
+   ],
+   "ref": "Luke 21:4",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "(paragraph) In <<<<the city named>>>> Joppa there was a woman named Tabitha who believed in Jesus. (<<The Aramaic>> name that is Tabitha is like the Greek name that that is Dorcas.) That woman was always doing good things <<for people>>. And that woman was always helping poor people.",
+   "enc": "_paragraph In Joppa named the city _implicitExplainName there was a woman [who believed in Jesus] named Tabitha. (comment-begin) The Aramaic _implicit name [that is Tabitha] is like the Greek name [that is Dorcas]. (comment-end) That woman was always doing good things-B for people _implicit. And that woman was always helping poor people.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Incorrect usage of name-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "name"
+    },
+    {
+     "label": "error",
+     "message": "name-A cannot be used with an agent clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'be' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "is"
+    },
+    {
+     "label": "error",
+     "message": "Cannot have multiple verbs in the same clause (name and be). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+     "rule_id": "checker:5 - Flag two verbs within the same sentence",
+     "severity": 0,
+     "token": "is"
+    },
+    {
+     "label": "error",
+     "message": "name-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'be' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "is"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 0,
+     "token": "name"
+    }
+   ],
+   "ref": "Acts 9:36",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "The Jewish leaders immediately took the message to Jesus. and the Jewish leaders begged Jesus to come to the man's house. And the Jewish leaders begged Jesus to cause the man's servant to become well. The Jewish leaders said to Jesus, \"This man is a good man.",
+   "enc": "The Jewish leaders immediately took the message to Jesus. and the Jewish leaders begged [Jesus to come to the man's house]. And the Jewish leaders begged [Jesus to cause [the man's servant to become well]]. The Jewish leaders said to Jesus, [\"This man is a good man].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "and"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'beg' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "begged"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "begged"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'beg' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "begged"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "begged"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'become' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "become"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 0,
+     "token": "well"
+    }
+   ],
+   "ref": "Luke 7:4",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "(title) Jesus tells people to not worry. (paragraph) So I tell you to not worry about your lives. Do not worry that you might not have enough food or drink. And do not worry about the things that your body needs. Do not worry about the clothes that you will wear. (yesrhetorical) Is life more important than food? (statement) Life is more important than food. (yesrhetorical) Is the body more important than clothes? (statement) The body is more important than clothes.",
+   "enc": "(title) Jesus tells people [to not worry]. (paragraph) So I(Jesus) tell you(people) [to not worry about your(people's) lives]. You(people) (imp) do not worry [you(people) might not have enough food or drink]. And you(people) (imp) do not worry about the things [that your(people's) body needs]. You(people) (imp) do not worry about the clothes [that you(people) will wear]. (yesrhetorical) Is life-B more important than food ? (statement) Life-B is more important than food . (yesrhetorical) Is the body _frameInferable more important than clothes ? (statement) The body _frameInferable is more important than clothes.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'tell' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "tells"
+    },
+    {
+     "label": "error",
+     "message": "'tell' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "tells"
+    },
+    {
+     "label": "error",
+     "message": "'tell' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'tell' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "tell"
+    },
+    {
+     "label": "error",
+     "message": "'tell' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "tell"
+    },
+    {
+     "label": "error",
+     "message": "'tell' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    }
+   ],
+   "ref": "Matthew 6:25",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Then the king of the north region will attack the nations that are near the sea. That king will capture many people. But a captain who is in that king's army will prevent that king from attacking people. This captain will cause the king of the north region to regret attacking people.",
+   "enc": "Then the king of the north region will attack the nations [that are near the sea]. That king will capture many people. But a captain [who is in that king's army] will prevent [that king from attacking people]. This captain will cause [the king of the north region to regret [attacking people]].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "capture"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "captain"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "captain"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "regret"
+    }
+   ],
+   "ref": "Daniel 11:18",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "All the king's officials came in order to pray to God. Those officials wanted God to cause King David, who is our master, to be happy. The king's officials said, \"We pray that that your God will cause the name of Solomon to be more famous than your name. And we pray that that your God will cause Solomon's kingdom to be greater than your kingdom.\" Then King David bowed down on David's bed in order to worship God.",
+   "enc": "All the king's officials came [in-order-to pray to God]. Those officials wanted [God to cause [King David [who is our(people's) master] to be happy]]. The king's officials said, [\"We(officials) pray [that your(David's) God will cause [the name of Solomon to be more famous than your(David's) name]].] And we(officials) pray [that your(David's) God will cause [Solomon's kingdom to be greater than your(David's) kingdom]].\" Then King David bowed down on David's bed [in-order-to worship God].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "kingdom"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "kingdom"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "bowed"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "worship"
+    },
+    {
+     "label": "warning",
+     "message": "The Noun 'King' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 0,
+     "token": "King"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. kingdom-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": 0,
+     "token": "kingdom"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 0,
+     "token": "greater"
+    }
+   ],
+   "ref": "1 Kings 1:47",
+   "status": "error",
+   "warnings": 8
+  },
+  {
+   "bt": "Then Moses' father in law named Jethro brought an offering and other sacrifices to God. And Aaron and all the leaders of the Israelites ate a meal with Jethro. And God was with those people while those people were eating.",
+   "enc": "Then Moses' father-in-law named Jethro brought an offering and other sacrifices to God. And Aaron and all the leaders of the Israelites ate a meal with Jethro. And God was with those people [while those people were eating].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "father-in-law"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "offering"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "sacrifices"
+    },
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of eat-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "eating"
+    }
+   ],
+   "ref": "Exodus 18:12",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "And Gilead was in that region. And the land that the people of Geshur owned was in that region. And the land that the people of Maacah owned was in that region. Mount Hermon and Bashan were also in that region. And the land that was near Salekah was in that region.",
+   "enc": "And Gilead was in that region. And the land [that the people of Geshur owned] was in that region. And the land [that the people of Maacah owned] was in that region.  Mount-Hermon and Bashan were also in that region. And the land [that was near Salekah] was in that region.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    }
+   ],
+   "ref": "Joshua 13:11",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Stay in this place. Then I will be with you. And I will bless you. I will give all this land to you and to the descendants of you. and I will do all the things that I promised the father of you that that I will do the things.",
+   "enc": "You(Isaac) (imp) stay in this place. Then I(Yahweh) will be with you(Isaac).  And I(Yahweh) will bless you(Isaac). I(Yahweh) will give all this land to you(Isaac) and to the descendants of you(Isaac). and I(Yahweh) will do all the things [that I(Yahweh) promised the father of you(Isaac) [that I(Yahweh) will do the things]].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "bless"
+    },
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "descendants"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "and"
+    },
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    }
+   ],
+   "ref": "Genesis 26:3",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Many pigs were eating food on a hill. The demons begged Jesus to allow the demons to go into the pigs. So Jesus allowed the demons to go into the pigs.",
+   "enc": "Many pigs were eating food on a hill. The demons begged [Jesus to allow [the demons to go into the pigs]]. So Jesus allowed [the demons to go into the pigs].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "demons"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'beg' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "begged"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "begged"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "demons"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "demons"
+    }
+   ],
+   "ref": "Luke 8:32",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "One day I went to Shemaiah's house. Shemaiah was a son of Delaiah. And Delaiah was the son of Mehetabel. Shemaiah must stay inside Shemaiah's house. Shemaiah said to me, \"Let us meet in the temple of God. We will go inside the temple. And we will close the doors of the temple because men are coming in order to kill you. Those men will come during the night in order to kill you.\"",
+   "enc": "One day I(Nehemiah) went to Shemaiah’s house.  Shemaiah was a son of Delaiah. And Delaiah was the son of Mehetabel. Shemaiah must stay inside Shemaiah's house. Shemaiah said to me(Nehemiah), [\"Let us(Shemaiah) meet in the temple of God]. We(Shemaiah) will go inside the temple. And we(Shemaiah) will close the doors of the temple [because men are coming [in-order-to kill you(Nehemiah)]]. Those men will come during the night [in-order-to kill you(Nehemiah)].\"",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "An imperative clause must have an explicit subject.",
+     "rule_id": "checker:6 - Check for an Imperative Verb with no subject at the beginning of a sentence",
+     "severity": 0,
+     "token": "You(X) (imp)"
+    },
+    {
+     "label": "error",
+     "message": "Put brackets around the clause after 'let', e.g. 'let [X do Y]'.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "Let"
+    },
+    {
+     "label": "error",
+     "message": "For the jussive write 'Shemaiah meet (jussive) ...' instead of 'Let Shemaiah meet...'. Or use '(imp)' for expressing permission. See P1 Checklist section 15.",
+     "rule_id": "checker:10 - Check for 'Let X...'",
+     "severity": 0,
+     "token": "Let"
+    },
+    {
+     "label": "error",
+     "message": "Cannot have multiple verbs in the same clause (let and meet). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+     "rule_id": "checker:5 - Flag two verbs within the same sentence",
+     "severity": 0,
+     "token": "meet"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 0,
+     "token": "inside"
+    },
+    {
+     "label": "warning",
+     "message": "Unexpected patient for let-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "Shemaiah"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. temple-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": 0,
+     "token": "temple"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 0,
+     "token": "inside"
+    }
+   ],
+   "ref": "Nehemiah 6:10",
+   "status": "error",
+   "warnings": 6
+  }
+ ]
+}

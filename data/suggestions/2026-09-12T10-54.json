@@ -1,0 +1,252 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "This man, who was named Micah, possessed a house which contained idols. And Micah made a special garment that which priests wore and some idols. And Micah appointed one son of the sons of Micah, who became a priest for Micah.",
+    "check_status": "error",
+    "collapsed_count": 8,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'possess' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+      "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+      "token": "possessed"
+     },
+     {
+      "label": "warning",
+      "message": "The Verb 'possessed' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "possessed"
+     },
+     {
+      "label": "error",
+      "message": "A passive verb must have an explicit agent. Use _implicitActiveAgent if necessary.",
+      "rule_id": "checker:1 - Expect an agent of a passive",
+      "token": "by X"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "idols"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'make' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "made"
+     },
+     {
+      "label": "error",
+      "message": "'make' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "made"
+     },
+     {
+      "label": "error",
+      "message": "'make' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "special"
+     },
+     {
+      "label": "warning",
+      "message": "'garment' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "garment"
+     }
+    ],
+    "notes": [
+     "Replaced 'had' with 'possessed' to avoid ontology errors with 'have'.",
+     "Explicated 'shrine' as 'a house [which contained idols]'.",
+     "Explicated 'ephod' as 'a special garment [which priests wore]'.",
+     "Avoided possessive 'Micah's' by using 'of Micah'.",
+     "Avoided 'one of his sons' by using 'one son of the sons of Micah'.",
+     "Replaced 'installed... as his priest' with 'appointed... [who became a priest for Micah]' to use standard level 1 verbs and avoid complex complementation."
+    ],
+    "phase_1": "This man, who was named Micah, possessed a house [which contained idols]. And Micah made a special garment [which priests wore] and some idols. And Micah appointed one son of the sons of Micah [who became a priest for Micah]."
+   },
+   "changes": [
+    {
+     "now": "[that Micah honor/worshiped object/idols in]",
+     "reason": "checker:32 bans 'where' as a relativizer -- it gets read as a patient clause on the preceding verb, so the malformed relative was cascading into 3 false 'have' errors on top of its own error. Rewriting as 'that ... in' clears all 3 'have' errors plus the where error itself (confirmed by isolation).",
+     "was": "[where Micah worshiped idols]"
+    },
+    {
+     "now": "honor/worshiped object/idols",
+     "reason": "rule 0.2: 'worship' and 'idol' are both level-2 ontology words and cannot appear bare. Paired per /simplification_hints ('worship' pairs with honor/praise/thank/love/serve; 'idol' pairs with 'object').",
+     "was": "worshiped idols (x2)"
+    },
+    {
+     "now": "the sons of Micah ... the priest of Micah",
+     "reason": "checker:built-in:7: a bare possessive 's on any noun (proper or common) is never recognized by the ontology lookup, and that cascades into an 'ambiguous part of speech' warning on the same token. Rephrasing as 'of X' clears both messages at each occurrence.",
+     "was": "Micah's sons ... Micah's priest"
+    }
+   ],
+   "note": "Of the verse's 7 original errors, 3 were pure cascade from the 'where' relativizer (the 'have' errors) and cleared for free once that was fixed. Two warnings remain: 'temple' has an ambiguous-complexity warning that would normally be cleared with an explicit sense tag (e.g. temple-A), but explicit sense-letter tags are currently broken editor-side (see the 2026-09-12T08:03 skill note) and adding one here made things worse in testing, so it's left bare. 'one' also keeps an ambiguous-part-of-speech warning; no tag or rewording cleared it without introducing a new error, so it's left as the one genuinely residual warning.",
+   "original_errors": 7,
+   "original_warnings": 8,
+   "ref": "Judges 17:5",
+   "suggested": "Micah had a temple [that Micah honor/worshiped object/idols in]. Micah made a special shirt for a priest. And Micah made some other object/idols. Then Micah chose one of the sons of Micah [to be the priest of Micah].",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Because of this event, king Nebuchadnezzar became very angry and furious. Therefore, he ordered that that soldiers kill all of the wise men who lived in Babylon.",
+    "check_status": "error",
+    "collapsed_count": 3,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'furious' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "furious"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "furious"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "furious"
+     },
+     {
+      "label": "error",
+      "message": "Third person pronouns should be replaced with the Noun they represent, e.g., Paul (instead of he).",
+      "rule_id": "pronoun:built-in:1 - Tag valid pronoun referents and check for invalid ones",
+      "token": "he"
+     }
+    ],
+    "notes": [
+     "Removed the invalid '-A' suffixes from 'angry' and 'furious'.",
+     "Changed 'the king(Nebuchadnezzar)' to 'king Nebuchadnezzar' to avoid the parser misidentifying 'king' as a pronoun.",
+     "Removed the invalid '(imp)' marker from the complement clause.",
+     "Changed 'all the wise men' to 'all of the wise men' as required by the P1 Checklist.",
+     "Used 'ordered [that soldiers kill...]' for the complement clause structure."
+    ],
+    "phase_1": "Because of this event, king Nebuchadnezzar became very angry and furious. Therefore, he(Nebuchadnezzar) ordered [that soldiers kill all of the wise men [who lived in Babylon]]."
+   },
+   "changes": [
+    {
+     "now": "all of the people [that watch signs [that are in the sky]] ... all of the men [that use magic]",
+     "reason": "checker:35 (P1 Checklist 0.17): 'all' before a determined, non-generic Noun must be 'all of'. Fired twice in the original; both are mechanical swaps.",
+     "was": "all the astrologers ... all the magicians"
+    },
+    {
+     "now": "soldier/guards",
+     "reason": "rule 0.2: 'guard' is level 2 and cannot stand bare. /simplification_hints suggests pairing with 'soldier' (or 'servant') rather than the fuller explication, which validates cleanly here.",
+     "was": "guards"
+    },
+    {
+     "now": "the people [that watch signs [that are in the sky]]",
+     "reason": "rule 0.2: 'astrologer' is level 2. The ontology's own explication uses 'search for signs', but 'search' fails its own case frame inside that explication (a bug in the explication, not the verse) -- 'watch' validates clean instead, tagged '_verb' because the parser otherwise reads 'watch' as a Noun in this context.",
+     "was": "astrologers"
+    },
+    {
+     "now": "the men [that use magic]",
+     "reason": "rule 0.2: 'magician' is level 2; /simplification_hints' own explication ('person/man who uses magic') validates as-is once wrapped as a relative clause.",
+     "was": "magicians"
+    },
+    {
+     "now": "the soldier/guards of the king",
+     "reason": "checker:built-in:7: bare possessive 's is never recognized regardless of the noun -- same fix as Judges 17:5, reworded with 'of X'.",
+     "was": "the king's guards"
+    }
+   ],
+   "note": "All 5 original errors were independent (no cascade) -- each was its own level-2 word or 'all' violation. One warning remains on 'signs' (ambiguous complexity); the usual fix is a sense tag (sign-A), but explicit sense-letter tags are currently broken editor-side (2026-09-12T08:03 skill note) so it is left bare rather than risk introducing a new error.",
+   "original_errors": 5,
+   "original_warnings": 3,
+   "ref": "Daniel 2:12",
+   "suggested": "Then the king became very angry. So the king ordered [the soldier/guards of the king to kill all of the people [that watch _verb signs [that are in the sky]] and all of the men [that use magic]].",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "The king of Israel respond that past, \"My lord, the king who rule Syria, all thing that which you say be true. I and all thing which I possess belong to you.\"",
+    "check_status": "error",
+    "collapsed_count": 16,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "respond-A"
+     },
+     {
+      "label": "warning",
+      "message": "'respond-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "respond-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "respond-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "respond-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "past"
+     },
+     {
+      "label": "error",
+      "message": "Missing bracket before an opening quote",
+      "rule_id": "checker:19 - Expect a [ before a quote",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "lord"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "rule-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'answered-A' with 'respond-A [past]'.",
+     "Removed spaces and apostrophes from referent parentheses to fix parsing errors.",
+     "Replaced 'everything' with 'all thing-S' as 'everything' is not in the lexicon.",
+     "Replaced 'have-A' with 'possess-A'.",
+     "Removed invalid sense letters from nouns 'king' and 'lord'."
+    ],
+    "phase_1": "The king of Israel respond-A [past], \"My(king) lord, the king [who rule-A Syria], all thing-S [which you(king) say-A] be-A true. I(king) and all thing-S [which I(king) possess-A] belong to you(king).\""
+   },
+   "changes": [
+    {
+     "now": "things [that ... / thing [that ...",
+     "reason": "token:syntax: an opening bracket glued directly to the preceding word is read as part of that token, misreading the whole relative clause. This one typo (x2) cascaded into 3 of the verse's other errors: it cleared the 'thing[' case-frame error and the 'have' error outright, and downgraded 'say' from error to warning (confirmed by isolation both with and without the fix).",
+     "was": "things[that ... / thing[that ..."
+    },
+    {
+     "now": "you(king) [who is named Ben-Hadad]",
+     "reason": "checker:built-in:1: belong-A's theta grid requires agent+destination, and 'Ben-Hadad' validates fine as an Agent (e.g. as the subject of 'say') but is not accepted as belong's Destination while it stays an unrecognized proper name -- isolation confirmed 'I(Ahab) belong to you(David)' (a recognized name) passes clean, while 'you(Ben-Hadad)' in the same slot fails. Wrapping it as the rule-0.23 'named X' construction on a recognized head noun ('you(king) [who is named Ben-Hadad]') satisfies the case frame at both occurrences.",
+     "was": "you(Ben-Hadad), as the destination of belong/belongs"
+    }
+   ],
+   "note": "5 of the verse's 7 errors were cascade from the two glued brackets. The remaining 2 errors (on 'belong'/'belongs') are a genuine, previously-undocumented theta-grid gap specific to unrecognized proper nouns in a Destination role -- flagged as a new pattern in this run's skill note. 'Ben-Hadad' unrecognized (built-in:7) is left as a residual warning throughout, matching the corpus's usual treatment of genuine Bible proper nouns absent from the ontology.",
+   "original_errors": 7,
+   "original_warnings": 13,
+   "ref": "1 Kings 20:4",
+   "suggested": "The king of Israel answered, [\"The things [that you(Ben-Hadad) say] are true]. You(Ben-Hadad) are the king of me(Ahab) and the master of me(Ahab). I(Ahab) belong to you(king) [who is named Ben-Hadad]. And every thing [that I(Ahab) have] belongs to you(king) [who is named Ben-Hadad].\"",
+   "suggested_status": "warning"
+  }
+ ],
+ "date": "2026-09-12T10:54",
+ "systemic_note": "Bare possessive 's on any noun (proper or common) continues to be the dominant unrecognized-word source this run too -- 2 of the 3 suggested verses needed it fixed independently (Micah's/king's), consistent with the standing niv-to-phase1 note from 2026-09-12T03:55. Separately, this run surfaced a new, more specific gap: 'belong'/'belongs' silently fail their Destination role whenever that argument is an unrecognized proper name inside a pronoun-referent paren, even though the same name validates fine as an Agent elsewhere in the same verse -- see the skill note filed this run."
+}

@@ -1,0 +1,191 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "After that, Joshua said to those Israelites, \"You are people who tell against yourselves that that you chose to serve the LORD.\". And those Israelites answered, \"Yes, we are people who tell about the things that we know.\".",
+    "check_status": "warning",
+    "collapsed_count": 6,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "Clause nesting depth exceeds 3 levels. Consider reworking the sentence for clarity.",
+      "rule_id": "clause:nesting_depth",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "This use of 'tell' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "tell"
+     },
+     {
+      "label": "warning",
+      "message": "This is being interpreted as a relative clause. If it's supposed to be a complement clause, remove the 'that'.",
+      "rule_id": "checker:built-in:9 - Check for a relative clause that might supposed to be a complement clause",
+      "token": "that"
+     }
+    ],
+    "notes": [
+     "Replaced 'those people(Israelites)' with 'those Israelites' to avoid the unrecognized pronoun error on 'people'.",
+     "Explicated 'witnesses' using the ontology hint 'people [who tell...]' to resolve the level 2/3 word error and the copula 'be' error.",
+     "Used 'Yahweh' for 'the Lord' as per OT translation standards.",
+     "Used exclusive 'we' for the Israelites' response since Joshua is not included in their group."
+    ],
+    "phase_1": "After that, Joshua said to those Israelites, [\"You(Israelites) are people [who tell against yourselves(Israelites) [that you(Israelites) chose [to serve Yahweh]]].\"]. And those Israelites answered, [\"Yes, we(Israelites) _excl are people [who tell about the things [that we(Israelites) _excl know]].\"]."
+   },
+   "changes": [
+    {
+     "now": "each person promises [that each person will serve Yahweh]",
+     "reason": "checker:built-in:1: 'promise' cannot take a same-participant infinitive clause. A finite 'that' complement matches the promise sense. This one fix clears 3 errors: the sense-mismatch error on 'promises' and the two same-participant errors on 'promises' and '['.",
+     "was": "each person promises [to serve Yahweh]"
+    },
+    {
+     "now": "all of us(people) promised [that we(people) would serve Yahweh]",
+     "reason": "Same checker:built-in:1 fix at the second site; it clears the other 3 errors.",
+     "was": "all of us(people) promised [to serve Yahweh]"
+    }
+   ],
+   "note": "Two independent root causes, each with 3 errors; the sense-mismatch error at each site is a cascade of the same-participant clause. Re-checked: ok. The back-translation repeats 'that that' after 'witness', but that comes from the original see/witness clause and the checker does not flag it.",
+   "original_errors": 6,
+   "ref": "Joshua 24:22",
+   "suggested": "Then Joshua said, [\"All of you(people) see/witness [that each person promises [that each person will serve Yahweh]]].\" Then all of the people answered, [\"Yes!] We(people) see/witness [that all of us(people) promised [that we(people) would serve Yahweh]].\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "All of those animals, and all of those creatures that moved on the ground, and all of those birds left that big boat <<that God told Noah to build>>. All of those creatures that moved on the earth left that big boat <<that God told Noah to build>> by groups that had animals that were the same kind.",
+    "check_status": "warning",
+    "collapsed_count": 14,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "Incorrect usage of move-B. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "moved-B"
+     },
+     {
+      "label": "warning",
+      "message": "This use of 'tell' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "told"
+     },
+     {
+      "label": "warning",
+      "message": "'tell' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "told"
+     },
+     {
+      "label": "warning",
+      "message": "'tell' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "Incorrect usage of move-B. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "moved-B"
+     },
+     {
+      "label": "warning",
+      "message": "This use of 'tell' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "told"
+     },
+     {
+      "label": "warning",
+      "message": "'tell' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "told"
+     },
+     {
+      "label": "warning",
+      "message": "'tell' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     }
+    ],
+    "notes": [
+     "Replaced 'went-out-of' with 'left-A' to avoid unrecognized multi-word verb.",
+     "Explicated 'ark' as 'big boat [that (implicit-situational) God told Noah [to build]]' per ontology guidelines.",
+     "Replaced 'living-things' with 'creatures' to use a recognized ontology term.",
+     "Corrected 'moved-A' to 'moved-B' for animal locomotion.",
+     "Simplified 'consisted-of' and 'belonged-to' to 'had' and 'were' to avoid unrecognized verbs."
+    ],
+    "phase_1": "All of those animals, and all of those creatures [that moved-B on the ground], and all of those birds left-A that big boat [that (implicit-situational) God told Noah [to build]]. All of those creatures [that moved-B on the earth] left-A that big boat [that (implicit-situational) God told Noah [to build]] by groups [that had animals [that were the same kind]]."
+   },
+   "changes": [
+    {
+     "now": "all of the animals / all of the animals / all of the birds / All of the animals",
+     "reason": "checker:37: 'all' before a specific (non-generic) noun must be 'all of' (P1 Checklist 0.17). Four sites of one mechanical fix.",
+     "was": "all the animals / all the animals / all the birds / All the animals"
+    },
+    {
+     "now": "move/crawl",
+     "reason": "checker:built-in:4: crawl-A is level 2. The ontology gives no pairing, only an explication with 'move', so move/crawl puts it in a pairing with the simple word first. Independent.",
+     "was": "crawl"
+    }
+   ],
+   "note": "All 5 errors were independent. Re-checked: ok, 0 errors, 0 warnings.",
+   "original_errors": 5,
+   "ref": "Genesis 8:19",
+   "suggested": "Then all of the animals, all of the animals [that move/crawl on the ground], and all of the birds left the boat. All of the animals left the boat with the families of the animals.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Esther again urgently spoke to the king while Esther fell at the feet of the king and while Esther cried. Esther urgently asked the king the king would prevent the evil_adj plan of Haman who was a descendant of Agag that Haman had planned against the Jewish people.",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Notes notation should have a space before the underscore, e.g., ⎕_implicit.",
+      "rule_id": "token:syntax",
+      "token": "evil_adj"
+     }
+    ],
+    "notes": [
+     "Replaced 'pleaded with' with 'urgently spoke to' to avoid the invalid use of 'with' and the level 2 word 'plead'.",
+     "Replaced 'falling at his feet' with a subordinate clause 'while Esther fell at the feet of the king'.",
+     "Replaced 'weeping' with 'while Esther cried' using the level 0 verb 'cry'.",
+     "Replaced 'begged' with 'urgently asked' and removed 'that' from the beginning of the patient clause per Rule 0.7.",
+     "Replaced 'put an end to' with 'prevent' to avoid the complex 'stop' verb constraints.",
+     "Used 'evil_adj' and 'son/descendant' as suggested by the ontology hints.",
+     "Replaced all third-person pronouns with their explicit referents."
+    ],
+    "phase_1": "Esther again urgently spoke to the king [while Esther fell at the feet of the king] [and while Esther cried]. Esther urgently asked the king [the king would prevent the evil_adj plan of Haman [who was a son/descendant of Agag] [that Haman had planned against the Jewish people]]."
+   },
+   "changes": [
+    {
+     "now": "knelt/bowed in front of the king",
+     "reason": "checker:built-in:4: bow-A is level 2 and the ontology pairs it with 'kneel'. Independent. ('kneeled' is not recognized; use 'knelt'.)",
+     "was": "bowed to the king"
+    },
+    {
+     "now": ". And Esther cried",
+     "reason": "checker:built-in:0: sentence must start with a capital. Independent.",
+     "was": ". and Esther cried"
+    },
+    {
+     "now": "asked/begged",
+     "reason": "checker:built-in:4: beg-A is level 2 and pairs with 'ask'. Putting it in the pairing also clears the 'does not match any sense' error on 'begged', which was a cascade.",
+     "was": "begged"
+    },
+    {
+     "now": "had planned/plotted [to harm the Jews]",
+     "reason": "checker:built-in:4: plot is level 2 and pairs with 'plan'. 'planned/plotted against' gives a plan sense error, so the plot-B structure 'X plots [to Y]' is used.",
+     "was": "had plotted against the Jews"
+    }
+   ],
+   "note": "4 independent errors and 1 cascade (the beg sense error). Re-checked: ok.",
+   "original_errors": 5,
+   "ref": "Esther 8:3",
+   "suggested": "Then Esther spoke to the king again. Esther knelt/bowed in front of the king. And Esther cried. Esther asked/begged [the king to change the law [that Haman wrote]]. Haman was an Agagite. Haman had planned/plotted [to harm the Jews]. Haman wanted [to kill all of the Jews].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-21T02:07",
+ "systemic_note": "checker:37 ('all the X' where 'all of the X' is needed) gave 10 errors this run, after 8 on 12-20; Genesis 8:19 alone had 4. It is a blanket, regex-level fix for any 'all the' before a specific noun. 'promise [to …]' with the same subject failed again (Joshua 24:22) and clears with a finite 'that' clause."
+}

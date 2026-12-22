@@ -1,0 +1,130 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Joseph's master took Joseph. And Joseph's master put Joseph into prison which was the place that <<>> kept the king's prisoners in. But during the time that Joseph stayed at that place in the prison.",
+    "check_status": "warning",
+    "collapsed_count": 20,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "This use of 'in' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "in"
+     }
+    ],
+    "notes": [
+     "Replaced 'was' with 'stayed-A' to avoid 'be-Y' theta grid issues.",
+     "Replaced 'where' relativizer with 'the place [that... in]'.",
+     "Replaced unrecognized 'confined' with 'kept-A'.",
+     "Replaced 'while-A' with 'during the time [that...]' to resolve the while-A error.",
+     "Changed the final comma to a period to satisfy the verse-ending punctuation rule."
+    ],
+    "phase_1": "Joseph's master-A took-A Joseph. And Joseph's master-A put-A Joseph into prison-A [which was the place [that _implicitActiveAgent kept-A the king's prisoners-A in]]. But during the time [that Joseph stayed-A at that place in the prison-A]."
+   },
+   "changes": [
+    {
+     "now": "[that the king puts prisoners in]",
+     "reason": "checker:32 - 'where' cannot be used as a relativizer; the rewrite is 'that ... <adposition>' with the preposition at the end of the clause. This one change is also a cascade root: the malformed relative was being read as a patient clause on the preceding verb, which produced all three put-A errors ('Incorrect usage of put-A' twice and 'put-A cannot be used with a different-participant patient clause'). All three clear with no change to the verb itself.",
+     "was": "[where the king puts prisoners]"
+    },
+    {
+     "now": "take-away/arrested",
+     "reason": "checker:built-in:4 - 'arrest' is a level-2 word and must sit in a pairing or explication. The ontology gives 'take-away' as the pairing, and pairing order is simple/complex. Note the simple half must stay uninflected: 'took-away/arrested' comes back unrecognized (checker:23 explicitly says DO NOT inflect the verb), while 'take-away/arrested' validates and still backtranslates as 'arrested'.",
+     "was": "arrested"
+    },
+    {
+     "now": "And Potiphar put Joseph",
+     "reason": "checker:built-in:0 - the first word of each sentence must be capitalized. The preceding token is a full stop, so the sentence-initial 'and' needs a capital.",
+     "was": "and Potiphar put Joseph"
+    }
+   ],
+   "note": "Of the six original errors, three were independent (the level-2 'arrested', the capitalization, and the 'where' relativizer itself) and three were pure cascade from 'where' — the two 'Incorrect usage of put-A' errors and the different-participant patient-clause error. Isolating the middle sentence with only the relativizer fixed returns status ok with no put-A messages at all, confirming the cascade.",
+   "original_errors": 6,
+   "ref": "Genesis 39:20",
+   "suggested": "Then Potiphar take-away/arrested Joseph. And Potiphar put Joseph in the prison [that the king puts prisoners in]. Thus Joseph stayed in the prison.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Jesus' mother and Jesus' brothers came in order to see Jesus. But Jesus' mother and Jesus' brothers could not go near Jesus because a crowd of people was standing at that place.",
+    "check_status": "error",
+    "collapsed_count": 1,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Use 'be able [to...]' instead of 'could', unless in a 'so-that' clause. See P1 Checklist 2.1.",
+      "rule_id": "checker:38 - Cannot use 'could' unless in a 'so' adverbial clause",
+      "token": "could"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (go and stand). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "standing"
+     }
+    ],
+    "notes": [
+     "Replaced the pronoun 'they' with the full noun phrase 'Jesus' mother and Jesus' brothers' to avoid parenthesis parsing errors with spaces.",
+     "Changed 'were not able to go' to 'could not go' to avoid negating the adjective 'able'."
+    ],
+    "phase_1": "Jesus' mother and Jesus' brothers came [in-order-to see-A Jesus]. But Jesus' mother and Jesus' brothers could not go near Jesus because a crowd of people was standing at that place."
+   },
+   "changes": [
+    {
+     "now": "[that Jesus was teaching people about God in]",
+     "reason": "checker:32 - 'where' is not a legal relativizer; use the 'that ... <adposition>' form with the preposition clause-final. The backtranslation was the tell here, reading 'the house that where Jesus was teaching'. This single change also clears all three 'come' errors as a side effect (cascade).",
+     "was": "[where Jesus was teaching people about God]"
+    }
+   ],
+   "note": "This verse is the cleanest cascade case in the sample: only one of the four errors was independent. The 'where' relativizer was the root, and the three case-frame errors on 'came' ('This use of come does not match any sense', and the two different-participant patient-clause messages) were all downstream of it — the malformed relative was being parsed as a patient clause on 'come'. No change to the verb was needed and none was made; the corrected verse checks clean with zero residual warnings.",
+   "original_errors": 4,
+   "ref": "Luke 8:19",
+   "suggested": "Jesus' mother and Jesus' brothers came to the house [that Jesus was teaching people about God in]. But many people were in the house. So Jesus' mother and Jesus' brothers were not able [to enter the house].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "This event caused that the king become extremely angry. Therefore, the king ordered that soldiers kill all of the wise men who lived in Babylon.",
+    "check_status": "ok",
+    "collapsed_count": 2,
+    "messages": [],
+    "notes": [
+     "Replaced 'very angry-A and very furious-A' with 'extremely angry-A' because 'furious-A' is not in the lexicon.",
+     "Removed the invalid '(imp)' marker from the complement clause of 'ordered'.",
+     "Changed 'all the wise men' to 'all of the wise-A men' to satisfy the 'all of' requirement for non-generic nouns."
+    ],
+    "phase_1": "This event caused [the king become-V extremely angry-A]. Therefore, the king ordered [soldiers kill-V all of the wise-A men [who lived in Babylon]]."
+   },
+   "changes": [
+    {
+     "now": "all of the ... all of the ...",
+     "reason": "checker:35 (P1 Checklist 0.17) - 'all of' is required rather than 'all' whenever the modified noun is non-generic. Both nouns here are definite and specific, so both occurrences fire; two errors, one fix pattern applied at two sites.",
+     "was": "all the astrologers ... all the magicians"
+    },
+    {
+     "now": "soldiers/guards",
+     "reason": "checker:built-in:4 - 'guard' is level 2. The ontology's hint offers either the explication 'person [who guards X]' or a pairing with a word like 'soldier'; the pairing is shorter and validates, and pairing order must be simple/complex.",
+     "was": "guards"
+    },
+    {
+     "now": "people [who search for signs-B [that are in the sky-B]]",
+     "reason": "checker:built-in:4 - 'astrologer' is level 2 with no pairing, so the ontology explication has to be written out. Note the explication as given in the ontology ('search signs-B') does not itself validate — bare 'search' raises 'Incorrect usage of search-A' under built-in:1; 'search for signs-B' is the form the case frame accepts.",
+     "was": "astrologers"
+    },
+    {
+     "now": "men [who use magic]",
+     "reason": "checker:built-in:4 - 'magician' is level 2 with no pairing; the ontology explication is 'person//man [who uses magic]'. 'men' is used here to agree with the plural head.",
+     "was": "magicians"
+    }
+   ],
+   "note": "No cascade in this verse — all five errors were independent, and each fix clears exactly its own message. The only non-obvious step was the astrologer explication: the ontology's own wording fails the verb case frame and needs 'for' inserted before it validates.",
+   "original_errors": 5,
+   "ref": "Daniel 2:12",
+   "suggested": "Then the king became very angry. So the king ordered [the king's soldiers/guards to kill all of the people [who search for signs-B [that are in the sky-B]] and all of the men [who use magic]].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-10T09:11",
+ "systemic_note": "Three mechanical, sweepable faults account for a large share of this sample's errors: 'all the X' instead of 'all of the X' (14 errors across 11 verses, P1 Checklist 0.17), a lowercase sentence-initial conjunction after a full stop (9 errors across 9 verses, nearly all a lowercase 'and'/'but'), and unhyphenated verb particles such as 'go out', 'sit down', 'take away' (9 errors across 8 verses, checker:23/24/26/27/28, each of which also emits two 'not recognized' ontology warnings). None of these need per-verse judgment. Separately, 'where' as a relativizer appears in 7 verses and is the single highest-leverage fix in the sample: each occurrence cascades 2-3 spurious case-frame errors onto the preceding verb, so those 7 root errors are dragging roughly 20 of the 86 built-in:1 errors with them."
+}

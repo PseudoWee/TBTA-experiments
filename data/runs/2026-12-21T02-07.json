@@ -1,0 +1,744 @@
+{
+ "by_book": {
+  "1 Corinthians": {
+   "error": 0,
+   "n": 5,
+   "ok": 3,
+   "warning": 2
+  },
+  "1 John": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "1 Kings": {
+   "error": 1,
+   "n": 6,
+   "ok": 4,
+   "warning": 1
+  },
+  "1 Peter": {
+   "error": 0,
+   "n": 2,
+   "ok": 1,
+   "warning": 1
+  },
+  "1 Samuel": {
+   "error": 2,
+   "n": 3,
+   "ok": 1,
+   "warning": 0
+  },
+  "1 Thessalonians": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "2 Corinthians": {
+   "error": 0,
+   "n": 6,
+   "ok": 4,
+   "warning": 2
+  },
+  "2 Kings": {
+   "error": 7,
+   "n": 11,
+   "ok": 2,
+   "warning": 2
+  },
+  "2 Samuel": {
+   "error": 4,
+   "n": 8,
+   "ok": 2,
+   "warning": 2
+  },
+  "2 Thessalonians": {
+   "error": 0,
+   "n": 2,
+   "ok": 0,
+   "warning": 2
+  },
+  "2 Timothy": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Acts": {
+   "error": 2,
+   "n": 6,
+   "ok": 3,
+   "warning": 1
+  },
+  "Colossians": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "Daniel": {
+   "error": 1,
+   "n": 3,
+   "ok": 1,
+   "warning": 1
+  },
+  "Deuteronomy": {
+   "error": 1,
+   "n": 4,
+   "ok": 1,
+   "warning": 2
+  },
+  "Ephesians": {
+   "error": 0,
+   "n": 3,
+   "ok": 0,
+   "warning": 3
+  },
+  "Esther": {
+   "error": 3,
+   "n": 3,
+   "ok": 0,
+   "warning": 0
+  },
+  "Exodus": {
+   "error": 8,
+   "n": 11,
+   "ok": 1,
+   "warning": 2
+  },
+  "Ezra": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "Genesis": {
+   "error": 7,
+   "n": 10,
+   "ok": 3,
+   "warning": 0
+  },
+  "Hebrews": {
+   "error": 0,
+   "n": 4,
+   "ok": 2,
+   "warning": 2
+  },
+  "Isaiah": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "James": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Joel": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "John": {
+   "error": 1,
+   "n": 5,
+   "ok": 3,
+   "warning": 1
+  },
+  "Jonah": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Joshua": {
+   "error": 5,
+   "n": 6,
+   "ok": 1,
+   "warning": 0
+  },
+  "Judges": {
+   "error": 2,
+   "n": 6,
+   "ok": 4,
+   "warning": 0
+  },
+  "Luke": {
+   "error": 9,
+   "n": 11,
+   "ok": 1,
+   "warning": 1
+  },
+  "Malachi": {
+   "error": 0,
+   "n": 2,
+   "ok": 1,
+   "warning": 1
+  },
+  "Mark": {
+   "error": 5,
+   "n": 7,
+   "ok": 1,
+   "warning": 1
+  },
+  "Matthew": {
+   "error": 7,
+   "n": 14,
+   "ok": 3,
+   "warning": 4
+  },
+  "Nehemiah": {
+   "error": 2,
+   "n": 3,
+   "ok": 1,
+   "warning": 0
+  },
+  "Numbers": {
+   "error": 1,
+   "n": 11,
+   "ok": 8,
+   "warning": 2
+  },
+  "Philippians": {
+   "error": 1,
+   "n": 3,
+   "ok": 2,
+   "warning": 0
+  },
+  "Proverbs": {
+   "error": 6,
+   "n": 14,
+   "ok": 6,
+   "warning": 2
+  },
+  "Psalms": {
+   "error": 0,
+   "n": 5,
+   "ok": 4,
+   "warning": 1
+  },
+  "Revelation": {
+   "error": 1,
+   "n": 5,
+   "ok": 4,
+   "warning": 0
+  },
+  "Romans": {
+   "error": 1,
+   "n": 7,
+   "ok": 3,
+   "warning": 3
+  },
+  "Ruth": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Titus": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  }
+ },
+ "clean": 75,
+ "coverage": {
+  "chunk": "chunk_30",
+  "chunk_checked_this_round": 400,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 11457,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-12-21T02:07",
+ "n": 200,
+ "seed": 20261221,
+ "status_counts": {
+  "error": 83,
+  "ok": 75,
+  "warning": 42
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 120
+   },
+   "count": 120,
+   "rule": "checker:built-in:8"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 114
+   },
+   "count": 114,
+   "rule": "checker:built-in:7"
+  },
+  {
+   "by_label": {
+    "error": 82,
+    "warning": 29
+   },
+   "count": 111,
+   "rule": "checker:built-in:1"
+  },
+  {
+   "by_label": {
+    "error": 76,
+    "warning": 0
+   },
+   "count": 76,
+   "rule": "checker:built-in:4"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 14
+   },
+   "count": 14,
+   "rule": "checker:17"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 14
+   },
+   "count": 14,
+   "rule": "checker:built-in:6"
+  },
+  {
+   "by_label": {
+    "error": 10,
+    "warning": 0
+   },
+   "count": 10,
+   "rule": "checker:37"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 0
+   },
+   "count": 8,
+   "rule": "checker:built-in:0"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 6
+   },
+   "count": 6,
+   "rule": "checker:50"
+  },
+  {
+   "by_label": {
+    "error": 3,
+    "warning": 1
+   },
+   "count": 4,
+   "rule": "checker:built-in:2"
+  },
+  {
+   "by_label": {
+    "error": 4,
+    "warning": 0
+   },
+   "count": 4,
+   "rule": "checker:built-in:5"
+  },
+  {
+   "by_label": {
+    "error": 4,
+    "warning": 0
+   },
+   "count": 4,
+   "rule": "checker:21"
+  }
+ ],
+ "total_errors": 213,
+ "total_warnings": 305,
+ "transport_errors": 0,
+ "verses_with_errors": 83,
+ "verses_with_warnings": 97,
+ "worst": [
+  {
+   "bt": "If people arrest you, do not worry. The people might take you into Jewish churches. And the people might take you to leaders or rulers. You do not (imp) worry that that you might not be able to prove that that you did not do bad things. And You do not (imp) worry that that you might not say the right things.",
+   "enc": "[If people arrest you(disciples)] you(disciples) (imp) do not worry. The people might take you(disciples) into Jewish churches. And the people might take you(disciples) to leaders or rulers. You(disciples) do not (imp) worry [that you(disciples) might not be able [to prove [that you(disciples) did not do bad things]]].  And You(disciples) do not (imp) worry [that you(disciples) might not say the right things].",
+   "errors": 11,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "arrest"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    }
+   ],
+   "ref": "Luke 12:11",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "(paragraph) Then Eliakim, who was the son of Hilkiah, and who was the leader of the house of the king <<of Judah>>, Shebna that who was the secretary of the king <<of Judah>> and Joah that who was the son of Asaph and who told people the commands of the king <<of Judah>> went to Hezekiah. Those men's clothes were torn <<by those men>>. And those men told the officer's message to Hezekiah.",
+   "enc": "(paragraph) Then Eliakim [who was the son of Hilkiah] [and who was the leader of the house of the king of Judah _implicit], Shebna [who was the secretary of the king of Judah _implicit] and Joah [who was the son of Asaph] [and who told people the commands of the king of Judah _implicit] went to Hezekiah. Those men’s clothes were torn by those men _implicitActiveAgent. And those men told the officer’s message to Hezekiah.",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Shebna' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Shebna"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Shebna"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Shebna"
+    }
+   ],
+   "ref": "2 Kings 18:37",
+   "status": "error",
+   "warnings": 7
+  },
+  {
+   "bt": "Then King Solomon gave 20 towns in Galilee to Hiram, who was the king of Tyre, because Hiram previously gave to Solomon all the wood of tree cedar, wood of tree cypress, and gold that that Solomon wanted.",
+   "enc": "Then King Solomon gave 20 towns in Galilee to Hiram, [who was the king of Tyre], [because Hiram previously gave to Solomon all the wood of tree-cedar, wood of tree-cypress, and gold [that Solomon wanted]].",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The Noun 'King' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "King"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "gave"
+    },
+    {
+     "label": "error",
+     "message": "'give' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "gave"
+    }
+   ],
+   "ref": "1 Kings 9:11",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "(title) Pekah becomes the king of Israel. (paragraph) After Azariah, who was the king of Judah, reigned for 52 years, Pekah, who was the son of Remaliah became the king of Israel in Samaria. And Pekah reigned for 20 years.",
+   "enc": "(title) Pekah becomes the king of Israel. _paragraph [After Azariah, [who was the king of Judah,] ruled/reigned for 52 years,] Pekah, [who was the son of Remaliah] became the king of Israel in Samaria. And Pekah ruled/reigned for 20 years.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Pekah' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Pekah"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Pekah"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Pekah"
+    }
+   ],
+   "ref": "2 Kings 15:27",
+   "status": "error",
+   "warnings": 12
+  },
+  {
+   "bt": "Then some Pharisees, who were in the crowd, said to Jesus, \"that Teacher, order your disciples to stop saying those things!\"",
+   "enc": "Then some Pharisees [who were in the crowd] said to Jesus, \"[Teacher, you(Jesus) (imp) order your(Jesus's) disciples [to stop saying those things]!]\"",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Missing bracket before an opening quote",
+     "rule_id": "checker:21 - Expect a [ before a quote",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "warning",
+     "message": "'Teacher' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Teacher"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Teacher"
+    }
+   ],
+   "ref": "Luke 19:39",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "If we broke God's law, we want the LORD to punish us. We did not build this altar in order to burn offerings on this altar. And we did not build this altar in order to give offerings on this altar.",
+   "enc": "[If we(people) broke God’s law] we(people) want [Yahweh to punish us(people)]. We(people) did not build this altar [in-order-to burn offerings on this altar]. And we(people) did not build this altar [in-order-to give offerings on this altar].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "Avoid using a negative verb outside a clause expressing cause or purpose, as the scope of the 'not' is ambiguous. See P1 Checklist 27 for suggestions.",
+     "rule_id": "checker:50 - Don't allow negatives with 'purpose' adverbial clauses",
+     "severity": 1,
+     "token": "not"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "altar"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "offerings"
+    }
+   ],
+   "ref": "Joshua 22:23",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "Then Joshua said, \"All of you witness that that each person promises to serve the LORD.\" Then all of the people answered, \"Yes! We witness that that all of us promised to serve the LORD.\"",
+   "enc": "Then Joshua said, [\"All of you(people) see/witness [that each person promises [to serve Yahweh]]].\" Then all of the people answered, [\"Yes!] We(people) see/witness [that all of us(people) promised [to serve Yahweh]].\"",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'promise' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "promises"
+    },
+    {
+     "label": "error",
+     "message": "'promise' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "promises"
+    },
+    {
+     "label": "error",
+     "message": "'promise' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    }
+   ],
+   "ref": "Joshua 24:22",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "One day David said to a prophet named Nathan, \"I am living in a palace made of cedar wood. But God's Ark of the Covenant is still in a tent.\"",
+   "enc": "One day David said to a prophet named Nathan, [\"I(David) am living in a palace made of cedar wood]. But God’s Ark of the Covenant is still in a tent.\"",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "prophet"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "living"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "palace"
+    }
+   ],
+   "ref": "2 Samuel 7:2",
+   "status": "error",
+   "warnings": 7
+  },
+  {
+   "bt": "After God finished speaking, the three apostles saw Jesus standing alone. The apostles did not tell other people about these things. the apostles did not tell other people about the things that the apostles saw.",
+   "enc": "[After God finished speaking] the three apostles saw [Jesus standing alone]. The apostles did not tell other people about these things. the apostles did not tell other people about the things [that the apostles saw].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The Adjective 'three' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "three"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "apostles"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "alone"
+    }
+   ],
+   "ref": "Luke 9:36",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "No people agree with the things that you are saying. Each man will receive the same things. The men who stayed with our food and our animals will receive the same things that the men who fought the Amalekites will receive. We will share all of these things with each other.\"",
+   "enc": "No people agree with the things [that you(men) are saying]. Each man will receive the same things. The men [who stayed with our(David's) food and our(David's) animals] will receive the same things [that the men [who fought the Amalekites] will receive]. We(David) will share all of these things with each other.\"",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The adposition should be repeated before 'animals' to coordinate with the preceding noun.",
+     "rule_id": "checker:17 - Repeat the adposition before a coordinated noun",
+     "severity": 1,
+     "token": "animals"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'share' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "share"
+    },
+    {
+     "label": "error",
+     "message": "'share' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "share"
+    }
+   ],
+   "ref": "1 Samuel 30:24",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "Then all the animals, all the animals that crawl on the ground, and all the birds left the boat. All the animals left the boat with the families of the animals.",
+   "enc": "Then all the animals, all the animals [that crawl on the ground], and all the birds left the boat. All the animals left the boat with the families of the animals.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "crawl"
+    }
+   ],
+   "ref": "Genesis 8:19",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Then Esther spoke to the king again. Esther bowed to the king. and Esther cried. Esther begged the king to change the law that Haman wrote. Haman was an Agagite. Haman had plotted against the Jews. Haman wanted to kill all of the Jews.",
+   "enc": "Then Esther spoke to the king again. Esther bowed to the king. and Esther cried. Esther begged [the king to change the law [that Haman wrote]]. Haman was an Agagite. Haman had plotted against the Jews. Haman wanted [to kill all of the Jews].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "bowed"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "and"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'beg' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "begged"
+    }
+   ],
+   "ref": "Esther 8:3",
+   "status": "error",
+   "warnings": 0
+  }
+ ]
+}

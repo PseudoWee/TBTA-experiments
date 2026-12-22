@@ -1,0 +1,273 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "The spokesman of God find another man. And the spokesman of God say, \"You hit me please.\" Then that man hit the spokesman of God. And that man wound the spokesman of God.",
+    "check_status": "warning",
+    "collapsed_count": 38,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "spokesman-A"
+     },
+     {
+      "label": "warning",
+      "message": "'spokesman-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "spokesman-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "spokesman-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "spokesman-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "God-A"
+     },
+     {
+      "label": "warning",
+      "message": "'God-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "God-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "God-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "God-A"
+     }
+    ],
+    "notes": [
+     "Replaced level 2 'prophet' with level 1 'spokesman-A of God-A'.",
+     "Changed verbs to their base forms: 'find-A', 'say-A', 'hit-A', 'wound-A'.",
+     "Replaced 'strike' with 'hit-A' and 'please' with 'please-B'.",
+     "Replaced third-person pronouns 'him' with the full noun phrase 'the spokesman-A of God-A' as required by the checker."
+    ],
+    "phase_1": "The spokesman-A of God-A find-A another man-A. And the spokesman-A of God-A say-A, [\"You(man-A) hit-A me(spokesman-A) please-B.\"] Then that man-A hit-A the spokesman-A of God-A. And that man-A wound-A the spokesman-A of God-A."
+   },
+   "changes": [
+    {
+     "now": "person [who",
+     "reason": "token:syntax 'Missing a space before ['. A bracket glued to the preceding word is read as part of that token, so the whole relative clause attaches wrongly and the clause's verb collapses into a false case-frame error. This single space fix also cleared the cascaded 'tells does not match any sense in the Ontology' error on the verb inside the clause (checker:built-in:1) — confirmed by isolating the sentence with and without the space.",
+     "was": "person[who"
+    },
+    {
+     "now": "the messages of God",
+     "reason": "checker:built-in:7 (ontology status). A bare possessive 's directly on a proper noun is never recognized by the ontology lookup, and that non-recognition cascades into an 'ambiguous part of speech' warning (built-in:8) on the same token. Rewording as 'of X' validates clean.",
+     "was": "God's messages"
+    },
+    {
+     "now": "person",
+     "reason": "checker:built-in:4 — 'prophet' is a level-2 Ontology word and can't appear bare (rule 0.2). Rather than pair/explicate it again at each mention, the verse already introduces this exact referent via 'the person [who tells the messages of God to people]' in the first clause — reusing 'person' for every later mention (including inside the 'me(...)' referent paren, where rule 0.2 applies too) satisfies rule 0.36's referent-consistency requirement in the same stroke.",
+     "was": "prophet (4x: 'That prophet', 'that prophet' x2, 'me(prophet)')"
+    },
+    {
+     "now": "You(man)",
+     "reason": "checker:built-in:0 — the first word of quoted speech must be capitalized.",
+     "was": "you(man)"
+    },
+    {
+     "now": "hurt/wounded",
+     "reason": "checker:built-in:4 — 'wound' (verb, sense A) is a level-2 Ontology entry whose own gloss says it is 'always paired with to hurt'; the documented simple/complex pairing 'hurt/wounded' validates with an identical back-translation.",
+     "was": "wounded"
+    }
+   ],
+   "note": "All 8 original errors were cascade from just two root causes: the glued bracket (cleared the bracket error plus the false 'tell' case-frame error) and the four bare 'prophet' occurrences (one error each, all cleared by the single referent-consistency fix). The 'God's' possessive and capitalization fixes were independent one-off issues. One warning remains: 'please' has both a Particle and a Verb sense in the Ontology and is genuinely ambiguous; adding an explicit sense tag ('please-A') is the documented fix for this kind of warning, but was NOT applied here because a separately-confirmed checker-side regression currently makes every explicit sense-letter tag fail as 'not recognized' (tested directly on this word) — this is left as an acceptable residual until that regression is fixed upstream.",
+   "original_errors": 8,
+   "original_warnings": 4,
+   "ref": "1 Kings 20:37",
+   "suggested": "The person [who tells the messages of God to people] found another man.  That person said, [\"You(man) (imp) please hit me(person)].\" So that man hit that person.  And that man hurt/wounded that person.",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Then the border extend up the valley of Ben Hinnom along the southern side of the city that which belong to the Jebusite people that which be Jerusalem. From that place, the border extend to the top of the hill that which be west of the valley of Hinnom that which be at the northern end of the valley of Rephaim.",
+    "check_status": "error",
+    "collapsed_count": 61,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "border-A"
+     },
+     {
+      "label": "warning",
+      "message": "'border-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "border-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "border-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "border-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "extend-A"
+     },
+     {
+      "label": "warning",
+      "message": "'extend-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "extend-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "extend-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "extend-A"
+     }
+    ],
+    "notes": [
+     "Changed 'boundary-line' to 'border-A' and 'went-A'/'climbed' to the base form 'extend-A'.",
+     "Changed 'belongs-A' and 'is' to their base forms 'belong-A' and 'be-A'.",
+     "Lowercased 'Valley' to 'valley-A' and combined 'Ben Hinnom' into 'Ben-Hinnom-A'.",
+     "Substituted 'slope' with 'side-A' and added senses to all other nouns, adjectives, and prepositions."
+    ],
+    "phase_1": "Then the border-A extend-A up-A the valley-A of Ben-Hinnom-A along-A the southern-A side-A of the city-A [which belong-A to the Jebusite-A people-A] [which be-A Jerusalem-A]. From that place-A, the border-A extend-A to-A the top-A of the hill-A [which be-A west-A of the valley-A of Hinnom-A] [which be-A at-A the northern-A end-A of the valley-A of Rephaim-A]."
+   },
+   "changes": [
+    {
+     "now": "the city of the Jebusites",
+     "reason": "checker:built-in:7 — bare possessive 's on the plural proper noun 'Jebusites' is not recognized by the ontology lookup, cascading into an ambiguous-part-of-speech warning (built-in:8). Rewording as 'of X' validates clean, matching the standing bare-possessive fix.",
+     "was": "the Jebusites' city"
+    },
+    {
+     "now": "[People called that city Jerusalem.]",
+     "reason": "Round parentheses are reserved for short special-notation tags ('(title)', '(imp)'), not a full independent clause — a bracketed clause needs square brackets. The mis-bracketing alone produced 6 of the verse's 8 errors and all 3 of the 'Then'-warnings at once: 'Missing a closing parenthesis' / 'Missing an opening parenthesis' (token:syntax), a false 'first word must be capitalized' flag on 'called' (checker:built-in:0), two false case-frame errors on 'call' (checker:built-in:1, since the checker read 'called' as still inside the unclosed prior clause), a false 'two verbs in the same clause' error on 'went' (checker:5), a false 'unexpected destination for call' error on 'top', and the 'Then' 'not recognized' cascade (built-in:7 x3) from the same broken clause boundary. Swapping '(' '/' ')' for '[' '/' ']' cleared all of it with no other change.",
+     "was": "(People called that city Jerusalem.)"
+    },
+    {
+     "now": "area/region",
+     "reason": "checker:built-in:4 — 'region' is a level-2/3 Ontology word and must appear in a pairing/explication/complex alternate (rule 0.2); 'area/region' is the Ontology's documented simple/complex pairing.",
+     "was": "region"
+    }
+   ],
+   "note": "6 of the verse's 8 errors, plus all 3 warnings, were a single cascade from wrapping the '(People called...)' aside in round parentheses instead of square brackets — a new instance of the documented 'parens where brackets belong' cascade family. Only the bare possessive and the bare level-2/3 'region' were independent fixes. The corrected verse reaches status: ok with zero residual messages.",
+   "original_errors": 8,
+   "original_warnings": 6,
+   "ref": "Joshua 15:8",
+   "suggested": "Then the northern border went to the valley-Ben-Hinnom. That valley was near the southern side of the city of the Jebusites.  [People called that city Jerusalem.]  Then the border went to the top of the hill [that was on the western side of the valley-Hinnom]. That hill was in the northern area/region of the valley-Giants.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "And each Israelite soldier killed the enemy of that soldier. Then the Aramean soldiers fled, and the Israelite soldiers chased the Aramean soldiers. But Ben Hadad, the king of Aram, rode a horse and escaped. And some soldiers of Ben Hadad who rode horses also escaped.",
+    "check_status": "error",
+    "collapsed_count": 6,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'fled' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "fled"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "fled"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "fled"
+     },
+     {
+      "label": "warning",
+      "message": "'Ben-Hadad' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Ben-Hadad"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Ben-Hadad"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Ben-Hadad"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (ride and escape). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "escaped"
+     },
+     {
+      "label": "warning",
+      "message": "'Ben-Hadad' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Ben-Hadad"
+     }
+    ],
+    "notes": [
+     "Replaced 'each one' with 'each Israelite soldier' and 'his opponent' with 'the enemy of that soldier' to resolve pronoun and level-1 vocabulary constraints.",
+     "Changed 'fled-A' and 'escaped-A' to standard past-tense forms 'fled' and 'escaped' without the invalid sense suffixes.",
+     "Replaced 'pursued' with 'chased' to use a level 1 verb.",
+     "Avoided the copula 'was' by using an appositive noun phrase 'the king of Aram' for Ben-Hadad.",
+     "Replaced 'with some of his horsemen' with a coordinate clause 'And some soldiers of Ben-Hadad who rode horses also escaped' to avoid the unrecognized word 'horsemen', the pronoun 'his', and the problematic preposition 'with'."
+    ],
+    "phase_1": "And each Israelite soldier killed the enemy of that soldier. Then the Aramean soldiers fled, and the Israelite soldiers chased the Aramean soldiers. But Ben-Hadad, the king of Aram, rode a horse and escaped. And some soldiers of Ben-Hadad who rode horses also escaped."
+   },
+   "changes": [
+    {
+     "now": "soldier [who ... / saw [the ... / (Ben-Hadad occurrence restructured, see next row)",
+     "reason": "token:syntax 'Missing a space before ['. The classic glued-bracket cascade: a bracket flush against the preceding word misattaches the relative/complement clause, collapsing the surrounding verb into a false case-frame error. Restoring the two spaces on 'soldier[' and 'saw[' alone cleared the false 'kill-A cannot be used with a different-participant patient clause' error and its dependent messages, with no change to 'kill' itself.",
+     "was": "soldier[who ... / saw[the ... / Ben-Hadad[who ...  (3 glued brackets)"
+    },
+    {
+     "now": "But the king of Aram [who was named Ben-Hadad] escaped from the army of Israel on a horse. One of the men of that king [who rode horses] escaped with that king.",
+     "reason": "Newly observed cascade, not yet in the skill's catalog: 'Ben-Hadad' is a genuine Bible proper noun absent from the Ontology (normally an acceptable, unfixable residual on its own) — but an unrecognized proper noun anywhere in a clause poisons every case-frame check in that clause (the checker's own warning says as much), which is why 'escape' itself was flagged 'does not match any sense' / 'cannot be used with an agent clause' / 'cannot be used with a different-participant patient clause' at every point 'Ben-Hadad' appeared, including a spurious error on the unrelated 'with' preposition later in the sentence. Confirmed by direct substitution: swapping in a recognized name (e.g. 'David') in the identical structure returns status: ok immediately with zero messages, proving the fault traces entirely to the unrecognized name, not to sentence structure. Since the proper noun itself can't be fixed, the workaround is to flip which noun carries the relative clause: promote the recognized common noun 'king' to the head via the rule-0.23 'named X' construction ('the king of Aram [who was named Ben-Hadad]'), then refer back with a plain pronoun-referent ('that king') for the rest of the passage per rule 0.36. This cleared all 5 of the verse's escape-related errors plus the 'with' case-frame error at once.",
+     "was": "But Ben-Hadad [who was the king of Aram], escaped from the army of Israel on a horse. One of the men of Ben-Hadad [who rode horses] escaped with Ben-Hadad."
+    }
+   ],
+   "note": "12 of the original errors reduce to two root causes: the 3 glued brackets (cleared 5 messages including the 'kill' cascade) and the unrecognized-name cascade around 'Ben-Hadad' (cleared the remaining 7 errors, including the 'with'-preposition error that looked independent but proved to be cascade too). 5 warnings remain and are all acceptable residuals: 'Ben-Hadad' itself is a genuine unresolvable Bible proper noun (3 warnings, including the byproduct 'named' ambiguous-part-of-speech warning from the same unresolved name), and 'One' triggers a standing, previously-seen ambiguous-part-of-speech warning that no tested sense tag clears.",
+   "original_errors": 12,
+   "original_warnings": 9,
+   "ref": "1 Kings 20:20",
+   "suggested": "Each man of Israel killed the soldier [who was fighting that man].  [When the soldiers of the army of Aram saw [the men of Israel killing those soldiers]], those soldiers run-away from the men of Israel. The army of Israel chased the army of Aram. But the king of Aram [who was named Ben-Hadad] escaped from the army of Israel on a horse. One of the men of that king [who rode horses] escaped with that king.",
+   "suggested_status": "warning"
+  }
+ ],
+ "date": "2026-09-12T15:55",
+ "systemic_note": "Two systemic patterns stood out this run. The bare-possessive-'s bug (documented in an earlier skill note) is still the largest single driver of built-in:7/built-in:8 warnings in the sample (833 and 480 occurrences respectively across the slice), confirmed again on 'Jebusites'' and 'God's' here. Separately, this run surfaced a new cascade not yet cataloged: an ontology-unrecognized proper noun immediately governing (or governed by) a bracketed relative/prepositional argument poisons case-frame checking on the surrounding verb, producing false 'does not match any sense'/'cannot be used with an agent or patient clause' errors that look like verb-choice problems but resolve instantly once a recognized noun carries the clause structure instead (confirmed on 'Ben-Hadad' in 1 Kings 20:20)."
+}

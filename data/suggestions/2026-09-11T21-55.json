@@ -1,0 +1,262 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Then Noah built an altar for the Lord. And Noah took some animals which were clean and some birds which were clean. And Noah sacrificed those animals and those birds on that altar. Those animals and those birds were burnt offerings.",
+    "check_status": "error",
+    "collapsed_count": 10,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "altar-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "clean-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "clean-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "sacrificed-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "altar-A"
+     },
+     {
+      "label": "warning",
+      "message": "'burnt' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "burnt"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "burnt"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "offerings-A"
+     }
+    ],
+    "notes": [
+     "Added '-A' to 'altar', 'clean', 'sacrificed', and 'burnt offerings' to specify the correct ontology senses.",
+     "Replaced the adposition 'as' with a separate clause 'Those animals and those birds were burnt offerings-A' to avoid ontology errors.",
+     "Used 'the Lord-A' for 'the Lord'."
+    ],
+    "phase_1": "Then Noah built-A an altar-A for the Lord-A. And Noah took-A some animals [which were clean-A] and some birds [which were clean-A]. And Noah sacrificed-A those animals and those birds on that altar-A. Those animals and those birds were burnt offerings-A."
+   },
+   "changes": [
+    {
+     "now": "an structure/altar",
+     "reason": "checker:built-in:4 (P1 Checklist rule 0.2) — 'altar' is a level-2 Ontology word with no direct pairing on file, only a generic explication. Pairing it with the level-0/1 word 'structure' (simple/complex order, per the skill's pairing mechanics) validates cleanly and back-translates as 'an altar'. Article stays 'an' because it must agree with the complex (second) word's phonetics, not the simple word's.",
+     "was": "an altar (3 occurrences)"
+    },
+    {
+     "now": "honor/worship",
+     "reason": "checker:built-in:4 — 'worship' is level 2; /simplification_hints lists 'honor' among its documented pairing options, so 'honor/worship' resolves the level requirement without an explication.",
+     "was": "worship"
+    },
+    {
+     "now": "an gift/offering",
+     "reason": "checker:built-in:4 — 'offering' is level 2 with documented pairing 'gift'; 'gift/offering' validates and back-translates as 'an offering'.",
+     "was": "an offering"
+    },
+    {
+     "now": "some birds [that are clean _adj] / some animals [that are clean _adj]",
+     "reason": "Cascade, not a single named rule: bare 'some <adjective> <noun>' left 'clean' with an unresolved part of speech (checker:built-in:8), and that ambiguity was what made the checker misread 'killed ... clean' as a predicate-adjective construction on kill-A (checker:built-in:1, 'kill-A cannot be used with a predicate Adjective'). Moving the adjective into its own relative clause and tagging it '_adj' resolves the part-of-speech ambiguity, which clears the kill-A case-frame errors as a side effect — 4 of the verse's 9 messages collapse into this one fix.",
+     "was": "some clean birds / some clean animals"
+    }
+   ],
+   "note": "Of the original 9 messages, 3 'altar'/'worship'/'offering' level-2/3 errors were independent (same rule, different words) and 2 kill-A case-frame errors were a cascade from the 2 ambiguous-part-of-speech warnings on 'clean' — fixing the adjective placement cleared all 4 together. No residual warnings.",
+   "original_errors": 7,
+   "original_warnings": 2,
+   "ref": "Genesis 8:20",
+   "suggested": "Then Noah built an structure/altar for God.  Noah killed some birds [that are clean _adj] and some animals [that are clean _adj].  Then Noah put those birds and animals on the structure/altar.  Then Noah burned those birds and animals on the structure/altar [in-order-to honor/worship God with an gift/offering].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "If you(wise man plural) do not tell me the dream, I will punish you(wise man plural) with only one punishment. You(wise man plural) conspired that that you(wise man plural) will tell me false words and evil words because you(wise man plural) hope that that the situation will change. Therefore, that you(wise man plural) (imp) tell me the dream, and that I will know that that you(wise man plural) are able to explain that dream to me.",
+    "check_status": "error",
+    "collapsed_count": 52,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "you(wise"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "plural)"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of tell-B. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "tell-B"
+     },
+     {
+      "label": "error",
+      "message": "tell-B should not be written with the patient. Use the format 'X tell [Y to Verb]'.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "king"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (tell and dream). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "dream-B"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "you(wise"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "plural)"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'with' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "with"
+     }
+    ],
+    "notes": [
+     "Replaced 'wise-men' with the standard ontology term 'wise man-A plural'.",
+     "Changed 'tell-A' to 'tell-B' because it takes a noun patient ('dream-B', 'words').",
+     "Rephrased 'there is just one penalty for you' to 'I will punish you with only one punishment' to avoid the non-standard 'decree-A' and the problematic preposition 'for'.",
+     "Replaced 'agreed-A together' with 'conspired-A' which is in the ontology.",
+     "Replaced 'lying-A' and 'wicked-A' with 'false-A' and 'evil-A' respectively.",
+     "Changed 'change-A' (transitive) to 'change-B' (intransitive) for the situation changing.",
+     "Replaced 'can' with 'be able [to...]' and 'interpret-A' with 'explain-A'.",
+     "Corrected 'dream-A' (verb) to 'dream-B' (noun)."
+    ],
+    "phase_1": "[If you(wise man-A plural) do not tell-B me(king) the dream-B], I(king) will punish-A you(wise man-A plural) with only-A one punishment-A. You(wise man-A plural) conspired-A [that you(wise man-A plural) will tell-B me(king) false-A words and evil-A words] [because you(wise man-A plural) hope-A [that the situation-A will change-B]]. Therefore, [you(wise man-A plural) (imp) tell-B me(king) the dream-B], and [I(king) will know-A [that you(wise man-A plural) are able [to explain-A that dream-B to me(king)]]]."
+   },
+   "changes": [
+    {
+     "now": "you(men)",
+     "reason": "checker:built-in:4 (P1 Checklist 0.2) — 'astrologer' is level 2 with no ontology pairing on file (only a full explication, 'person [who searches signs-B [that are in the sky-B]]'), and an explication cannot be embedded inside a referent-paren tag. Per the skill's referent-tag guidance, the tag just needs to be a level 0/1 word that distinguishes the participants — 'men' is unused elsewhere in this verse (the other participant is tagged 'king'), so it introduces no ambiguity.",
+     "was": "you(astrologers) / I(astrologers) (7 occurrences)"
+    }
+   ],
+   "note": "All 7 original errors were the same rule firing on the same recurring word (not a cascade in the technical sense — each occurrence is counted independently by the checker) — one fix pattern applied at every site clears the verse. No residual warnings.",
+   "original_errors": 7,
+   "original_warnings": 0,
+   "ref": "Daniel 2:9",
+   "suggested": "[If you(men) do not tell me(king) about the dream] some soldiers will kill you(men).  I(king) know [that you(men) will continue saying false things to me(king)].  And I(king) know [that you(men) will continue saying evil things to me(king)].  You(men) hope [that I(king) will change my(king's) mind].  But I(king) will not change my(king's) mind.  So (imp) you(men) tell me(king) about the dream.  Then I(king) will know [that you(men) are also able [to explain the meaning of the dream to me(king)]].\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "king Solomon gave all things that the queen of Sheba wanted and that the queen of Sheba requested to the queen of Sheba, in addition to the things that king Solomon had given to the queen of Sheba from king Solomon's royal wealth. Then the queen of Sheba departed. And the queen of Sheba returned to the queen of Sheba's country with the queen of Sheba's servants.",
+    "check_status": "error",
+    "collapsed_count": 26,
+    "messages": [
+     {
+      "label": "error",
+      "message": "The first word of each sentence should be capitalized.",
+      "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+      "token": "king"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of give-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "gave-A"
+     },
+     {
+      "label": "error",
+      "message": "give-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of want-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "wanted-A"
+     },
+     {
+      "label": "warning",
+      "message": "'requested-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "requested-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "requested-A"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'in' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "in"
+     },
+     {
+      "label": "warning",
+      "message": "'addition' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "addition"
+     }
+    ],
+    "notes": [
+     "Changed 'King' to lowercase 'king' to match the ontology noun.",
+     "Changed 'gave' to 'gave-A' and restructured the clause to use 'give-A [Patient] to [Destination]' to avoid the double-object/different-participant error.",
+     "Replaced 'desired' with 'wanted-A' (level 0/1 verb) and 'asked-for' with 'requested-A'.",
+     "Replaced 'in-addition-to' with the standard multi-word preposition 'in addition to'.",
+     "Omitted 'own' from 'own country' to prevent it from being parsed as the verb 'own-A'.",
+     "Replaced 'retinue' with 'servants' and used 'departed-A' and 'returned-A' for the final actions."
+    ],
+    "phase_1": "king Solomon gave-A all things [the queen of Sheba wanted-A] and [the queen of Sheba requested-A] to the queen of Sheba, in addition to the things [king Solomon had given-A to the queen of Sheba from king Solomon's royal wealth]. Then the queen of Sheba departed-A. And the queen of Sheba returned-A to the queen of Sheba's country with the queen of Sheba's servants."
+   },
+   "changes": [
+    {
+     "now": "all of the things",
+     "reason": "checker:35 (P1 Checklist 0.17) — 'things' is a determined, non-generic noun, so 'all of' is required.",
+     "was": "all the things"
+    },
+    {
+     "now": "things [that the queen wanted] [and that the queen asked Solomon for]",
+     "reason": "token:syntax, glued-bracket cascade — both opening brackets were flush against the preceding word with no space. The skill's documented glued-bracket pattern: this makes the checker mis-scope the relative clauses, which surfaced as 8 false case-frame errors on 'give' ('does not match any sense', 'cannot be used with a different-participant patient clause', 'can never be used with a predicate adjective') plus a spurious 'for' case-frame error and a 'missing closing bracket' error. Restoring the two spaces (with 'all of' also applied) cleared all of it — the two-bracket construction itself is valid P1 notation once properly spaced.",
+     "was": "things[that the queen wanted][and that the queen asked Solomon for]"
+    }
+   ],
+   "note": "Only 2 independent root causes ('all'->'all of', and the glued brackets) produced all 13 original error messages — 11 of the 13 were cascade from the glued brackets alone, confirmed by isolating the fix and re-checking. No residual warnings.",
+   "original_errors": 13,
+   "original_warnings": 0,
+   "ref": "1 Kings 10:13",
+   "suggested": "King Solomon gave all of the things [that the queen wanted] [and that the queen asked Solomon for] to the queen.  Solomon had already given many other gifts to the queen.  Those gifts were from the royal wealth of Solomon. Then the queen left Israel.  And the queen returned to the country of the queen with the servants of the queen.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-11T21:55",
+ "systemic_note": "Two mechanical, corpus-sweepable gaps stood out this run: (1) the 7-times-repeated 'astrologers' referent tag in Daniel 2:9 is the same level-2/3-word-in-a-referent-paren issue flagged in a prior skill note (2026-09-11T21:06) — any proper/common-noun referent tag with no ontology pairing needs a level-0/1 substitute, not just level-2/3 bare nouns in normal NP position. (2) A newly observed pattern: bare 'some <adjective> <noun>' (e.g. 'some clean birds') breaks the verb's case frame even though 'some <noun>' alone and 'the <adjective> <noun>' alone are both fine — this looks like the same class of gap as the documented 'all'/'all of' rule but is not caught by any named checker rule, so it is easy to miss in review. See the skill note filed this run."
+}

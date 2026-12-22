@@ -1,0 +1,282 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Therefore Saul said \" You-plural (imp)come-A to this place, all of you-plural that who lead the army. We-inclusive(Saul and leader-A-plural) find out that which sin person did today.\"",
+    "check_status": "error",
+    "collapsed_count": 66,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "said-A"
+     },
+     {
+      "label": "warning",
+      "message": "'said-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "said-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "said-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "said-A"
+     },
+     {
+      "label": "error",
+      "message": "Missing comma before an opening quote",
+      "rule_id": "checker:20 - Expect a , before a quote_begin clause",
+      "token": ","
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "leader-A"
+     },
+     {
+      "label": "warning",
+      "message": "'leader-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "leader-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "leader-A"
+     }
+    ],
+    "notes": [
+     "Changed 'said' to 'said-A' and added a bracket before the opening quote to correctly format the quote clause.",
+     "Split the quote into two sentences to avoid multiple verbs in the same clause.",
+     "Specified 'you-plural(leader-A)' and 'we-inclusive(Saul and leader-A-plural)' to resolve pronoun errors.",
+     "Simplified 'who are leaders of the army' to 'who lead-A the army-A' to avoid 'be-Y' issues.",
+     "Replaced 'what sin someone committed today' with 'which sin-A person-A did-A today-A' to use valid ontology terms."
+    ],
+    "phase_1": "Therefore Saul said-A [\"You-plural(leader-A) (imp)come-A to this place-A, all of you-plural(leader-A) [who lead-A the army-A]. We-inclusive(Saul and leader-A-plural) find-out-A _suggestiveLets [which sin-A person-A did-A today-A].\"]"
+   },
+   "changes": [
+    {
+     "now": "(imp) You(leaders) come to me(Saul)",
+     "reason": "checker:6 (Check for an Imperative Verb with no subject at the beginning of a sentence): the '(imp)' clause-type marker must come BEFORE the explicit subject, not after it -- the checker read 'You(leaders) (imp) come' as if the clause had no subject at all. Reordering to '(imp) You(leaders) come' clears the error with an identical back-translation.",
+     "was": "You(leaders) (imp) come to me(Saul)"
+    },
+    {
+     "now": "Saul find-out (jussive) [which person did not obey God today]",
+     "reason": "checker:10 (Check for 'Let X...') + checker:built-in:1 (let-A case frame): 'Let X V...' is never valid encoding syntax -- the checker's own message names the fix ('For the jussive write X V (jussive) ... instead of Let X V...'). Rewriting as the jussive clears both the checker:10 error and the two 'let-A' case-frame errors it was causing (cascade), plus the checker:5 'two verbs in the same clause' error that 'Let...find' was triggering. Also hyphenated 'find out' to 'find-out' since the bare phrasal verb wasn't recognized (checker:built-in:7).",
+     "was": "Let us(Saul) find out [which person did not obey God today]"
+    }
+   ],
+   "note": "Of the original 5 errors, 3 (both let-A case-frame errors plus the two-verbs-in-a-clause error) were a cascade from the single Let-X syntax violation; only the imperative-ordering fix and the Let->jussive fix were independent root causes. One residual warning is left unaddressed: 'today' flagged as ambiguous part of speech (checker:built-in:8) -- a minor residual with no clear encoding fix, left as-is.",
+   "original_errors": 5,
+   "original_warnings": 4,
+   "ref": "1 Samuel 14:38",
+   "suggested": "So Saul said to the leaders of the army, [\"(imp) You(leaders) come to me(Saul)].  Saul find-out (jussive) [which person did not obey God today].",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Concerning the man who is Saul who destroyed us that who are Gibeonites and who plotted against us so that Saul destroyed us and so that we do not have a place in Israel, you who is David (imp) give 7 of the sons of Saul to us so that we are able to kill those 7 men and so that we are able to expose those 7 men before the LORD at Gibeah, which is the town of Saul, whom the LORD chose,. Then the king who is David said, \"I will give those 7 men to you.\".",
+    "check_status": "error",
+    "collapsed_count": 96,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'Concerning' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Concerning"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Concerning"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Concerning"
+     },
+     {
+      "label": "error",
+      "message": "First person pronouns require their respective Noun in parentheses, e.g., us(Paul).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "us"
+     },
+     {
+      "label": "warning",
+      "message": "'us' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "us"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "us"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "us"
+     },
+     {
+      "label": "warning",
+      "message": "'be-Y' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+      "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+      "token": "are"
+     }
+    ],
+    "notes": [
+     "Replaced 'Regarding' with 'Concerning' to use a recognized preposition.",
+     "Removed all '-A' sense suffixes because these words are monosemous in the TBTA lexicon.",
+     "Replaced 'seven' with '7' as numbers are represented by digits.",
+     "Replaced 'Saul's' with 'of Saul' to avoid possessive nouns.",
+     "Replaced 'descendants' (level 2) with 'sons' (level 0).",
+     "Replaced 'can' with 'are able to' per the P1 Checklist.",
+     "Replaced 'any' with 'a' per the P1 Checklist.",
+     "Replaced 'anywhere' with 'in Israel' to simplify the location.",
+     "Replaced 'hometown' with 'town' to use a recognized level 0 word.",
+     "Corrected 'King' to lowercase 'king' and added the required bracket before the opening quote for direct speech."
+    ],
+    "phase_1": "Concerning the man [who is Saul] [who destroyed us [who are Gibeonites]] [and who plotted against us] [so that Saul destroyed us] [and so that we do not have a place in Israel], you [who is David] (imp) give 7 of the sons of Saul to us [so that we are able to kill those 7 men] [and so that we are able to expose those 7 men before Yahweh at Gibeah [which is the town of Saul [whom Yahweh chose]]]. Then the king [who is David] said, [ \"I will give those 7 men to you.\" ]."
+   },
+   "changes": [
+    {
+     "now": "(imp) You(David) bring",
+     "reason": "checker:built-in:0 (capitalization): a sentence-initial '(imp)' marker does not itself count as the first word, so the pronoun right after it is still the true first word and must be capitalized.",
+     "was": "(imp) you(David) bring"
+    },
+    {
+     "now": "the place [that Saul was born in]",
+     "reason": "checker:32 (Don't allow 'where' as a relativizer): 'where' can never introduce a relative clause; the fix strands the preposition at the end of a 'that...' clause instead, per the rule's own suggested pattern.",
+     "was": "the place [where Saul was born]"
+    },
+    {
+     "now": "Yahweh chose Saul [in order to become the king of Israel]",
+     "reason": "checker:built-in:1 (Check Verb argument structure/case frame): 'choose' does not accept a bare infinitival complement clause in its case frame; wrapping it as an '[in order to...]' purpose clause instead validates cleanly with an identical meaning.",
+     "was": "Yahweh chose Saul [to become the king of Israel]"
+    },
+    {
+     "now": "of Saul",
+     "reason": "checker:built-in:7/8 (ontology status / ambiguous part of speech): a bare possessive 's on a proper name is never recognized by the ontology lookup, which then cascades into an 'ambiguous part of speech' warning on the same token. Rephrasing every occurrence as 'of Saul' clears all three occurrences' worth of warnings with an identical meaning.",
+     "was": "Saul's (x3, on 'male descendants')"
+    },
+    {
+     "now": "sons/descendants",
+     "reason": "checker:built-in:4 (level 2/3 words must be within a complex alternate): 'descendants' is a level-2 Ontology word and needs a level-0/1 pairing partner; 'sons/descendants' clears the error at all four occurrences with the same back-translated meaning.",
+     "was": "descendants (x4, bare)"
+    }
+   ],
+   "note": "Two of the original errors were independent, not cascading from each other: the 'where' fix and the 'chose...to become' fix each had to be applied separately -- unlike some verses in this corpus, fixing the relativizer here did NOT unmask or clear the 'choose' case-frame error, they were unrelated faults that happened to sit in adjacent clauses. One residual warning is left unaddressed: 'hang' flagged as having ambiguous complexity (checker:built-in:6, suggesting a sense tag like hang-A) -- explicit sense-letter tags are currently regressed corpus-wide (confirmed separately this run and in the AI-assist draft below, which hits the identical wall on nearly every verb it tags), so the bare form was deliberately left rather than risk introducing a new false error.",
+   "original_errors": 7,
+   "original_warnings": 9,
+   "ref": "2 Samuel 21:6",
+   "suggested": "(imp) You(David) bring 7 of the male sons/descendants of Saul to us(people). Then we(people) will kill those male sons/descendants. And we(people) will hang the bodies of those male sons/descendants on poles. Then we(people) will take those bodies to Gibeah. And we(people) will put those bodies in front of Yahweh. Gibeah is the place [that Saul was born in]. And Yahweh chose Saul [in order to become the king of Israel].\"The king said to those people, [\"I(David) will give 7 of the male sons/descendants of Saul to you(people)].\"",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "At that time, a man who was traveling arrived at the house that belonged to the rich man. But the rich man refused that the rich man choose a sheep or a cow that belonged to the rich man in order to cook a meal in order to feed the man who was traveling and that who had arrived at that house. Instead, the rich man took the young female sheep that belonged to the poor man, and the rich man cooked that sheep in order to feed the man who had arrived at that house.",
+    "check_status": "error",
+    "collapsed_count": 74,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "arrived-A"
+     },
+     {
+      "label": "warning",
+      "message": "'arrived-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "arrived-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "arrived-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "arrived-A"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of refuse-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "refused"
+     },
+     {
+      "label": "error",
+      "message": "refuse-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "choose-A"
+     },
+     {
+      "label": "warning",
+      "message": "'choose-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "choose-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'traveler' with 'man [who was traveling]'.",
+     "Replaced 'came' with 'arrived-A at the house [that belonged to...]'.",
+     "Avoided 'not' by using 'refused' instead of 'refrained from'.",
+     "Replaced 'one of his own sheep or cattle' with 'a sheep or a cow [that belonged to the rich man]'.",
+     "Replaced 'prepare a meal for' with 'cook-A a meal [in-order-to feed-A...]'.",
+     "Replaced 'ewe lamb' with 'young female sheep'.",
+     "Replaced 'took' with 'took-C' and split the compound predicate into two separate clauses."
+    ],
+    "phase_1": "At that time, a man [who was traveling] arrived-A at the house [that belonged to the rich man]. But the rich man refused [the rich man choose-A a sheep or a cow [that belonged to the rich man] [in-order-to cook-A a meal [in-order-to feed-A the man [who was traveling [and who had arrived-A at that house]]]]]. Instead, the rich man took-C the young female sheep [that belonged to the poor man], and the rich man cooked-A that sheep [in-order-to feed-A the man [who had arrived-A at that house]]."
+   },
+   "changes": [
+    {
+     "now": "(implicit-situational)",
+     "reason": "token:syntax: '(implicit-info)' is not a recognized clause notation tag -- it was never wired into the checker's grammar. The valid tag for this construction is '(implicit-situational)', which appears elsewhere in this same corpus slice and validates clean.",
+     "was": "(implicit-info)"
+    },
+    {
+     "now": "a sheep of the rich man or a cow of the rich man",
+     "reason": "checker:built-in:1 (kill-A case frame) + checker:built-in:7/8 (possessive not recognized): the partitive 'one of the X's N' construction breaks kill's case-frame validation on its own (confirmed independently of the possessive), and the bare possessive 's on 'rich man' is separately never recognized by the ontology. Rewriting each as 'a N of the rich man' -- dropping the partitive and using 'of X' instead of 's -- clears both faults at once, with a preserved meaning (still 'his own', now expressed via 'of the rich man').",
+     "was": "one of the rich man's sheep or one of the rich man's cows"
+    },
+    {
+     "now": "animal/lamb",
+     "reason": "checker:built-in:4 (level 2/3 words must be within a complex alternate): 'lamb' is a level-2 word (gloss: '(complex) a young sheep') whose how-to entry lists no ready-made pairing, but 'animal/lamb' still validates as a legitimate simple/complex pair at all three occurrences.",
+     "was": "lamb (x3, bare)"
+    }
+   ],
+   "note": "The kill-A case-frame error and the two 'rich man's' possessive-cascade warnings were independent faults that happened to sit in the same clause, not one causing the other -- both parts of the rewrite were needed together to reach status: ok. This verse re-checked fully clean (0 errors, 0 warnings) after all three fixes.",
+   "original_errors": 5,
+   "original_warnings": 8,
+   "ref": "2 Samuel 12:4",
+   "suggested": "One day a friend visited the rich man. The rich man (implicit-situational) wanted [to feed that friend]. But that rich man did not want [to kill a sheep of the rich man or a cow of the rich man]. Instead that rich man take-away the female animal/lamb from the poor man. Then that rich man killed that animal/lamb. And that rich man cooked that animal/lamb for the friend.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-12T18:54",
+ "systemic_note": "The bare-possessive-'s-on-a-proper-noun pattern (already flagged in a prior run's skill note) shows up again here: 2 of 3 verses in this sample needed 's -> 'of X' rewrites, and it is also the AI-assist model's own most common independent source of new errors when it emits '-A'/'-C' sense-letter suffixes on otherwise-fine verbs -- a checker-side regression already flagged in the pending skill notes, and visible again in both this run's manual sample and both AI-assist drafts that used sense tags."
+}

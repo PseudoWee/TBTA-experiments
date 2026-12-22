@@ -1,0 +1,581 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Therefore God will punish you plural because people killed all of the good people on the earth. (dynamic) Therefore all of the blood of the good people whom people killed on the earth will come on you plural. (literal) This includes the blood of good Abel and the blood of Zechariah, who was the son of Berekiah, whom you plural killed between the temple and the altar.",
+    "check_status": "error",
+    "collapsed_count": 11,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'you-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of on-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "on-A"
+     },
+     {
+      "label": "warning",
+      "message": "'you-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "'you-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "Incorrect usage of kill-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "killed"
+     }
+    ],
+    "notes": [
+     "Replaced 'you(plural)' with 'you-plural' to match TBTA pronoun conventions.",
+     "Replaced 'shed' with 'killed' to use a valid ontology verb.",
+     "Replaced 'righteous' with 'good' to use a level 0/1 adjective.",
+     "Changed 'all the' to 'all of the' to satisfy the quantifier rule.",
+     "Replaced 'upon' with 'on-A'.",
+     "Replaced 'murdered-A' with 'killed'.",
+     "Replaced 'between' with 'between-A'.",
+     "Replaced 'temple-building' with 'temple'.",
+     "Replaced 'altar' with 'altar-A'."
+    ],
+    "phase_1": "Therefore God will punish you-plural [because people killed all of the good people on-A the earth]. (dynamic) Therefore all of the blood of the good people [whom people killed on-A the earth] will come-A on-A you-plural. (literal) This includes the blood of good Abel and the blood of Zechariah [who was the son of Berekiah] [whom you-plural killed between-A the temple and the altar-A]."
+   },
+   "changes": [
+    {
+     "now": "... killed ... — followed by a separate sentence: \"So you(Pharisees) are guilty.\"",
+     "reason": "guilty-A's theta grid is never used predicatively with a different-participant clausal argument, so a bracketed clause after it can never validate; decomposing into a plain 'killed' clause plus a standalone 'So you(Pharisees) are guilty.' sentence clears all four errors.",
+     "was": "guilty-A [you(scribes) killing ...] (×4)"
+    },
+    {
+     "now": "you(Pharisees)",
+     "reason": "'scribes' is not in the ontology; the unrecognized noun cascaded into all four kill-A errors on the same clauses. 'Pharisees' validates and is the addressee Matthew 23 actually names.",
+     "was": "you(scribes)"
+    },
+    {
+     "now": "killed",
+     "reason": "P1 Checklist rule 0.31 — no participles or gerunds.",
+     "was": "killing (×4)"
+    },
+    {
+     "now": "all of the good/righteous people",
+     "reason": "checker:35 — P1 Checklist rule 0.17: 'all of' is required unless the modified Noun is generic.",
+     "was": "all the good/righteous people (×2)"
+    }
+   ],
+   "note": "The obvious alternative to decomposing the guilty-A clause, guilty-B ('to be guilty of doing something', same-participant clausal argument), was tried in every clausal form — present, past, be, feel, and the exact shape 1 John 3:20 uses in the corpus — and failed every time; its case frame appears broken in the checker itself, so the decomposition above is a workaround rather than the ideal encoding, worth raising with whoever maintains the checker.",
+   "original_errors": 14,
+   "original_warnings": 23,
+   "ref": "Matthew 23:35",
+   "suggested": "You(Pharisees) and your(Pharisees') parents/ancestors killed all of the good/righteous people. So you(Pharisees) are guilty. You(Pharisees) killed good/righteous Abel. You(Pharisees) also killed Zechariah [_descriptive who was the son of Berekiah] between the big building of Jerusalem [that Jews honor/worship God in] and the structure [on which people give gifts/sacrifices to God]. And you(Pharisees) killed all of the good/righteous people [who lived between Abel's time and Zechariah's time].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Let (jussive) god incline our hearts to God so that we will walk in all God's ways and so that we will obey the commands, the laws, and the rules which God gave to our fathers.",
+    "check_status": "error",
+    "collapsed_count": 7,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'incline-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "incline-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "incline-A"
+     }
+    ],
+    "notes": [
+     "Changed 'turn-C' to 'incline-A' to correctly express the metaphorical turning of hearts, with 'heart-B' as the patient.",
+     "Replaced 'decrees' and 'regulations' with the level 0/1 words 'laws(law-A)' and 'rules(rule-A)'.",
+     "Changed 'gave-A' to 'gave-B' because laws/commands are non-physical entities.",
+     "Replaced 'ancestors' with 'fathers(father-A)' to use a level 0/1 word that matches the source text 'fathers'."
+    ],
+    "phase_1": "God (jussive) incline-A our(Israelites') hearts(heart-B) to God [so that we(Israelites) will walk-B in all God's ways(way-B)] [and so that we(Israelites) will obey-A the commands(command-A), the laws(law-A), and the rules(rule-A) [which God gave-B to our(Israelites') fathers(father-A)]]."
+   },
+   "changes": [
+    {
+     "now": "things [",
+     "reason": "token:syntax — missing a space before '['. This was the root cause of 6 of the verse's 13 errors — 'things[' parsed as one unknown token, producing 'Incorrect usage of do-A', 'do-A cannot be used with a predicate Adjective', and 'do-A cannot be used with a different-participant patient clause' twice over.",
+     "was": "things["
+    },
+    {
+     "now": "(removed)",
+     "reason": "token:syntax — this clause notation is not recognized; not a valid marker. The two sentences stand as alternates without it.",
+     "was": "(alt)"
+    },
+    {
+     "now": "commands",
+     "reason": "built-in:4 — 'commandment' is L2; the ontology pairing is 'command'.",
+     "was": "commandments"
+    },
+    {
+     "now": "parents/ancestors",
+     "reason": "built-in:4 — 'ancestor' is L2; ontology pairing 'parent/ancestor', simple word first.",
+     "was": "ancestors"
+    },
+    {
+     "now": "all of our(people's) hearts",
+     "reason": "checker:35 — P1 Checklist 0.17: 'all of' unless the modified Noun is generic.",
+     "was": "all our(people's) hearts"
+    },
+    {
+     "now": "that Yahweh said with authority",
+     "reason": "token:syntax — stray possessive 's' attached to a finite verb.",
+     "was": "that Yahweh's said with authority"
+    }
+   ],
+   "note": "Isolating 'We(people) will do all of the things [that Yahweh's commands say].' returns clean, confirming all six errors from the missing space were cascades from one whitespace character.",
+   "original_errors": 13,
+   "ref": "1 Kings 8:58",
+   "suggested": "I(Solomon) pray-hope [that Yahweh will cause [our(people) to love Yahweh with all of our(people's) hearts]]. I(Solomon) pray-hope [that Yahweh will cause [our(people) to follow Yahweh completely]]. Then we(people) will live [just-like Yahweh wants [us(people) to live]]. We(people) will do all of the things [that Yahweh's commands and Yahweh's rules say]. We(people) will do all of the things [that Yahweh said with authority]. Yahweh said these things to our(people's) parents/ancestors.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "At this place, Greek prop people and Jewish prop people are not different. People who have circumcision and people who do not have circumcision are not different. Barbarian people, Scythian prop people, slaves, and free people are not different. But Christ is everything, and Christ lives in all people who trust in Christ.",
+    "check_status": "error",
+    "collapsed_count": 11,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'Greek-prop' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Greek-prop"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Greek-prop"
+     },
+     {
+      "label": "warning",
+      "message": "'Jewish-prop' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Jewish-prop"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Jewish-prop"
+     },
+     {
+      "label": "error",
+      "message": "Missing bracket before relative or complement clause.",
+      "rule_id": "checker:18 - Expect a [ before a relative clause",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "'circumcision' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "circumcision"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "circumcision"
+     },
+     {
+      "label": "error",
+      "message": "Missing bracket before relative or complement clause.",
+      "rule_id": "checker:18 - Expect a [ before a relative clause",
+      "token": "["
+     }
+    ],
+    "notes": [
+     "Replaced 'circumcised' and 'uncircumcised' with 'people who have circumcision' and 'people who do not have circumcision' to use level 1 nouns.",
+     "Replaced 'Uncivilized' with 'Barbarian-A' and 'Scythian' with 'Scythian-prop' to resolve unrecognized word warnings.",
+     "Specified 'free-A' as an adjective to resolve part-of-speech ambiguity.",
+     "Changed 'everything-A' to the pronoun 'everything'.",
+     "Replaced 'believers' with 'people who trust in Christ' to use level 1 words."
+    ],
+    "phase_1": "At this place, Greek-prop people and Jewish-prop people are not different-A. People who have circumcision and people who do not have circumcision are not different-A. Barbarian-A people, Scythian-prop people, slaves, and free-A people are not different-A. But Christ is everything, and Christ lives in all people who trust in Christ."
+   },
+   "changes": [
+    {
+     "now": "gave a new life to you(people)",
+     "reason": "built-in:1 — 'give' requires the Patient to immediately follow the Verb, with 'to X' for the destination — the checker states this in its message text. Same fault as 'buy-A' in Exodus 13:13.",
+     "was": "gave to you(people) a new life"
+    },
+    {
+     "now": "split into two separate sentences each",
+     "reason": "built-in:1 — 'be-V' rejects a different-participant patient clause. A single bracketed clause subject validates ('[You(person) are a Jew] is-V not important.' returns ok) — it's the coordinate '[or ...]' second clause that breaks it.",
+     "was": "[A] [or B] is-V not important (×3)"
+    },
+    {
+     "now": "skin [that is on the end of the person's penis]",
+     "reason": "built-in:4 — 'foreskin' is L2; ontology explication used verbatim.",
+     "was": "foreskin (×2)"
+    },
+    {
+     "now": "cut-off",
+     "reason": "Checker: \"'off' must be hyphenated with the Verb (i.e. cut-off). DO NOT inflect the Verb.\"",
+     "was": "cut off (×2)"
+    }
+   ],
+   "original_errors": 13,
+   "original_warnings": 4,
+   "ref": "Colossians 3:11",
+   "suggested": "[Because God gave a new life to you(people)] [you(person) are a Jew] is-V not important. And [you(person) are not a Jew] is-V not important. And [your(person's) skin [that is on the end of the person's penis] was cut-off by a person] is-V not important. And [your(person's) skin [that is on the end of the person's penis] was not cut-off by a person] is-V not important. [You(person) are from another/foreign country] is-V not important. And [the people of your(person's) country are violent] is-V not important. [You(person) are a slave] is-V not important. And [you(person) are not a slave] is-V not important. But Christ _emphasized is most important. And Christ lives in all of you(people) _necessaryImplicit.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "The lowest floor was five cubit wide. And the middle floor was 6 cubit wide. And the third floor was 7 cubit wide. Solomon built ledge around the outer wall of the temple so that people would not put the beam into the wall of the temple.",
+    "check_status": "error",
+    "collapsed_count": 24,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'be-Y' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+      "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+      "token": "was"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of wide-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "wide-A"
+     },
+     {
+      "label": "warning",
+      "message": "'be-Y' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+      "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+      "token": "was"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of wide-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "wide-A"
+     },
+     {
+      "label": "warning",
+      "message": "'be-Y' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+      "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+      "token": "was"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of wide-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "wide-A"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of build-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "built-A"
+     },
+     {
+      "label": "warning",
+      "message": "'ledge-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "ledge-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'room-level' with 'floor-A'.",
+     "Replaced 'five', 'six', 'seven' with digits '5', '6', '7'.",
+     "Replaced 'He' with 'Solomon-A'.",
+     "Replaced 'made' with 'built-A'.",
+     "Replaced 'offset ledges' with 'ledge-A'.",
+     "Replaced 'around' with 'around-B'.",
+     "Replaced 'outside of the temple' with 'outer-A wall-A of the temple-A'.",
+     "Replaced 'insert' with 'put-A'.",
+     "Specified senses for 'temple-A', 'beam-A', 'wall-A', and other nouns/adjectives."
+    ],
+    "phase_1": "The lowest-A floor-A was 5 cubit-A wide-A. And the middle-A floor-A was 6 cubit-A wide-A. And the third-A floor-A was 7 cubit-A wide-A. Solomon-A built-A ledge-A around-B the outer-A wall-A of the temple-A so-that people would not put-A the beam-A into the wall-A of the temple-A."
+   },
+   "changes": [
+    {
+     "now": "rooms [, beams [",
+     "reason": "token:syntax — missing a space before '['.",
+     "was": "rooms[ (×3), beams["
+    },
+    {
+     "now": "poles/beams",
+     "reason": "built-in:4 — 'beam' is L2; ontology pairing 'pole', simple word first.",
+     "was": "beams"
+    },
+    {
+     "now": "5 cubits, 6 cubits, and 7 cubits",
+     "reason": "built-in:2 — 'wide' is never used attributively; it validates predicatively ('These distances are 5 cubits wide.' is ok) but not in a coordinate list where the parser reads it attributively. Dropping the repeated 'wide' keeps the meaning since the sentence already says 'distances'.",
+     "was": "5 cubits wide, 6 cubits wide, and 7 cubits wide"
+    },
+    {
+     "now": "(footnote) In Hebrew",
+     "reason": "built-in:0 — first word of each sentence must be capitalized.",
+     "was": "(footnote) in Hebrew"
+    },
+    {
+     "now": "place",
+     "reason": "built-in:7 — meaning-narrowing, flagged for review. 'ledge' isn't in the ontology; 'place', 'part', and 'stone' all validate. 'place' was chosen as the least meaning-shifting option, but it loses the architectural specificity of a ledge.",
+     "was": "ledge"
+    },
+    {
+     "now": "held",
+     "reason": "built-in:7 — 'hold-up' isn't a recognized hyphenated verb; 'held' and 'supported' both validate.",
+     "was": "hold-up (×2)"
+    },
+    {
+     "now": "low _adv",
+     "reason": "built-in:8 — part-of-speech ambiguity on 'low' in this construction; the _adv tag resolves it, matching the pattern already confirmed for 'first _adv' in Exodus 13:13.",
+     "was": "low (×2)"
+    },
+    {
+     "now": "temple-A",
+     "reason": "built-in:6 — the word has multiple senses and ambiguous complexity; the checker asks for the sense to be included.",
+     "was": "temple"
+    }
+   ],
+   "original_errors": 12,
+   "original_warnings": 15,
+   "ref": "1 Kings 6:6",
+   "suggested": "The rooms [that were on the first floor] were 230 centimeters wide. The rooms [that were on the second floor] were 275 centimeters wide. And the rooms [that were on the third floor] were 320 centimeters wide. The walls of the high rooms were thinner than the walls of the low _adj rooms. So a flat place was at the top of each low _adj wall. That flat place held the poles/beams [that held the floor]. So the poles/beams were not in the temple-A walls. (footnote) In Hebrew these distances are 5 cubits, 6 cubits, and 7 cubits.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "The king of Assyria forced the people of Israel to go to Assyria. And he the king of Assyria made them the people of Israel live in the city of Halah, in the land of Gozan that which is near the river named Habor, and in the towns of the people of Media.",
+    "check_status": "error",
+    "collapsed_count": 20,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (force and go). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "go-A"
+     },
+     {
+      "label": "error",
+      "message": "Third person pronouns should be replaced with the Noun they represent, e.g., Paul (instead of he).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "he"
+     },
+     {
+      "label": "warning",
+      "message": "'he' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "he"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "he"
+     },
+     {
+      "label": "error",
+      "message": "make-A cannot be used with an agent clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of make-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "made-A"
+     },
+     {
+      "label": "error",
+      "message": "Third person pronouns should be replaced with the Noun they represent, e.g., Paul (instead of them).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "them"
+     },
+     {
+      "label": "warning",
+      "message": "'them' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "them"
+     }
+    ],
+    "notes": [
+     "Replaced 'deported' with 'forced ... to go-A' to use recognized TBTA vocabulary.",
+     "Replaced 'settled' with 'made-A ... live-A' to use recognized TBTA vocabulary.",
+     "Fixed the bracket/parenthesis syntax for referents to avoid parsing errors.",
+     "Replaced 'region-A' with 'land-A' because 'region-A' is not a level 0 or 1 word.",
+     "Replaced 'beside-A' with 'near-A' to avoid incorrect preposition usage.",
+     "Replaced 'Habor River' with 'the river-A named Habor' to use standard proper noun phrasing.",
+     "Replaced 'Medes' with 'the people-A of Media' since 'Medes' is not in the ontology."
+    ],
+    "phase_1": "The king-A of Assyria forced the people-A of Israel to go-A to Assyria. And he [the king-A of Assyria] made-A them [the people-A of Israel] live-A in the city-A of Halah, in the land-A of Gozan [which is near-A the river-A named Habor], and in the towns-A of the people-A of Media."
+   },
+   "changes": [
+    {
+     "now": "take-away ... from Israel. And ... forced [the Israelites to go to Assyria]. (two decomposed events)",
+     "reason": "built-in:1 — 'take-away''s ontology grid is Agent, Patient, (Source) only, in all three senses — no Destination sense exists — so 'take-away ... to Assyria' can never validate. The deportation has to decompose into two events: taken from Israel, then forced [X to go to Assyria].",
+     "was": "take-away ... to Assyria (single event, with a Destination)"
+    },
+    {
+     "now": "the king of Assyria",
+     "reason": "The backtranslation exposed this as garbled — it came back '<<The army of Assyria of>> the king.' The NIV subject here is the king himself; the army is the subject in the parallel verse (17:6), and it looks like it bled across from there.",
+     "was": "the king of the army _dynamicExpansion of Assyria"
+    },
+    {
+     "now": "in a town named Halah",
+     "reason": "An unrecognized proper noun directly after 'in' breaks the adposition itself ('This use of 'in' does not match any sense'). The fix is the rule-0.23 'named' form with a generic head noun; naming order matters — 'Halah named a town' would still fail. The same pattern is applied to Gozan.",
+     "was": "in Halah"
+    },
+    {
+     "now": "A river named Habor is beside that town named Gozan. (pulled out as its own sentence)",
+     "reason": "'live' rejects a different-participant patient clause, so the [_descriptive which ...] relative buried inside 'forced [... to live in ...]' produced both the 'live' errors and the 'beside' error; lifting the descriptive out into its own sentence clears it. This also drops 'river-Habor', which was hyphenated as if it were a single ontology entry — the same failure mode as 'man-of-God' — unhyphenated here to 'a river named Habor'.",
+     "was": "forced [... to live in ...] [that _descriptive is beside the river-Habor] (nested inside the force-clause)"
+    }
+   ],
+   "note": "The parallel verse 2 Kings 17:6 has the same disease: it covers identical content, is also status: error, and shares this exact take-away-to-Assyria bug despite being marked 'Final Review in Progress' in the corpus — the two verses want a joint pass rather than separate ones. Two patterns here look systemic and worth a corpus-wide sweep: take-away used with a destination, and hyphenated pseudo-ontology proper nouns (river-Habor, valley-Arnon, man-of-God).",
+   "ref": "2 Kings 18:11",
+   "suggested": "The king of Assyria take-away _past the Israelites from Israel. And the king of Assyria forced [the Israelites to go to Assyria]. The king of Assyria forced [those Israelites to live in a town named Halah, in a town named Gozan, and in the towns of Media of the people _dynamicExpansion]. A river named Habor is beside that town named Gozan.",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Buy back every first born donkey with a lamb. But if you do not buy back that donkey, break the neck of that donkey. Buy back every first born son of you.",
+    "check_status": "error",
+    "collapsed_count": 12,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'buy-back-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "buy-back-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "buy-back-A"
+     },
+     {
+      "label": "warning",
+      "message": "'first-born-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "first-born-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "first-born-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "donkey-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "lamb-A"
+     },
+     {
+      "label": "warning",
+      "message": "'buy-back-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "buy-back-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "buy-back-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'redeem-A' with the standard TBTA concept 'buy-back-A'.",
+     "Replaced 'firstborn' with 'first-born-A'.",
+     "Replaced 'donkey' with 'donkey-A'.",
+     "Replaced 'lamb' with 'lamb-A'.",
+     "Replaced 'neck' with 'neck-A' and structured 'its neck' as 'the neck-A of that donkey-A'.",
+     "Replaced 'son' with 'son-A'."
+    ],
+    "phase_1": "You(Israelites) (imp) buy-back-A every first-born-A donkey-A with a lamb-A. But [if you(Israelites) do not buy-back-A that donkey-A], you(Israelites) (imp) break-A the neck-A of that donkey-A. You(Israelites) (imp) buy-back-A every first-born-A son-A of you(Israelites)."
+   },
+   "changes": [
+    {
+     "now": "buy/redeem every animal/donkey [that was born first] from me(Yahweh)",
+     "reason": "built-in:1 — buy-A's grid is Agent, Patient, (Source), (Instrument), (Beneficiary) — the Patient must immediately follow the verb, with the Source phrase after it. Source-before-Patient order produced 'Incorrect usage of buy-A'; this was a genuine word-order fault, not a cascade — isolating it confirmed the diagnosis: 'buy from me(Yahweh) a donkey' errors on 'buy', while 'buy a donkey from me(Yahweh)' leaves only the unrelated donkey-level error.",
+     "was": "buy from me(Yahweh) a firstborn donkey"
+    },
+    {
+     "now": "animal/donkey [that was born first] / son [who was born first]",
+     "reason": "built-in:4 — 'firstborn' is L2 Adjective — rule 0.2 permits L2/L3 only in a pairing, explication, or complex alternate. The ontology explication is 'X [who was born first]', matching validated Numbers 18:15 (rule 0.36) — Numbers 18:15 covers the same redemption law and already validates with this exact pattern, so it's the model to copy.",
+     "was": "firstborn donkey / firstborn son"
+    },
+    {
+     "now": "animal/donkey",
+     "reason": "built-in:4 — 'donkey' is L2 Noun. Ontology hint: 'in most cases it would be better to pair donkey with horse or animal.' Pairing order is simple/complex — 'animal/donkey' validates, 'donkey/animal' still errors.",
+     "was": "donkey"
+    },
+    {
+     "now": "young sheep",
+     "reason": "built-in:4 — 'lamb' is L2 Noun. The ontology explication is exactly 'young sheep'.",
+     "was": "lamb"
+    },
+    {
+     "now": "buy/redeem",
+     "reason": "'redeem' is L2 Verb, pairing 'buy'. P1 Checklist rule 0.30 — the sentence must read correctly on either the simple or complex side of a pairing, and 'redeem' preserves the buy-back sense the plain 'buy' loses. Matches Numbers 18:15.",
+     "was": "buy"
+    },
+    {
+     "now": "(removed)",
+     "reason": "Stylistic, not rule-driven — decline if disagreed. Duplicates v12 ('you must give every firstborn male animal to me') and isn't in v13's source text; dropping it also takes the verse from 4 bracket levels down to 2.",
+     "was": "[that you(Israelites) must give to me(Yahweh)]"
+    },
+    {
+     "now": "the neck of that animal/donkey",
+     "reason": "Stylistic, not rule-driven — a possessive on a pairing is awkward to read. Both forms validate, so this is preference only.",
+     "was": "the donkey's neck"
+    },
+    {
+     "now": "[If ..., ] then",
+     "reason": "P1 Checklist rule 0.42 — a comma is required separating the subordinate clause from the main clause.",
+     "was": "[If ...] then (no comma)"
+    }
+   ],
+   "note": "All 8 errors cleared — error to warning, brackets balanced 4/4. Remaining warnings are acceptable: two 'cannot determine which part of speech' warnings on 'first' in the '[... was born first]' construction — the same class named in rule 0.23, with wording taken straight from the ontology hint. Systemic and worth a sweep: 'firstborn' appears bare in 21 corpus verses (Exodus 4:22, 11:1, 11:5, 13:2, 13:12, 13:15 among them), 'donkey' in 110, and 'lamb' in 27 — every one a rule 0.2 error on the same three words, with mechanical explications already defined.",
+   "original_errors": 8,
+   "ref": "Exodus 13:13",
+   "suggested": "You(Israelites) may buy/redeem every animal/donkey [that was born first] from me(Yahweh) [by giving a young sheep to me(Yahweh)]. [If you(Israelites) do not buy/redeem that animal/donkey from me(Yahweh),] then you(Israelites) must break the neck of that animal/donkey. But you(Israelites) must buy/redeem every son [who was born first] from me(Yahweh).",
+   "suggested_status": "warning"
+  }
+ ],
+ "date": "2026-09-09"
+}

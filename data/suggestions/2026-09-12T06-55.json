@@ -1,0 +1,219 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Some men came while those men were carrying a sick man on a bed. And those men tried to carry that sick man into the house so that those men could place that sick man in front of Jesus.",
+    "check_status": "ok",
+    "collapsed_count": 0,
+    "messages": [],
+    "notes": [
+     "Replaced 'paralyzed' with 'sick' to use a level 1 adjective.",
+     "Replaced 'mat' with 'bed' to use a level 1 noun."
+    ],
+    "phase_1": "Some men came [while those men were carrying a sick man on a bed]. And those men tried [to carry that sick man into the house] [so-that those men could place that sick man in-front-of Jesus]."
+   },
+   "changes": [
+    {
+     "now": "the house [that Jesus was teaching people about God in]",
+     "reason": "checker:32 (P1 relativizer rule) bans 'where' as a relativizer; rewrite as 'that ... <adposition>' with the preposition moved to the end of the clause. This one change also cleared both 'carry' case-frame errors on its own (cascade) — confirmed by isolating the clause: with 'where' fixed but nothing else touched, both 'This use of carry does not match any sense' / 'different-participant patient clause' errors disappeared.",
+     "was": "the house [where Jesus was teaching people about God]"
+    },
+    {
+     "now": "the man (x2)",
+     "reason": "checker:built-in:4 flags 'paralyzed' as a level-2/3 word usable only inside a pairing/explication/complex alternate. The man was already fully described earlier in the verse ('a man [that was not able [to move ...]]'), so per rule 0.36 (consistent referent) the second mention can just reuse 'the man' rather than re-explicating 'paralyzed' a second time.",
+     "was": "the paralyzed man (x2)"
+    },
+    {
+     "now": "the legs of the man",
+     "reason": "Not a named P1 rule, but a confirmed ontology gap: the possessive form '<noun>'s' is not recognized by the checker for this common noun, firing checker:built-in:7/8 warnings, while the equivalent 'of'-genitive checks completely clean (verified directly against /check — 'to move the man's legs' warns, 'to move the legs of the man' returns status ok with zero messages). See the systemic note below.",
+     "was": "the man's legs"
+    },
+    {
+     "now": "a bed/mat",
+     "reason": "checker:built-in:4 — 'mat' is level 2/3; the ontology's own simplification hint for 'mat' is the pairing 'bed/mat'.",
+     "was": "a mat"
+    }
+   ],
+   "note": "All 7 original errors were either the 'where'-relativizer fault itself or its cascade onto 'carry' (2 of the 7); the other 4 errors/3 warnings were independent (paralyzed x2, mat, and the man's-legs ontology gap). Re-checked clean: status ok, zero error/warning messages (one residual 'suggest' — prefer 'able' as an attributive adjective — left as-is since it's advisory, not a rule violation).",
+   "original_errors": 7,
+   "original_warnings": 3,
+   "ref": "Luke 5:18",
+   "suggested": "Some men brought a man [that was not able [to move the legs of the man]] to Jesus. These men carried the man on a bed/mat to the house [that Jesus was teaching people about God in]. These men tried [to carry the man into the house] [so that Jesus could see the man].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "You plural also must be ready 1 because the Son of man will come 1 at the time that you plural do not think 1 that that he will come 1.",
+    "check_status": "error",
+    "collapsed_count": 15,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'You-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "You-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "You-plural"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "You-plural"
+     },
+     {
+      "label": "warning",
+      "message": "'be-Y' has no theta grid information to check with. Double check the expected arguments with a colleague.",
+      "rule_id": "checker:built-in:3 - Check if a Verb has no theta grid information",
+      "token": "be"
+     },
+     {
+      "label": "warning",
+      "message": "'ready-1' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "ready-1"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "ready-1"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "ready-1"
+     },
+     {
+      "label": "warning",
+      "message": "'come-1' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "come-1"
+     }
+    ],
+    "notes": [
+     "Replaced 'disciples' with 'you-plural' to resolve the level error.",
+     "Changed 'Man' to lowercase 'man' to resolve the unrecognized word error.",
+     "Changed 'come-A' to 'come-1' to use a valid ontology sense.",
+     "Replaced the relativizer 'when' with 'the time [that...]' as required by the P1 Checklist.",
+     "Replaced 'expect' with 'think-1 [that...]' to resolve the ontology sense error and match the required syntactic frame."
+    ],
+    "phase_1": "You-plural also must be ready-1 [because the Son of man will come-1 at the time [that you-plural do not think-1 [that he will come-1]]]."
+   },
+   "changes": [
+    {
+     "now": "the Son-of-Man (x2, hyphenated)",
+     "reason": "Unhyphenated 'Man' (capitalized) is read by the ontology as its own unrecognized proper noun (checker:built-in:7), which cascades into a false 'This use of come does not match any sense in the Ontology' error on the verb in the same clause each time. Hyphenating to 'Son-of-Man' matches the convention already used elsewhere in this same chunk (Matthew 8:29 'Son-of-God', John 12:34 'The Son-of-Man') and clears both the ontology warning and the 'come' error at once (cascade, confirmed by isolation: 'The Son of Man will come.' errors, 'The Son-of-Man will come.' is clean).",
+     "was": "the Son of Man (x2, unhyphenated)"
+    },
+    {
+     "now": "at the time [that you(disciples) do not expect [the Son-of-Man to come] at]",
+     "reason": "checker:33 bans 'when' as a relativizer ('Use the time [that...] instead', P1 Checklist 0.8) — same mechanism as the 'where' rule (checker:32), just for time. The adposition ('at') has to be pulled inside the clause and placed at the end, or the checker can't resolve what role the relativized 'time' fills and throws spurious warnings on 'expect' (Unexpected patient for 'expect', GAP_REL) even after the 'when' itself is fixed.",
+     "was": "at a time [when you(disciples) do not expect [the Son of Man to come]]"
+    },
+    {
+     "now": "you(followers) (x2, referent tag)",
+     "reason": "checker:built-in:4's level-0/1 rule applies inside pronoun-referent parentheses too (per the phase1-encoding-review skill notes) — 'disciple' is level 2 in the ontology (its own hint recommends pairing with 'follower'), so the bare referent tag '(disciples)' errors exactly like the bare word would. 'follower' is level 0/1 and isn't itself rendered in the back-translation, so this clears the error with no visible change to the translated text.",
+     "was": "you(disciples) (x2, referent tag)"
+    }
+   ],
+   "note": "The 5 original errors were: 2x 'come' (both cascade from unhyphenated 'Son of Man'), 2x 'disciples' level rule, 1x the 'when' relativizer itself. The 6 warnings were the 3 'Man'-not-recognized messages (cascade, cleared with the hyphenation) plus 3 'expect' case-frame warnings that only cleared once 'at' was moved inside the relative clause — confirmed independently: fixing 'when'->'that' alone still left the 'expect' warnings (GAP_REL), and only relocating 'at' to clause-final position reached status ok.",
+   "original_errors": 5,
+   "original_warnings": 6,
+   "ref": "Luke 12:40",
+   "suggested": "You(followers) also must be ready [because the Son-of-Man will come at the time [that you(followers) do not expect [the Son-of-Man to come] at]].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Would you plural wait until those sons become adult? (rhetorical) You plural would not wait until those sons become adult. (norhetorical) Would you plural remain without husband plural because those sons exist? (rhetorical) You plural would not remain without husband plural because those sons exist. (norhetorical) No, my daughter plural. I suffer more than you plural suffer, because the hand of the LORD struck me.",
+    "check_status": "error",
+    "collapsed_count": 53,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'you-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "wait-A"
+     },
+     {
+      "label": "warning",
+      "message": "'wait-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "wait-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "wait-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "wait-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "become-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'they' and 'them' with 'those sons' to specify the referent.",
+     "Replaced 'grew up' with 'become-A adult-A'.",
+     "Replaced 'remain unmarried' with 'remain-A without husband-plural'.",
+     "Replaced 'for them' with 'because those sons exist-A'.",
+     "Simplified 'It is more bitter for me than for you' to 'I(Naomi) suffer-A more than you-plural suffer-A' to avoid complex comparative copula structures.",
+     "Translated 'the LORD's hand has gone out against me' as 'the hand-A of Yahweh struck-A me(Naomi)'."
+    ],
+    "phase_1": "Would you-plural wait-A [until those sons become-A adult-A]? (rhetorical) You-plural would not wait-A [until those sons become-A adult-A]. (norhetorical) Would you-plural remain-A without husband-plural because those sons exist-A? (rhetorical) You-plural would not remain-A without husband-plural because those sons exist-A. (norhetorical) No, my(Naomi) daughter-plural. I(Naomi) suffer-A more than you-plural suffer-A, because the hand-A of Yahweh struck-A me(Naomi)."
+   },
+   "changes": [
+    {
+     "now": "you(women) (x2, referent tag)",
+     "reason": "Two independent faults were stacked on the same tag. (1) token:syntax: the un-hyphenated space inside 'daughters in law' broke the parenthesis parser ('Missing a closing/opening parenthesis'), which is why the checker also mis-tokenized 'in' as a bare preposition and threw 2 false 'This use of in does not match any sense' errors, and mis-read 'come' as an error too — all 3 of those cleared the moment the tag itself was fixed, before touching anything else (pure cascade, confirmed by isolating the clause with only the tag hyphenated). (2) Independently, checker:built-in:4's level-0/1 rule applies inside referent parens (same rule as Luke 12:40 above) — 'daughter-in-law' is level 2 in the ontology, so even hyphenated it still errors; swapping to the level-0/1 word 'women' (sufficient here since the tag only needs to distinguish Ruth/Orpah from Naomi, not restate the relationship) clears it for good.",
+     "was": "you(daughters in law) (x2, referent tag)"
+    },
+    {
+     "now": "[If you(women) come with me(Naomi)]",
+     "reason": "checker:built-in:0 — the first word of a sentence/bracketed clause boundary must be capitalized.",
+     "was": "[if you(women) come with me(Naomi)]"
+    }
+   ],
+   "note": "Of the 8 original errors, 5 were cascade from the single malformed '(daughters in law)' tag (the 2 parenthesis-syntax errors plus the 2 'in' errors plus the 'come' error); the L2/3 error on the tag itself and the capitalization error were independent. Re-checked clean: status ok, zero messages.",
+   "original_errors": 8,
+   "original_warnings": 1,
+   "ref": "Ruth 1:13",
+   "suggested": "I(Naomi) am very sad  [because Yahweh caused [me(Naomi) to be sad]].\"  [If you(women) come with me(Naomi)] you(women) also will be very sad.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-12T06:55",
+ "systemic_note": "The single biggest driver of ontology-status warnings across every recent run (700+ of ~1400 warning messages in this 200-verse sample alone) is that the possessive form \"X's\" — for common nouns AND proper nouns alike (man's, woman's, king's, people's, Rahab's, Aaron's, Solomon's, God's, Christ's, ...) — is essentially never recognized by the checker, cascading into 'ambiguous part of speech' warnings on the same token. Rewriting as the 'of'-genitive ('the man's legs' -> 'the legs of the man') resolves it completely with zero messages, confirmed directly against /check. Separately, an unhyphenated capitalized 'Son of Man' (vs. the corpus's own 'Son-of-Man' convention) gets 'Man' read as an unrecognized proper noun, which cascades into a false case-frame error on the adjacent verb — a second, narrower but easily swept-for pattern."
+}

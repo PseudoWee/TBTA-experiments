@@ -1,0 +1,216 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "You prepared this rescue in front of all people.",
+    "check_status": "error",
+    "collapsed_count": 5,
+    "messages": [
+     {
+      "label": "error",
+      "message": "This use of 'prepare' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "prepared"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "rescue-A"
+     },
+     {
+      "label": "warning",
+      "message": "'rescue-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "rescue-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "rescue-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "rescue-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'prepared-A' with 'prepared' because 'prepare' does not have a sense letter in the TBTA lexicon.",
+     "Replaced the level 2 word 'salvation' with the level 1 noun 'rescue-A'."
+    ],
+    "phase_1": "You(God) prepared this rescue-A in-front-of all people."
+   },
+   "changes": [
+    {
+     "now": "All of the people",
+     "reason": "checker:35 / P1 Checklist 0.17 — 'all' before a determined, non-generic Noun must be 'all of'. 'the people' is a determined plural noun, not generic or a mass noun, so the exception does not apply.",
+     "was": "All the people"
+    }
+   ],
+   "note": "The single error was independent, not a cascade — isolating the fix alone takes the verse from 1 error to status: ok with no other change needed.",
+   "original_errors": 1,
+   "ref": "Luke 2:31",
+   "suggested": "All of the people will see this person.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "you plural (Moses and Aaron) (imp) give the red cow to Eleazar, who is a priest. A person will take the red cow to a place which is outside of the camp. And a person will kill the red cow in front of Eleazar.",
+    "check_status": "error",
+    "collapsed_count": 12,
+    "messages": [
+     {
+      "label": "error",
+      "message": "The first word of each sentence should be capitalized.",
+      "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "'you-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "you-plural"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "you-plural"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "(Moses"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "Aaron)"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "give-A"
+     },
+     {
+      "label": "warning",
+      "message": "'give-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "give-A"
+     }
+    ],
+    "notes": [
+     "Changed 'You(Moses and Aaron)' to 'you-plural (Moses and Aaron)' to fix the parenthesis syntax error.",
+     "Specified 'give-A' and 'take-A' to match ontology senses.",
+     "Replaced 'Someone' with 'A person' as 'someone' is not a recognized TBTA noun.",
+     "Changed 'outside' to the preposition 'outside-of'.",
+     "Replaced 'slaughter' with 'kill-A' because 'slaughter' is not a level 0 or 1 ontology word."
+    ],
+    "phase_1": "you-plural (Moses and Aaron) (imp) give-A the red cow to Eleazar [who is a priest-A]. A person will take-A the red cow to a place [which is outside-of the camp]. And a person will kill-A the red cow in-front-of Eleazar."
+   },
+   "changes": [
+    {
+     "now": "the priest [who is named Eleazar]",
+     "reason": "checker:built-in:1 (Verb argument structure/case frame) — a rule 0.23 'named X' postmodifier directly inside 'give's destination NP breaks give's case-frame validation, even though the same NP validates fine as a standalone destination ('give that cow to the priest' passes) and 'give ... to Eleazar' (the bare name) also passes. Isolation confirmed 'named X' itself, not the verb, is the fault: wrapping it as a relative clause — '[who is named Eleazar]' — resolves it, matching the pattern the skill already documents for 'where' and glued brackets.",
+     "was": "the priest named Eleazar"
+    }
+   ],
+   "note": "All 3 original errors were cascade from this single fault — isolating 'give that cow to the priest named Eleazar' alone reproduced all 3 (one 'does not match any sense', two 'patient must immediately follow'), and the one bracket fix cleared all 3 at once, confirmed by re-running /check on the whole verse (status: ok, 0 messages).",
+   "original_errors": 3,
+   "ref": "Numbers 19:3",
+   "suggested": "You(Moses) must give that cow to the priest [who is named Eleazar]. That cow must be taken outside _adp the camp by Eleazar _implicitActiveAgent. And that cow must be killed/slaughtered by a person _implicitActiveAgent in front of Eleazar.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Things will happen in this same way at the time that this world ends. God Name's messengers from heaven will come. And those messengers will separate bad people from good people.",
+    "check_status": "error",
+    "collapsed_count": 10,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'V' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "ends-V"
+     },
+     {
+      "label": "warning",
+      "message": "'ends-V' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "ends-V"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "ends-V"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "ends-V"
+     },
+     {
+      "label": "warning",
+      "message": "'God-Name's' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "God-Name's"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "God-Name's"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "God-Name's"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "messengers"
+     }
+    ],
+    "notes": [
+     "Changed 'when' to 'that' as a relativizer per the checklist.",
+     "Changed 'ends-A' to 'ends-V' to use the correct verb sense.",
+     "Replaced 'God's' with 'God-Name's' to use the proper noun representation.",
+     "Explicated 'angels' (level 2) as 'messengers from heaven' (level 1).",
+     "Explicated 'wicked' (level 2) as 'bad-A' (level 0) and 'righteous' (level 2) as 'good-A' (level 0)."
+    ],
+    "phase_1": "Things will happen in this same way at the time [that this world ends-V]. God-Name's messengers from heaven will come. And those messengers will separate bad-A people from good-A people."
+   },
+   "changes": [
+    {
+     "now": "The servants/messengers [who come from God]",
+     "reason": "checker:built-in:4 (level 2/3 words must be within a complex alternate, rule 0.2) — 'angel' is level 2 and cannot appear bare. Ontology's own explication for 'angel' (both occurrences fixed the same way, one table row).",
+     "was": "The angels"
+    }
+   ],
+   "note": "The verse's 2 errors were 2 independent occurrences of the same bare-'angels' fault (not a cascade — each is its own instance), both cleared by the one explication pattern. Re-checked the whole verse: status ok, 0 messages.",
+   "original_errors": 2,
+   "ref": "Matthew 13:49",
+   "suggested": "The same thing will happen at the end of this period of time. The servants/messengers [who come from God] will come. And the servants/messengers [who come from God] will separate the evil people from the good/righteous people.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-12T02:54",
+ "systemic_note": "The 'give ... to [NP named X]' case-frame fault (Numbers 19:3) is a newly confirmed cascade source, not yet documented in the review skill: any 'named X' postmodifier inside give's destination phrase breaks case-frame validation even though the same destination validates fine without the postmodifier. It is likely to recur wherever the corpus encodes 'give X to the <role> named <name>' — a common construction for handoffs to named priests/officials/tribes."
+}

@@ -1,0 +1,228 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "We must tell all of the people who live in your kingdom about this new law. Then all of the women who live in your kingdom will do all of the things which the women's husbands command. The important women will do all of the things which the women's husbands command. And the women who are not important will do all of the things which the women's husbands command.",
+    "check_status": "error",
+    "collapsed_count": 13,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of tell-B. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "tell-B"
+     },
+     {
+      "label": "error",
+      "message": "tell-B should not be written with the patient. Use the format 'X tell [Y to Verb]'.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "people"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "kingdom-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "kingdom-A"
+     },
+     {
+      "label": "warning",
+      "message": "Incorrect usage of command-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "command-A"
+     },
+     {
+      "label": "warning",
+      "message": "command-A should not be written with the patient. Use the format 'X command [Y to Verb]'.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "GAP_REL"
+     },
+     {
+      "label": "warning",
+      "message": "Incorrect usage of command-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "command-A"
+     },
+     {
+      "label": "warning",
+      "message": "command-A should not be written with the patient. Use the format 'X command [Y to Verb]'.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "GAP_REL"
+     }
+    ],
+    "notes": [
+     "Changed 'tell-A' to 'tell-B' because it means 'inform' here.",
+     "Added sense '-A' to 'kingdom' and 'law'.",
+     "Changed 'all the' to 'all of the' to satisfy the P1 Checklist 0.17 rule.",
+     "Changed 'say-A' to 'command-A' to better represent the meaning of 'doing what they say' and resolve the ontology error."
+    ],
+    "phase_1": "We(officials) must tell-B all of the people [who live-A in your(king's) kingdom-A] about this new law-A. Then all of the women [who live-A in your(king's) kingdom-A] will do-A all of the things [which the women's husbands command-A]. The important women will do-A all of the things [which the women's husbands command-A]. And the women [who are not important] will do-A all of the things [which the women's husbands command-A]."
+   },
+   "changes": [
+    {
+     "now": "all of the women / all of the things",
+     "reason": "checker:35 (P1 Checklist 0.17) — 'all' before a non-generic Noun must be written 'all of'. Four separate 'of' errors, one per site; all four clear with the same substitution.",
+     "was": "all the women / all the things (4 sites)"
+    },
+    {
+     "now": "your(king's) country/kingdom",
+     "reason": "checker:built-in:4 — 'kingdom' is level 2, so it may appear only inside a pairing, explication or complex alternate. The ontology gives the pairing country/land/area; 'country/kingdom' (simple word first) validates. This also clears both checker:built-in:6 warnings ('kingdom' has multiple senses and ambiguous complexity) as a side effect, since the pairing resolves the complexity.",
+     "was": "your(king's) kingdom"
+    }
+   ],
+   "note": "Two independent fault groups, no cascade between them: isolating the 'all of' fix alone left both 'kingdom' errors standing, and isolating the 'kingdom' fix alone left all four checker:35 errors standing. The only cascade is within the 'kingdom' fix, which takes two built-in:6 warnings with it. Corrected encoding re-checks at status ok, 0 errors, 0 warnings.",
+   "original_errors": 6,
+   "original_warnings": 2,
+   "ref": "Esther 1:20",
+   "suggested": "We(men) must tell all of the people [that live in your(king's) country/kingdom] about this new law. Then all of the women [that live in your(king's) country/kingdom] will do all of the things [that the women's husbands say]. The important women will do all of the things [that the women's husbands say]. And the women [who are not important] will do all of the things [that the women's husbands say].\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Then that man said, \"I will do this thing. I will destroy my buildings that I store things in. Then I will build bigger buildings. And I will put all my grain and my possessions into those buildings.\"",
+    "check_status": "error",
+    "collapsed_count": 15,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     },
+     {
+      "label": "warning",
+      "message": "'man-A's' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "man-A's"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "man-A's"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening bracket somewhere in the following sentence.",
+      "rule_id": "clause:syntax",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "'man-A's' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "man-A's"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "man-A's"
+     },
+     {
+      "label": "warning",
+      "message": "'man-A's' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "man-A's"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "man-A's"
+     }
+    ],
+    "notes": [
+     "Replaced 'that-person' with 'man-A' to use a recognized noun.",
+     "Replaced the relativizer 'where' with 'that... in' to avoid the forbidden 'where' relativizer.",
+     "Replaced 'goods' with 'possessions' because 'goods' is not in the ontology.",
+     "Fixed bracket alignment and verified verb senses."
+    ],
+    "phase_1": "Then that man-A said-A, [\"I(man-A) will do-A this thing. I(man-A) will destroy-A my(man-A's) buildings [that I(man-A) store-A things in]. Then I(man-A) will build-A bigger buildings. And I(man-A) will put-A all my(man-A's) grain and my(man-A's) possessions into those buildings.\"]"
+   },
+   "changes": [
+    {
+     "now": "that person said, [\"I(person)",
+     "reason": "checker:20 — a quote_begin clause must be preceded by a comma. Adding the comma before the opening quote clears it.",
+     "was": "that person said [\"I(person)"
+    },
+    {
+     "now": "my(person's) buildings [that I(person) store things in]",
+     "reason": "checker:32 — 'where' cannot be used as a relativizer; rewrite as 'that … <adposition>' with the preposition at the end of the relative clause. The backtranslation confirms the fault ('buildings that where I store things').",
+     "was": "my(person's) buildings [where I(person) store things]"
+    },
+    {
+     "now": "my(person's) things",
+     "reason": "checker:built-in:7 — the Noun 'goods' is not in the ontology. 'things' is a level-0 noun already used elsewhere in this verse, so it clears the warning without a pairing.",
+     "was": "my(person's) goods"
+    }
+   ],
+   "note": "All three faults are independent, not cascade: fixing the comma alone left the 'where' error, and the 'goods' warning survived both. Unlike the usual checker:32 pattern this 'where' produced no verb-level cascade, because the head noun 'buildings' sits under 'destroy' rather than under a have/be verb. 'all my(person's) grain' was left as-is — 'grain' is generic, so checker:35 does not fire on it. Corrected encoding re-checks at status ok, 0 errors, 0 warnings.",
+   "original_errors": 2,
+   "original_warnings": 1,
+   "ref": "Luke 12:18",
+   "suggested": "Then that person said, [\"I(person) will do this thing]. I(person) will destroy my(person's) buildings [that I(person) store things in]. Then I(person) will build bigger buildings. And I(person) will put all my(person's) grain and my(person's) things into those buildings.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "And Magdiel and Iram were also leaders. These men (Magdiel and Iram) were the leaders in Edom. Esau was the ancestor of the people who lived in Edom. The name of each place that each family lived in and the name of the man who was the leader of that family were the same.",
+    "check_status": "error",
+    "collapsed_count": 5,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "(Magdiel"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "Iram)"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "ancestor-A"
+     }
+    ],
+    "notes": [
+     "Added a space before the parenthesis in 'men (Magdiel and Iram)' to fix the parenthesis parsing error.",
+     "Changed 'ancestor' to 'ancestor-A' to use a level 1 ontology term.",
+     "Replaced 'Edomites' with 'people [who lived in Edom]' for clarity and ontology alignment.",
+     "Avoided 'where' as a relativizer by using 'place [that each family lived in]'.",
+     "Avoided 'have' and 'as' by restructuring the final sentence to 'The name of X and the name of Y were the same-A'."
+    ],
+    "phase_1": "And Magdiel and Iram were also leaders-A. These men (Magdiel and Iram) were the leaders-A in Edom. Esau was the ancestor-A of the people [who lived in Edom]. The name of each place [that each family lived in] and the name of the man [who was the leader-A of that family] were the same-A."
+   },
+   "changes": [
+    {
+     "now": "The places [that these families lived in]",
+     "reason": "checker:32 — 'where' cannot be used as a relativizer. This is the classic cascade source: the malformed relative was being read as a patient clause on 'have', so this single change also clears all three checker:built-in:1 errors ('have' does not match any sense; 'have' cannot be used with a different-participant patient clause, twice). 3 of the verse's 5 errors were cascade from this one token.",
+     "was": "The places [where these families lived]"
+    },
+    {
+     "now": "Esau was the father/ancestor of the Edomites",
+     "reason": "checker:built-in:4 — 'ancestor' is level 2 and may not stand bare. The ontology's simplification hint gives 'person/ancestor', 'father/ancestor' or 'parent/ancestor'; 'father/ancestor' fits the genealogy context, with the level-0 word first as the pairing order requires.",
+     "was": "Esau was the ancestor of the Edomites"
+    }
+   ],
+   "note": "Cascade confirmed by isolation: fixing 'where' alone dropped the verse from 5 errors to 1 (the three 'have' errors vanished untouched), and fixing 'ancestor' alone left 4 errors standing. So the three checker:built-in:1 'have' errors were pure cascade; only the checker:32 'where' error and the checker:built-in:4 'ancestor' error were independent. Corrected encoding re-checks at status ok, 0 errors, 0 warnings.",
+   "original_errors": 5,
+   "original_warnings": 0,
+   "ref": "Genesis 36:43",
+   "suggested": "And Magdiel and Iram were also leaders. These men were the leaders in Edom. Esau was the father/ancestor of the Edomites. The places [that these families lived in] and the man [who was the leader of that family] had the same name.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-10T10:51",
+ "systemic_note": "Two of the three verses fixed here needed a purely mechanical substitution: 'all' -> 'all of' before non-generic nouns (checker:35, 12 errors across the sample) and the level-2 pairing for 'kingdom' (part of checker:built-in:4's 86 errors, the sample's largest error bucket). Both are blanket-rule fixable — a regex sweep for /\\ball (the|my|your|his|her|their|these|those)\\b/ and a lookup-table pass over the recurring level-2 nouns would clear a large share of corpus errors without per-verse judgement. checker:32 'where'-as-relativizer stays worth a targeted sweep too: each instance drags 3-4 false verb errors behind it."
+}

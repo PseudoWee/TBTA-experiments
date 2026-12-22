@@ -1,0 +1,187 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Two creatures of all of those kinds of creatures that have the breath which causes life in those creatures came to Noah. And those creatures entered the big boat.",
+    "check_status": "warning",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "The Adjective 'Two-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Two-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'Two' with 'Two-A' to use the correct ontology sense.",
+     "Replaced 'large' with 'big' as suggested by the ontology hints.",
+     "Replaced 'ark' with 'big boat' as an explication.",
+     "Split the coordinate clauses into two separate sentences to maintain the one-verb-per-clause rule."
+    ],
+    "phase_1": "Two-A creatures of all of those kinds of creatures [that have the breath [which causes life] in those creatures] came to Noah. And those creatures entered the big boat."
+   },
+   "changes": [
+    {
+     "now": "All of these animals ... all of these animals",
+     "reason": "checker:37 / P1 Checklist 0.17: 'all' before a specific noun phrase ('these animals') must be 'all of'. Two independent sites.",
+     "was": "All these animals ... all these animals"
+    },
+    {
+     "now": ". And all ... .  All kinds",
+     "reason": "checker:built-in:0: the first word of each sentence must be capitalized. Two independent sites. 'all kinds of animals' stays without 'of' after 'all' because 'kinds' is generic.",
+     "was": ". and all ... .  all kinds"
+    },
+    {
+     "now": "[that live on the earth]",
+     "reason": "Double space inside the bracket removed (cleanup only, not flagged).",
+     "was": "[that  live on the earth]"
+    }
+   ],
+   "note": "All four errors were independent; none were cascades.",
+   "original_errors": 4,
+   "ref": "Genesis 7:15",
+   "suggested": "All of these animals came to Noah. And all of these animals entered the boat.  A male animal and a female animal entered the boat at the same time.  All kinds of animals [that live on the earth] entered the boat.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Therefore Abraham hurried into the tent that Sarah was in. Abraham said to Sarah, \"hurry. Get three seahs (literalunits) / 22 liters (modernunits) of fine flour. And knead that flour. And bake some bread.\"",
+    "check_status": "error",
+    "collapsed_count": 13,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'hurried' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "hurried"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "hurried"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "hurried"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'say' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "said"
+     },
+     {
+      "label": "error",
+      "message": "Missing bracket before an opening quote",
+      "rule_id": "checker:21 - Expect a [ before a quote",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "'hurry' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "hurry"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "hurry"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "hurry"
+     }
+    ],
+    "notes": [
+     "Replaced third-person pronouns 'he' and 'it' with 'Abraham' and 'that flour'.",
+     "Avoided 'where' as a relativizer by using '[that Sarah was in]'.",
+     "Formatted imperatives with explicit subject 'You(Sarah)' and '(imp)'.",
+     "Converted 'three seahs' to literal and modern units."
+    ],
+    "phase_1": "Therefore Abraham hurried into the tent [that Sarah was in]. Abraham said to Sarah, \"You(Sarah) (imp) hurry. You(Sarah) (imp) get three seahs (literalunits) / 22 liters (modernunits) of fine flour. And you(Sarah) (imp) knead that flour. And you(Sarah) (imp) bake some bread.\""
+   },
+   "changes": [
+    {
+     "now": "the tent [that Sarah was sitting in]",
+     "reason": "checker:34: 'where' cannot be a relativizer; use 'the place [that ... in]'. This also cleared the four checker:built-in:1 warnings on 'walked' (cascade, as the checker's own note says).",
+     "was": "the tent [where Sarah was sitting]"
+    },
+    {
+     "now": ".  And Abraham said",
+     "reason": "checker:built-in:0: sentence-initial word must be capitalized.",
+     "was": ".  and Abraham said"
+    },
+    {
+     "now": "quickly get 20 liters of good flour",
+     "reason": "checker:built-in:1: 'prepare' has no sense that takes this object, and 'fine' and 'quantity' are not in the ontology (built-in:7/8, 6 warnings). NIV says 'get three seahs of fine flour'; 'get 20 liters of good flour' follows it with level 0/1 words.",
+     "was": "quickly prepare fine flour quantity 20 liters"
+    }
+   ],
+   "note": "Cascade: the 4 'walked' warnings came from the 'where' relativizer. Independent: the capitalization error, the 'prepare' error, and the six 'fine'/'quantity' warnings. NIV's 'knead it' is still not encoded, which the original encoding also left out.",
+   "original_errors": 3,
+   "original_warnings": 10,
+   "ref": "Genesis 18:6",
+   "suggested": "So Abraham walked quickly to the tent [that Sarah was sitting in].  And Abraham said to Sarah, [\"You(Sarah) (imp) quickly get 20 liters of good flour]. Then you(Sarah) (imp) make bread.\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "I am able to harm you. But during last night, the God of your father said to me, 'You(Laban) (imp) be careful you do not say anything to Jacob that is good or bad.'",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Unrecognized character.",
+      "rule_id": "token:syntax",
+      "token": "'You(Laban)"
+     },
+     {
+      "label": "error",
+      "message": ". must be followed by a space or punctuation.",
+      "rule_id": "token:syntax",
+      "token": ".'"
+     },
+     {
+      "label": "error",
+      "message": "Each verse must end in a period (or ? and !).",
+      "rule_id": "clause:syntax",
+      "token": "."
+     }
+    ],
+    "notes": [
+     "Replaced 'I have the power to' with 'am able to' per Rule 0.24.",
+     "Added explicit referents for all pronouns (Laban, Jacob).",
+     "Formatted the imperative 'Be careful' with the explicit subject 'You(Laban)' and the '(imp)' tag.",
+     "Omitted 'that' from the complement clause of 'be careful' per Rule 0.7."
+    ],
+    "phase_1": "I(Laban) am able [to harm you(Jacob)]. But during last night, the God of your(Jacob's) father said to me(Laban), 'You(Laban) (imp) be careful [you(Laban) do not say anything to Jacob [that is good or bad]].'"
+   },
+   "changes": [
+    {
+     "now": ". But yesterday",
+     "reason": "checker:built-in:0: sentence-initial word must be capitalized.",
+     "was": ". but yesterday"
+    },
+    {
+     "now": "warned me(Laban) [that I(Laban) should not treat you(Jacob) badly]",
+     "reason": "checker:built-in:1: 'warn' cannot take a same-participant patient clause ([to ...]); its grid wants a finite 'that' clause. One fix cleared all three warn errors (no matching sense, same-participant clause on 'warned' and on '[').",
+     "was": "warned me(Laban) [to not treat you(Jacob) badly]"
+    }
+   ],
+   "note": "The three 'warn' errors were one root cause; the capitalization error was independent. Content check: NIV says 'last night' and 'Be careful not to say anything to Jacob, either good or bad'; the encoding's 'yesterday' and 'treat you badly' paraphrase this more loosely and may deserve a content review.",
+   "original_errors": 4,
+   "ref": "Genesis 31:29",
+   "suggested": "I(Laban) am able [to treat you(Jacob) badly]. But yesterday the God of your(Jacob's) father spoke to me(Laban). God warned me(Laban) [that I(Laban) should not treat you(Jacob) badly].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-17T02:06"
+}

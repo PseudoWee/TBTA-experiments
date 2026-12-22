@@ -1,0 +1,198 @@
+{
+ "corrections": [
+  {
+   "changes": [
+    {
+     "now": "You(Lot) and I(Abram)",
+     "reason": "pronoun:built-in:0 - Check for invalid stand-alone pronouns. First- and second-person pronouns must carry their referent in parentheses (e.g. You(Paul), I(Paul)); bare 'You'/'I' are rejected outright and, because an unrecognized word poisons diagnosis in its whole clause, also fired 3 cascade warnings each (checker:built-in:7 'not recognized' x2, checker:built-in:8 ambiguous part of speech) purely from the bare pronoun.",
+     "was": "You and I"
+    },
+    {
+     "now": "the place [that you(Lot) want [to live in]]",
+     "reason": "checker:5 - Flag two verbs within the same sentence. 'want' and 'live' were read as two main-clause verbs because the infinitival complement of 'want' had no brackets of its own. Adding brackets around 'to live in' scopes it as want's embedded complement, which also cleared the unrelated-looking 'want does not match any sense in the Ontology' warning (checker:built-in:1) as a side effect — that warning was a cascade from the missing brackets, not a genuine case-frame fault.",
+     "was": "the place [that you(Lot) want to live in]"
+    },
+    {
+     "now": "a place",
+     "reason": "checker:14 - Cannot use 'any'. Simply use 'a' instead (P1 Checklist section 17).",
+     "was": "any place"
+    },
+    {
+     "now": "the western place/region / the eastern place/region",
+     "reason": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate. 'region' is an ontology level-2 word (gloss 'an area, place') and cannot appear bare; the ontology's own simplification hint gives the pairing 'area or place', written here as 'place/region' per the simple/complex pairing convention.",
+     "was": "the western region / the eastern region (x4)"
+    }
+   ],
+   "note": "Of the verse's original 9 errors, the two pronoun errors and their 6 attached ontology/ambiguous-POS cascade warnings collapse into a single fix (add the referents); the two-verb error and the accompanying 'want' case-frame warning are a second cascade pair from one missing bracket; 'any'->'a' and the four 'region' instances are independent. One residual warning is left alone: 'Lot' (the proper name, ontology level 4) collides in spelling with the common noun 'lot' (level 2, 'stones/sticks used like dice'), so the checker keeps flagging ambiguous complexity (checker:built-in:6) even after the fix. The obvious remedy — tagging the referent 'Lot-A' — was tried and made things worse: the API currently rejects essentially all explicit sense-letter tags as 'not recognized' (a known upstream regression flagged in the last calibration run's skill notes), so the tag itself becomes a new unrecognized-word cascade. Left as a bare, harmless warning rather than introduced a new error.",
+   "original_errors": 9,
+   "original_warnings": 9,
+   "ref": "Genesis 13:9",
+   "suggested": "You(Lot) and I(Abram) should not live in the same place. You(Lot) (imp) choose the place [that you(Lot) want [to live in]].  You(Lot) may live in a place.  [If you(Lot) go to the western place/region] I(Abram) will go to the eastern place/region.  [If you(Lot) go to the eastern place/region] I(Abram) will go to the western place/region.",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "The people laugh at Jesus because the people know that that the girl die.",
+    "check_status": "error",
+    "collapsed_count": 38,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "people-A"
+     },
+     {
+      "label": "warning",
+      "message": "'people-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "people-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "people-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "people-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "laugh-A"
+     },
+     {
+      "label": "warning",
+      "message": "'laugh-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "laugh-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "laugh-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "laugh-A"
+     }
+    ],
+    "notes": [
+     "Replaced third-person pronouns ('They', 'him', 'they', 'she') with their respective nouns ('the people-A', 'Jesus-A', 'the girl-A') as required by the checker.",
+     "Changed inflected verb forms ('laughed-A', 'knew-A') to their root forms ('laugh-A', 'know-A') so the analyzer can recognize the senses.",
+     "Replaced the unrecognized adjective 'dead-A' with the standard verb 'die-A'."
+    ],
+    "phase_1": "The people-A laugh-A at Jesus-A [because the people-A know-A [that the girl-A die-A]]."
+   },
+   "changes": [
+    {
+     "now": "All of the people",
+     "reason": "checker:35 - Use 'all of' rather than 'all' for non-generic Nouns (P1 Checklist 0.17). 'the people' here is a determined, non-generic noun, so 'all' must take the 'of' form.",
+     "was": "All the people"
+    }
+   ],
+   "note": "Single mechanical fix; the verse was otherwise clean and reaches status: ok.",
+   "original_errors": 1,
+   "ref": "Luke 8:53",
+   "suggested": "All of the people laughed at Jesus [because the people knew [that the girl had died]].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "But the official said to Daniel, \"I fear my master the king who chose your food and your drink. Why should the king see that that you appear bad more than the other young men who have the same age as you? If the king sees that that you appear bad more than those young men, the king will kill me because you appear bad.\"",
+    "check_status": "error",
+    "collapsed_count": 110,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "said-A"
+     },
+     {
+      "label": "warning",
+      "message": "'said-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "said-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "said-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "said-A"
+     },
+     {
+      "label": "error",
+      "message": "Missing bracket before an opening quote",
+      "rule_id": "checker:19 - Expect a [ before a quote",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "First person pronouns require their respective Noun in parentheses, e.g., I(Paul).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "I"
+     },
+     {
+      "label": "warning",
+      "message": "'I' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "I"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "I"
+     }
+    ],
+    "notes": [
+     "Replaced 'told-A' with 'said-A to' to use a valid TBTA verb.",
+     "Replaced 'am afraid of' with 'fear-A' to avoid the unrecognized 'am-A' and 'afraid-A'.",
+     "Replaced 'lord' with 'master' to use a level 1 word.",
+     "Replaced 'assigned-A' with 'chose-A' to use a valid TBTA verb.",
+     "Removed all parenthetical annotations on first/second person pronouns (e.g., 'I(official)', 'your(Daniel's-and-friends')') which were causing syntax errors.",
+     "Replaced third-person pronouns ('he') with 'the king' as required.",
+     "Replaced 'looking worse' with 'appear-A bad more than' to use valid TBTA comparative structure and verbs.",
+     "Replaced 'have my head' with 'kill-A me' to resolve the unrecognized 'cut-off-A'/'execute-A'.",
+     "Replaced 'because of you' with a clause 'because you appear-A bad' since 'because' must introduce a clause in TBTA."
+    ],
+    "phase_1": "But the official said-A to Daniel, \"I fear-A my master the king [who chose-A your food and your drink]. Why should the king see [that you appear-A bad more than the other young men [who have the same age as you]]? If the king sees [that you appear-A bad more than those young men], the king will kill-A me because you appear-A bad.\""
+   },
+   "changes": [
+    {
+     "now": "Then the king will kill me(official).",
+     "reason": "checker:42 - Cannot have two conjunctions to begin a sentence. 'And' and 'then' were stacked at the clause boundary; 'then' carries the meaningful sequencing so 'And' was dropped.",
+     "was": "And then the king will kill me(official)."
+    },
+    {
+     "now": "less _adv healthy",
+     "reason": "checker:built-in:8 - Check for words with ambiguous parts of speech. The checker could not resolve 'less' as adverb vs. another category modifying the adjective 'healthy'; tagging it '_adv' (per the skill's standing 'take the suggestion' guidance for ambiguous-POS warnings) resolves it and takes the verse the rest of the way to status: ok.",
+     "was": "less healthy"
+    }
+   ],
+   "note": "The two fixes are independent of each other (different rules, non-overlapping spans) — neither is a cascade of the other. No residual warnings remain.",
+   "original_errors": 1,
+   "original_warnings": 1,
+   "ref": "Daniel 1:10",
+   "suggested": "But the chief official said to Daniel, [\"I(official) am afraid of the king [who is giving food and wine to you(Daniel)]]. The king might see [that you(Daniel) are less _adv healthy than the other young men]. Then the king will kill me(official).\"",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-12T09:55",
+ "systemic_note": "checker:built-in:7 (ontology status) and checker:built-in:8 (ambiguous part of speech) again dominate this sample (704 and 424 messages) at roughly the same scale as the previous three runs (chunk_29 through chunk_31), a step up from the 2026-09-09 baseline (71 and 97). That jump lines up with a pattern flagged two runs ago: bare possessive 's on any noun (Yahweh's, God's, person's, etc.) is never recognized by the ontology and cascades into an ambiguous-POS warning on the same token — it alone accounted for roughly half of built-in:7's messages in that run's sample. This is corpus-wide and mechanically fixable (reword as 'of X', or drop the possessive inside a pronoun-referent paren), not a per-verse judgment call, and a note to that effect is already pending against niv-to-phase1 from that run."
+}

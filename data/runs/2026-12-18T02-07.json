@@ -1,0 +1,726 @@
+{
+ "by_book": {
+  "1 Corinthians": {
+   "error": 0,
+   "n": 5,
+   "ok": 1,
+   "warning": 4
+  },
+  "1 John": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "1 Kings": {
+   "error": 6,
+   "n": 6,
+   "ok": 0,
+   "warning": 0
+  },
+  "1 Peter": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "1 Samuel": {
+   "error": 3,
+   "n": 7,
+   "ok": 1,
+   "warning": 3
+  },
+  "1 Thessalonians": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "1 Timothy": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "2 Corinthians": {
+   "error": 0,
+   "n": 3,
+   "ok": 1,
+   "warning": 2
+  },
+  "2 John": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "2 Kings": {
+   "error": 3,
+   "n": 4,
+   "ok": 1,
+   "warning": 0
+  },
+  "2 Peter": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "2 Samuel": {
+   "error": 5,
+   "n": 10,
+   "ok": 5,
+   "warning": 0
+  },
+  "2 Timothy": {
+   "error": 0,
+   "n": 2,
+   "ok": 0,
+   "warning": 2
+  },
+  "3 John": {
+   "error": 0,
+   "n": 2,
+   "ok": 2,
+   "warning": 0
+  },
+  "Acts": {
+   "error": 8,
+   "n": 13,
+   "ok": 2,
+   "warning": 3
+  },
+  "Colossians": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "Deuteronomy": {
+   "error": 4,
+   "n": 8,
+   "ok": 3,
+   "warning": 1
+  },
+  "Esther": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "Exodus": {
+   "error": 3,
+   "n": 5,
+   "ok": 1,
+   "warning": 1
+  },
+  "Ezra": {
+   "error": 2,
+   "n": 4,
+   "ok": 0,
+   "warning": 2
+  },
+  "Genesis": {
+   "error": 12,
+   "n": 18,
+   "ok": 4,
+   "warning": 2
+  },
+  "Hebrews": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "James": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "Joel": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "John": {
+   "error": 5,
+   "n": 10,
+   "ok": 2,
+   "warning": 3
+  },
+  "Joshua": {
+   "error": 6,
+   "n": 8,
+   "ok": 2,
+   "warning": 0
+  },
+  "Jude": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Judges": {
+   "error": 1,
+   "n": 4,
+   "ok": 2,
+   "warning": 1
+  },
+  "Luke": {
+   "error": 15,
+   "n": 20,
+   "ok": 3,
+   "warning": 2
+  },
+  "Mark": {
+   "error": 3,
+   "n": 4,
+   "ok": 1,
+   "warning": 0
+  },
+  "Matthew": {
+   "error": 8,
+   "n": 12,
+   "ok": 0,
+   "warning": 4
+  },
+  "Nahum": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "Nehemiah": {
+   "error": 3,
+   "n": 6,
+   "ok": 2,
+   "warning": 1
+  },
+  "Numbers": {
+   "error": 2,
+   "n": 8,
+   "ok": 4,
+   "warning": 2
+  },
+  "Proverbs": {
+   "error": 4,
+   "n": 12,
+   "ok": 4,
+   "warning": 4
+  },
+  "Psalms": {
+   "error": 1,
+   "n": 5,
+   "ok": 2,
+   "warning": 2
+  },
+  "Revelation": {
+   "error": 0,
+   "n": 3,
+   "ok": 3,
+   "warning": 0
+  },
+  "Romans": {
+   "error": 1,
+   "n": 6,
+   "ok": 2,
+   "warning": 3
+  }
+ },
+ "clean": 51,
+ "coverage": {
+  "chunk": "chunk_27",
+  "chunk_checked_this_round": 400,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 10857,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-12-18T02:07",
+ "n": 200,
+ "seed": 20261218,
+ "status_counts": {
+  "error": 100,
+  "ok": 51,
+  "warning": 49
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 94,
+    "warning": 32
+   },
+   "count": 126,
+   "rule": "checker:built-in:1"
+  },
+  {
+   "by_label": {
+    "error": 97,
+    "warning": 0
+   },
+   "count": 97,
+   "rule": "checker:built-in:4"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 96
+   },
+   "count": 96,
+   "rule": "checker:built-in:8"
+  },
+  {
+   "by_label": {
+    "error": 1,
+    "warning": 83
+   },
+   "count": 84,
+   "rule": "checker:built-in:7"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 16
+   },
+   "count": 16,
+   "rule": "checker:17"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 14
+   },
+   "count": 14,
+   "rule": "checker:built-in:6"
+  },
+  {
+   "by_label": {
+    "error": 12,
+    "warning": 0
+   },
+   "count": 12,
+   "rule": "checker:37"
+  },
+  {
+   "by_label": {
+    "error": 11,
+    "warning": 0
+   },
+   "count": 11,
+   "rule": "checker:built-in:2"
+  },
+  {
+   "by_label": {
+    "error": 11,
+    "warning": 0
+   },
+   "count": 11,
+   "rule": "checker:built-in:5"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 10
+   },
+   "count": 10,
+   "rule": "checker:50"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 8
+   },
+   "count": 8,
+   "rule": "clause:nesting_depth"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 0
+   },
+   "count": 8,
+   "rule": "checker:5"
+  }
+ ],
+ "total_errors": 263,
+ "total_warnings": 265,
+ "transport_errors": 0,
+ "verses_with_errors": 100,
+ "verses_with_warnings": 95,
+ "worst": [
+  {
+   "bt": "(complex) (literal) I will give you the keys of the kingdom of heaven. (complex) (dynamic) I will give you the authority of the kingdom of heaven. (simple) (literal) I will give you the keys so that you will lead the people whom God rules. (simple) (dynamic) I will give you authority so that you will lead the people whom God rules. The things that you do not allow people to do on earth will be the things that were <<already>> not allowed <<by God>> in heaven. And the things that you allow people to do on earth will be the things that were <<already>> allowed <<by God>> in heaven.\"",
+   "enc": "(complex) (literal) I(Jesus) will give you(Peter) the keys of the kingdom-B of heaven. (complex) (dynamic) I(Jesus) will give you(Peter) the authority of the kingdom-B of heaven. (simple) (literal) I(Jesus) will give you(Peter) the keys [so that you(Peter) will lead the people [whom God rules]]. (simple) (dynamic) I(Jesus) will give you(Peter) authority [so that you(Peter) will lead the people [whom God rules]]. The things [that you(Peter) do not allow [people to do] on earth] will be the things [that were already _implicit not allowed by God _implicitActiveAgent in heaven]. And the things [that you(Peter) allow [people to do] on earth] will be the things [that were already _implicit allowed by God _implicitActiveAgent in heaven].\"",
+   "errors": 12,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "keys"
+    }
+   ],
+   "ref": "Matthew 16:19",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "Before all these things happen, people will catch you. And these people will treat you badly. These people will take you to the Jewish churches so that the religious leaders could judge you. And these people will put you in prisons. These people will take you to kings and rulers because you are my disciples.",
+   "enc": "[Before all these things happen] people will catch you(disciples).  And these people will treat you(disciples) badly. These people will take you(disciples) to the Jewish churches [so that the religious leaders could judge you(disciples)]. And these people will put you(disciples) in prisons. These people will take you(disciples) to kings and rulers [because you(disciples) are my(Jesus's) disciples].",
+   "errors": 10,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    }
+   ],
+   "ref": "Luke 21:12",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Jesus said to the woman, (complex) \" Daughter, your faith healed you. (simple) \" Daughter, you were healed <<by me>> because you believed <<in me>>. You may go <<to your house now>>. (literal) And I pray hope that you are in peace. (dynamic) And I pray hope that God causes you to be peaceful. And be healthy now <<because you believed in me>>.\"",
+   "enc": "Jesus said to the woman, (complex) [\"Daughter, your(woman's) faith healed you(woman)]. (simple) [\"Daughter, you(woman) were healed by me(Jesus) _implicitActiveAgent [because you(woman) believed in me(Jesus) _implicit]]. You(woman) may go to your(woman's) house _implicit now _implicit. (literal) And I(Jesus) pray/pray-hope [you(woman) are in peace]. (dynamic) And I(Jesus) pray/pray-hope [God causes you(woman) [to be peaceful]]. And you(woman) (imp) be healthy now [(implicit-situational) because you(woman) believed in me(Jesus)].\"",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. heal-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": 1,
+     "token": "healed"
+    },
+    {
+     "label": "error",
+     "message": "Missing comma before an opening quote",
+     "rule_id": "checker:22 - Expect a , before a quote_begin clause",
+     "severity": 0,
+     "token": ","
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. heal-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": 1,
+     "token": "healed"
+    }
+   ],
+   "ref": "Mark 5:34",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "The LORD, who is the God of heaven, brought me from the house of my father and from the land of my relatives to this place. And the LORD promised me to give this land to my descendants. Before you travel to that place, the LORD will send the LORD's angel to that place in order to help you to find a wife for my son.",
+   "enc": "Yahweh [who is the God of heaven] brought me(Abraham) from the house of my(Abraham's) father and from the land of my(Abraham's) relatives to this place. And Yahweh promised me(Abraham) [to give this land to my(Abraham's) descendants]. [Before you(servant) travel to that place] Yahweh will send Yahweh's angel to that place [in order to help you(servant) [to find a wife for my(Abraham's) son]].",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'promise' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "promised"
+    },
+    {
+     "label": "error",
+     "message": "'promise' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "promised"
+    },
+    {
+     "label": "error",
+     "message": "'promise' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    }
+   ],
+   "ref": "Genesis 24:7",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "And God said, \"Let a light be in the sky during the day. Let another light be in the sky during the night. These lights will show that that a new day, month or year has begun.",
+   "enc": "And God said, [\"Let a light be in the sky during the day].  Let another light be in the sky during the night.  These lights will show [that a new day, month or year has begun].",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "An imperative clause must have an explicit subject.",
+     "rule_id": "checker:6 - Check for an Imperative Verb with no subject at the beginning of a sentence",
+     "severity": 0,
+     "token": "You(X) (imp)"
+    },
+    {
+     "label": "error",
+     "message": "Put brackets around the clause after 'let', e.g. 'let [X do Y]'.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "Let"
+    },
+    {
+     "label": "warning",
+     "message": "Unexpected patient for let-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 1,
+     "token": "light"
+    }
+   ],
+   "ref": "Genesis 1:14",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "The Lord answered, \"If you have faith that is small just like a mustard seed is small, you could say to this tree, \"Come out of the ground. And go into the sea.\" Then the tree will obey you.",
+   "enc": "The Lord answered, [\"[If you(disciples) have faith [that is small [just-like a mustard seed is small]]] you(disciples) could say to this tree, [\"You(tree) (imp) come out of the ground]].  And you(tree) (imp) go into the sea.\"  Then the tree will obey you(disciple).",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "faith"
+    },
+    {
+     "label": "warning",
+     "message": "Clause nesting depth exceeds 3 levels. Consider reworking the sentence for clarity.",
+     "rule_id": "clause:nesting_depth",
+     "severity": 1,
+     "token": "["
+    }
+   ],
+   "ref": "Luke 17:6",
+   "status": "error",
+   "warnings": 7
+  },
+  {
+   "bt": "Hiram's mother was from the tribe of Naphtali. Hiram's mother was a woman that woman's husband died. Hiram's father was from Tyre. Hiram's father made very good things from bronze. Hiram also knew how to make very good things with bronze. So Hiram came to King Solomon. And Hiram did all the work with bronze that Solomon wanted.",
+   "enc": "Hiram's mother was from the tribe of Naphtali. Hiram's mother was a woman [woman's husband died]. Hiram's father was from Tyre. Hiram's father made very good things from bronze. Hiram also knew [how to make very good things with bronze]. So Hiram came to King Solomon. And Hiram did all the work with bronze [that Solomon wanted].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'be' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "was"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "bronze"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'make' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "make"
+    }
+   ],
+   "ref": "1 Kings 7:14",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "So Samson took that honey from the bees with Samson's hands. Then Samson ate that honey while Samson was walking. When Samson came to Samson's parents, Samson gave some honey to Samson's parents. Then Samson's parent also ate that honey. But Samson did not tell Samson's parents that Samson took that honey from the lion's dead body.",
+   "enc": "So Samson took that honey from the bees with Samson's hands. Then Samson ate that honey [while Samson was walking]. [When Samson came to Samson's parents] Samson gave some honey to Samson's parents. Then Samson's parent also ate that honey. But Samson did not tell Samson's parents [that Samson took that honey from the lion's dead body].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "honey"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "bees"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "honey"
+    }
+   ],
+   "ref": "Judges 14:9",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "(paragraph) So that man who rides a horse went in order to meet Jehu. That man said, \"The king says, \"Do you come to this place peacefully?\" \" (paragraph) Jehu replied, \"What do you know about peace? (primary) Turn around. (primary) And follow me \". (alternate-1) Follow me. (alternate-1) And ride behind me with my soldiers \". (paragraph) That man who watches reported to the king, \"That man met that group of soldiers. But that man did not return \".",
+   "enc": "_paragraph So that man _2 [who rides a horse] went [in-order-to meet Jehu]. That man _2 said, [\"The king says, [ \"Do you(Jehu) come to this place peacefully?\"]\"] _paragraph Jehu replied, [ \" What do you(man) know about peace?] (primary) You(man) (imp) turn-around. (primary) And you(man) (imp) follow-A me(Jehu)\". (alternate-1) You(man) (imp) follow-C me(Jehu). (alternate-1) And you(man) (imp) ride behind me(Jehu) with my(Jehu's) soldiers\". _paragraph That man [who watches] reported to the king, [\"That man _2 met that group of soldiers]. But that man _2 did not return\".",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Jehu' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Jehu"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Jehu"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Jehu"
+    }
+   ],
+   "ref": "2 Kings 9:18",
+   "status": "error",
+   "warnings": 24
+  },
+  {
+   "bt": "Now let us make an covenant in front of God. We will promise that we will send all of these women and these women's children from this place. We will obey the advice of my lord and the people who fear respect the commands of our God. Let this decision be made <<by you>> by obeying the Law.",
+   "enc": "Now let _suggestive us(Shekaniah) make an agreement/covenant in-front-of God. We(Shekaniah) will promise [we(Shekaniah) will send all of these women and these women's children from this place]. We(Shekaniah) will obey the advice of my(Shekaniah) master/lord _2ndAs3rd and the people [who respect/fear-respect the commands of our(Shekaniah's) God]. Let _jussive this decision be made by you(Ezra) _implicitActiveAgent [by obeying the law/Law].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "Note TBTA does not have the discourse marker 'now', only the adverb 'now' meaning 'at the present time'.",
+     "rule_id": "checker:45 - Cannot use 'now' as a conjuntion to start a sentence",
+     "severity": 1,
+     "token": "Now"
+    },
+    {
+     "label": "error",
+     "message": "Put brackets around the clause after 'let', e.g. 'let [X do Y]'.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "let"
+    },
+    {
+     "label": "warning",
+     "message": "Unexpected patient for let-A. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 1,
+     "token": "Shekaniah"
+    }
+   ],
+   "ref": "Ezra 10:3",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "(paragraph) <That prophet said,> \"<God says,> \"Speak <to my people, who are my daughter named Zion,>. Say, \"Behold. Your king comes to you. That king is humble. And that king is riding on a donkey and that donkey young donkey.\" \" \" (footnote) See Zechariah 9:9.",
+   "enc": "_paragraph That prophet _implicitNecessary said _implicitNecessary, [\"God _implicitNecessary says _implicitNecessary, [\"You(prophet) (imp) speak to my(God's) people _implicitNecessary [_descriptive who are-X my(God's) daughter named Zion]]]. You(prophet) (imp) say, [\"You(people) (imp) look/behold]. Your(people's) king comes to you(people). That king is humble-A. And that king is riding on a animal/donkey and that animal's/donkey young animal/donkey.\"\"\" (footnote) You(people) (imp) see Zechariah 9:9.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "prophet"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "prophet"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "prophet"
+    }
+   ],
+   "ref": "Matthew 21:5",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "(literal) But God did not raise God's hand in order to destroy the leaders of the Israelites <<even though the leaders of the Israelites saw God>>. (dynamic) But God did not destroy the leaders of the Israelites <<even though the leaders of the Israelites saw God>>. Those leaders saw God. And those leaders ate <<bread>>. And those leaders drank <<drink>>. (Implicit-subaction) Then Moses, Aaron, Nadab, Abihu, and the 70 elders of Israel go down the mountain.",
+   "enc": "(literal) But God did not raise God's hand [in-order-to destroy-B the leaders of the Israelites] [even-though (implicit-situational) the leaders of the Israelites saw-B God]. (dynamic) But God did not destroy-B the leaders of the Israelites [even-though (implicit-situational) the leaders of the Israelites saw-B God]. Those leaders saw God. And those leaders ate bread _implicit. And those leaders drank drink _implicit. (Implicit-subaction) Then Moses, Aaron, Nadab, Abihu, and the 70 leader/elders of Israel go-down the mountain.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "Avoid using a negative verb outside a clause expressing cause or purpose, as the scope of the 'not' is ambiguous. See P1 Checklist 27 for suggestions.",
+     "rule_id": "checker:50 - Don't allow negatives with 'purpose' adverbial clauses",
+     "severity": 1,
+     "token": "not"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of see-B. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "saw-B"
+    },
+    {
+     "label": "error",
+     "message": "Unexpected patient for see-B. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "God"
+    }
+   ],
+   "ref": "Exodus 24:11",
+   "status": "error",
+   "warnings": 1
+  }
+ ]
+}

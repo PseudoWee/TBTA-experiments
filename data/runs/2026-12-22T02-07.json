@@ -1,0 +1,738 @@
+{
+ "by_book": {
+  "1 Corinthians": {
+   "error": 0,
+   "n": 3,
+   "ok": 1,
+   "warning": 2
+  },
+  "1 John": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "1 Kings": {
+   "error": 4,
+   "n": 5,
+   "ok": 1,
+   "warning": 0
+  },
+  "1 Peter": {
+   "error": 1,
+   "n": 3,
+   "ok": 0,
+   "warning": 2
+  },
+  "1 Samuel": {
+   "error": 4,
+   "n": 8,
+   "ok": 4,
+   "warning": 0
+  },
+  "1 Thessalonians": {
+   "error": 0,
+   "n": 2,
+   "ok": 2,
+   "warning": 0
+  },
+  "1 Timothy": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "2 Corinthians": {
+   "error": 1,
+   "n": 3,
+   "ok": 0,
+   "warning": 2
+  },
+  "2 Kings": {
+   "error": 3,
+   "n": 6,
+   "ok": 1,
+   "warning": 2
+  },
+  "2 Samuel": {
+   "error": 6,
+   "n": 10,
+   "ok": 3,
+   "warning": 1
+  },
+  "2 Timothy": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Acts": {
+   "error": 4,
+   "n": 10,
+   "ok": 5,
+   "warning": 1
+  },
+  "Colossians": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Daniel": {
+   "error": 3,
+   "n": 6,
+   "ok": 1,
+   "warning": 2
+  },
+  "Deuteronomy": {
+   "error": 1,
+   "n": 8,
+   "ok": 5,
+   "warning": 2
+  },
+  "Ephesians": {
+   "error": 1,
+   "n": 5,
+   "ok": 3,
+   "warning": 1
+  },
+  "Esther": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "Exodus": {
+   "error": 0,
+   "n": 2,
+   "ok": 2,
+   "warning": 0
+  },
+  "Ezra": {
+   "error": 2,
+   "n": 3,
+   "ok": 0,
+   "warning": 1
+  },
+  "Galatians": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Genesis": {
+   "error": 11,
+   "n": 16,
+   "ok": 4,
+   "warning": 1
+  },
+  "Hebrews": {
+   "error": 1,
+   "n": 5,
+   "ok": 2,
+   "warning": 2
+  },
+  "Isaiah": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "Joel": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "John": {
+   "error": 0,
+   "n": 5,
+   "ok": 3,
+   "warning": 2
+  },
+  "Jonah": {
+   "error": 0,
+   "n": 2,
+   "ok": 2,
+   "warning": 0
+  },
+  "Joshua": {
+   "error": 5,
+   "n": 11,
+   "ok": 4,
+   "warning": 2
+  },
+  "Jude": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Judges": {
+   "error": 4,
+   "n": 6,
+   "ok": 1,
+   "warning": 1
+  },
+  "Luke": {
+   "error": 7,
+   "n": 12,
+   "ok": 3,
+   "warning": 2
+  },
+  "Mark": {
+   "error": 3,
+   "n": 10,
+   "ok": 5,
+   "warning": 2
+  },
+  "Matthew": {
+   "error": 5,
+   "n": 8,
+   "ok": 1,
+   "warning": 2
+  },
+  "Nehemiah": {
+   "error": 5,
+   "n": 10,
+   "ok": 3,
+   "warning": 2
+  },
+  "Numbers": {
+   "error": 1,
+   "n": 6,
+   "ok": 1,
+   "warning": 4
+  },
+  "Philippians": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "Proverbs": {
+   "error": 4,
+   "n": 11,
+   "ok": 7,
+   "warning": 0
+  },
+  "Psalms": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Revelation": {
+   "error": 1,
+   "n": 3,
+   "ok": 2,
+   "warning": 0
+  },
+  "Romans": {
+   "error": 0,
+   "n": 3,
+   "ok": 0,
+   "warning": 3
+  },
+  "Ruth": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  }
+ },
+ "clean": 72,
+ "coverage": {
+  "chunk": "chunk_31",
+  "chunk_checked_this_round": 400,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 11657,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-12-22T02:07",
+ "n": 200,
+ "seed": 20261222,
+ "status_counts": {
+  "error": 87,
+  "ok": 72,
+  "warning": 41
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 91,
+    "warning": 51
+   },
+   "count": 142,
+   "rule": "checker:built-in:1"
+  },
+  {
+   "by_label": {
+    "error": 1,
+    "warning": 100
+   },
+   "count": 101,
+   "rule": "checker:built-in:7"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 98
+   },
+   "count": 98,
+   "rule": "checker:built-in:8"
+  },
+  {
+   "by_label": {
+    "error": 66,
+    "warning": 0
+   },
+   "count": 66,
+   "rule": "checker:built-in:4"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 14
+   },
+   "count": 14,
+   "rule": "checker:17"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 0
+   },
+   "count": 8,
+   "rule": "checker:built-in:0"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 8
+   },
+   "count": 8,
+   "rule": "checker:built-in:6"
+  },
+  {
+   "by_label": {
+    "error": 7,
+    "warning": 0
+   },
+   "count": 7,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 3,
+    "warning": 3
+   },
+   "count": 6,
+   "rule": "checker:built-in:2"
+  },
+  {
+   "by_label": {
+    "error": 4,
+    "warning": 0
+   },
+   "count": 4,
+   "rule": "checker:37"
+  },
+  {
+   "by_label": {
+    "error": 4,
+    "warning": 0
+   },
+   "count": 4,
+   "rule": "checker:5"
+  },
+  {
+   "by_label": {
+    "error": 4,
+    "warning": 0
+   },
+   "count": 4,
+   "rule": "checker:built-in:5"
+  }
+ ],
+ "total_errors": 209,
+ "total_warnings": 293,
+ "transport_errors": 0,
+ "verses_with_errors": 87,
+ "verses_with_warnings": 97,
+ "worst": [
+  {
+   "bt": "Then Pekah that who was the son of Remaliah and who was Pekahiah's officer plotted against Pekahiah. And Pekah killed Pekahiah in Samaria in the building of the king's house that has strong walls. Pekah <<also>> killed <<a man named>> Argob and <<a man named>> Arieh. And there were 50 men who were from Gilead and whom Pekah led. So Pekah killed Pekahiah. And Pekah became the next king.",
+   "enc": "Then Pekah [who was the son of Remaliah] [and who was Pekahiah's officer] planned/plotted against Pekahiah. And Pekah killed Pekahiah in Samaria in the building [that has strong walls] of the king's house. Pekah also _implicit killed Argob named a man _explainName and Arieh named a man _explainName. And there were 50 men [who were from Gilead] [and whom Pekah led]. So Pekah killed Pekahiah. And Pekah became the next king.",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Pekah' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Pekah"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Pekah"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Pekah"
+    }
+   ],
+   "ref": "2 Kings 15:25",
+   "status": "error",
+   "warnings": 37
+  },
+  {
+   "bt": "So I ordered some servants to look in the my books. The servants found out that that this city rebelled against many kings many times. And this city is a place that where people rebel against kings and that where people will not obey <<kings>>.",
+   "enc": "So I(king) ordered some servants [to look in the my(king's) books]. The servants found out [that this city fought/rebelled against many kings many times]. And this city is a place [where people fight/rebel against kings _implict] [and where people will not obey kings _implicit].",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'order' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "ordered"
+    },
+    {
+     "label": "error",
+     "message": "'order' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "ordered"
+    },
+    {
+     "label": "error",
+     "message": "'order' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    }
+   ],
+   "ref": "Ezra 4:19",
+   "status": "error",
+   "warnings": 5
+  },
+  {
+   "bt": "Then the soldiers made a royal hat from branches that had sharp points. And the soldiers put that crown on Jesus's head. The soldiers put a stick in Jesus's right hand <<in order to pretend to give Jesus a royal scepter>>. Then the soldiers bow in front of Jesus <<in order to pretend that the soldiers were honoring Jesus>>. And the soldiers mock at Jesus. The soldiers said, \"King of the Jews, we greet you!\"",
+   "enc": "Then the soldiers made a royal hat from branches [that had sharp points]. And the soldiers put that hat/crown on Jesus's head. The soldiers put a stick in Jesus's right hand [in order to (implicit-situational) pretend [to give Jesus a royal staff/scepter]]. Then the soldiers knelt/bow in front of Jesus [in order to (implicit-situational) pretend [the soldiers were honoring Jesus]]. And the soldiers laughed/mock at Jesus. The soldiers said, [\" King of the Jews _RealmOfAuthority, we(soldiers) greet you(Jesus)!\"]",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "staff"
+    }
+   ],
+   "ref": "Matthew 27:29",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "(paragraph) (literal) The commanders said, \"Those things are not true. (dynamic) The commanders said, \"You are deceiving us. Tell <the truth> to us \". (paragraph) Then Jehu said <<to those commanders>>, \"I will tell the words that the young prophet said to me to you. <The young prophet> said <,> \" The LORD says, \"I anoint you to become king of Israel \" \" \".",
+   "enc": "_paragraph (literal) The leaders/commanders said, [\"Those things are not true]. (dynamic) The leaders/commanders said, [\"You(Jehu) are deceiving us(leaders) _excl]. You(Jehu) (imp) tell-D the truth _implicitNecessary to us(leaders) _excl\". _paragraph Then Jehu said to those leaders/commanders _implicit, [\"I(Jehu) will tell the words [that the young man/prophet said to me(Jehu)] to you(leaders)]. The young man/prophet _implicitNecessary said, _implicitNecessary [\"Yahweh says, [\"I(Yahweh) choose/anoint [you(Jehu) to become king of Israel]\"]\"]\".",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Jehu' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Jehu"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Jehu"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Jehu"
+    }
+   ],
+   "ref": "2 Kings 9:12",
+   "status": "error",
+   "warnings": 20
+  },
+  {
+   "bt": "So during the night I went up the valley. While I was going up the valley, I was examining at the wall. Then I turned around. And I entered the city through the gate Valley.",
+   "enc": "So during the night I(Nehemiah) went up the valley. [While I(Nehemiah) was going up the valley] I(Nehemiah) was looking/examining at the wall. Then I(Nehemiah) turned around. And I(Nehemiah) entered the city through the gate-Valley.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "'up' must be hyphenated with the Verb (i.e. go-up). DO NOT inflect the Verb (e.g. NOT picked-up).",
+     "rule_id": "checker:30 - Check for unhyphenated Verbs with 'up'",
+     "severity": 0,
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "'up' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "up"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "up"
+    }
+   ],
+   "ref": "Nehemiah 2:15",
+   "status": "error",
+   "warnings": 6
+  },
+  {
+   "bt": "So the people who were in the tribe of Dan chose five soldiers who were from cities of Zorah and Eshtaol. The leaders of the tribe of Dan sent those men to search the land for a place that where the people might live. The leaders told those men, \"(imp) You go. And (imp) you search the land.\" When those men came to the mountains of Ephraim, those men stayed at Micah's house for one night.",
+   "enc": "So the people [who were in the tribe of Dan] chose 5 soldiers [who were from cities named Zorah and Eshtaol]. The leaders of the tribe of Dan sent those men [to search the land for a place [where the people might live]]. The leaders told those men, [\"(imp) You(men) go]. And (imp) you(men) search the land.\" [When those men came to the mountains of Ephraim] those men stayed at Micah's house for one night.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'send' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "sent"
+    },
+    {
+     "label": "error",
+     "message": "'send' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "sent"
+    },
+    {
+     "label": "error",
+     "message": "'send' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    }
+   ],
+   "ref": "Judges 18:2",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "When Tamar returned to Tamar's house, Tamar took off the veil that covered Tamar's face. Then Tamar put on the clothes that widows wear.",
+   "enc": "[When Tamar returned to Tamar's house] Tamar took off the veil [that covered Tamar's face]. Then Tamar put on the clothes [that widows wear].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'take' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "took"
+    },
+    {
+     "label": "error",
+     "message": "'off' must be hyphenated with the Verb (i.e. take-off). DO NOT inflect the Verb (e.g. NOT took-off).",
+     "rule_id": "checker:27 - Check for unhyphenated Verbs with 'off'",
+     "severity": 0,
+     "token": "off"
+    },
+    {
+     "label": "warning",
+     "message": "'off' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "off"
+    }
+   ],
+   "ref": "Genesis 38:19",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "Some of the seeds fell on ground that that had many stones. That ground did not have much soil. The seeds grew quickly because the soil was not deep.",
+   "enc": "Some of the seeds fell on ground [that had many stones]. That ground did not have much soil. The seeds grew-E quickly [because the soil was not deep].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'fall' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "fell"
+    },
+    {
+     "label": "error",
+     "message": "'fall' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "fell"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'on' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "on"
+    }
+   ],
+   "ref": "Mark 4:5",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "Jesus said, \"If a person that comes to me wants to be my disciple, that person must love me that more than that person loves the person's father, and the person's mother, and the person's wife, and the person's children, and the person's brothers, and the person's sisters, and the person's life.",
+   "enc": "Jesus said, [\"[If a person [that comes to me(Jesus)] wants [to be my(Jesus's) disciple]] that person must love me(Jesus) [more than that person loves the person's father, and the person's mother, and the person's wife, and the person's children, and the person's brothers, and the person's sisters, and the person's life]].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciple"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'love' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "love"
+    },
+    {
+     "label": "error",
+     "message": "'love' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "love"
+    }
+   ],
+   "ref": "Luke 14:26",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "The Lord said to that leader, \"Leaders, you pretend to be good and fair. You say that that people should obey the laws that are about the Sabbath. But you do not obey those laws. You remove the ropes that are on your ox and on your donkey on the seventh day of the week. And you lead that animal from that animal's house in order to give water to that animal.",
+   "enc": "The Lord said to that leader, [\"Leaders, you(leaders) pretend [to be good and fair]].  You(leaders) say [that people should obey the laws [that are about the Sabbath]]. But you(leaders) do not obey those laws. You(leaders) remove the ropes [that are on your(leaders') ox and on your(leaders') donkey] on the seventh day of the week. And you(leaders) lead that animal from that animal's house] [in-order-to give water to that animal].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "Sabbath"
+    },
+    {
+     "label": "error",
+     "message": "The Verb 'remove' is not in the Ontology. Hover over the word for hints from the How-To document.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 0,
+     "token": "remove"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "ox"
+    }
+   ],
+   "ref": "Luke 13:15",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "(literal) We are writing to the holy and faithful brothers who are in Christ and who are in Colossae and the holy and faithful sisters who are in Christ and who are in Colossae. (dynamic) We are writing to the holy and faithful brothers who have a relationship with Christ and who are in Colossae and the holy and faithful sisters who have a relationship with Christ and who are in Colossae. (complex) I pray hope that God, who is our Father, will give to you grace and peace. (simple) I pray hope that God, who is our Father, will treat you graciously and that God, who is our Father, will cause you to be peaceful.",
+   "enc": "(literal) We(Paul) _dual are writing to the special/holy and faithful people/brothers-D [who are in-H Christ] [and who are in Colossae] and the special/holy and faithful sisters-D [who are in-H Christ] [and who are in Colossae]. (dynamic) We(Paul) _dual are writing to the special/holy and faithful friends/brothers-D [who have a relationship with Christ] [and who are in Colossae] and the special/holy and faithful sisters-D [who have a relationship with Christ] [and who are in Colossae]. (complex) I(Paul) pray-hope [God [who is our(Paul's) Father] will give to you(people) grace and peace]. (simple) I(Paul) pray-hope [God [who is our(Paul's) Father] will treat you(people) kindly/graciously] [and God [who is our(Paul's) Father] will cause [you(people) to be peaceful]].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'write' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "writing"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'write' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "writing"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    }
+   ],
+   "ref": "Colossians 1:2",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Then the astrologers spoke to the king with the Aramaic language. The astrologers said to the king, \"We hope that that you will live forever. If you will tell us about the dream, then we will tell you about the meaning of the dream.\"",
+   "enc": "Then the astrologers spoke to the king with the Aramaic language. The astrologers said to the king, [\"We(astrologers) hope [that you(king) will live forever]]. [If you(king) will tell us(astrologers) about the dream] then we(astrologers) will tell you(king) about the meaning of the dream.\"",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "astrologers"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "astrologers"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "astrologers"
+    }
+   ],
+   "ref": "Daniel 2:4",
+   "status": "error",
+   "warnings": 0
+  }
+ ]
+}

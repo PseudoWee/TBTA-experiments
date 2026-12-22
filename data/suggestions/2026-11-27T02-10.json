@@ -1,0 +1,173 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "The number of the Levite people who were descendants of Jeshua, who was a descendant of Kadmiel, who was a descendant of Hodaviah, was 74.",
+    "check_status": "ok",
+    "collapsed_count": 0,
+    "messages": [],
+    "notes": [
+     "Replaced 'descendant' and 'descendants' with the paired forms 'son/descendant' and 'sons/descendants' to satisfy the ontology constraints."
+    ],
+    "phase_1": "The number of the Levite people [who were sons/descendants of Jeshua [who was a son/descendant of Kadmiel [who was a son/descendant of Hodaviah]]] was 74."
+   },
+   "changes": [
+    {
+     "now": "(footnote) Those men were people/descendants of Kadmiel and of Hodaviah.",
+     "reason": "Round parentheses are reserved for short special-notation tags (e.g. (imp), (footnote)), not for wrapping a whole clause. Wrapping the whole sentence in (...) threw 'Missing a closing parenthesis' and 'Missing an opening parenthesis' (token:syntax) plus 'Each verse must end in a period' (clause:syntax), since the parser never saw a real sentence-ending period. Retagging it as a (footnote)-prefixed top-level sentence (the same convention the corpus already uses, e.g. Matthew 25:15's '(footnote)' asides) clears all three at once.",
+     "was": "(Those men were descendants of Kadmiel and Hodaviah.)"
+    },
+    {
+     "now": "people/descendants of Jeshua ... people/descendants of Kadmiel and of Hodaviah",
+     "reason": "'descendant' is a level-2 ontology word (rule 0.2) and cannot appear bare. /simplification_hints recommends the pairing 'person/descendant'; pluralized here as 'people/descendants' because 'persons' is not itself a recognized ontology word ('persons' throws 'not recognized' at /check) while 'people' is.",
+     "was": "descendants of Jeshua ... descendants of Kadmiel and Hodaviah"
+    },
+    {
+     "now": "Kadmiel and of Hodaviah",
+     "reason": "checker:17 requires the adposition to be repeated before a coordinated noun ('of Kadmiel and of Hodaviah', not 'of Kadmiel and Hodaviah').",
+     "was": "Kadmiel and Hodaviah"
+    }
+   ],
+   "note": "Only one of the two bare 'descendants' occurrences showed up as an error in the original 4-message set — the parenthesis fault was absorbing the checker's attention on that clause, masking the second one, the same cascade-unmasking pattern seen elsewhere in the corpus (fixing a structural fault can reveal a new fault rather than only clearing existing ones). The checker:17 'repeat the adposition' warning likewise never appeared until the parenthesis and pairing fixes were both in place.",
+   "original_errors": 4,
+   "ref": "Nehemiah 7:43",
+   "suggested": "74 men [that were in the tribe named Levi] [and that were people/descendants of Jeshua] returned. (footnote) Those men were people/descendants of Kadmiel and of Hodaviah.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Those traders(Solomon's traders) bought each chariot from the country named Egypt for 600 shekels of silver. And those traders bought each horse from that country of Egypt for 150 shekels of silver. Those traders also sold those chariots and those horses to all of the kings of the people named Hittite and to all of the kings of the people named Aramean.",
+    "check_status": "error",
+    "collapsed_count": 6,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "traders(Solomon's"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "traders)"
+     },
+     {
+      "label": "warning",
+      "message": "'traders' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "traders"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of buy-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "bought"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of sell-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "sold"
+     }
+    ],
+    "notes": [
+     "Clarified 'They' as Solomon's traders.",
+     "Expanded the elliptical clause for the horse's price to ensure one verb per clause.",
+     "Translated 'imported' and 'exported' as buying and selling respectively.",
+     "Used 'each chariot/horse' to reflect the unit price context.",
+     "Applied 'people named Hittite/Aramean' to avoid the 'of' construction and specify the people groups."
+    ],
+    "phase_1": "Those traders(Solomon's traders) bought each chariot from the country named Egypt for 600 shekels of silver. And those traders bought each horse from that country named Egypt for 150 shekels of silver. Those traders also sold those chariots and those horses to all of the kings of the people named Hittite and to all of the kings of the people named Aramean."
+   },
+   "changes": [
+    {
+     "now": "The price of a vehicle/wagon of war [that people made in Egypt]",
+     "reason": "Bare 'war' used as a noun is itself a level-2/3 word with no simple sense of its own as a noun (handbook: chariot pairs as 'vehicle/wagon of war'); isolating the glued-bracket fix alone (just adding the space) still throws a level-2/3 error on 'war' plus a new 'cannot have multiple verbs in the same clause (war and be)' error, because the parser reads bare 'war' as a second verb. checker:built-in:4 and checker:5.",
+     "was": "The price of war's a vehicle[that people made in Egypt]"
+    },
+    {
+     "now": "vehicle [that",
+     "reason": "token:syntax — an opening bracket glued directly to the preceding word ('Missing a space before [') corrupts the clause boundary the parser reads, and was masking the 'war' fault above until fixed.",
+     "was": "vehicle[that"
+    },
+    {
+     "now": "Those people/merchants [who sell things]",
+     "reason": "'merchant' is a level-2 ontology word with no simple/complex pairing recorded — only the explication 'person [who sells things]' (checker:built-in:4).",
+     "was": "Those merchants"
+    },
+    {
+     "now": "almost _adv 2 kilograms",
+     "reason": "checker:built-in:8 — 'almost' has an ambiguous part of speech; tagging it _adv (the _adj sense also clears it) resolves the warning.",
+     "was": "almost 2 kilograms"
+    },
+    {
+     "now": "to all of the kings of the Hittites",
+     "reason": "checker:37/rule 0.18 — 'all' before a determined, non-generic noun must be 'all of'.",
+     "was": "to all the kings of the Hittites"
+    }
+   ],
+   "note": "The three originally-reported errors (glued bracket, bare 'merchants', bare 'all') plus the 'almost' warning were independent of each other, but fixing the glued bracket unmasked a new, previously-invisible fault — bare 'war' misparsed as a second verb — confirmed by isolating the spacing fix alone before applying the 'vehicle/wagon of war' pairing. No residual warnings remain.",
+   "original_errors": 3,
+   "original_warnings": 1,
+   "ref": "1 Kings 10:29",
+   "suggested": "The price of a vehicle/wagon of war [that people made in Egypt] was 7 kilograms of silver. And the price of a horse was almost _adv 2 kilograms of silver. Those people/merchants [who sell things] also sold horses and vehicles/wagons of war to all of the kings of the Hittites and the kings of the Arameans.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "",
+    "check_status": "error",
+    "collapsed_count": 3,
+    "messages": [
+     {
+      "label": "error",
+      "message": "You(Saul/lord must be followed by a space or punctuation.",
+      "rule_id": "token:syntax",
+      "token": "You(Saul/lord/master)"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "harp"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "well-A"
+     },
+     {
+      "label": "warning",
+      "message": "Clause nesting depth exceeds 3 levels. Consider reworking the sentence for clarity.",
+      "rule_id": "clause:nesting_depth",
+      "token": "["
+     }
+    ],
+    "notes": [],
+    "phase_1": "You(Saul/lord/master) (imp) tell-A your(Saul's) servants [who are at this place] [to look-for a person [who is able [to play-B a harp/instrument [that has strings-B]]]] (suggestivelets). And that person will play-B that harp/instrument [that has strings-B] [when the bad-B spirit [that comes from God] comes to you(Saul)]. And you(Saul) will feel-A well-A."
+   },
+   "changes": [
+    {
+     "now": "the instrument [that has strings-B]",
+     "reason": "'harp' is a level-2 ontology word with no recorded simple/complex pairing — only the explication 'instrument [that has strings-B]'. Rule 0.2 requires the explication written out in full at every occurrence, not just the first (checker:built-in:4).",
+     "was": "the harp (all 3 occurrences)"
+    },
+    {
+     "now": "plays the ... well _adv",
+     "reason": "checker:built-in:8 — 'well' has an ambiguous part of speech; tagging it _adv clears the warning.",
+     "was": "plays the ... well"
+    }
+   ],
+   "note": "All three 'harp' errors are the same repeated L2 fault, not three independent root causes, so this is one fix pattern applied at every occurrence. No residual warnings or errors remain after both changes.",
+   "original_errors": 3,
+   "original_warnings": 1,
+   "ref": "1 Samuel 16:16",
+   "suggested": "We(servants) will look for a person [who plays the instrument [that has strings-B] well _adv]. [When the evil spirit [that comes from Yahweh] enters you(Saul)] that person will play the instrument [that has strings-B]. Then the evil spirit will leave you(Saul). And you(Saul) will feel good. So you(Saul) (imp) command [us(servants) to look for a person [who will play the instrument [that has strings-B] for you(Saul)]].\"",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-11-27T02:10",
+ "systemic_note": "This sample's two most common faults were both mechanical rather than judgment calls: a level-2/3 word used bare without its ontology pairing/explication (checker:built-in:4, 57 of 177 errors) and an ambiguous-part-of-speech warning resolvable with a _adv/_adj/_noun tag (checker:built-in:8, 101 occurrences). Separately, two of the three fixes below (1 Kings 10:29, Nehemiah 7:43) involved a glued bracket or an invalid round-parenthesis clause wrapper that was masking a more serious fault underneath it until the mechanical issue was fixed first — the same cascade-unmasking pattern already documented in the skill for the `where`-relativizer case."
+}

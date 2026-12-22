@@ -1,0 +1,58 @@
+{
+ "corrections": [
+  {
+   "changes": [
+    {
+     "now": "me(David). And God",
+     "reason": "token:syntax requires a period to be followed by a space or other punctuation (rule 'clause:syntax' / token:syntax). Without the space, the checker reads 'gives ... protects' as two verbs inside one unbroken clause, which independently fires checker:5 ('Cannot have multiple verbs in the same clause') and two checker:built-in:1 case-frame errors on 'gives' ('give requires the patient to immediately follow the Verb') plus a stray case-frame error tagged to 'God'. Adding the single space lets the parser split the text into two proper sentences and all 5 messages clear at once — confirmed by re-running /check on both the original and the corrected text.",
+     "was": "me(David).And God"
+    }
+   ],
+   "note": "All 5 original errors were cascade from the one missing space — none were independent. Re-checked after the fix: status ok, zero messages of any kind.",
+   "original_errors": 5,
+   "ref": "2 Samuel 22:33",
+   "suggested": "God gives strength to me(David). And God protects me(David).",
+   "suggested_status": "ok"
+  },
+  {
+   "changes": [
+    {
+     "now": "Abimelech. And Abraham",
+     "reason": "checker:built-in:0 requires the first word of a sentence to be capitalized. 'and' after the period was lowercase, which is flagged directly (not a cascade) — capitalizing it clears the message on its own.",
+     "was": "Abimelech. and  Abraham"
+    },
+    {
+     "now": "made a agreement/treaty",
+     "reason": "checker:built-in:4 (P1 Checklist 0.2): 'treaty' is a level-2 ontology word and cannot stand bare — the ontology has no ready-made pairing or explication hint for it (both /simplification_hints and /search returned no how_to_hints), so I paired it with the level-1 synonym 'agreement' from its own gloss ('an agreement between two nations'). Note the article: the back-translation surfaces the complex side ('treaty'), not the simple side ('agreement'), so the article has to agree with 'treaty' ('a treaty') even though it reads as 'a agreement/treaty' in the raw encoding — using 'an agreement/treaty' (grammatically matched to 'agreement') back-translates as the wrong 'an treaty'. Confirmed both forms against /check: 'a agreement/treaty' back-translates clean as 'a treaty' with status ok; 'an agreement/treaty' also reaches status ok but back-translates as the ungrammatical 'an treaty'.",
+     "was": "made a treaty"
+    }
+   ],
+   "note": "The two fixes are independent, not cascade — the capitalization and the level-2 word are unrelated messages. Re-checked the full corrected two-sentence verse: status ok, zero messages.",
+   "original_errors": 2,
+   "ref": "Genesis 21:27",
+   "suggested": "Then Abraham gave sheep and cattle to Abimelech. And Abraham and Abimelech made a agreement/treaty.",
+   "suggested_status": "ok"
+  },
+  {
+   "changes": [
+    {
+     "now": "You(son)",
+     "reason": "token:syntax flagged '3)' itself as an unrecognized clause notation ('This clause notation is not recognized') — not a bracket-balance issue but a token the parser has no notation rule for at all. It does not correspond to any valid Phase 1 marker (footnote, paragraph, title, etc.), so it reads as a stray leftover (e.g. an outline/numbering artifact) rather than meaningful content; removing it clears the error with no loss of meaning.",
+     "was": "3) You(son)"
+    },
+    {
+     "now": "regularly/habitually angry",
+     "reason": "checker:built-in:4 (P1 Checklist 0.2): 'habitually' is a level-2 Adverb. /search on the ontology gives its ready-made pairing as 'regularly' (how_to_hints: pairing 'regularly'), so 'regularly/habitually' resolves it directly.",
+     "was": "habitually angry"
+    }
+   ],
+   "note": "The two fixes are independent. Re-verified each sentence separately against /check (the combined two-sentence call itself kept failing at the network/proxy layer this run, so I could not get one single /check response covering both sentences together): sentence 1 ('...person [who is regularly/habitually angry].') returns status ok with only one residual 'suggest'-level style note (checker:44, prefers 'angry X' over 'X [who be angry]') — left as-is since suggest-level items are optional and changing it would reduce how closely the encoding tracks the source clause structure; sentence 2 ('...person [who easily becomes angry].') returns status ok with zero messages of any kind.",
+   "original_errors": 2,
+   "ref": "Proverbs 22:24",
+   "suggested": "You(son) (imp) do not become the friend of a person [who is regularly/habitually angry]. You(son) (imp) do not be with a person [who easily becomes angry].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-11T09:55",
+ "systemic_note": "A missing space after a sentence-ending period before the next word (e.g. '...Abimelech.And God...') is read as one unbroken clause, and the checker then reports the two verbs it contains as a false 'multiple verbs in the same clause' error plus spurious case-frame messages on the first verb — the same cascade shape already documented for a glued bracket before '[', just triggered by a glued period instead. Confirmed on 2 Samuel 22:33: adding the single missing space cleared all 5 messages (2 case-frame errors on 'gives', the syntax error itself, a stray case-frame error on 'God', and the two-verbs error on 'protects') with no other change. Worth adding as a fourth 'glued punctuation' cascade example alongside the existing bracket case."
+}

@@ -1,0 +1,243 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "After that, that man went to the land of the Hittite people. At that place, that man built a city. And that man named that city Luz, which is the name of that city until today.",
+    "check_status": "warning",
+    "collapsed_count": 6,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "built-A"
+     },
+     {
+      "label": "warning",
+      "message": "'built-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "built-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "built-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "built-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "named-A"
+     },
+     {
+      "label": "warning",
+      "message": "'named-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "named-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "named-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "named-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'He' with 'that man' to clarify the referent from the context of Judges 1.",
+     "Replaced 'where' with 'At that place' to avoid complex relative clauses and maintain one verb per clause.",
+     "Replaced 'called it Luz' with 'named-A that city Luz' for clarity and proper verb sense.",
+     "Placed 'which is its name to this day' into a relative clause '[which is the name of that city until today]'."
+    ],
+    "phase_1": "After that, that man went to the land of the Hittite people. At that place, that man built-A a city. And that man named-A that city Luz [which is the name of that city until today]."
+   },
+   "changes": [
+    {
+     "now": "the place/region [that the Hittites were living in]",
+     "reason": "checker:32 (don't allow 'where' as a relativizer) plus checker:built-in:4 (level 2/3 words must be within a complex alternate): stranded the preposition to convert the clause to 'that...in', and paired the level-2/3 noun 'region' with its ontology-suggested level-0/1 partner 'place'. This one change also cleared 3 cascading errors on 'went' ('go' does not match any Ontology sense / cannot take a different-participant patient clause) -- those were purely a byproduct of the malformed 'where' clause confusing the parser about what 'went' was taking as its argument, not a genuine fault in 'go' itself.",
+     "was": "the region [where the Hittites were living]"
+    },
+    {
+     "now": "in that place/region",
+     "reason": "checker:built-in:4, same pairing fix, second occurrence of the bare level-2/3 word in the verse.",
+     "was": "in that region"
+    }
+   ],
+   "note": "3 of the verse's 6 original errors (on 'went') were cascade from the 'where'-relativizer fault, not independent case-frame problems -- confirmed because fixing 'where' and 'region' cleared them without any change to 'went' itself. The 2 remaining warnings (ambiguous part-of-speech on 'living' and 'Today') are pre-existing, unrelated gaps and were left alone.",
+   "original_errors": 6,
+   "original_warnings": 2,
+   "ref": "Judges 1:26",
+   "suggested": "Then that man went to the place/region [that the Hittites were living in]. That man built a city in that place/region. And that man named that city Luz.  Today people call that city Luz.",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "I will give all of the land that you see to you and to your offspring forever.",
+    "check_status": "error",
+    "collapsed_count": 4,
+    "messages": [
+     {
+      "label": "error",
+      "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "give"
+     },
+     {
+      "label": "error",
+      "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "give"
+     },
+     {
+      "label": "error",
+      "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "offspring"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "offspring"
+     }
+    ],
+    "notes": [
+     "Changed 'all the land' to 'all of the land' per rule 0.17.",
+     "Changed 'Abram's' to 'Abram' to avoid unrecognized word error.",
+     "Changed 'descendants' to 'offspring' which is a level 1 word matching the source text."
+    ],
+    "phase_1": "I(God) will give all of the land [that you(Abram) see] to you(Abram) and to your(Abram) offspring forever."
+   },
+   "changes": [
+    {
+     "now": "all of these places / all of the places",
+     "reason": "checker:35 (Use 'all of' rather than 'all' for non-generic Nouns, P1 Checklist 0.17). 2 occurrences in this verse, combined into one entry.",
+     "was": "all these places / all the places"
+    },
+    {
+     "now": "to you(Abram) and to the sons/descendants of Abram",
+     "reason": "Two stacked fixes on 'give's destination: (1) checker:built-in:4 requires the level-2/3 word 'descendants' to be paired with a level-0/1 partner (the Ontology's own how-to entry suggests son/descendant); (2) a 'give' theta-grid gap -- give's destination argument fails whenever it is a common noun directly modified by a pronoun-referent paren ('to your(X) noun'), so the destination has to be rephrased as '<noun> of <referent>'. This second fix is what actually cleared the 2 'give' case-frame errors on this clause -- the pairing/possessive fixes alone would have left 'give' broken.",
+     "was": "to you(Abram) and to your(Abram's) descendants"
+    },
+    {
+     "now": "your(Abram) sons/descendants forever",
+     "reason": "checker:built-in:7 -- a bare possessive 's on a proper name inside a pronoun-referent paren is never recognized by the Ontology and is simply redundant there, so it is dropped. Paired with the same descendant -> son/descendant fix for consistency. Note 'belong' (unlike 'give') has no destination-with-paren restriction, so 'your(Abram) sons/descendants' alone is sufficient here -- no 'of Abram' rewrite needed.",
+     "was": "your(Abram's) descendants forever"
+    },
+    {
+     "now": "I(Yahweh) will give all of the places [...] to you(Abram)",
+     "reason": "checker:built-in:1 -- 'give' requires its patient to immediately follow the verb, so the destination phrase 'to you(Abram)' has to move after the patient noun phrase rather than before it.",
+     "was": "I(Yahweh) will give to you(Abram) all the places [...]"
+    }
+   ],
+   "note": "The two 'give' case-frame error groups (sentence 1 and sentence 3) were independent faults of different subtypes -- a destination-noun-with-paren restriction in sentence 1, a patient-word-order fault in sentence 3 -- not one cascade. The 4 residual warnings on 'able' ('does not match any sense in the Ontology', 'cannot be used attributively') are a genuine theta-grid gap in the relative clause 'that you are able to see' and were left unresolved -- no rewording tried cleared them without changing the verse's meaning.",
+   "original_errors": 7,
+   "original_warnings": 10,
+   "ref": "Genesis 13:15",
+   "suggested": "I(Yahweh) will give all of these places to you(Abram) and to the sons/descendants of Abram. These places will belong to you(Abram) and your(Abram) sons/descendants forever. I(Yahweh) will give all of the places [that you(Abram) are able [to see]] to you(Abram).",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "You (imp) do this: you (imp) dismiss all of the kings from the commands of the kings, and you (imp) replace the kings with other officers.",
+    "check_status": "error",
+    "collapsed_count": 73,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Second person pronouns require their respective Noun in parentheses, e.g., You(Paul).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "You"
+     },
+     {
+      "label": "warning",
+      "message": "'You' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "You"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "You"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "You"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "do-A"
+     },
+     {
+      "label": "warning",
+      "message": "'do-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "do-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "do-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "do-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'You(X)' with standard 'you'.",
+     "Changed 'do-A this-A' to 'do-A this-B' as 'this-B' is the pronoun sense.",
+     "Changed 'remove-A' to 'dismiss-A' (discharge from office) and 'replace-A' to 'replace-B' (substitute).",
+     "Replaced 'all the kings' with 'all of the kings-A' to satisfy the 'all of' rule.",
+     "Replaced third-person pronouns 'their' and 'them' with 'the kings-A' to avoid pronoun reference issues.",
+     "Avoided possessive 'kings'' by using 'of the kings-A'."
+    ],
+    "phase_1": "You (imp) do-A this-B: you (imp) dismiss-A all of the kings-A from the commands-B of the kings-A, and you (imp) replace-B the kings-A with other-A officers-A."
+   },
+   "changes": [
+    {
+     "now": "things [",
+     "reason": "token:syntax -- missing space before an opening bracket. The glued bracket also broke clause-boundary detection, which cascaded into a false 'Incorrect usage of do-A' case-frame error on 'do' two words later -- cascade, not an independent verb fault.",
+     "was": "things["
+    },
+    {
+     "now": "let [",
+     "reason": "token:syntax -- the same glued-bracket fault, second occurrence in the verse; no additional cascade observed from this one.",
+     "was": "let["
+    },
+    {
+     "now": "(imp) You(king) choose",
+     "reason": "checker:built-in:0 -- a sentence/quote-initial '(imp)' marker doesn't count as a word for the capitalization rule, so the pronoun immediately after it is still the true first word of the sentence and must be capitalized. Independent of the two bracket fixes.",
+     "was": "(imp) you(king) choose"
+    }
+   ],
+   "note": "All 4 of the verse's original errors cleared (status now ok). Of those 4, 1 (the 'do' case-frame error) was a cascade from the first glued bracket rather than a genuine verb-argument fault -- confirmed because fixing only the two spacing issues and the capitalization, with no change to 'do' itself, cleared it too.",
+   "original_errors": 4,
+   "ref": "1 Kings 20:24",
+   "suggested": "These things are the things [that you(king) should do]. (imp) You(king) do not let [the 32 kings continue to be the leaders of the army]. (imp) You(king) choose other officers [in-order-to replace the 32 kings].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-12T18:02",
+ "systemic_note": "The explicit sense-letter regression flagged in an earlier run (2026-09-12T08:03 skill note -- any stem+letter tag like 'built-A' or 'do-A' is currently rejected by /check with 'No sense X was found', even when the sense demonstrably exists) shows up again here, independent of this run's own review: the AI-assist model's own first-draft encodings for 2 of these 3 verses (Judges 1:26's 'built-A'/'named-A', and especially 1 Kings 20:24's near-total tagging of every content word with a sense letter) are dominated by this exact failure mode, producing warning/error counts that don't reflect genuine encoding problems. This reinforces that the regression is upstream (affecting both hand-review and the AI-assist generator alike) and not yet fixed."
+}

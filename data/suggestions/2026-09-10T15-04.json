@@ -1,0 +1,218 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "You plural (disciple-A) (imp) listen to another story. A man existed that who owned land. The man planted vines which had grapes in a garden. The man made a wall around the garden. The man dug a hole that where people squeeze grapes in the garden. And the man built a tower that where a guard can watch. Then the man let some men who work in the garden use the garden. And the man traveled to another country.",
+    "check_status": "error",
+    "collapsed_count": 54,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'You-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "You-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "You-plural"
+     },
+     {
+      "label": "error",
+      "message": "This clause notation is not recognized.",
+      "rule_id": "token:syntax",
+      "token": "(disciple-A)"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of listen-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "listen-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "vines-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "grapes-A"
+     },
+     {
+      "label": "error",
+      "message": "Cannot use 'where' as a relativizer. Use 'the place [that...]' instead.",
+      "rule_id": "checker:32 - Don't allow 'where' as a relativizer",
+      "token": "where"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "grapes-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'disciples' with 'You-plural (disciple-A)' to use level 1 words.",
+     "Replaced 'parable' with 'story-A' because 'parable' is level 2.",
+     "Replaced 'landowner' with 'man-A [who owned-A land-A]'.",
+     "Replaced 'vineyard' with 'garden-A' containing 'vines-A [which had-A grapes-A]'.",
+     "Replaced 'winepress' with 'hole-A [where people-A squeeze-A grapes-A]'.",
+     "Replaced 'watchtower' with 'tower-A [where a guard-A can watch-A]'.",
+     "Replaced 'farmers' with 'men-A [who work-A in the garden-A]'.",
+     "Replaced 'rented' with 'let-A ... use-A' to avoid level 2 'rent-A'.",
+     "Replaced all third-person pronouns with their noun referents."
+    ],
+    "phase_1": "You-plural (disciple-A) (imp) listen-A to another story-A. A man-A existed-A [who owned-A land-A]. The man-A planted-A vines-A [which had-A grapes-A] in a garden-A. The man-A made-A a wall-A around the garden-A. The man-A dug-A a hole-A [where people-A squeeze-A grapes-A] in the garden-A. And the man-A built-A a tower-A [where a guard-A can watch-A]. Then the man-A let-A some men-A [who work-A in the garden-A] use-A the garden-A. And the man-A traveled-A to another country-A."
+   },
+   "changes": [
+    {
+     "now": "built the place [that people squeeze fruit/grapes in [in-order-to make wine]]",
+     "reason": "checker:32 (Don't allow 'where' as a relativizer) fires on 'where'; the fix follows the rule's own suggested form, 'the place [that... in]'. This single change also cleared 3 cascading checker:built-in:1 (case frame) messages on 'built' and '[' — the parser had been reading the bracket as a patient clause of 'build' instead of a relative clause on 'place', which only resolved once the relativizer was fixed.",
+     "was": "built a place [where people squeeze fruit/grapes [in-order-to make wine]]"
+    },
+    {
+     "now": "built the tower [that people were able [to watch the garden/vineyard] in]",
+     "reason": "Same rule (checker:32), second occurrence, same cascade pattern — cleared another 3 checker:built-in:1 case-frame messages on the second 'built'.",
+     "was": "built a tower [where people were able [to watch the garden/vineyard]]"
+    },
+    {
+     "now": "planted a garden/vineyard",
+     "reason": "checker:built-in:4 (level 2/3 words must sit inside a complex alternate) — 'vineyard' is level 2/3 and unpaired at this first mention, even though it's already paired as 'garden/vineyard' at every later mention in the same verse. Pairing it here for consistency (a missing sense-pairing fix, not a case-frame issue) clears the error.",
+     "was": "planted a vineyard"
+    },
+    {
+     "now": "some people/farmers",
+     "reason": "checker:built-in:4 — 'farmers' is level 2/3 and needs a level 0/1 pairing partner; 'people/farmers' matches the pairing style used elsewhere in this verse ('garden/vineyard').",
+     "was": "some farmers"
+    }
+   ],
+   "note": "6 of the original 10 errors were cascade from the two 'where' misuses (3 case-frame messages each on 'built'/'['), not independent defects — fixing the relativizer cleared them without any separate change. The remaining 4 errors (2x 'where' itself, 'vineyard', 'farmers') were independent. After all four changes the verse re-checks fully clean (status: ok).",
+   "original_errors": 10,
+   "ref": "Matthew 21:33",
+   "suggested": "(title) Jesus tells a story/parable [that is about certain evil people [who grew crops]]. _paragraph Jesus said, [\"You(priests) (imp) listen to another story/parable]. A certain man of the servants-A _metonymy planted a garden/vineyard on that man's land-B. That man of those servants _metonymy built a wall-B around that garden/vineyard. That man of those servants _metonymy built the place [that people _generic squeeze fruit/grapes _generic in [in-order-to make wine _generic]]. And that man of those servants _metonymy built the tower [that people _generic were able [to watch the garden/vineyard] in]. Then that man rented that garden/vineyard to some people/farmers. And that man moved-A to another place.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Lot looked. And Lot saw the whole plain of the river which is named Jordan. Much water was on that plain. That plain was just like the garden of the LORD. That plain was just like the country which is named Egypt toward the city which is named Zoar. (This situation happened before the LORD destroyed the city which is named Sodom and the city which is named Gomorrah.)",
+    "check_status": "error",
+    "collapsed_count": 8,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "("
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": ")"
+     }
+    ],
+    "notes": [
+     "Changed 'Lot' to 'Lot-A' to specify the sense.",
+     "Removed 'up' from 'looked up' as 'look-A' is sufficient.",
+     "Changed 'saw-A [that...]' to 'saw-A the whole plain...' because 'see-A' cannot take a clause as its patient.",
+     "Replaced 'River' with 'river-A' and 'had much water' with 'Much water was-C on that plain' to resolve ontology errors.",
+     "Used 'be-C' as the copula for the comparisons.",
+     "Added spaces around the parentheses to fix the tokenization and capitalization errors."
+    ],
+    "phase_1": "Lot-A looked-A. And Lot-A saw-A the whole plain of the river-A [which is named Jordan]. Much water was-C on that plain. That plain was-C just-like the garden of Yahweh. That plain was-C just-like the country [which is named Egypt] toward the city [which is named Zoar]. ( This situation happened-A [before Yahweh destroyed-A the city [which is named Sodom] and the city [which is named Gomorrah]] . )"
+   },
+   "changes": [
+    {
+     "now": "all of the places",
+     "reason": "checker:35 (Use 'all of' rather than 'all' for non-generic Nouns, P1 Checklist 0.17) — 'places' here is a specific, non-generic noun, so 'all' needs the 'of'.",
+     "was": "all the places"
+    },
+    {
+     "now": "And Lot saw",
+     "reason": "checker:built-in:0 — the first word of a sentence must be capitalized.",
+     "was": "and Lot saw"
+    },
+    {
+     "now": "the plain [that the Jordan is in]",
+     "reason": "checker:32 (Don't allow 'where' as a relativizer) — replaced with 'that... in', matching the rule's suggested form.",
+     "was": "the plain [where the Jordan is]"
+    },
+    {
+     "now": "that land/region",
+     "reason": "checker:built-in:4 — 'region' is a level 2/3 word used unpaired; pairing it with the level 0/1 word 'land' (a missing sense-tag/pairing fix) satisfies the complexity rule.",
+     "was": "that region"
+    }
+   ],
+   "note": "All four fixes were independent (no cascade between them — each cleared exactly one error). Residual warnings were left alone because they are ontology gaps, not encoding logic errors: 'Lot' has ambiguous complexity (would need a sense tag like 'Lot-A', which isn't confidently choosable without checking the How-To doc), and '-Footnote', 'At', and 'two' are simply not in the lexicon in this form. Status improved from error to warning.",
+   "original_errors": 4,
+   "original_warnings": 6,
+   "ref": "Genesis 13:10",
+   "suggested": "Lot looked at all of the places [that were in that land/region]. And Lot saw that [much water was in the plain [that the Jordan is in]]. That place was like Yahweh's garden. That place was like the beautiful places in Egypt. -Footnote At that time Yahweh had not destroyed Sodom and Gomorrah [which are two cities [that were in this plain]].",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "The older brother became angry. And the older brother refused to enter the house. Therefore the father of the older brother went out of the house. And the father begged the older brother.",
+    "check_status": "error",
+    "collapsed_count": 18,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "The Adposition 'of-C' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "of-C"
+     },
+     {
+      "label": "warning",
+      "message": "The Adposition 'of-C' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "of-C"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of beg-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "begged-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "begged-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'older-brother' with 'older-A brother-A' to avoid unrecognized compound word errors.",
+     "Replaced 'pleaded-A with him' with 'begged-A the older-A brother-A' to use a level 0/1 verb and avoid the invalid use of 'with'.",
+     "Replaced 'inside-A' and 'outside-A' with 'enter-A' and 'out-C of-C' to resolve part-of-speech errors.",
+     "Replaced all third-person pronouns ('his', 'him') with their respective noun phrases."
+    ],
+    "phase_1": "The older-A brother-A became-A angry-A. And the older-A brother-A refused-A [to enter-A the house-A]. Therefore-C the father-A of-C the older-A brother-A went-A out-C of-C the house-A. And the father-A begged-A the older-A brother-A."
+   },
+   "changes": [
+    {
+     "now": "came-out of the house",
+     "reason": "checker:27 (Check for unhyphenated Verbs with 'out') — the particle 'out' must be hyphenated onto the verb ('come-out'), not left as a separate word.",
+     "was": "came out of the house"
+    },
+    {
+     "now": "asked the older son [so-that the older son would join the other people who were in the house]",
+     "reason": "checker:built-in:1 (Verb argument structure/case frame) — 'ask' cannot take a same-participant patient clause (the bare 'to' form implies the asker is also the one joining); since the joiner is a different participant (the son), the clause needs to be marked with an explicit different-participant 'so-that' construction instead. This one change cleared all 3 case-frame messages tied to 'asked'/'[' — they were cascade from the same mis-marked clause, not independent defects.",
+     "was": "asked the older son [to join the other people who were in the house]"
+    }
+   ],
+   "note": "Two independent root causes going in: the 'out' hyphenation (1 error) and the asked/join clause-type mismatch (3 cascading errors from one root cause). One residual warning remains: 'came-out' itself isn't yet a recognized ontology entry in this hyphenated form — that's a lexicon gap, not an encoding logic error, so it was left alone. Status improved from error to warning.",
+   "original_errors": 4,
+   "original_warnings": 2,
+   "ref": "Luke 15:28",
+   "suggested": "But the older brother became angry. And the older brother refused [to enter the house]. So the father came-out of the house. And the father repeatedly asked the older son [so-that the older son would join the other people [who were in the house]].",
+   "suggested_status": "warning"
+  }
+ ],
+ "date": "2026-09-10T15:04",
+ "systemic_note": "The 'where'/'when' relativizer misuse (checker:32/33) keeps showing up as a cascade trigger, not just a standalone style slip: when a bracketed clause is attached with 'where' instead of 'that ... in/at/on', the parser appears to mis-scope the bracket as a patient argument of the governing verb rather than a relative clause on the preceding noun, which then throws unrelated verb case-frame errors on that verb (seen this run on 'build' in Matthew 21:33, where fixing two 'where' occurrences also cleared 6 of the verse's other 10 errors). A blanket regex/lint pass flagging '[where ' and '[when ' for conversion to 'the N [that ... PREP]' before verses reach the checker would likely resolve a disproportionate share of case-frame errors corpus-wide, not just the relativizer ones."
+}

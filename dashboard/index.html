@@ -1,5 +1,5 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Phase 1 Encoding Watch</title>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>TBTA-Experiment Dashboard</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 :root{
@@ -18,7 +18,7 @@
   --serif:"Newsreader",Georgia,"Times New Roman",serif;
   --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
 }
-@media (prefers-color-scheme:dark){
+@media not all{
   :root:not([data-theme="light"]){
     --paper:#10131a; --surface:#181c25; --surface-2:#1f2430;
     --ink:#e4e8f1; --muted:#98a1b6; --line:#333b4c; --line-soft:#272e3c;
@@ -127,7 +127,7 @@ footer{border-top:1px solid var(--line);padding-top:14px;font-size:.76rem;color:
   display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
 footer code{font-family:var(--mono);font-size:.72rem}
 
-.tabs{display:flex;gap:0;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--line);max-width:100%;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain}
 .tab-btn{font:inherit;font-family:var(--sans);font-size:.86rem;font-weight:500;color:var(--muted);
   background:none;border:none;border-bottom:2px solid transparent;padding:9px 4px 10px;margin-right:20px;
   cursor:pointer}
@@ -168,6 +168,7 @@ footer code{font-family:var(--mono);font-size:.72rem}
   font-size:.64rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600}
 .sugg-col-head .src{font-family:var(--mono);font-size:.9em;letter-spacing:.02em;color:var(--accent);
   text-transform:none}
+.sugg-col-sub{font-size:.78rem;line-height:1.5;color:var(--muted);margin-top:-6px}
 .ai-notes{display:flex;flex-direction:column;gap:5px;margin:0;padding:0;list-style:none}
 .ai-notes li{font-size:.81rem;line-height:1.55;padding-left:13px;position:relative}
 .ai-notes li::before{content:"\2013";position:absolute;left:0;color:var(--muted)}
@@ -202,6 +203,8 @@ footer code{font-family:var(--mono);font-size:.72rem}
 .rule-note{font-size:.78rem;color:var(--muted);line-height:1.6;margin-top:10px}
 .bk-checked{font-family:var(--mono);color:var(--muted);font-size:.78rem}
 .bk-checked.is-full{color:var(--ok)}
+.bk-new{font-family:var(--mono);color:var(--muted);font-size:.78rem}
+.rule-list-item.bk-full>span:not(.rn){color:var(--ok)}
 
 .add-block{border-left:3px solid var(--add1);background:var(--surface-2);padding:11px 14px 13px;margin:16px 0}
 .add-block.a2{border-left-color:var(--add2)}
@@ -225,17 +228,260 @@ footer code{font-family:var(--mono);font-size:.72rem}
 .was-now-mini .k{font-size:.6rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);
   font-weight:600;padding-top:2px}
 
+body{display:grid;grid-template-columns:210px minmax(0,1fr);align-items:start}
+.vnav{grid-column:1;grid-row:1/span 40;position:sticky;top:0;align-self:start;display:flex;flex-direction:column;gap:2px;padding:28px 0 28px 14px;border-right:1px solid var(--line);min-height:100vh;background:var(--paper)}
+.vnav-h{font-size:.64rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600;padding:0 12px 8px}
+.vtab{font:inherit;font-size:.9rem;text-align:left;background:none;border:0;border-left:3px solid transparent;padding:9px 12px;cursor:pointer;color:var(--muted);font-weight:500;display:flex;flex-direction:column;gap:1px}
+.vtab span{font-size:.7rem;font-weight:400;line-height:1.35}
+.vtab:hover{color:var(--ink)}
+.vtab.active{color:var(--ink);border-left-color:var(--accent);background:var(--surface)}
+.vtab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.vpanel,.wrap{grid-column:2;width:100%}
+.vpanel{max-width:1120px;margin:0 auto;padding:28px 22px 64px;display:flex;flex-direction:column;gap:22px}
+.x-eyebrow{font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.x-card{background:var(--surface);border:1px solid var(--line);padding:16px 18px;min-width:0}
+.x-card h2{font-family:var(--serif);font-size:1.15rem;font-weight:600;margin:0 0 6px}
+.x-card h3{font-size:.66rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600;margin:0 0 6px}
+.x-card p{margin:0 0 8px;line-height:1.6;max-width:76ch}
+.x-card ol,.x-card ul{margin:0;padding-left:1.25em;display:flex;flex-direction:column;gap:6px;line-height:1.55}
+.x-card a{color:var(--accent)}
+.x-card code{font-family:var(--mono);font-size:.82em}
+.x-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 26px;margin-top:10px}
+.x-badge{display:inline-block;font-family:var(--mono);font-size:.68rem;padding:2px 8px;border:1px solid var(--line);color:var(--muted);margin-left:8px;vertical-align:middle}
+.x-badge.act{color:var(--ok);border-color:var(--ok);background:var(--ok-soft)}
+.x-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--line);background:var(--surface)}
+.x-tile{padding:12px 14px;border-right:1px solid var(--line-soft);display:flex;flex-direction:column;gap:2px}
+.x-tile:last-child{border-right:0}
+.x-tile .k{font-size:.64rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600}
+.x-tile .v{font-family:var(--mono);font-size:1.45rem;font-variant-numeric:tabular-nums}
+.x-tile .n{font-size:.74rem;color:var(--muted)}
+.x-bar{height:9px;background:var(--line-soft);border:1px solid var(--line);margin:8px 0 12px}
+.x-bar i{display:block;height:100%;background:var(--ok);width:0}
+.x-wrap{overflow:auto;max-height:420px}
+.x-t{border-collapse:collapse;width:100%;font-size:.84rem}
+.x-t th{text-align:left;font-size:.66rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding:6px 10px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--surface)}
+.x-t td{padding:6px 10px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+.x-t td.r,.x-t th.r{text-align:right;font-variant-numeric:tabular-nums}
+.x-st-Done{color:var(--ok);font-weight:500}.x-st-Next,.x-st-Inprogress{color:var(--warn);font-weight:500}.x-st-Todo,.x-st-Blocked{color:var(--muted)}
+.x-row{display:grid;grid-template-columns:minmax(90px,150px) 1fr 3.5em;gap:8px;align-items:center;padding:2px 0;font-size:.78rem}
+.x-track{display:flex;height:12px}.x-track i{display:block;height:100%}
+@media(max-width:760px){body{display:block}.vnav{flex-direction:row;overflow-x:auto;position:static;min-height:0;padding:10px 12px;border-right:0;border-bottom:1px solid var(--line)}.vtab{border-left:0;border-bottom:3px solid transparent;white-space:nowrap}.vtab.active{border-bottom-color:var(--accent)}.vtab span,.vnav-h{display:none}}
+.x-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.x-in,.x-sel{padding:6px 10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;min-width:0}
+.x-in{flex:1 1 240px}
+.x-btn{padding:6px 12px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font:inherit;cursor:pointer}
+.x-btn:hover{border-color:var(--muted)}
+.x-chk{display:flex;align-items:center;gap:6px;font-size:.78rem;color:var(--muted)}
+.x-note{color:var(--muted);font-size:.78rem;margin:4px 0}
+.x-err{color:var(--err);font-size:.8rem}
+.x-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.x-hits{max-height:360px;overflow:auto;border:1px solid var(--line)}
+.x-hit{display:grid;grid-template-columns:minmax(110px,160px) 1fr;gap:8px;padding:6px 10px;border-bottom:1px solid var(--line-soft);cursor:pointer}
+.x-hit:hover{background:var(--surface-2)}
+.x-hit span{min-width:0;overflow-wrap:anywhere}
+.x-vh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.x-vh b{font-family:var(--serif);font-size:1.1rem}
+.x-pill{font-size:.72rem;color:var(--muted);border:1px solid var(--line);padding:1px 8px}
+.x-p1{background:var(--surface-2);border:1px solid var(--line-soft);padding:9px 12px;margin-bottom:8px;line-height:1.55;overflow-wrap:anywhere}
+.x-tree{font-family:var(--mono);font-size:.76rem;line-height:1.6;max-height:560px;overflow:auto;border:1px solid var(--line);padding:10px 12px;background:var(--surface)}
+.x-ln{white-space:pre-wrap;overflow-wrap:anywhere}
+.x-s{font-weight:600;color:var(--accent)}.x-w{color:var(--muted)}.x-l{font-weight:500}.x-m{color:var(--muted)}
+.x-hl{background:#fff1a8}
+body{grid-template-columns:262px minmax(0,1fr)}
+.vtab span{white-space:nowrap}
+.vtab{position:relative;padding-right:30px}
+.vtab::after{content:"";position:absolute;right:12px;top:13px;width:11px;height:11px;border-radius:50%;background:var(--err);box-shadow:0 0 0 2px var(--surface)}
+.vtab[data-st=go]::after{background:var(--ok)}
+.vnav-key{margin-top:18px;padding:0 12px;font-size:.72rem;color:var(--muted);display:flex;flex-direction:column;gap:5px}
+.vnav-key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:baseline}
+@media(max-width:760px){.vnav-key{display:none}}
+.x-fold{align-self:flex-start;font:inherit;font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:none;border:0;padding:0;cursor:pointer;display:flex;gap:6px;align-items:center}
+.x-fold:hover{color:var(--ink)}
+.x-fold i{font-style:normal;width:1em}
+#ov-books .rule-list-item{cursor:pointer}
+#ov-books .rule-list-item:hover .rn{text-decoration:underline}
+#ov-books .rule-list-item:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+@media(max-width:760px){body{overflow-wrap:break-word}.tabs .tab-btn{flex:none;white-space:nowrap}.tally{flex-wrap:wrap;justify-content:flex-end}summary{grid-template-columns:4px minmax(0,1fr) auto}}
+.bk-detail{grid-column:1/-1;cursor:default;padding:8px 0 4px;display:flex;flex-direction:column;gap:6px;font-size:.78rem}
+.bk-split{display:flex;height:9px;border:1px solid var(--line);background:var(--surface)}
+.bk-split i{display:block;height:100%}
+.bk-nums{display:flex;flex-wrap:wrap;gap:4px 16px;font-family:var(--mono);font-size:.74rem;font-variant-numeric:tabular-nums}
+.bk-nums b{font-weight:600}
+.bk-nums .o{color:var(--ok)}.bk-nums .w{color:var(--warn)}.bk-nums .e{color:var(--err)}
+#x3-restab td.wide,#x3-restab th.wide{min-width:280px}
+#x3-restab .p1l{font-size:.64rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600;margin:6px 0 2px}
+#x3-restab .p1l:first-child{margin-top:0}
+#x3-restab .p1t{font-family:var(--mono);font-size:.74rem;line-height:1.55;overflow-wrap:anywhere}
+#x3-restab details summary{cursor:pointer;color:var(--accent);display:block;padding:0}
+#x3-restab pre.x3tree{margin:6px 0 0;max-height:320px;overflow:auto;font-family:var(--mono);font-size:.7rem;line-height:1.5;white-space:pre;background:var(--surface-2);border:1px solid var(--line-soft);padding:8px 10px}
+.x-src{font-family:var(--mono);font-size:.68rem;color:var(--accent);border:1px solid var(--line);padding:1px 6px;white-space:nowrap}
+#p1s .verses{max-height:560px;overflow:auto}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 
-<div class="wrap">
-  <header class="masthead">
-    <div>
-      <h1>Phase 1 Encoding Watch</h1>
-      <p class="sub">A 200-verse sample of the TaBiThA <span style="font-family:var(--mono);font-size:.85em">Sources</span> corpus, run through the editor's rule checker at <span style="font-family:var(--mono);font-size:.85em">editor.tabitha.bible/check</span> roughly once an hour. Errors and warnings are the checker's, not the encoder's verdict — recurring rules are the signal worth chasing.</p>
+<nav class="vnav" id="vnav" aria-label="Experiments">
+  <div class="vnav-h">Experiments</div>
+  <button class="vtab active" type="button" data-exp="1" data-st="go" title="In progress">Experiment 1<span>AI-assisted Phase 1 generation</span></button>
+  <button class="vtab" type="button" data-exp="2" data-st="none" title="Not started">Experiment 2<span>Inconsistency detection in Phase 2</span></button>
+  <button class="vtab" type="button" data-exp="3" data-st="go" title="In progress">Experiment 3<span>Round-trip semantic verification</span></button>
+  <button class="vtab" type="button" data-exp="4" data-st="none" title="Not started">Experiment 4<span>Codex integration</span></button>
+  <button class="vtab" type="button" data-exp="5" data-st="none" title="Not started">Experiment 5<span>Phase 3 polishing editor</span></button>
+  <div class="vnav-key"><span><i style="background:var(--ok)"></i>In progress</span><span><i style="background:var(--err)"></i>Not started</span></div>
+</nav>
+
+<section class="vpanel" id="exp-2" hidden>
+  <div><div class="x-eyebrow">Experiment 2</div><h1>Automated Inconsistency Detection in Phase 2 Semantic Encodings<span class="x-badge">No work yet</span></h1></div>
+  <div class="x-card">
+    <p><b>Goal:</b> build detection scripts or models that find historical and stylistic inconsistencies across Phase 2 encodings.</p>
+    <p><b>Background:</b> analyst conventions varied across books and over time. As the ontology and case frames evolved, older encodings fell out of step with current standards.</p>
+    <div class="x-grid">
+      <div><h3>Research tasks</h3><ol>
+        <li>Explore the Sources database (<code>apps/sources</code>, managed via <code>tools/databases</code>), comparing <code>phase_1_encoding</code> with <code>semantic_encoding</code>.</li>
+        <li>Write rule-based or LLM-assisted scans for inconsistent thematic roles (Agent, Patient, Beneficiary, Instrument), different ontology senses for the same Greek or Hebrew source word, and structural drift between Old and New Testament books.</li>
+        <li>Produce a structured report that flags outlier verses for linguistic review.</li>
+      </ol></div>
+      <div><h3>Suggested approach</h3><p>Start with plain SQL frequency tables, then use an LLM only to explain or triage the outliers they surface.</p>
+      <h3 style="margin-top:12px">Open questions for Tod &amp; Mikayla</h3><ul><li>Which books had major rule revisions?</li><li>Which books are the gold-standard baselines?</li></ul></div>
     </div>
-    <div class="stamp" id="stamp"></div>
-  </header>
+  </div>
+</section>
+
+<section class="vpanel" id="exp-3" hidden>
+  <div><div class="x-eyebrow">Experiment 3</div><h1>Round-Trip Semantic Verification: Phase 2 to AI-Phase 1 vs. Ground Truth<span class="x-badge act">In progress</span></h1></div>
+  <div class="x-card">
+    <p><b>Goal:</b> use AI to regenerate Phase 1 text from Phase 2 semantic encodings, then compare it with the human-written Phase 1 to find semantic drift.</p>
+    <p><b>Background:</b> when Phase 2 semantic representations are refined, Phase 1 texts can become outdated. Regenerating Phase 1 from Phase 2 gives a feedback loop that keeps the two phases in sync.</p>
+    <div class="x-grid">
+      <div><h3>Research tasks</h3><ol>
+        <li>Prompt an LLM to take Phase 2 semantic structures and produce equivalent Phase 1 text.</li>
+        <li>Build a diff and alignment engine to compare the AI output with the human-authored Phase 1.</li>
+        <li>Sort each difference into one of the three flags on the right.</li>
+      </ol></div>
+      <div><h3>Synchronization flags</h3><ul>
+        <li><b>True Discrepancy.</b> Phase 1 and Phase 2 convey different meanings.</li>
+        <li><b>Stylistic Variation.</b> The same meaning, worded differently.</li>
+        <li><b>Missing Implicit Info.</b> Information in one phase that the other omits.</li>
+      </ul></div>
+    </div>
+    <p style="margin-top:12px"><b>Approach:</b> the editor's <code>/check</code> API returns a back-translation of any Phase 1 text. Back-translating both the AI-generated and the human-authored Phase 1 and comparing the two removes much of the notation noise, so Stylistic Variations are easier to tell apart from True Discrepancies.</p>
+    <p><b>Outcome:</b> a Claude skill that turns Phase 2 into Phase 1. Once it is stable, it is imported into the GitHub skills folder under TBTA experiment.</p>
+  </div>
+  <nav class="tabs" id="x3-tabs" aria-label="Experiment 3 sections">
+    <button class="tab-btn active" type="button" data-x3="overview">Overview</button>
+    <button class="tab-btn" type="button" data-x3="search">Search</button>
+    <button class="tab-btn" type="button" data-x3="results">Results</button>
+  </nav>
+  <div class="x-tiles" id="x3-tiles"></div>
+  <div class="x-card">
+    <h2>Progress</h2>
+    <div class="x-bar" aria-hidden="true"><i id="x3-prog"></i></div>
+    <div class="x-wrap"><table class="x-t"><thead><tr><th>Stage</th><th>Step</th><th>Status</th><th>Note</th></tr></thead><tbody id="x3-tasks"></tbody></table></div>
+  </div>
+  <div class="x-card"><h2>Decisions so far</h2><ol>
+    <li>The validation set starts with verses whose status is Ready to Translate.</li>
+    <li>Pilot: a stratified sample of about 30 verses across genres, used to build and tune the skill before scaling up.</li>
+    <li>Comparison: back-translate both the AI-generated and the human Phase 1 through the editor's /check API, then compare the two back-translations.</li>
+    <li>Differences are sorted into True Discrepancies, Stylistic Variations and Missing Implicit Info.</li>
+  </ol></div>
+  <div class="x-card"><h2>Phase 2 verses by status</h2><div id="x3-status"></div></div>
+  <div class="x-card"><h2>Pilot verses</h2><p>Sampled from Ready to Translate across eight genre groups and three verse lengths.</p><div class="x-wrap"><table class="x-t"><thead><tr><th>Verse</th><th>Group</th><th>Length</th></tr></thead><tbody id="x3-pilot"></tbody></table></div></div>
+  <div class="x-card" id="x3-results"><h2>First 10 pilot results</h2>
+    <p>The skill generated Phase 1 from Phase 2 for these verses, then both versions went through <code>/check</code>. Each difference is classified against the Phase 2 tree. These are my classifications and still need Linguist review. Caveat: the first 90 characters of each human Phase 1 and a few full verses had been seen before generation, so the run was not fully blind.</p>
+    <div class="x-wrap"><table class="x-t" id="x3-restab"><thead><tr><th>Verse</th><th>/check: AI</th><th>/check: human</th><th>Classification</th><th>What differs</th></tr></thead><tbody>
+    <tr><td>Acts 26:7</td><td>ok</td><td>error</td><td>True Discrepancy</td><td>Phase 2 marks "our" as First Exclusive (Paul speaking to King Agrippa). The human Phase 1 says <code>_incl</code>.</td></tr>
+    <tr><td>2 John 1:4</td><td>error</td><td>error</td><td>True Discrepancy</td><td>The human Phase 1 adds an "I heard that…" sentence and "God showed us… truly wants". Phase 2 only says the Father commanded us.</td></tr>
+    <tr><td>Matthew 5:28</td><td>warning</td><td>ok</td><td>True Discrepancy (candidate)</td><td>Phase 2 has "perhaps" on two separate clauses. The human Phase 1 drops it and states the case outright. Needs the Linguist.</td></tr>
+    <tr><td>Esther 9:26</td><td>error</td><td>error</td><td>Missing Implicit Info</td><td>The human Phase 1 omits two of the three reasons (what the Jews saw, what happened to them) and the Purim / pur comment.</td></tr>
+    <tr><td>2 Samuel 7:5</td><td>ok</td><td>ok</td><td>Missing Implicit Info</td><td>Phase 2 has a yes/no question ("Will you build me a house?") before the negative statement. The human Phase 1 has only the statement.</td></tr>
+    <tr><td>Daniel 6:17</td><td>error</td><td>error</td><td>Missing Implicit Info</td><td>The AI keeps the "so that no person will free Daniel" purpose clause, which the human Phase 1 omits. Judged from the texts; Phase 2 not re-read.</td></tr>
+    <tr><td>Nahum 2:3</td><td>error</td><td>error</td><td>Stylistic Variation</td><td>Phase 2 says red/scarlet and shines. The human Phase 1 words these as "bright red" and "very bright".</td></tr>
+    <tr><td>Proverbs 12:3</td><td>warning</td><td>ok</td><td>Stylistic Variation</td><td>Phase 2 says the righteous person <i>is</i> roots. The human Phase 1 writes "is like roots".</td></tr>
+    <tr><td>Philemon 1:7</td><td>error</td><td>warning</td><td>Stylistic Variation</td><td>Same meaning, with different notation for the literal expansion. Judged from the texts; Phase 2 not re-read.</td></tr>
+    <tr><td>Psalms 57:7</td><td>ok</td><td>ok</td><td>Stylistic Variation</td><td>Same content with the clause order swapped. Judged from the texts; Phase 2 not re-read.</td></tr>
+    </tbody></table></div>
+    <h3 style="margin-top:14px">Skill fixes from the AI side (applied to the draft skill, to be confirmed on the next 20 verses)</h3>
+    <ul>
+      <li>Do not turn Phase 2 single-quote particles into quote marks (Esther 9:26 gave three syntax errors).</li>
+      <li>Do not add a rhetorical-question tag unless Phase 2 says so. In 2 Samuel 7:5 the clause is a plain yes/no question.</li>
+      <li>Put the embedded subject inside the bracket after "cause" (Philemon 1:7).</li>
+      <li>Run the level 2/3 pairing step on every noun and verb before output (shields, chariots, spears, pit).</li>
+    </ul>
+  </div>
+  <div class="x-card"><h2>Books with Phase 2</h2><div class="x-wrap"><table class="x-t"><thead><tr><th>Book</th><th class="r">Phase 2 verses</th><th class="r">Ready to Translate</th><th class="r">Final Review</th></tr></thead><tbody id="x3-books"></tbody></table></div></div>
+  <div class="x-card" id="x3-viewer">
+  <h2>Read Phase 2 as a tree</h2>
+  <p>Look up any verse that has Phase 2, for example <code>Psalms 57:7</code>, or search a word across the encodings. A word matches lemmas, participant names and the human Phase 1 text. Pick a book to search only that book. This shows the same content as the <code>semantic_encoding</code> column, decoded and indented.</p>
+  <div class="x-ctl">
+    <select class="x-sel" id="x3-book" aria-label="Book"></select>
+    <input class="x-in" id="x3-q" type="search" placeholder="Psalms 57:7, or a word such as David" aria-label="Verse reference or word">
+    <button class="x-btn" id="x3-go" type="button">Search</button>
+    <label class="x-chk"><input id="x3-feat" type="checkbox" checked> Show features</label>
+  </div>
+  <div id="x3-view" style="min-height:80px"></div>
+</div>
+</section>
+
+<section class="vpanel" id="exp-4" hidden>
+  <div><div class="x-eyebrow">Experiment 4</div><h1>Integration and Evaluation of Codex (codexeditor.app)<span class="x-badge">No work yet</span></h1></div>
+  <div class="x-card">
+    <p><b>Goal:</b> assess <a href="https://codexeditor.app" rel="noopener">Codex</a>, an open-source translation editor, as an analyst platform for Phase 1 drafting, translation memory and real-time rule checking.</p>
+    <p><b>Background:</b> Codex learns translation patterns over time and offers intelligent completions.</p>
+    <div class="x-grid">
+      <div><h3>Research tasks</h3><ol>
+        <li>Test NIV to Phase 1 drafting in Codex, to see whether its translation memory learns Phase 1 patterns as the user types.</li>
+        <li>Evaluate Codex for Phase 2 to Phase 1 translation workflows.</li>
+        <li>Connect the <code>tabitha</code> editor's validation engine (<code>apps/editor</code>, via the <code>/check</code> and <code>/ai-assist</code> APIs) to Codex, so rule warnings, suggestions and auto-corrections appear as analysts type.</li>
+      </ol></div>
+      <div><h3>Notes</h3><ul>
+        <li><b>API:</b> scripted clients should send a descriptive <code>User-Agent</code> and stay under production's limit of 60 requests per minute per IP. Use a local editor for development and batch testing (see the Scripted clients section of the editor README).</li>
+        <li><b>Contact:</b> Ryder Wishart may have code from an earlier hackathon that integrates TBTA and editor calls.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="vpanel" id="exp-5" hidden>
+  <div><div class="x-eyebrow">Experiment 5</div><h1>Phase 3 Polishing Editor and Quality Assistant Tooling<span class="x-badge">No work yet</span></h1></div>
+  <div class="x-card">
+    <p><b>Goal:</b> design and prototype an editor tool for Phase 3 polishers that flags formatting errors, unnatural phrasing and translation pitfalls.</p>
+    <p><b>Background:</b> the Phase 1 analysts' editor gives detailed feedback, but Phase 3 polishers have no dedicated checking environment.</p>
+    <div class="x-grid">
+      <div><h3>Research tasks</h3><ol>
+        <li>Compare polished texts (for example <code>tbta/1 - Ruth - Ibwe - polished.docx</code> and <code>tbta/1 - Esther - Tagalog.docx</code>) with raw target output, to catalog common polishing changes.</li>
+        <li>Define a rule set for Phase 3 checks: untranslated placeholders, awkward literalisms, punctuation and capitalization, honorific consistency, and discourse-marker flow.</li>
+        <li>Build a Svelte/Tailwind UI mockup or prototype, modeled on the <code>tabitha</code> editor, that highlights potential issues and suggests fixes.</li>
+      </ol></div>
+      <div><h3>Open question for Tod &amp; Mikayla</h3><ul><li>Which books are considered the most polished?</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap" id="exp-1">
+  <div><div class="x-eyebrow">Experiment 1</div><h1 style="margin-top:2px">AI-Assisted Phase 1 Text Generation<span class="x-badge act">In progress</span></h1></div>
+  <div class="x-card">
+    <p><b>Goal:</b> evaluate whether modern LLMs can automatically convert raw NIV Bible verses into compliant Phase 1 simplified encodings.</p>
+    <p><b>Background:</b> hand-crafting Phase 1 text requires analysts to manually enforce strict rules: explicit active subjects and agents, bracketed subordinate clauses <code>[...]</code>, parenthetical implicit context <code>(...)</code>, controlled vocabulary, and specific tags like <code>(imp)</code> for imperatives.</p>
+    <div class="x-grid">
+      <div><h3>Research tasks</h3><ol>
+        <li><b>Rule and data review.</b> Study the Phase 1 rules in <code>tabitha/apps/editor/src/lib/rules/checker_rules.ts</code> and the verse pairs in <code>tabitha/tools/databases</code>. The Phase 1 team's <a href="https://docs.google.com/document/d/1LYmviui7Jow8nROS12pLIX-xH_rikC7VMjB6GdNtIBQ/edit?usp=sharing" rel="noopener">Checklist</a> is also a reference.</li>
+        <li><b>Prompt engineering and model benchmarking.</b> Test few-shot prompting, chain-of-thought and RAG approaches with state-of-the-art models.</li>
+        <li><b>Baseline comparison.</b> Compare against the editor's production AI-assist: <code>gemini-3.5-flash</code> via <code>@tabitha/ai</code>, prompted by <code>apps/editor/src/lib/server/ai_assist/system_instruction.md</code>, with one checker-driven repair pass (<code>ai_assist/index.ts</code>). The earlier fine-tuned <code>ft:gpt-3.5-turbo-0125</code> baseline has been retired.</li>
+        <li><b>Evaluation.</b> Measure Phase 1 accuracy with the editor's automated <a href="https://github.com/presciencelabs/tabitha/blob/main/apps/editor/README.md#1-grammar--rule-checker-api" rel="noopener">grammar and rule checker API</a>. Optionally check against other translations or the SIL Translator's notes to detect missing or different meanings.</li>
+      </ol></div>
+      <div><h3>What this page tracks</h3><p>The tabs below monitor the checker's verdict on a rotating sample of the corpus, the corrections proposed for it, new verses with no prior corpus work, and words missing from the ontology.</p></div>
+    </div>
+  </div>
+  <div id="stamp" hidden></div>
+  <div class="x-card" id="p1s">
+    <h2>Search AI-generated Phase 1</h2>
+    <p>Find any verse where an experiment has produced a Phase 1 encoding with AI: the AI-assisted drafts logged under Suggested changes and New verses, and the Experiment 3 pilot (generated from Phase 2). Search by reference, such as <code>Psalms 57:7</code> or <code>Psalms 57</code>, or by any word in the verse, the AI Phase 1, its back-translation or the AI's comments.</p>
+    <div class="x-ctl">
+      <select class="x-sel" id="p1s-src" aria-label="Source"><option value="">All sources</option><option value="s">Suggested changes (AI-assist)</option><option value="n">New verses (AI-assist)</option><option value="p">Experiment 3 pilot (from Phase 2)</option></select>
+      <input class="x-in" id="p1s-q" type="search" placeholder="Psalms 57:7, or a word such as shield" aria-label="Verse reference or word">
+      <button class="x-btn" id="p1s-go" type="button">Search</button>
+    </div>
+    <div id="p1s-out"></div>
+  </div>
 
   <nav class="tabs" id="tabs">
     <button class="tab-btn active" data-view="overview" type="button">Overview</button>
@@ -259,6 +505,79 @@ footer code{font-family:var(--mono);font-size:.72rem}
       <p class="barkey" id="ov-barkey" style="margin-top:10px"></p>
     </div>
 
+    <section>
+      <h2>Phase 1 Encoding Progress</h2>
+      <p class="hint">All 66 canonical Bible books, each shown as <b>corpus count of canonical total</b> verses — the corpus count read directly off the <span style="font-family:var(--mono);font-size:.85em">ref</span> field of all 40 stored corpus slices (<span style="font-family:var(--mono);font-size:.85em">chunk_00</span>–<span style="font-family:var(--mono);font-size:.85em">chunk_39</span>), a one-time count since the corpus itself is static rather than something the scheduled task adds to; the canonical total is each book's true verse count from an outside reference (e.g. Leviticus is 55 of 859). <b>2 Chronicles, Job, Song of Songs, Lamentations, Amos, Obadiah, Zephaniah,</b> and <b>Zechariah</b> have no corpus rows at all — though several now have hand-drafted or AI-assisted Phase 1 work logged under New Verses instead, which is what the per-book count on click reflects for them. The muted figure after each total is a live count of that book's distinct verses seen at least once by the scheduled task, read from the coverage ledger — the same source as the Coverage readout above, so it carries the same caveat: it only reflects runs stored since that tracking began, and briefly undercounts a slice that has just finished a full round and reset its ledger. <b>Click a book</b> for its ok / warning / error split and the status of every corpus verse checked so far, plus the number of new verses drafted or AI-generated for that book and logged under New Verses; the green / amber / red figures after a book are its ok / warning / error corpus verses by their most recent check.</p>
+      <div class="rule-list" id="ov-books">
+        <div class="rule-list-item" data-book="Genesis" data-total="1533" data-canon="1533"><span class="rn">Genesis</span><span>1,533 of 1,533 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Exodus" data-total="740" data-canon="1213"><span class="rn">Exodus</span><span>740 of 1,213 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Leviticus" data-total="55" data-canon="859"><span class="rn">Leviticus</span><span>55 of 859 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Numbers" data-total="636" data-canon="1288"><span class="rn">Numbers</span><span>636 of 1,288 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Deuteronomy" data-total="583" data-canon="959"><span class="rn">Deuteronomy</span><span>583 of 959 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Joshua" data-total="658" data-canon="658"><span class="rn">Joshua</span><span>658 of 658 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Judges" data-total="618" data-canon="618"><span class="rn">Judges</span><span>618 of 618 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Ruth" data-total="85" data-canon="85"><span class="rn">Ruth</span><span>85 of 85 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="1 Samuel" data-total="810" data-canon="810"><span class="rn">1 Samuel</span><span>810 of 810 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="2 Samuel" data-total="695" data-canon="695"><span class="rn">2 Samuel</span><span>695 of 695 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="1 Kings" data-total="816" data-canon="816"><span class="rn">1 Kings</span><span>816 of 816 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="2 Kings" data-total="642" data-canon="719"><span class="rn">2 Kings</span><span>642 of 719 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="1 Chronicles" data-total="14" data-canon="942"><span class="rn">1 Chronicles</span><span>14 of 942 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="2 Chronicles" data-total="0" data-canon="822"><span class="rn">2 Chronicles</span><span>0 of 822 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Ezra" data-total="280" data-canon="280"><span class="rn">Ezra</span><span>280 of 280 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Nehemiah" data-total="406" data-canon="406"><span class="rn">Nehemiah</span><span>406 of 406 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Esther" data-total="167" data-canon="167"><span class="rn">Esther</span><span>167 of 167 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Job" data-total="0" data-canon="1070"><span class="rn">Job</span><span>0 of 1,070 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Psalms" data-total="314" data-canon="2461"><span class="rn">Psalms</span><span>314 of 2,461 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Proverbs" data-total="915" data-canon="915"><span class="rn">Proverbs</span><span>915 of 915 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Ecclesiastes" data-total="18" data-canon="222"><span class="rn">Ecclesiastes</span><span>18 of 222 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Song of Songs" data-total="0" data-canon="117"><span class="rn">Song of Songs</span><span>0 of 117 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Isaiah" data-total="246" data-canon="1292"><span class="rn">Isaiah</span><span>246 of 1,292 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Jeremiah" data-total="26" data-canon="1364"><span class="rn">Jeremiah</span><span>26 of 1,364 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Lamentations" data-total="0" data-canon="154"><span class="rn">Lamentations</span><span>0 of 154 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Ezekiel" data-total="2" data-canon="1273"><span class="rn">Ezekiel</span><span>2 of 1,273 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Daniel" data-total="357" data-canon="357"><span class="rn">Daniel</span><span>357 of 357 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Hosea" data-total="2" data-canon="197"><span class="rn">Hosea</span><span>2 of 197 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Joel" data-total="73" data-canon="73"><span class="rn">Joel</span><span>73 of 73 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Amos" data-total="0" data-canon="146"><span class="rn">Amos</span><span>0 of 146 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Obadiah" data-total="0" data-canon="21"><span class="rn">Obadiah</span><span>0 of 21 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Jonah" data-total="48" data-canon="48"><span class="rn">Jonah</span><span>48 of 48 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Micah" data-total="1" data-canon="105"><span class="rn">Micah</span><span>1 of 105 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Nahum" data-total="47" data-canon="47"><span class="rn">Nahum</span><span>47 of 47 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Habakkuk" data-total="56" data-canon="56"><span class="rn">Habakkuk</span><span>56 of 56 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Zephaniah" data-total="0" data-canon="53"><span class="rn">Zephaniah</span><span>0 of 53 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Haggai" data-total="38" data-canon="38"><span class="rn">Haggai</span><span>38 of 38 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Zechariah" data-total="0" data-canon="211"><span class="rn">Zechariah</span><span>0 of 211 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Malachi" data-total="55" data-canon="55"><span class="rn">Malachi</span><span>55 of 55 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Matthew" data-total="1071" data-canon="1071"><span class="rn">Matthew</span><span>1,071 of 1,071 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Mark" data-total="678" data-canon="678"><span class="rn">Mark</span><span>678 of 678 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Luke" data-total="1151" data-canon="1151"><span class="rn">Luke</span><span>1,151 of 1,151 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="John" data-total="879" data-canon="879"><span class="rn">John</span><span>879 of 879 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Acts" data-total="1007" data-canon="1007"><span class="rn">Acts</span><span>1,007 of 1,007 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Romans" data-total="433" data-canon="433"><span class="rn">Romans</span><span>433 of 433 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="1 Corinthians" data-total="373" data-canon="437"><span class="rn">1 Corinthians</span><span>373 of 437 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="2 Corinthians" data-total="257" data-canon="257"><span class="rn">2 Corinthians</span><span>257 of 257 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Galatians" data-total="149" data-canon="149"><span class="rn">Galatians</span><span>149 of 149 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Ephesians" data-total="155" data-canon="155"><span class="rn">Ephesians</span><span>155 of 155 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Philippians" data-total="104" data-canon="104"><span class="rn">Philippians</span><span>104 of 104 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Colossians" data-total="95" data-canon="95"><span class="rn">Colossians</span><span>95 of 95 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="1 Thessalonians" data-total="89" data-canon="89"><span class="rn">1 Thessalonians</span><span>89 of 89 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="2 Thessalonians" data-total="47" data-canon="47"><span class="rn">2 Thessalonians</span><span>47 of 47 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="1 Timothy" data-total="113" data-canon="113"><span class="rn">1 Timothy</span><span>113 of 113 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="2 Timothy" data-total="83" data-canon="83"><span class="rn">2 Timothy</span><span>83 of 83 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Titus" data-total="46" data-canon="46"><span class="rn">Titus</span><span>46 of 46 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Philemon" data-total="25" data-canon="25"><span class="rn">Philemon</span><span>25 of 25 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Hebrews" data-total="303" data-canon="303"><span class="rn">Hebrews</span><span>303 of 303 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="James" data-total="108" data-canon="108"><span class="rn">James</span><span>108 of 108 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="1 Peter" data-total="105" data-canon="105"><span class="rn">1 Peter</span><span>105 of 105 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="2 Peter" data-total="61" data-canon="61"><span class="rn">2 Peter</span><span>61 of 61 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="1 John" data-total="105" data-canon="105"><span class="rn">1 John</span><span>105 of 105 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="2 John" data-total="13" data-canon="13"><span class="rn">2 John</span><span>13 of 13 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="3 John" data-total="15" data-canon="15"><span class="rn">3 John</span><span>15 of 15 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Jude" data-total="25" data-canon="25"><span class="rn">Jude</span><span>25 of 25 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+        <div class="rule-list-item" data-book="Revelation" data-total="404" data-canon="404"><span class="rn">Revelation</span><span>404 of 404 verses<span class="bk-checked"></span><span class="bk-new"></span></span></div>
+      </div>
+    </section>
+
     <div class="cols">
       <section>
         <h2>Which rules fire, across all runs</h2>
@@ -272,71 +591,6 @@ footer code{font-family:var(--mono);font-size:.72rem}
         <div class="verses" id="ov-verses"></div>
       </section>
     </div>
-
-    <section>
-      <h2>Books with a Phase 1 encoding</h2>
-      <p class="hint">Every distinct Bible book present in the 18,830-row corpus, read directly off the <span style="font-family:var(--mono);font-size:.85em">ref</span> field of all 40 stored corpus slices (<span style="font-family:var(--mono);font-size:.85em">chunk_00</span>–<span style="font-family:var(--mono);font-size:.85em">chunk_39</span>) — a one-time count, since the corpus itself is static rather than something the scheduled task adds to. 58 of the 66 canonical books are represented; <b>2 Chronicles, Job, Song of Songs, Lamentations, Amos, Obadiah, Zephaniah,</b> and <b>Zechariah</b> have none. The muted figure after each total is a live count of that book’s distinct verses seen at least once by the scheduled task, read from the coverage ledger — the same source as the Coverage readout above, so it carries the same caveat: it only reflects runs stored since that tracking began, and briefly undercounts a slice that has just finished a full round and reset its ledger.</p>
-      <div class="rule-list" id="ov-books">
-        <div class="rule-list-item" data-book="Genesis" data-total="1533"><span class="rn">Genesis</span><span>1,533 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Exodus" data-total="740"><span class="rn">Exodus</span><span>740 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Leviticus" data-total="55"><span class="rn">Leviticus</span><span>55 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Numbers" data-total="636"><span class="rn">Numbers</span><span>636 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Deuteronomy" data-total="583"><span class="rn">Deuteronomy</span><span>583 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Joshua" data-total="658"><span class="rn">Joshua</span><span>658 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Judges" data-total="618"><span class="rn">Judges</span><span>618 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Ruth" data-total="85"><span class="rn">Ruth</span><span>85 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="1 Samuel" data-total="810"><span class="rn">1 Samuel</span><span>810 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="2 Samuel" data-total="695"><span class="rn">2 Samuel</span><span>695 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="1 Kings" data-total="816"><span class="rn">1 Kings</span><span>816 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="2 Kings" data-total="642"><span class="rn">2 Kings</span><span>642 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="1 Chronicles" data-total="14"><span class="rn">1 Chronicles</span><span>14 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Ezra" data-total="280"><span class="rn">Ezra</span><span>280 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Nehemiah" data-total="406"><span class="rn">Nehemiah</span><span>406 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Esther" data-total="167"><span class="rn">Esther</span><span>167 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Psalms" data-total="314"><span class="rn">Psalms</span><span>314 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Proverbs" data-total="915"><span class="rn">Proverbs</span><span>915 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Ecclesiastes" data-total="18"><span class="rn">Ecclesiastes</span><span>18 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Isaiah" data-total="246"><span class="rn">Isaiah</span><span>246 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Jeremiah" data-total="26"><span class="rn">Jeremiah</span><span>26 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Ezekiel" data-total="2"><span class="rn">Ezekiel</span><span>2 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Daniel" data-total="357"><span class="rn">Daniel</span><span>357 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Hosea" data-total="2"><span class="rn">Hosea</span><span>2 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Joel" data-total="73"><span class="rn">Joel</span><span>73 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Jonah" data-total="48"><span class="rn">Jonah</span><span>48 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Micah" data-total="1"><span class="rn">Micah</span><span>1 verse<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Nahum" data-total="47"><span class="rn">Nahum</span><span>47 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Habakkuk" data-total="56"><span class="rn">Habakkuk</span><span>56 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Haggai" data-total="38"><span class="rn">Haggai</span><span>38 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Malachi" data-total="55"><span class="rn">Malachi</span><span>55 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Matthew" data-total="1071"><span class="rn">Matthew</span><span>1,071 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Mark" data-total="678"><span class="rn">Mark</span><span>678 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Luke" data-total="1151"><span class="rn">Luke</span><span>1,151 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="John" data-total="879"><span class="rn">John</span><span>879 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Acts" data-total="1007"><span class="rn">Acts</span><span>1,007 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Romans" data-total="433"><span class="rn">Romans</span><span>433 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="1 Corinthians" data-total="373"><span class="rn">1 Corinthians</span><span>373 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="2 Corinthians" data-total="257"><span class="rn">2 Corinthians</span><span>257 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Galatians" data-total="149"><span class="rn">Galatians</span><span>149 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Ephesians" data-total="155"><span class="rn">Ephesians</span><span>155 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Philippians" data-total="104"><span class="rn">Philippians</span><span>104 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Colossians" data-total="95"><span class="rn">Colossians</span><span>95 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="1 Thessalonians" data-total="89"><span class="rn">1 Thessalonians</span><span>89 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="2 Thessalonians" data-total="47"><span class="rn">2 Thessalonians</span><span>47 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="1 Timothy" data-total="113"><span class="rn">1 Timothy</span><span>113 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="2 Timothy" data-total="83"><span class="rn">2 Timothy</span><span>83 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Titus" data-total="46"><span class="rn">Titus</span><span>46 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Philemon" data-total="25"><span class="rn">Philemon</span><span>25 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Hebrews" data-total="303"><span class="rn">Hebrews</span><span>303 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="James" data-total="108"><span class="rn">James</span><span>108 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="1 Peter" data-total="105"><span class="rn">1 Peter</span><span>105 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="2 Peter" data-total="61"><span class="rn">2 Peter</span><span>61 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="1 John" data-total="105"><span class="rn">1 John</span><span>105 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="2 John" data-total="13"><span class="rn">2 John</span><span>13 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="3 John" data-total="15"><span class="rn">3 John</span><span>15 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Jude" data-total="25"><span class="rn">Jude</span><span>25 verses<span class="bk-checked"></span></span></div>
-        <div class="rule-list-item" data-book="Revelation" data-total="404"><span class="rn">Revelation</span><span>404 verses<span class="bk-checked"></span></span></div>
-      </div>
-    </section>
   </div>
 
   <div id="view-runs" class="view" hidden>
@@ -367,7 +621,7 @@ footer code{font-family:var(--mono);font-size:.72rem}
   <div id="view-suggestions" class="view" hidden>
     <section>
       <h2>Suggested corrections</h2>
-      <p class="hint">Every correction the run proposes, kept running across runs, shown two ways side by side: a reviewed fix (<span style="font-family:var(--mono);font-size:.85em">phase1-encoding-review</span>) with the corrected encoding and a Was / Now / Reason breakdown naming the specific rule behind each change — re-run through <span style="font-family:var(--mono);font-size:.85em">/check</span> and confirmed to clear the named error — next to an unedited AI-assisted first draft of the same verse (<span style="font-family:var(--mono);font-size:.85em">phase1-ai-assist</span>), with its own comments and check result, for comparison. <i>Rule numbers in entries dated before 2026-10-06 follow the original checklist numbering — see the crosswalk under Changelog → Ontology &amp; structure.</i></p>
+      <p class="hint">Every correction the run proposes, kept running across runs, shown two ways side by side: a reviewed fix (<span style="font-family:var(--mono);font-size:.85em">phase1-encoding-review</span>) with the corrected encoding and a Was / Now / Reason breakdown naming the specific rule behind each change — re-run through <span style="font-family:var(--mono);font-size:.85em">/check</span> and confirmed to clear the named error — next to a TaBiThA-AI suggested Phase 1 draft of the same verse: the raw verse sent unchanged to the TaBiThA editor’s own AI-assist function (<span style="font-family:var(--mono);font-size:.85em">phase1-ai-assist</span>), with its own comments and check result, for comparison. <i>Rule numbers in entries dated before 2026-10-06 follow the original checklist numbering — see the crosswalk under Changelog → Ontology &amp; structure.</i></p>
       <div id="suggest-list"></div>
       <div class="suggest-empty" id="suggest-empty" hidden>No suggestions logged yet — the next scheduled run will add to this table.</div>
     </section>
@@ -376,7 +630,7 @@ footer code{font-family:var(--mono);font-size:.72rem}
   <div id="view-newverses" class="view" hidden>
     <section>
       <h2>New verses — no prior corpus work</h2>
-      <p class="hint">Of the Bible's ~31,000 verses, about 18,830 already have a Phase 1 encoding in the corpus, leaving roughly 13,000 with none at all. This tab tracks work on <i>those</i> untouched verses — a fresh hand-drafted encoding (following <span style="font-family:var(--mono);font-size:.85em">niv-to-phase1</span>, validated and iterated through <span style="font-family:var(--mono);font-size:.85em">/check</span>) next to an unedited <span style="font-family:var(--mono);font-size:.85em">phase1-ai-assist</span> draft of the same verse, for comparison. Distinct from Suggested changes, which corrects verses the corpus already has.</p>
+      <p class="hint">Of the Bible's ~31,000 verses, about 18,830 already have a Phase 1 encoding in the corpus, leaving roughly 13,000 with none at all. This tab tracks work on <i>those</i> untouched verses. Each verse is drafted two different ways and shown side by side. <b>Claude-assisted Phase 1 draft</b> (<span style="font-family:var(--mono);font-size:.85em">niv-to-phase1</span>): Claude writes the encoding itself from the raw NIV verse, applying the Phase 1 ruleset step by step, then re-checks it against the editor’s <span style="font-family:var(--mono);font-size:.85em">/check</span> and fixes it until it passes. <b>TaBiThA-AI suggested Phase 1 draft</b> (<span style="font-family:var(--mono);font-size:.85em">phase1-ai-assist</span>): the raw NIV verse is sent unchanged to the TaBiThA editor’s own AI-assist function (editor.tabitha.bible), and its model’s draft is shown exactly as it came back, with its comments and check result. Claude applies no Phase 1 rules to it. Comparing the two shows where the editor’s model and rule-based drafting disagree. Distinct from Suggested changes, which corrects verses the corpus already has.</p>
       <div id="newverses-list"></div>
       <div class="suggest-empty" id="newverses-empty" hidden>No new verses logged yet.</div>
     </section>
@@ -421,6 +675,14 @@ footer code{font-family:var(--mono);font-size:.72rem}
         <h2>Version history — niv-to-phase1</h2>
         <p class="hint">How the raw-NIV-to-Phase-1 conversion skill has evolved — reconstructed from project notes, newest first.</p>
 
+        <div class="suggest-date">2026-12-15</div>
+        <div class="sn-list">
+          <div class="sn-item">
+            <div class="sn-head"><span class="sn-skill">Skill file</span></div>
+            <div class="sn-note"><b>High-frequency level-2/3 words pre-empted by name.</b> Step 5 now names the fixes for "disciple(s)" and "descendant(s)" (26 of 123 built-in:4 errors in the 2026-11-26 run), "apostle" inside a pronoun referent (use "men"), and "hold-up", which is absent from the ontology (use "support"). From the Skill notes tab, now cleared. <a href="https://github.com/PseudoWee/TBTA-experiments/pull/3" rel="noopener">PR #3</a>.</div>
+          </div>
+        </div>
+
         <div class="suggest-date">2026-10-06</div>
         <div class="sn-list">
           <div class="sn-item">
@@ -460,6 +722,26 @@ footer code{font-family:var(--mono);font-size:.72rem}
     <section>
       <h2>Version history — phase1-encoding-review</h2>
       <p class="hint">How <span style="font-family:var(--mono);font-size:.85em">phase1-encoding-review</span> and the dashboard it feeds have evolved — reconstructed from project notes, newest first.</p>
+
+      <div class="suggest-date">2026-12-15</div>
+      <div class="sn-list">
+        <div class="sn-item">
+          <div class="sn-head"><span class="sn-skill">Skill file</span></div>
+          <div class="sn-note"><b>All 17 pending skill notes folded into the skills; Skill notes tab cleared.</b> Notes logged from 2026-09-23 to 2026-12-15 were applied to <span style="font-family:var(--mono);font-size:.85em">phase1-encoding-review</span> (15 notes, some carrying two findings): four new cascade sources (jussive "Let X do Y", a bracketed "than ..." comparison, unhyphenated "each other", a quantifier subject with no head noun), a general checker:17 adposition-repeat entry, five verb gaps (learn, search, promise, command, say), the give/named-X subject variant, retagging both sentences of an "(alt)" pair, the round-parentheses aside branch, the sentence-wide reach of ambiguous-POS cascades, the nesting-depth caveat for repeated explications, updated disciple/apostle rows, and pairing-aware message walking. The matching entries on the Ontology &amp; structure sub-tab now say where each was folded. Change in the repo: <a href="https://github.com/PseudoWee/TBTA-experiments/pull/3" rel="noopener">PR #3</a>; the skills go live once it is merged to main.</div>
+        </div>
+      </div>
+
+      <div class="suggest-date">2026-11-26</div>
+      <div class="sn-list">
+        <div class="sn-item">
+          <div class="sn-head"><span class="sn-skill">Dashboard</span></div>
+          <div class="sn-note"><b>Overview's "Books with a Phase 1 encoding" section renamed, moved, and reworked as "Phase 1 Encoding Progress."</b> Moved to sit directly under the ok/warning/error status split, right above "Which rules fire" and "Verses carrying the most." Every book's row now reads <span style="font-family:var(--mono);font-size:.85em">&lt;corpus count&gt; of &lt;canonical total&gt; verses</span> instead of a bare corpus count — the canonical total for all 66 books is a one-time addition from an outside verse-count reference, held as a new <span style="font-family:var(--mono);font-size:.85em">data-canon</span> attribute alongside the existing <span style="font-family:var(--mono);font-size:.85em">data-total</span>. All 66 canonical books are now listed, including the 8 that have zero corpus rows (2 Chronicles, Job, Song of Songs, Lamentations, Amos, Obadiah, Zephaniah, Zechariah) — previously omitted entirely. The per-run "Per run" table shown on clicking into a book was removed as redundant with the ok/warning/error split already above it; in its place, clicking a book now also shows how many verses for that book have been hand-drafted or AI-generated and logged under New Verses, tallied live from the <span style="font-family:var(--mono);font-size:.85em">new_verses</span> collection.</div>
+        </div>
+        <div class="sn-item">
+          <div class="sn-head"><span class="sn-skill">New Verses</span></div>
+          <div class="sn-note"><b>Song of Songs backfilled: 1:5–8:14 (113 verses) logged.</b> Hand-drafted via <span style="font-family:var(--mono);font-size:.85em">niv-to-phase1</span> directly on 2026-11-04/05 and validated against <span style="font-family:var(--mono);font-size:.85em">/check</span> at the time, but never previously logged to this dashboard's <span style="font-family:var(--mono);font-size:.85em">new_verses</span> collection — only 1:1–1:4 had been. Combined with that earlier batch, all 117 verses of Song of Songs now have a drafted Phase 1 encoding on record.</div>
+        </div>
+      </div>
 
       <div class="suggest-date">2026-10-06</div>
       <div class="sn-list">
@@ -655,6 +937,7 @@ footer code{font-family:var(--mono);font-size:.72rem}
             <div class="add-item"><b>A glued period ("...word.And word...", no space after a sentence-ending period) is the same cascade shape as the glued bracket above, just triggered by a different character.</b> The two sentences get read as one unbroken clause, so the checker reports the two verbs it contains as a false "Cannot have multiple verbs in the same clause" (checker:5) plus spurious case-frame messages on the first verb — on top of the syntax error for the missing space itself. Fix: add the space. Observed this run, not yet folded into the skill file.<span class="ex">2 Samuel 22:33 (2026-09-11T09:55 run) — "God gives strength to me(David).And God protects me(David)." had 5 messages (2 case-frame errors on 'gives', the syntax error, a stray case-frame error tagged to 'God', and the two-verbs error on 'protects'); adding the single missing space after the period cleared all 5 with no other change, confirmed by re-running /check on both the original and corrected text.</span></div>
             <div class="add-item"><b>Malformed exclusive-pronoun notation ("us_exclusive(X)"/"we_Exclusive(X)" instead of "us(X) _excl") doesn't just draw its own token:syntax error — the parser fails to recognize the pronoun as a valid argument at all, which cascades into unrelated-looking "does not match any sense in the Ontology" case-frame errors on whatever verb takes that pronoun as agent or patient.</b> The documented form (Specialized Notation doc, and the P1 Checklist) is the tag AFTER the closing parenthesis with a leading space — "we(Peter) _excl" — never attached to the pronoun stem. Observed this run, not yet folded into the skill file.<span class="ex">Judges 12:1 (2026-09-11T21:06 run) — "us_exclusive(men)"/"we_exclusive(men)"/"we_Exclusive(men)" each broke parsing of that pronoun as an argument; rewriting all three to "us(men) _excl"/"we(men) _excl" cleared their own notation errors AND three separate case-frame errors on 'call', 'help', and 'burn' that had looked like independent ontology mismatches — 3 of 8 errors from one root cause, confirmed by isolated /check before and after.</span></div>
             <div class="add-item"><b>Wrapping a full clause in round parentheses instead of square brackets is invalid — parens are reserved for short special-notation tags like "(title)"/"(imp)", not a bracketed clause.</b> Used this way, a mis-bracketed clause reads to the parser as an unclosed notation tag, which cascades into a "missing closing parenthesis" on the opening "(", a "missing opening parenthesis" on the closing ")" (paired with the clause's own "]"), a "missing closing bracket" (clause:syntax), and often a false "first word of sentence must be capitalized" flag on whatever word comes right after — since the parser thinks a new sentence started there. Observed this run, not yet folded into the skill file.<span class="ex">Judges 20:3 (2026-09-11T23:54 run) — "(At that time the people [...] heard [...])." produced 4 of the verse's 6 errors from this one mis-bracketing; swapping the outer "(" / ")" for "[" / "]" cleared all four with no other change. The tell: a "missing parenthesis" error paired with a "missing bracket" error on the same sentence.</span></div>
+            <div class="add-item"><b>A refinement to the round-parentheses finding above: when the wrongly-parenthesized content is a standalone aside rather than a clause attaching to its neighbor, the fix isn't converting "(" / ")" to "[" / "]" at all — it's the "(footnote)" notation tag, used as its own top-level sentence.</b> The corpus already has this convention for asides that comment on the preceding sentence rather than modify it (e.g. Matthew 25:15's "(footnote)" aside); converting such an aside to a bracketed clause instead would force it to attach to a head noun it doesn't actually belong to. Fixing the mis-bracketing can also unmask an independent, previously-invisible error in the same clause — the parenthesis fault was absorbing the checker's attention, the same cascade-unmasking pattern documented elsewhere on this page (see the 2026-09-10T21:12 note above). Folded into phase1-encoding-review on 2026-12-15. Reconciled with the skill's existing footnote-vs-comment rule: since the NIV itself has these words in parentheses, the skill now prescribes "(comment-begin) ... (comment-end)" for such an aside, and "(footnote)" only for a translator-added note at the end of the verse.<span class="ex">Nehemiah 7:43 (2026-11-27T02:10 run) — "(Those men were descendants of Kadmiel and Hodaviah.)" was thrown as a mis-bracketed clause (missing-parenthesis/missing-period cascade); retagging it as "(footnote) Those men were people/descendants of Kadmiel and of Hodaviah." cleared the cascade, which then revealed a second, previously-masked bare "descendants" (level-2/3) error on the same clause, plus a checker:17 "repeat the adposition" fault ("of Kadmiel and of Hodaviah") neither of which had shown up until the parenthesis fix was in place.</span></div>
             <div class="add-item"><b>A glued bracket on the CLOSING side — a "]" run directly into the next word with no space — is the mirror image of the documented opening-bracket case, and cascades the same way.</b> It draws its own "must be followed by a space or punctuation" error (token:syntax), but also corrupts the clause boundary right where it sits, so whatever comes immediately after gets mis-scoped. Observed this run, not yet folded into the skill file.<span class="ex">2 Samuel 16:2 (2026-09-12T00:54 run) — two glued closing brackets ("?"]Ziba", "desert]those") were the root cause of 6 of the verse's 8 errors: the first cascaded into a false "first word must be capitalized" flag plus a false case-frame/ontology error on 'answered', the second into a false "two verbs in the same clause" error (checker:5, 'become'+'drink'). Restoring both spaces alone took the verse from 8 errors to status: ok, leaving only one independent fix (a level-2/3 pairing on 'donkey'). The existing "glued bracket" guidance should generalize to checking both sides of every bracket for a missing space, not just the opening side.</span></div>
             <div class="add-item"><b>A causative/communication verb ("tell", likely also "order", "ask", "command") taking an infinitival complement whose subject differs from the matrix subject needs the WHOLE clause — subject plus infinitive together — inside the brackets, not just the infinitive phrase.</b> A bracket that wraps only the infinitive reads to the checker as a same-participant patient clause and fires accordingly, even though the two subjects are plainly different. This is a companion variant to the documented "let without a bracket around its embedded action" cascade — there the fix is adding a missing bracket, here the bracket already exists but is scoped too narrowly. Observed this run, not yet folded into the skill file.<span class="ex">Genesis 30:35 (2026-09-12T02:01 run) — "Laban told Laban's sons [to care for those animals]" fires "'tell' cannot be used with a same-participant patient clause" (checker:built-in:1); rewriting as "Laban told [Laban's sons to care for those animals]" (bracket around subject+infinitive) validates clean with no other change.</span></div>
             <div class="add-item"><b>A rule 0.24 "named X" postmodifier breaks 'give's case-frame validation when it sits inside give's destination NP — even though the same destination NP validates fine both without the postmodifier and with a bare proper noun instead.</b> 'give X to the priest' and 'give X to Eleazar' each pass on their own, but 'give X to the priest named Eleazar' fails with 3 cascaded errors on 'give' and the proper noun ("does not match any sense", "requires the patient to immediately follow the Verb" ×2) — misleading, since the patient visibly already follows the verb. Isolating confirmed the "named X" postmodifier itself is the fault, not the verb or word order. Fix: wrap the postmodifier as a relative clause — "to the priest [who is named Eleazar]" / "to the tribe [that is named Manasseh]" — which clears all cascaded messages at once. Observed this run, not yet folded into the skill file.<span class="ex">Numbers 19:3 (2026-09-12T02:54 run) — "give that cow to the priest named Eleazar" reproduced all 3 of the verse's errors in isolation; rewriting to "give that cow to the priest [who is named Eleazar]" took the whole verse to status: ok. Independently reproduced on Joshua 13:7's "to half of the tribe named Manasseh" the same run.</span></div>
@@ -665,8 +948,12 @@ footer code{font-family:var(--mono);font-size:.72rem}
             <div class="add-item"><b>A ninth cascade source: a verb taking a bare bracketed complement clause as its Patient-proposition argument (confirmed on 'show' sense B: Agent, Patient, Patient-proposition) throws a false "does not match any sense in the Ontology" error on the VERB itself when that complement is introduced with "that" instead of being a bare bracket.</b> The checker misreads "[that Joseph was ...]" as a relative clause modifying the preceding noun phrase rather than the verb's own complement — the checker's own advisory message (checker:built-in:9, "This is being interpreted as a relative clause. If it's supposed to be a complement clause, remove the that") already names the fix, but it's easy to miss since it fires as a warning on "that" rather than pointing at the verb it's actually breaking. Observed this run, not yet folded into the skill file.<span class="ex">Genesis 41:43 (2026-09-12T11:54 run) — "the king showed all of the people [who lived in Egypt] [that Joseph was the chief official of the king]" errored on 'showed'; dropping only the "that" — "[Joseph was the chief official of the king]" — cleared the error with an identical back-translation, taking the verse (alongside independent chariot/bow/king's/all-of fixes) to status: ok.</span></div>
             <div class="add-item"><b>A tenth cascade source: an ontology-unrecognized proper noun poisons case-frame checking on the surrounding verb whenever it sits inside a bracketed relative clause's head NP or as a preposition's object — not just on tokens touching the name directly.</b> This is really the checker's own "because this word is not recognized, errors and warnings within the same clause may not be accurate" caveat manifesting specifically as a false verb case-frame error, but it's easy to mistake for a genuine word-choice fault because the verb itself looks wrong ("does not match any sense in the Ontology" / "cannot be used with an agent or patient clause"). Confirmed by direct substitution: swapping the unrecognized name for a recognized one in an otherwise-identical clause returns status: ok immediately, proving the fault traces to the name, not to sentence structure or verb choice. Since the proper noun itself usually can't be fixed (a genuine Bible name absent from the ontology), the workaround is to flip which noun carries the clause: promote a recognized common noun to the head via the rule-0.24 "named X" construction, then refer back with a plain pronoun-referent for the rest of the passage (rule 0.36). Observed this run, not yet folded into the skill file.<span class="ex">1 Kings 20:20 (2026-09-12T15:55 run) — "Ben-Hadad [who was the king of Aram] escaped ..." kept throwing 2 false 'escape' errors even after every glued bracket and stray comma was fixed; substituting a recognized name (David) in the identical structure returned status: ok immediately. A second, bracket-free manifestation in the same verse — "escaped with Ben-Hadad" — also threw a false 'escape' sense error and a false case-frame error on 'with', cleared by the same substitution test. Rewriting as "the king of Aram [who was named Ben-Hadad] ... escaped with that king" cleared all 5 escape-related errors plus the 'with' error at once, with no change to 'escape' itself.</span></div>
             <div class="add-item"><b>An eleventh cascade source: clause notation tags are case-sensitive even when the tag NAME itself is otherwise correct — distinct from the documented wrong-abbreviation cases ("(alt)", "(implicit-info)"), where the tag was never valid at any capitalization.</b> "(Implicit-situational)" throws "This clause notation is not recognized" (token:syntax) exactly like an invalid tag would, and that alone cascaded into false "two verbs in the same clause" errors (checker:5) plus a false "not in the Ontology" error and theta-grid warning on an unrelated verb later in the same sentence; the identically-worded lowercase "(implicit-situational)" cleared every one of those messages at once with no other change. A second, unrelated finding from the same run: an unhyphenated two-word preposition like "next to" gets misread by the case-frame checker as feeding a "to X" destination argument to the adjacent 'be' verb (which has no such sense), producing several cascaded case-frame errors that a single-word substitute like "near" avoids entirely. Observed this run, not yet folded into the skill file.<span class="ex">Colossians 2:23 (2026-09-23T02:17 run) — both occurrences of "(Implicit-situational)" were 2 of the verse's 6 messages; lowercasing both cleared all 6 (5 errors + 1 warning), confirmed by isolated /check before and after. Luke 16:22 (same run) — "Lazarus' seat was next to Abraham's seat" alone reproduced 3 of the verse's 5 errors (2 flags on 'was', 1 on 'seat'); swapping only "next to" for "near" cleared all 3 with no other change.</span></div>
-            <div class="add-item"><b>A twelfth cascade source, a sibling of the documented "named X inside give's destination NP" gap above: the same case-frame break also fires when the "named X" postmodifier sits in give's SUBJECT instead, as long as TWO such coordinated phrases precede the verb.</b> A single "named X" subject alone is fine — "Our(Paul's) Father named God will give peace to you(friends)" validates clean — but coordinating a second one breaks it: "Our(Paul's) Father named God and the Lord-B named Jesus Christ will give peace to you(friends)" throws the same "does not match any sense"/"patient must immediately follow the Verb" errors as the destination-NP case, even though the patient visibly already follows the verb. Same fix as the documented case: wrap each title as a bracketed relative clause — "Our(Paul's) Father [who is named God] and the Lord-B [who is named Jesus Christ] will give peace to you(friends)" — validates clean with no other change. Observed this run, not yet folded into the skill file.<span class="ex">1 Corinthians 1:3 (2026-09-23T03:12 run) — the compound-subject "named X" construction accounted for all 6 of the verse's errors, occurring independently in both of the verse's rule-0.2 (complex)/(simple) alternate sentences; wrapping both titles as bracketed relative clauses in both sentences took the verse to status: ok, confirmed by isolated /check before and after.</span></div>
-            <div class="add-item"><b>A refinement to the documented "(alt)" finding: clearing its cascade requires pairing BOTH sentences with valid tags together, not just relabeling the one sentence that carries the invalid "(alt)".</b> A verse using an untagged first sentence plus an "(alt)"-tagged second one still throws the full cascade (the "(alt)" syntax error plus "multiple verbs in the same clause" errors on both sentences) even after the second sentence alone is retagged "(literal)" — the first sentence needs its own valid tag ("(dynamic)") before the cascade clears. Separately confirmed that the numbered "(alternate-1)"/"(alternate-2)" pair documented elsewhere on this page and the "(dynamic)"/"(literal)" pair the skill file itself documents both validate equally well as a tag pair — the two aren't in conflict, just two different valid options. Observed this run, not yet folded into the skill file.<span class="ex">1 Kings 8:41 (2026-09-23T03:12 run) — retagging only the "(alt)" sentence to "(literal)" while leaving its sibling sentence untagged left 2 of 3 cascade messages standing; tagging both sentences "(dynamic)"/"(literal)" cleared all 3 (the syntax error plus both "have and hear" multiple-verb errors) at once, confirmed by isolated /check before and after.</span></div>
+            <div class="add-item"><b>A twelfth cascade source, a sibling of the documented "named X inside give's destination NP" gap above: the same case-frame break also fires when the "named X" postmodifier sits in give's SUBJECT instead, as long as TWO such coordinated phrases precede the verb.</b> A single "named X" subject alone is fine — "Our(Paul's) Father named God will give peace to you(friends)" validates clean — but coordinating a second one breaks it: "Our(Paul's) Father named God and the Lord-B named Jesus Christ will give peace to you(friends)" throws the same "does not match any sense"/"patient must immediately follow the Verb" errors as the destination-NP case, even though the patient visibly already follows the verb. Same fix as the documented case: wrap each title as a bracketed relative clause — "Our(Paul's) Father [who is named God] and the Lord-B [who is named Jesus Christ] will give peace to you(friends)" — validates clean with no other change. Folded into phase1-encoding-review on 2026-12-15.<span class="ex">1 Corinthians 1:3 (2026-09-23T03:12 run) — the compound-subject "named X" construction accounted for all 6 of the verse's errors, occurring independently in both of the verse's rule-0.2 (complex)/(simple) alternate sentences; wrapping both titles as bracketed relative clauses in both sentences took the verse to status: ok, confirmed by isolated /check before and after.</span></div>
+            <div class="add-item"><b>A refinement to the documented "(alt)" finding: clearing its cascade requires pairing BOTH sentences with valid tags together, not just relabeling the one sentence that carries the invalid "(alt)".</b> A verse using an untagged first sentence plus an "(alt)"-tagged second one still throws the full cascade (the "(alt)" syntax error plus "multiple verbs in the same clause" errors on both sentences) even after the second sentence alone is retagged "(literal)" — the first sentence needs its own valid tag ("(dynamic)") before the cascade clears. Separately confirmed that the numbered "(alternate-1)"/"(alternate-2)" pair documented elsewhere on this page and the "(dynamic)"/"(literal)" pair the skill file itself documents both validate equally well as a tag pair — the two aren't in conflict, just two different valid options. Folded into phase1-encoding-review on 2026-12-15. (When drafting new text, the 2026-12-15 convention is to add no (literal)/(dynamic) tags at all; this applies to existing tagged text.)<span class="ex">1 Kings 8:41 (2026-09-23T03:12 run) — retagging only the "(alt)" sentence to "(literal)" while leaving its sibling sentence untagged left 2 of 3 cascade messages standing; tagging both sentences "(dynamic)"/"(literal)" cleared all 3 (the syntax error plus both "have and hear" multiple-verb errors) at once, confirmed by isolated /check before and after.</span></div>
+            <div class="add-item"><b>A thirteenth cascade source: a comparative Adjective can throw a case-frame error on its own "than X" argument for a reason that has nothing to do with the Adjective's word choice — it's whether that comparison is wrapped in its own clause bracket.</b> "small" (and likely other comparative-capable Adjectives) is ontology-tagged "never used predicatively with a different-participant clausal argument" but "sometimes used comparatively" — so bracketing the whole "than ..." comparison as its own clause makes the checker read it as the Adjective's clausal argument, which its theta grid forbids, even though the identical comparison unbracketed is exactly the "sometimes used comparatively" case the grid does allow. Fix: drop the bracket around the whole comparison (keep any relative clause nested inside it bracketed, just not the outer "than X" wrapper). Folded into phase1-encoding-review on 2026-12-15.<span class="ex">Luke 21:4 (2026-12-03T02:08 run, chunk_14) — "was much smaller [than the amount of money [that those people have]]" threw "Incorrect usage of small-A" plus "small-A cannot be used with a different-participant patient clause"; removing only the outer bracket — "was much smaller than the amount of money [that those people have]" — cleared both messages with an identical backtranslation, confirmed by isolated /check before and after.</span></div>
+            <div class="add-item"><b>A fourteenth cascade source: an unhyphenated reciprocal ("each other" instead of "each-other") cascades onto its OWN governing verb, not a later one — the mirror image of the "where"/relativizer cascade, which lands downstream.</b> With "each other" left as two words, the parser misreads the clause and throws false case-frame complaints on the verb that governs it directly ("does not match any sense in the Ontology" / "can never be used with a predicate adjective"), on top of the reciprocal's own "must be hyphenated" error. Hyphenating alone — with nothing else in the sentence changed — clears those extra messages; a true different-but-nearby fault (such as a 'where'-relativizer error later in the same verse) is independent and needs its own separate fix, confirmed by isolating each one. Folded into phase1-encoding-review on 2026-12-15.<span class="ex">1 Samuel 4:6 (2026-12-06T02:02 run, chunk_17) — "the Philistines asked each other" carried 3 extra warnings on 'asked'/'each' that vanished the moment "each other" alone was hyphenated to "each-other(Philistines)" (the stand-alone reciprocal pronoun also needs its referent in parentheses, confirmed as its own small follow-on fix); the verse's separate 'where'-relativizer error two clauses later needed its own independent fix and was untouched by the hyphenation, confirmed by isolated /check on each fix alone and together.</span></div>
+            <div class="add-item"><b>A fifteenth cascade source: a literal "Let X Verb Y" construction (third-person permissive/jussive sense, not a same-participant "let me/us") throws a multi-message cascade when left as a bare "let" clause instead of being rewritten with the "(jussive)" notation.</b> The skill file has carried a passing, undocumented mention of "the 'Let X...' to jussive rewrite" with no dedicated entry describing the fault shape or the fix; this run confirms it belongs alongside the other cascade sources on this page. Left as literal "Let X Verb Y," the clause throws 'let''s own word-choice/case-frame errors plus knock-on messages on the embedded verb and surrounding tokens -- five messages from the one root cause in the verse below. Fix: rewrite as the "(jussive)" construction (e.g. "(jussive) X will-A Verb Y") rather than bracketing or otherwise patching the bare "let" form. Folded into phase1-encoding-review on 2026-12-15. Documented as "X do (jussive) Y", contrasted with the permission-let bracket fix.<span class="ex">1 Samuel 4:3 (2026-12-08T02:02 run, chunk_19) -- a literal "Let the priests bring the Ark-of-the-Covenant" carried 5 of the verse's messages (a 'let' word-choice error, a cascaded case-frame error on the embedded verb, and knock-on token-level messages); rewriting as the "(jussive)" construction cleared all five with no other change, confirmed by isolated /check before and after. Fixing this cascade also unmasked a further, independent 'bring' ontology error on "Ark-of-the-Covenant" (see the unrecognized-proper-noun pattern elsewhere on this page) -- a genuine, pre-existing ontology gap rather than part of this cascade, left unfixed since the compound term itself is not in the ontology.</span></div>
+            <div class="add-item"><b>A sixteenth cascade source, a verb-specific gap: 'promise' rejects BOTH of the checker's own suggested same-participant-patient-clause rewrites, not just the bare infinitival form — it only validates with an explicit Patient-proposition "that"-clause.</b> Most verbs that throw "cannot be used with a same-participant patient clause" clear it with the checker's own suggested "[in-order-to...]"/"[so-that...]" rewrite (see 'warn', 'ask' elsewhere on this page), but 'promise' errors identically under all three forms — bare infinitival, "[in-order-to...]", and "[so-that...]" — and only a "that"-clause with an explicit restated subject validates. Folded into phase1-encoding-review on 2026-12-15.<span class="ex">Nehemiah 10:29 (2026-12-09T02:02 run, chunk_20) — "promised [to do all of the things...]", "promised [in-order-to do all of the things...]", and "promised [so-that those people would do all of the things...]" all errored identically ("does not match any sense in the Ontology"); only "promised [that those people would do all of the things...]" cleared it, confirmed by isolated /check on all four forms.</span></div>
           </div>
         </div>
 
@@ -699,6 +986,17 @@ footer code{font-family:var(--mono);font-size:.72rem}
             <div class="add-item"><b>A 'belong' theta-grid gap distinct from the documented Patient-order/Destination ones: 'belong'/'belongs' (belong-A, Agent+Destination) silently fails to recognize its Destination argument whenever that argument is an unrecognized proper name inside a pronoun-referent paren — even though the identical name validates fine as an Agent elsewhere in the same verse.</b> Confirmed by isolation: "I(Ahab) belong to you(Ben-Hadad)" errors ("Incorrect usage of belong-A"), while swapping only the referent to a recognized name — "I(Ahab) belong to you(David)" — returns status ok with no other change; "you(Ben-Hadad)" as the subject of 'say' earlier in the same verse never errors. Unlike the documented cascade sources, nothing else in the clause is malformed — this is a genuine gap in what the Destination role will accept, not a knock-on effect. Fix that preserves the original name: the rule-0.24 "named X" construction on a recognized head noun, "you(king) [who is named Ben-Hadad]", which clears the error at every occurrence. Observed this run, not yet folded into the skill file.<span class="ex">1 Kings 20:4 (2026-09-12T10:54 run) — both 'belong'/'belongs' errors (2 of the verse's 7) were this gap; rewriting the destination referent as "you(king) [who is named Ben-Hadad]" cleared both with no other change, confirmed by isolated /check before and after.</span></div>
             <div class="add-item"><b>A new 'kill' theta-grid gap, distinct from the documented 'belong'/'give' destination-argument gaps: kill-A's patient argument fails whenever it is expressed as a partitive "one of the N's" (or "one of the N of X") phrase, even when the identical noun validates fine as a bare "one N" object.</b> Confirmed by isolation: "to kill one of the rich man's sheep or one of the rich man's cows" errors ("Incorrect usage of kill-A"), and swapping only the possessive for "of X" phrasing — "to kill one of the sheep of the rich man" — still errors identically (the case-frame error persists; only the possessive's own ontology warning clears); but dropping the partitive entirely — "to kill a sheep of the rich man or a cow of the rich man" — validates clean with an equivalent meaning. So the partitive "one of…" wrapper itself, not the possessive notation, is the root fault. Nothing else in the clause is malformed — this is a genuine case-frame gap, not a cascade. Observed this run, not yet folded into the skill file.<span class="ex">2 Samuel 12:4 (2026-09-12T18:54 run) — the fix (drop the partitive, use a bare count noun) took the verse from 5 errors/8 warnings to status: ok, confirmed by isolated /check before and after.</span></div>
             <div class="add-item"><b>A new verb-complement gap: 'choose' rejects a bare infinitival complement clause in its case frame, even though the identical complement validates once wrapped as an explicit purpose clause.</b> Confirmed by isolation: "Yahweh chose Saul [to become the king of Israel]" errors ("This use of choose does not match any sense in the Ontology"), while "Yahweh chose Saul [in order to become the king of Israel]" returns status ok with an equivalent meaning. Distinct from the documented 'tell'/causative-verb bracket-scoping gap (subject+infinitive needing to sit inside the brackets together) — here the bracket scope was never the issue; 'choose' simply has no sense that accepts a bare infinitival Patient-proposition, only a purpose-adverbial one. Observed this run, not yet folded into the skill file.<span class="ex">2 Samuel 21:6 (2026-09-12T18:54 run) — rewriting "chose Saul [to become…]" to "chose Saul [in order to become…]" cleared this error with no other change, confirmed by isolated /check before and after.</span></div>
+            <div class="add-item"><b>Rule 0.2's full-explication-at-every-occurrence requirement can itself trip the 3-level clause-nesting limit (clause:nesting_depth) — the two rules fight each other on an otherwise-correct verse.</b> A level-2/3 word repeated inside a relative clause that is itself inside another bracket (e.g. a "who helped X [...]" clause nested inside an "allowed[...]" clause) pushes the mandatory repeated explication to a 4th nesting level, even though neither rule is violated in isolation. Abbreviating the explication on the repeat occurrence doesn't fix it (that just trades the nesting warning for a fresh rule-0.2 error) — the real fix is structural: split the relative clause out into its own preceding sentence and refer back with a bare anaphoric pronoun in the sentence that was nested, which removes a nesting level without dropping the explication anywhere. Folded into phase1-encoding-review on 2026-12-15.<span class="ex">Judges 1:25 (2026-10-06T08:00 run) — writing out the 5-occurrence "spy" explication in full produced a clause:nesting_depth warning on the two occurrences nested inside "who helped those men [...]" inside "allowed[...]"; pulling "who helped those men [...]" into its own preceding sentence ("That man helped those men [...].") and referring back with a bare pronoun in the following "allowed" sentence cleared the warning, confirmed by isolated /check reaching status ok with zero messages.</span></div>
+            <div class="add-item"><b>checker:built-in:4 (bare level 2/3 word) is now the single largest error source corpus-wide, and two extremely high-frequency nouns — "disciple(s)" and "descendant(s)" — account for a disproportionate share of it in any given sample, each with an exact, already-recorded ontology fix rather than a judgment call.</b> "disciple" explicates as "person [who follows-B _routinely Jesus//Christ]" (or, for "X's disciple", "person [who follows-B _routinely X]"); "descendant" pairs as "person/descendant", "son/descendant", or "child/descendant" depending on context (and "son-of-David" by name, not "son/descendant of David"). Neither requires a live ontology lookup to resolve — both fixes are fixed, reusable text. Folded into niv-to-phase1 on 2026-12-15. The phase1-encoding-review table row for "disciple" was updated to match.<span class="ex">2026-11-26T02:17 run (chunk_07, 200-verse sample) — "disciple(s)" alone accounted for 17 of the run's 123 checker:built-in:4 errors and "descendant(s)" for 9 more, together just over a fifth of the run's single largest error category; both words' fixes confirmed directly against the ontology's own <span style="font-family:var(--mono);font-size:.9em">simplification_hints</span> endpoint.</span></div>
+            <div class="add-item"><b>A new verb-specific theta-grid gap to add alongside belong/give/kill/choose: 'learn' has no ontology sense that accepts a bare bracketed infinitival complement, even wrapped as the usual "[in-order-to...]" purpose rewrite the checker itself suggests — only the distinct sense 'learn-how' takes a complement there.</b> Confirmed by isolation: "learn [to understand things]" errors ("does not match any sense in the Ontology" / "cannot be used with a same-participant patient clause"), and rewriting the bracket as "[in-order-to understand things]" — the checker's own suggested fix shape — still fails identically, ruling out a bracket-scoping problem; bare "learn" alone (no complement at all) also fails, ruling out a cascade from something else in the clause. "learn-how [to understand things]" validates clean with equivalent meaning. Folded into phase1-encoding-review on 2026-12-15.<span class="ex">Proverbs 4:7 (2026-11-28T09:00 run, chunk_09) — swapping "learn" for "learn-how" around the same bracketed complement cleared this verse's last residual error with no other change, confirmed by isolated /check before and after.</span></div>
+            <div class="add-item"><b>A new verb-specific case-frame gap: 'search' (search-A) requires its Patient to be marked with "for" rather than left bare, and when that Patient is a coordinated pair, checker:17's adposition-repeat rule applies to it exactly as it does to ordinary coordinate NPs — "for" must be repeated before each conjunct, not just the first.</b> Confirmed by isolation in a minimal carrier sentence: a bare patient ("[in order to search Paul and Silas]") errors outright ("does not match any sense in the Ontology"); adding a single "for" ("[in order to search for Paul and Silas]") clears the sense error but still leaves a checker:17 warning on the un-repeated adposition before the second conjunct; repeating it ("[in order to search for Paul and for Silas]") validates clean. Two independent faults can coexist in the same verse — this one and an unrelated ambiguous-part-of-speech warning elsewhere in the clause — so each should be isolated and fixed separately rather than assumed to cascade from the other. Folded into phase1-encoding-review on 2026-12-15.<span class="ex">Acts 17:5 (2026-11-29T02:02 run, chunk_10) — rewriting the bare patient as "for Paul and for Silas" cleared the search-A/checker:17 error on its own; a separate "_adj" tag on "upset" elsewhere in the verse cleared an unrelated ambiguous-POS warning; both confirmed independently by isolated /check before and after.</span></div>
+            <div class="add-item"><b>checker:17 ("repeat the adposition before a coordinated noun") is a general, verb-independent, mechanical rule, not a quirk of any one verb like the 'search'-specific note above — it fires whenever an adposition precedes a coordinated noun phrase and is only given once, across whatever adposition and nouns happen to be in the sentence.</b> This run's frequency confirms it: 17 separate occurrences across 15 of 200 sampled verses, spanning proper nouns, common nouns, and abstract nouns alike, with no single verb or adposition responsible for more than a couple of them. Since the fix is always the same mechanical move — repeat the adposition before each conjunct rather than leaving it on only the first — this deserves its own general "Recurring failure patterns" entry rather than being folded only under verb-specific notes. Folded into phase1-encoding-review on 2026-12-15. Now its own "Repeat the adposition before each coordinated noun (checker:17)" entry.<span class="ex">2026-11-30T02:02 run (chunk_11, 200-verse sample) — the 17 occurrences spanned proper nouns (Darda, Hamath, Beth-Millo, Talmon) and common/abstract nouns (villages, people, things, actions, spirit, line, pool) alike; in every isolated /check, repeating the adposition before the second conjunct cleared the warning with no other change.</span></div>
+            <div class="add-item"><b>A refinement to the "Ambiguous part of speech — tag it, don't ignore it" entry above: the cascade from an unresolved ambiguous-part-of-speech warning can reach far past the clause it sits in, breaking case-frame checks on unrelated verbs several clauses downstream in the same sentence.</b> Confirmed twice in one run: in Daniel 7:14 an unresolved "honor" POS warning produced a false checker:17 error on "power" later in the same clause, and in 1 Kings 6:35 an unresolved "gold" POS warning (4 occurrences) produced three separate false case-frame errors on unrelated verbs — "cover...with", "cause [X to be flat]", and "hit...with a hammer" — spanning three clauses downstream; isolating each sub-clause and tagging "gold _noun"/"flat _adj" cleared all three at once with no other change. The existing guidance to tag rather than ignore the warning already covers the fix; what's new is that the reach is sentence-wide, not clause-local — resolve every ambiguous-POS warning in a sentence before trusting any other error or warning message anywhere in that sentence. Folded into phase1-encoding-review on 2026-12-15.<span class="ex">2026-12-01T02:04 run (chunk_12, 200-verse sample) — Daniel 7:14's "honor"/"power" cascade and 1 Kings 6:35's "gold"-driven triple cascade (cover/cause-be-flat/hit) both confirmed by isolated /check before and after tagging.</span></div>
+            <div class="add-item"><b>A bare quantifier subject with no head noun at all ("all of those", with no following noun) breaks the governing verb's own case-frame resolution — a different fault from the documented "all before a non-generic noun" rule, which is about the NOUN needing "all of"; this is about the subject having no noun at all.</b> "All of those joined X" throws a false ontology-sense error on the verb itself ("does not match any sense"), even though the identical verb and object validate fine once a head noun is added — "All of those people joined X" is clean, and so is "Those people joined X" without "all of" at all. The tell: a verb throwing a false sense error whose subject is a bare demonstrative ("those"/"these") with nothing after it. Folded into phase1-encoding-review on 2026-12-15.<span class="ex">Nehemiah 10:29 (2026-12-09T02:02 run, chunk_20) — "All of those joined the Israelite leaders" and "All of those joined those people" both errored on 'joined' specifically; adding the head noun ("All of those people joined...") cleared it with no other change, confirmed by isolated /check on each form.</span></div>
+            <div class="add-item"><b>A new unrecognized-word case, distinct from the level 2/3 rule: the hyphenated particle verb "hold-up" (as in "the beams hold-up the floor") is not an ontology entry under any name at all — it fails checker:built-in:7 ("not recognized"), not the level-2/3 rule, since it isn't a level issue, it's simply absent.</b> The ontology's support-B sense (level 1, "hold something up", e.g. "those beams support the roof") is the correct verb for this exact structural-support meaning and clears the error with an equivalent backtranslation. Folded into niv-to-phase1 on 2026-12-15.<span class="ex">1 Kings 6:6 (2026-12-13T02:11 run, chunk_22) — "The flat ledge hold-up the beams[that hold-up the floor]" used 'hold-up' twice, both unrecognized; swapping to "The flat ledge supports the pole/beams [that support the floor]" cleared both messages with no other change, confirmed by isolated /check before and after.</span></div>
+            <div class="add-item"><b>A new verb-complement gap: 'command' rejects a same-participant bracketed "[to Verb]" patient clause outright, even though the checker's own suggested same-participant rewrite ("[in-order-to...]"/"[so-that...]") clears it immediately — the same rewrite shape already documented for other same-participant-patient-clause verbs on this page (see 'promise' above).</b> Confirmed by isolation: a same-participant "command [to Verb]" complement throws the case-frame error naming the fix directly; rewriting with the suggested in-order-to form clears it with an equivalent meaning. Folded into phase1-encoding-review on 2026-12-15.<span class="ex">1 Kings 13:1 (2026-12-14T02:09 run, chunk_23) — rewriting the bare "[to Verb]" complement to "[in-order-to Verb]" cleared the 'command' error with no other change, confirmed by isolated /check before and after.</span></div>
+            <div class="add-item"><b>A new verb-specific gap, distinct from the documented theta-grid role gaps (belong/give/kill/arrive): 'say' has no Source-role sense in any of its seven ontology senses (A through G), confirmed directly against the ontology's own /search endpoint — so a Source phrase like "from heaven" can never attach to 'say' no matter how it's worded or tagged.</b> The fix isn't a rewrite of the adposition or a sense tag, since no sense accepts the role at all — the source phrase has to move out of say's argument structure entirely and modify the subject NP instead. Folded into phase1-encoding-review on 2026-12-15.<span class="ex">Matthew 3:17 (2026-12-14T02:09 run, chunk_23) — "A voice said from heaven, [...]" errored on 'say'; rewriting as "A voice from heaven said, [...]" (also the NIV's own literal word order) cleared the error with an identical meaning, confirmed by isolated /check before and after.</span></div>
+            <div class="add-item"><b>The documented 'apostle' repeat-offender fix (explication, then pair with "representative" or "leader") doesn't cover its single most common shape in narrative text: bare "apostle(s)" inside a pronoun-referent paren, e.g. you(apostles), your(apostles').</b> Neither the pairing nor the explication can be written there at all — a referent must be exactly one level-0/1 token (the already-documented pronoun-referent-paren constraint) — so the fix is the single-token substitute "men", which the ontology's own /simplification_hints entry for "apostle" already explicitly endorses for this exact case ("People have been using 'men' in Acts for the 12 apostles, and I suggest that we continue doing that normally"). Folded into phase1-encoding-review on 2026-12-15. Also pre-empted in niv-to-phase1.<span class="ex">Luke 9:5 (2026-12-15T10:01 run, chunk_24) — 8 occurrences of apostle(s)/apostles' inside referent parens (you(apostles), your(apostles')) were all 8 of the verse's errors; substituting men/men's throughout cleared all 8 at once, taking the verse to status: ok with no other change, confirmed by isolated /check before and after.</span></div>
           </div>
         </div>
 
@@ -715,6 +1013,7 @@ footer code{font-family:var(--mono);font-size:.72rem}
             </div>
             <div class="add-item"><b>A quirk worth remembering:</b> the top-level <span style="font-family:var(--mono);font-size:.9em">status</span> field can read "error" even with no error or warning messages actually present in the response — judge by the message list, not the status string alone.</div>
             <div class="add-item"><b>/check nests some messages under a token's "pronoun" sub-object, not only its "sub_tokens" array — a walker that recurses into sub_tokens alone silently undercounts.</b> Found via the sentence-initial-"(imp)" capitalization rule above: the message sits on the pronoun object hanging off the relevant word token, one level a sub_tokens-only walk never visits. This matters for verification specifically — confirming a fix cleared "the named error" by walking sub_tokens alone can wrongly report a clean check when a pronoun-nested message is still present. Observed this run, not yet folded into the skill file.<span class="ex">2026-09-11T19:09 run — re-parsing the same 200-verse sample with a walker that recurses into every dict carrying a "messages" key (pronoun included) surfaced 3 more error messages and 1 more warning than a sub_tokens-only walk had found, all on the "(imp) you(...)" capitalization pattern above.</span></div>
+            <div class="add-item"><b>A third nesting spot for the same bug: /check also tucks messages inside a token's "pairing" sub-object, not just "sub_tokens" and "pronoun" — a walker covering only the first two still silently undercounts.</b> Found by cross-checking a 200-verse sample's walker tally against the server's own top-level status: 4 of 200 verses came back server-side "error" while the walker counted zero errors for them, and in every case the orphaned message was sitting on the token's pairing sub-object (a level-2/3 word's complex/simple pairing hint). Recursing into "pronoun" and "pairing" alongside "sub_tokens" closed the gap exactly — the walker's error count then matched the server's error-status count (94 of 94) with no residual mismatch. Folded into phase1-encoding-review on 2026-12-15. The walk() helper in tabitha-editor-api (and phase2-to-phase1's tabitha_check.py) now recurses into every nested object.<span class="ex">2026-12-05T02:09 run — chunk_16, 200-verse sample: a sub_tokens+pronoun-only walker undercounted errors on 4 verses carrying a pairing-nested message; adding "pairing" to the recursion keys brought verses_with_errors to 94, matching the server's reported error-status count exactly.</span></div>
             <div class="add-item"><b>A stored <span style="font-family:var(--mono);font-size:.9em">suggested_status</span> is a claim to re-verify, not a given.</b> Working a queue built from the <span style="font-family:var(--mono);font-size:.9em">suggestions</span> collection's own recorded statuses assumed those statuses were accurate; re-running <span style="font-family:var(--mono);font-size:.9em">/check</span> on the literal suggested text before touching anything caught a case where the record itself was wrong.<span class="ex">2 Kings 18:11 (2026-09-21) — recorded as "warning", but the literal suggested text from the corpus actually returned status: error (a "be" case-frame fault cascading from three untagged "named X" proper nouns). Re-verifying against a fresh /check call before starting the review, rather than trusting the stored status, is what caught it.</span></div>
           </div>
         </div>
@@ -2725,7 +3024,7 @@ footer code{font-family:var(--mono);font-size:.72rem}
 
         runs.sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0;});
         var latest=runs[0];
-        renderOverview(aggregateRuns(runs),covSummary);
+        renderOverview(aggregateRuns(runs),covSummary);window.__p1Runs=runs;try{document.dispatchEvent(new Event("p1runs"));}catch(e){}
 
         if(runs.length>1||latest.date!==seed.date){
           var opts=runs.map(function(r){
@@ -2768,7 +3067,42 @@ footer code{font-family:var(--mono);font-size:.72rem}
   // suggested_status is never set by that skill, only check_status is). `ai_assist` is
   // optional so corrections saved before this column existed still render, with an empty
   // right column rather than breaking.
+  // Some runs stored checker messages as plain strings ("token: label - message")
+  // instead of {token,label,message,rule_id} objects; normalise both shapes so
+  // they render instead of showing empty bullets.
+  function normMsg(m){
+    if(m&&typeof m==="object")return m;
+    var s=String(m==null?"":m),r=/^([\s\S]*?):\s*(error|warning|info|suggest)\s+-\s+([\s\S]*)$/.exec(s);
+    return r?{token:r[1],label:r[2],message:r[3],rule_id:""}:{token:"",label:"warning",message:s,rule_id:""};
+  }
+  function normItem(v){
+    if(!v)return v;var n={};for(var k in v)n[k]=v[k];
+    if(Array.isArray(v.messages))n.messages=v.messages.map(normMsg);
+    if(v.ai_assist&&Array.isArray(v.ai_assist.messages)){var a={};for(var k2 in v.ai_assist)a[k2]=v.ai_assist[k2];a.messages=v.ai_assist.messages.map(normMsg);n.ai_assist=a;}
+    return n;
+  }
+  function normDocs(docs,key){
+    return (docs||[]).map(function(d){if(!d||!Array.isArray(d[key]))return d;var nd={};for(var k in d)nd[k]=d[k];nd[key]=d[key].map(normItem);return nd;});
+  }
+  var AIBF=null,AIBF_LAST=null;
+  // Backfill of AI-assisted drafts for corrections saved without one. Data lives in suggestions_ai_backfill.json
+  // as {"<doc date>|<ref>": ai_assist}; update that file to change/add drafts. A draft stored on the correction itself wins.
+  try{fetch("suggestions_ai_backfill.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():{};}).catch(function(){return {};}).then(function(j){AIBF=j||{};if(AIBF_LAST)renderSuggestions(AIBF_LAST);});}catch(e){AIBF={};}
+  function applyAiBackfill(docs){
+    if(!AIBF)return docs;
+    return docs.map(function(d){
+      var cs=d.corrections||[],ch=false;
+      var out=cs.map(function(c){
+        var b=AIBF[d.date+"|"+c.ref];
+        if(!c.ai_assist&&b&&!b.error){ch=true;var n={};for(var k in c)n[k]=c[k];n.ai_assist=b;return n;}
+        return c;
+      });
+      if(!ch)return d;
+      var nd={};for(var k in d)nd[k]=d[k];nd.corrections=out;return nd;
+    });
+  }
   function renderSuggestions(docs){
+    AIBF_LAST=docs;docs=normDocs(applyAiBackfill(docs||[]),"corrections");
     docs=(docs||[]).slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0;});
     var list=document.getElementById("suggest-list"),
         empty=document.getElementById("suggest-empty");
@@ -2823,18 +3157,18 @@ footer code{font-family:var(--mono);font-size:.72rem}
               esc(m.message)+'<span class="rid">'+esc(m.rule_id)+'</span></span></div>';}).join("");
           aiCol=
             '<div class="sugg-col">'+
-              '<div class="sugg-col-head"><span>AI-assisted draft</span><span class="src">phase1-ai-assist</span></div>'+
-              '<div><div class="lbl">AI-suggested Phase 1 encoding</div><div class="enc">'+markup(ai.phase_1||"")+'</div></div>'+
+              '<div class="sugg-col-head"><span>TaBiThA-AI suggested Phase 1 draft</span><span class="src">phase1-ai-assist</span></div>'+
+              '<div><div class="enc">'+markup(ai.phase_1||"")+'</div></div>'+
               (ai.back_translation?'<div><div class="lbl">Back-translation</div><div class="bt">'+esc(ai.back_translation)+'</div></div>':"")+
               '<div class="ai-check"><span class="pill '+aiPillClass+'">check: '+esc(aiStatus||"—")+'</span></div>'+
-              (aiNotes?'<div><div class="lbl">AI’s comments</div><ul class="ai-notes">'+aiNotes+'</ul></div>':"")+
+              (aiNotes?'<div><div class="lbl">TaBiThA-AI’s comments</div><ul class="ai-notes">'+aiNotes+'</ul></div>':"")+
               (aiMsgs?'<div><div class="lbl">Check messages</div><div class="msgs">'+aiMsgs+'</div></div>':"")+
               (ai.collapsed_count?'<div class="ai-collapsed">'+esc(ai.collapsed_count)+' routine info/suggest message'+(ai.collapsed_count>1?"s":"")+' collapsed</div>':"")+
             '</div>';
         }else{
           aiCol=
             '<div class="sugg-col">'+
-              '<div class="sugg-col-head"><span>AI-assisted draft</span><span class="src">phase1-ai-assist</span></div>'+
+              '<div class="sugg-col-head"><span>TaBiThA-AI suggested Phase 1 draft</span><span class="src">phase1-ai-assist</span></div>'+
               '<div class="ai-empty">Not generated for this verse yet.</div>'+
             '</div>';
         }
@@ -2881,7 +3215,7 @@ footer code{font-family:var(--mono);font-size:.72rem}
   // instead of `suggested_status`/`suggested` since there is no "original"
   // corpus row to diff against, only the raw NIV text and the final result.
   function renderNewVerses(docs){
-    docs=(docs||[]).slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0;});
+    docs=normDocs(docs,"verses").slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0;});
     var list=document.getElementById("newverses-list"),
         empty=document.getElementById("newverses-empty");
     var total=docs.reduce(function(n,d){return n+((d.verses||[]).length);},0);
@@ -2916,8 +3250,8 @@ footer code{font-family:var(--mono);font-size:.72rem}
 
         var draftCol=
           '<div class="sugg-col">'+
-            '<div class="sugg-col-head"><span>Hand-drafted encoding</span><span class="src">niv-to-phase1</span></div>'+
-            '<div><div class="lbl">Phase 1 encoding</div><div class="enc">'+markup(v.encoding||"")+'</div></div>'+
+            '<div class="sugg-col-head"><span>Claude-assisted Phase 1 draft</span><span class="src">niv-to-phase1</span></div>'+
+            '<div><div class="enc">'+markup(v.encoding||"")+'</div></div>'+
             (v.back_translation?'<div><div class="lbl">Back-translation</div><div class="bt">'+esc(v.back_translation)+'</div></div>':"")+
             (msgs?'<div><div class="lbl">Residual checker messages</div><div class="msgs">'+msgs+'</div></div>':"")+
             (changesHtml?'<div><div class="lbl">Drafting decisions</div><div class="changes">'+changesHtml+'</div></div>':"")+
@@ -2934,18 +3268,18 @@ footer code{font-family:var(--mono);font-size:.72rem}
               esc(m.message)+'<span class="rid">'+esc(m.rule_id)+'</span></span></div>';}).join("");
           aiCol=
             '<div class="sugg-col">'+
-              '<div class="sugg-col-head"><span>AI-assisted draft</span><span class="src">phase1-ai-assist</span></div>'+
-              '<div><div class="lbl">AI-suggested Phase 1 encoding</div><div class="enc">'+markup(ai.phase_1||"")+'</div></div>'+
+              '<div class="sugg-col-head"><span>TaBiThA-AI suggested Phase 1 draft</span><span class="src">phase1-ai-assist</span></div>'+
+              '<div><div class="enc">'+markup(ai.phase_1||"")+'</div></div>'+
               (ai.back_translation?'<div><div class="lbl">Back-translation</div><div class="bt">'+esc(ai.back_translation)+'</div></div>':"")+
               '<div class="ai-check"><span class="pill '+aiPillClass+'">check: '+esc(aiStatus||"—")+'</span></div>'+
-              (aiNotes?'<div><div class="lbl">AI’s comments</div><ul class="ai-notes">'+aiNotes+'</ul></div>':"")+
+              (aiNotes?'<div><div class="lbl">TaBiThA-AI’s comments</div><ul class="ai-notes">'+aiNotes+'</ul></div>':"")+
               (aiMsgs?'<div><div class="lbl">Check messages</div><div class="msgs">'+aiMsgs+'</div></div>':"")+
               (ai.collapsed_count?'<div class="ai-collapsed">'+esc(ai.collapsed_count)+' more message'+(ai.collapsed_count>1?"s":"")+' collapsed</div>':"")+
             '</div>';
         }else{
           aiCol=
             '<div class="sugg-col">'+
-              '<div class="sugg-col-head"><span>AI-assisted draft</span><span class="src">phase1-ai-assist</span></div>'+
+              '<div class="sugg-col-head"><span>TaBiThA-AI suggested Phase 1 draft</span><span class="src">phase1-ai-assist</span></div>'+
               '<div class="ai-empty">Not generated for this verse yet.</div>'+
             '</div>';
         }
@@ -3050,8 +3384,12 @@ footer code{font-family:var(--mono);font-size:.72rem}
   // genuinely ontology-absent word (as opposed to a level-2/3 word that just
   // needs a pairing) takes the judgment call a review already makes.
   function renderOntologyGaps(doc){
-    var items=((doc&&doc.items)||[]).slice().sort(function(a,b){
-      return (a.word||"").localeCompare(b.word||"");});
+    // Latest first: newest first_seen at the top; for the same date (or none),
+    // the item logged later in the list comes first.
+    var items=((doc&&doc.items)||[]).map(function(it,i){return {it:it,i:i};}).sort(function(a,b){
+      var da=a.it.first_seen||"",db=b.it.first_seen||"";
+      if(da!==db)return da<db?1:-1;
+      return b.i-a.i;}).map(function(x){return x.it;});
     var list=document.getElementById("ontgaps-list"),empty=document.getElementById("ontgaps-empty");
     if(!items.length){list.innerHTML="";empty.hidden=false;return;}
     empty.hidden=true;
@@ -3106,6 +3444,897 @@ footer code{font-family:var(--mono);font-size:.72rem}
       for(var cj=0;cj<clBtns.length;cj++){clBtns[cj].classList.toggle("active",clBtns[cj]===e.currentTarget);}
     });
   }
+})();
+</script>
+<script>
+(function(){
+  function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+  var n=function(v){return Number(v).toLocaleString("en-US");};
+  var panels={1:document.getElementById("exp-1"),2:document.getElementById("exp-2"),3:document.getElementById("exp-3"),4:document.getElementById("exp-4"),5:document.getElementById("exp-5")};
+  var tabs=document.querySelectorAll("#vnav .vtab");
+  function show(k){
+    for(var p in panels){panels[p].hidden=(p!==String(k));}
+    for(var i=0;i<tabs.length;i++){tabs[i].classList.toggle("active",tabs[i].getAttribute("data-exp")===String(k));}
+    try{history.replaceState(null,"","#exp-"+k);}catch(e){}
+    window.scrollTo(0,0);
+  }
+  for(var i=0;i<tabs.length;i++){tabs[i].addEventListener("click",function(e){show(e.currentTarget.getAttribute("data-exp"));});}
+  var m=/^#exp-([1-5])$/.exec(location.hash||"");
+  if(m)show(m[1]);
+
+  var C={total:31103,p2:18830,pair:18828,books:58,chap:1189,chapP2:660,ready:8324,readyBooks:18,readyChap:280};
+  document.getElementById("x3-tiles").innerHTML=
+    [["Verses with Phase 2",n(C.p2),Math.round(100*C.p2/C.total)+"% of "+n(C.total)+" verses"],
+     ["Phase 2 and Phase 1 pairs",n(C.pair),"usable for round-trip"],
+     ["Ready to Translate",n(C.ready),"in "+C.readyBooks+" books, "+C.readyChap+" chapters (scope)"],
+     ["Books with Phase 2",C.books,C.chapP2+" of "+n(C.chap)+" chapters"]]
+    .map(function(t){return '<div class="x-tile"><span class="k">'+esc(t[0])+'</span><span class="v">'+esc(t[1])+'</span><span class="n">'+esc(t[2])+'</span></div>';}).join("");
+
+  var T=[["1 Discovery","Locate corpus snapshot and Phase 2 column","Done","semantic_encoding in the Sources table"],
+   ["1 Discovery","Inventory all Phase 2 encodings","Done","Per-chapter CSV delivered"],
+   ["1 Discovery","Choose validation scope","Done","Start with Ready to Translate"],
+   ["2 Pilot","Select about 30 stratified pilot verses","Done","30 verses across 8 genre groups"],
+   ["2 Pilot","Parse Phase 2 notation into a readable tree","Done","All 18,830 verses parse into a tree, 1 with a notation problem (James 2:23)"],
+   ["2 Pilot","Test /check back_translation on pilot pairs","Done","All 30 return a back_translation; most errors are level 2/3 vocabulary flags"],
+   ["3 Skill","Draft Phase 2 to Phase 1 skill (SKILL.md)","Done","Draft v0.1 with notation and mapping references, parser, /check client and round-trip runner"],
+   ["3 Skill","Run skill on pilot verses","In progress","10 of 30 generated and run through /check; 20 to go"],
+   ["3 Skill","Re-run Set 1 (first 10) with the updated skill","Done","11 Dec 2026: all 10 pass /check; 7 texts changed; no classification changed"],
+   ["3 Skill","Diff and alignment via back-translation","In progress","Works on the first 10; flags are preliminary. Open lead: Genesis 6:16 Phase 2 has .5 meter, human Phase 1 says 5 meter"],
+   ["3 Skill","Classify differences","In progress","First 10 classified: 3 True Discrepancy, 3 Missing Implicit Info, 4 Stylistic Variation; Linguist review pending"],
+   ["3 Skill","Iterate until stable","To do","Review results with Linguist"],
+   ["4 Release","Import skill to GitHub skills folder under TBTA experiment","Blocked","After the skill is stable"]];
+  var done=T.filter(function(t){return t[2]==="Done";}).length;
+  document.getElementById("x3-prog").style.width=Math.round(100*done/T.length)+"%";
+  document.getElementById("x3-tasks").innerHTML=T.map(function(t){return "<tr><td>"+esc(t[0])+"</td><td>"+esc(t[1])+'</td><td class="x-st-'+t[2].replace(/\s+/g,"")+'">'+esc(t[2])+"</td><td>"+esc(t[3])+"</td></tr>";}).join("");
+
+  var S=[["Ready to Translate",8324],["Final Review in Progress",7018],["Initial Analysis Complete",2082],["Initial Analysis in Progress",1115],["Not Started",291]];
+  var smax=S[0][1];
+  document.getElementById("x3-status").innerHTML=S.map(function(s,i){return '<div class="x-row"><span>'+esc(s[0])+'</span><div class="x-track"><i style="width:'+(100*s[1]/smax)+'%;background:'+(i===0?"var(--accent)":"var(--line)")+'"></i></div><span style="text-align:right">'+n(s[1])+"</span></div>";}).join("");
+
+  var P=[["Nehemiah 7:39","Narrative (OT)","medium"],["Ruth 2:5","Narrative (OT)","short"],["Esther 9:26","Narrative (OT)","long"],["2 Samuel 7:5","Narrative (OT)","medium"],["Genesis 6:16","Narrative (OT)","long"],["Joshua 15:38","Narrative (OT)","short"],["Mark 11:1","Narrative (NT)","medium"],["Acts 26:6","Narrative (NT)","short"],["Mark 10:17","Narrative (NT)","long"],["Acts 26:7","Narrative (NT)","medium"],["Matthew 12:31","Teaching and dialogue","medium"],["Matthew 5:26","Teaching and dialogue","short"],["Matthew 7:21","Teaching and dialogue","long"],["Matthew 5:28","Teaching and dialogue","medium"],["Nahum 1:13","Poetry","medium"],["Psalms 57:7","Poetry","short"],["Nahum 1:14","Poetry","long"],["Nahum 2:3","Poetry","medium"],["Proverbs 4:24","Wisdom","medium"],["Proverbs 11:10","Wisdom","short"],["Proverbs 12:3","Wisdom","long"],["Philemon 1:7","Epistle","medium"],["Titus 1:14","Epistle","short"],["2 John 1:1","Epistle","long"],["2 John 1:4","Epistle","medium"],["Daniel 6:17","Prophecy and vision","medium"],["Jonah 4:3","Prophecy and vision","short"],["Daniel 8:13","Prophecy and vision","long"],["Genesis 46:10","Genealogy and lists","medium"],["Nehemiah 11:18","Genealogy and lists","short"]];
+  document.getElementById("x3-pilot").innerHTML=P.map(function(p){return "<tr><td>"+esc(p[0])+"</td><td>"+esc(p[1])+"</td><td>"+esc(p[2])+"</td></tr>";}).join("");
+
+  var B=[["Genesis",1533,1533,0],["Luke",1151,0,38],["Matthew",1071,1071,0],["Acts",1007,1007,0],["Proverbs",915,615,300],["John",879,0,879],["1 Kings",816,0,0],["1 Samuel",810,810,0],["Exodus",740,0,195],["2 Samuel",695,695,0],["Mark",678,678,0],["Joshua",658,658,0],["2 Kings",642,0,642],["Numbers",636,0,636],["Judges",618,0,0],["Deuteronomy",583,0,583],["Romans",433,0,433],["Nehemiah",406,406,0],["Revelation",404,0,404],["1 Corinthians",373,0,373],["Daniel",357,357,0],["Psalms",314,63,244],["Hebrews",303,0,303],["Ezra",280,0,0],["2 Corinthians",257,0,189],["Isaiah",246,0,216],["Esther",167,167,0],["Ephesians",155,0,155],["Galatians",149,0,149],["1 Timothy",113,0,113],["James",108,0,108],["1 Peter",105,0,105],["1 John",105,0,105],["Philippians",104,0,104],["Colossians",95,0,95],["1 Thessalonians",89,0,89],["Ruth",85,85,0],["2 Timothy",83,0,83],["Joel",73,0,73],["2 Peter",61,0,61],["Habakkuk",56,0,56],["Malachi",55,0,55],["Leviticus",55,0,55],["Jonah",48,48,0],["Nahum",47,47,0],["2 Thessalonians",47,0,47],["Titus",46,46,0],["Haggai",38,0,38],["Jeremiah",26,0,20],["Philemon",25,25,0],["Jude",25,0,25],["Ecclesiastes",18,0,18],["3 John",15,0,15],["1 Chronicles",14,0,14],["2 John",13,13,0],["Ezekiel",3,0,0],["Zechariah",1,0,0],["Micah",1,0,0]];
+  document.getElementById("x3-books").innerHTML=B.map(function(b){return "<tr><td>"+esc(b[0])+'</td><td class="r">'+n(b[1])+'</td><td class="r">'+n(b[2])+'</td><td class="r">'+n(b[3])+"</td></tr>";}).join("");
+})();
+</script>
+<script>
+(function(){
+  var IDS={"1 Chronicles":"515b1726184857c3459f7d0c4614bbd4","1 Corinthians":"310de35f405d55ca3329c975e24df512","1 John":"5f4c9031998c06f1d37413d9f890a364","Psalms":"67c6d679ba980bf931579bedb8fa26b6","Esther":"5e0f61f1240241e985bbe0321d0e6722","1 Kings":"3e829c4fd5416de101eb20d6fe8521cd","1 Peter":"48f735410121c8ff55dd98431f4a0596","1 Samuel":"0a598fd83d19e812c5535dbd3978f48d","1 Thessalonians":"01f35dcf2230ab190ca66e925b12ac5b","1 Timothy":"90353d600079e36deaeb67a3c702706c","2 Corinthians":"7a418e2689beef598d4df6b136f1ae1b","2 John":"f0987e3fd69922ef05aedb3b34dfd622","2 Kings":"62649f1ca8a0545663e9228ebd364a90","2 Peter":"19bba08a5fa089223a3824a1d8bc2dd2","2 Samuel":"83aa53875f2b7ebee342270bfe551f37","2 Thessalonians":"58baa4d21114ad9c1d3d3ae69b202c88","2 Timothy":"94164433baed2ab7d6072897edddcd03","3 John":"da7df15c72df9c56de433174de030ca1","Acts":"60ca7f3b7719b0ef7256ee4c7b2b0fab","Colossians":"7f9281944cf63aa2f66d9bb751bb070b","Daniel":"40522e2df3676459d7807562cb2c340a","Deuteronomy":"aeb6ca81f430572490f7c5db7ea4252c","Ecclesiastes":"bf72bef6b80baa4fbaf61b9136d89984","Ephesians":"310cb1b7b6c5061aca043f18bc5cc550","Exodus":"3ecd75f847bc5774d4a3500cb154e253","Ezekiel":"2f44c12c7a37dc6e2e92b51b809e108f","Ezra":"467cb4595e3a13fa8c8e70c1de93d998","Galatians":"ecd3f81a4d30c5b9c6f72f0cd61ae364","Genesis":"f74ab0410059b69e3317e7bc67f35b43","Habakkuk":"052a4d39a495a54554dbb1d77cd8aec1","Haggai":"3301ff73262b88e636792a21066b5879","Hebrews":"cfd448bab20872843d3a3dba1f148a8a","Isaiah":"9ea223e2c75aa902067ee31da62af52e","James":"9e639b440cbd302a918bbc595441c4f8","Jeremiah":"ee796084f03e6659a0d940f31536a6e7","Joel":"2772acaf0dc6186911767aaf31d2ea9b","John":"95ce3a932592e64afa4545ab9f6db1b8","Jonah":"dfa0c2fe682c553ce6ef9a0b18081ecc","Joshua":"8a9cdfcedd932159858fdf8277c9111f","Jude":"34fa59f476d53dca8b184986186f0886","Judges":"d765372b7f26a3b5048b12b916fdb9a6","Leviticus":"a6e696e3543d7cca2f166950345ae26f","Luke":"9a721ed6b5b1e0e5b195dd50abb8b630","Malachi":"1bfd09a92d7489e6ae29a278e6d1b906","Mark":"3e644cb92787c1b54306d7834e225d8a","Matthew":"b6278829e26f7783d01b0f849dd35990","Micah":"bed5fc76fb255734e97bcd4d18f2f72a","Nahum":"74cba3f12a091ec696ab0155b8271970","Nehemiah":"916812e8fac9991de7a0e6df64bac2fd","Numbers":"5cac2fda7e22c78e8cf4394f704e2625","Philemon":"9a80400685d0ee8a8a3d422d23bcd04b","Philippians":"f664bb47fab070d73d6a78ff12ab2ec4","Proverbs":"ddc70bb464d25b35ee2bc18df4ccbab1","Revelation":"99a509730eb8823d22a16688d5163951","Romans":"14e994edba28ccff33edbce7848bb988","Ruth":"7f355191b99cdd0df7b6cf54f4bef255","Titus":"00eacdda695fc85fa488b0e3aa84d5ed","Zechariah":"b53fe623658ab47660440679de186721"};
+  var NAMES=Object.keys(IDS).sort(function(a,b){return a.localeCompare(b,undefined,{numeric:true});});
+  var box=document.getElementById("x3-view"),qEl=document.getElementById("x3-q"),selEl=document.getElementById("x3-book"),featEl=document.getElementById("x3-feat");
+  if(!box||!qEl||!selEl)return;
+  var S={book:"",cache:null,res:null,sel:null,busy:"",err:"",token:0,limit:200};
+  var EX=["Psalms 57:7","Esther 9:26","Matthew 5:28","Daniel 6:17","Nahum"];
+  function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  function btn(x,fn){var b=mk("button","x-btn",x);b.type="button";b.onclick=fn;return b;}
+  selEl.appendChild(new Option("All books",""));
+  NAMES.forEach(function(b){selEl.appendChild(new Option(b,b));});
+  function fetchBook(name){
+    var id=IDS[name];
+    if(!id)return Promise.reject(new Error("Unknown book: "+name));
+    return fetch("/_blob/"+id).then(function(r){if(!r.ok)throw new Error("Could not load "+name+" (HTTP "+r.status+")");return r.json();});
+  }
+  function loadBook(name){
+    if(S.cache&&S.cache.book===name)return Promise.resolve(S.cache);
+    return fetchBook(name).then(function(j){S.cache=j;return j;});
+  }
+  function vText(v){return (v.L.map(function(l){return l[2];}).join(" ")+" "+Object.keys(v.R).map(function(k){return v.R[k];}).join(" ")+" "+v.p).toLowerCase();}
+  function parseRef(q){
+    var m=q.trim().match(/^(.+?)\s+(\d+)(?::(\d+))?$/);if(!m)return null;
+    var nm=m[1].toLowerCase().replace(/\s+/g," ");
+    var b=NAMES.filter(function(x){return x.toLowerCase()===nm;})[0]||NAMES.filter(function(x){return x.toLowerCase().indexOf(nm)===0;})[0];
+    return b?{book:b,c:m[2],v:m[3]||null}:null;
+  }
+  function item(b,v){return {b:b,c:v.c,v:v.v,s:v.s,p:v.p};}
+  async function run(){
+    var my=++S.token,q=qEl.value.trim();
+    S.sel=null;S.err="";S.res=null;S.busy="";
+    function ok(){return my===S.token;}
+    try{
+      var r=parseRef(q);
+      if(r){
+        S.busy="Loading "+r.book+"…";draw();
+        var j=await loadBook(r.book);if(!ok())return;
+        var vs=j.verses.filter(function(v){return v.c===r.c&&(!r.v||v.v===r.v);});
+        S.res={title:r.book+" "+r.c+(r.v?":"+r.v:"")+": "+vs.length+" verse(s) with Phase 2",items:vs.map(function(v){return item(r.book,v);}),terms:[]};
+        if(vs.length===1)S.sel={b:r.book,v:vs[0]};
+      }else if(!q){
+        if(S.book){
+          S.busy="Loading "+S.book+"…";draw();
+          var j2=await loadBook(S.book);if(!ok())return;
+          S.res={title:S.book+": "+j2.verses.length+" verses with Phase 2",items:j2.verses.map(function(v){return item(S.book,v);}),terms:[]};
+        }
+      }else{
+        var terms=q.toLowerCase().split(/\s+/),names=S.book?[S.book]:NAMES,items=[],done=0;
+        for(var i=0;i<names.length&&ok();i+=3){
+          var chunk=names.slice(i,i+3);
+          var js=await Promise.all(chunk.map(function(n){return S.book?loadBook(n):fetchBook(n);}));
+          if(!ok())return;
+          js.forEach(function(jj,k){jj.verses.forEach(function(v){var t=vText(v);if(terms.every(function(w){return t.indexOf(w)>=0;}))items.push(item(chunk[k],v));});});
+          done+=chunk.length;S.busy="Searching "+done+" of "+names.length+" books…";draw();
+        }
+        if(!ok())return;
+        S.res={title:"“"+q+"”: "+items.length+" verse(s) found"+(S.book?" in "+S.book:" across all books"),items:items,terms:terms};
+      }
+    }catch(e){if(ok())S.err=String(e&&e.message||e);}
+    if(ok()){S.busy="";draw();}
+  }
+  async function openVerse(b,c,v){
+    var my=++S.token;
+    try{S.busy="Loading "+b+"…";draw();var j=await loadBook(b);if(my!==S.token)return;S.sel={b:b,v:j.verses.filter(function(x){return x.c===c&&x.v===v;})[0]};}
+    catch(e){S.err=String(e&&e.message||e);}
+    S.busy="";draw();
+  }
+  function step(d){
+    var j=S.cache;if(!j||j.book!==S.sel.b)return;
+    var i=j.verses.indexOf(S.sel.v)+d;
+    if(i>=0&&i<j.verses.length){S.sel={b:S.sel.b,v:j.verses[i]};draw();}
+  }
+  function treeText(j,v){
+    return v.L.map(function(l){return "  ".repeat(l[0])+[l[1],l[2],l[3]?"#"+l[3]:"",l[4]?"(ref "+l[4]+(v.R[l[4]]?" "+v.R[l[4]]:"")+")":"",l[5]?"["+j.dict[l[5]]+"]":""].filter(Boolean).join(" ");}).join("\n");
+  }
+  function renderVerse(){
+    var s=S.sel,v=s.v,j=S.cache&&S.cache.book===s.b?S.cache:null;
+    if(!v){box.appendChild(mk("p","x-note","That verse has no Phase 2 encoding."));return;}
+    var hd=mk("div","x-vh");
+    if(S.res&&S.res.items.length>1)hd.appendChild(btn("← Results",function(){S.sel=null;draw();}));
+    hd.appendChild(mk("b","",s.b+" "+v.c+":"+v.v));
+    hd.appendChild(mk("span","x-pill",v.s));
+    if(j){hd.appendChild(btn("‹ Prev",function(){step(-1);}));hd.appendChild(btn("Next ›",function(){step(1);}));}
+    if(j)hd.appendChild(btn("Copy tree",function(ev){var t=treeText(j,v);if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){ev.target.textContent="Copied";},function(){ev.target.textContent="Copy failed";});}));
+    box.appendChild(hd);
+    box.appendChild(mk("div","x-note","Human Phase 1"));
+    box.appendChild(mk("div","x-p1",v.p||"No human Phase 1 for this verse."));
+    var refs=Object.keys(v.R);
+    if(refs.length)box.appendChild(mk("div","x-note","Referents: "+refs.map(function(k){return k+" "+v.R[k];}).join(" · ")));
+    if(v.e&&v.e.length)box.appendChild(mk("div","x-err","Parse problem: "+v.e.join("; ")));
+    var terms=(S.res&&S.res.terms)||[],showF=featEl.checked,tr=mk("div","x-tree");
+    v.L.forEach(function(l){
+      var ln=mk("div","x-ln");ln.style.paddingLeft=(l[0]*18)+"px";
+      if(l[2]===""&&l[1]){ln.appendChild(mk("span","x-s",l[1]));}
+      else if(l[1]===""){ln.appendChild(mk("span","x-l",l[2]));}
+      else{
+        ln.appendChild(mk("span","x-w",l[1]+" "));
+        var hit=terms.some(function(t){return l[2].toLowerCase().indexOf(t)>=0;});
+        ln.appendChild(mk("span","x-l"+(hit?" x-hl":""),l[2]));
+        if(l[3])ln.appendChild(mk("span","x-m"," #"+l[3]));
+        if(l[4])ln.appendChild(mk("span","x-m"," (ref "+l[4]+(v.R[l[4]]?" "+v.R[l[4]]:"")+")"));
+      }
+      if(showF&&l[5]&&j)ln.appendChild(mk("span","x-m"," ["+j.dict[l[5]]+"]"));
+      tr.appendChild(ln);
+    });
+    box.appendChild(tr);
+  }
+  function renderList(){
+    var r=S.res;box.appendChild(mk("div","x-note",r.title));
+    if(!r.items.length)return;
+    var wrap=mk("div","x-hits");
+    r.items.slice(0,S.limit).forEach(function(it){
+      var row=mk("div","x-hit");row.tabIndex=0;
+      row.appendChild(mk("span","x-l",it.b+" "+it.c+":"+it.v));
+      row.appendChild(mk("span","x-w",(it.s==="Ready to Translate"?"":"["+it.s+"] ")+(it.p||"").slice(0,140)));
+      var go=function(){openVerse(it.b,it.c,it.v);};
+      row.onclick=go;row.onkeydown=function(e){if(e.key==="Enter")go();};
+      wrap.appendChild(row);
+    });
+    box.appendChild(wrap);
+    if(r.items.length>S.limit)box.appendChild(mk("div","x-note","Showing the first "+S.limit+". Narrow the search to see the rest."));
+  }
+  function draw(){
+    box.replaceChildren();
+    if(S.busy)box.appendChild(mk("div","x-note",S.busy));
+    if(S.err)box.appendChild(mk("p","x-err",S.err));
+    if(S.sel){renderVerse();return;}
+    if(S.res){renderList();return;}
+    if(!S.busy){
+      box.appendChild(mk("p","x-note","Type a reference or a word and press Search, or try one of these."));
+      var ch=mk("div","x-chips");
+      EX.forEach(function(x){ch.appendChild(btn(x,function(){qEl.value=x;run();}));});
+      box.appendChild(ch);
+    }
+  }
+  selEl.addEventListener("change",function(){S.book=selEl.value;run();});
+  document.getElementById("x3-go").addEventListener("click",run);
+  qEl.addEventListener("keydown",function(e){if(e.key==="Enter")run();});
+  featEl.addEventListener("change",draw);
+  draw();
+})();
+</script>
+<script id="seed-pilot" type="application/json">[{"ref":"Esther 9:26","ai":"(comment-begin) Therefore the Jews called those days 'Purim' [because 'Purim' sound-like 'pur']. (comment-end) The Jews decided [to remember those days always] because of the things [that were written by Mordecai _implicitActiveAgent in the letter], because of all of the things [that the Jews saw], and because of all of the things [that happened to the Jews]. (implicit-situational) The Jews wanted [to remember all of the events [that happened on those days]].","st":"error","bt":"(Therefore the Jews called those days 'Purim' because 'Purim' sound like 'pur'.) The Jews decided to remember those days always because of the things that were written <<by Mordecai>> in the letter, because of all of the things that the Jews saw, and because of all of the things that happened to the Jews. <<The Jews wanted to remember all of the events that happened on those days.>>","e":3,"w":0,"h":"Therefore the Jews called those days Purim. The Jews decided [to remember those days] [because Mordecai sent letters to the Jews]. The Jews wanted [to remember all the events [that had happened on those days]]."},{"ref":"2 Samuel 7:5","ai":"You(Nathan) (imp) go to my(Yahweh's) servant named David. (norhetorical) And you(Nathan) (imp) say to David, [\"Yahweh says, [\"Will you(David) build a house [that I(Yahweh) will live/dwell in]?\"]\"] (statement) And you(Nathan) (imp) say to David, [\"Yahweh says, [\"You(David) will not build a house [that I(Yahweh) will live/dwell in].\"]\"]","st":"ok","bt":"Go to my servant named David. (norhetorical) And say to David, \"The LORD says, \"Will you build a house that I will dwell in?\" \" (statement) And say to David, \"The LORD says, \"You will not build a house that I will dwell in.\" \"","e":0,"w":0,"h":"Yahweh said, [\"You(Nathan) (imp) go to David]. And (imp) you(Nathan) say to David, [\"Yahweh said, [\"You(David) will not build a house for me(Yahweh)]]."},{"ref":"Acts 26:7","ai":"[While our(Paul's) _excl 12 tribes of Israel _implicit serve God eagerly/earnestly during the day and during the night,] our(Paul's) _excl 12 tribes of Israel _implicit hope [to see [that promise be completed/fulfilled by God _implicitActiveAgent]]. King Agrippa, these Jews oppose/accuse _imperfective me(Paul) because of that hope.","st":"ok","bt":"While our 12 tribes <<of Israel>> serve God earnestly during the day and during the night, our 12 tribes <<of Israel>> hope to see that promise be fulfilled <<by God>>. King Agrippa, these Jews accuse me because of that hope.","e":0,"w":0,"h":"Our(Jews') _incl 12 tribes of Israel _implicit hope [to see [this promise will be completed/fulfilled by God_implicitActiveAgent ]] [while our(Jews') _incl 12 tribes of Israel _implicit eagerly/earnestly serve God during the day and during the night]. King, the Jews are opposing/accusing me(Paul) because of this hope."},{"ref":"Matthew 5:28","ai":"Perhaps a man looks at a woman [who is not that man's wife]. And perhaps that man wants/desires [to have-sex with that woman]. I(Jesus) tell you(people) [that man already has-sex with that woman [who is not that man's wife] in that man's heart].","st":"warning","bt":"Perhaps a man looks at a woman who is not that man's wife. And perhaps that man desires that to have sex with that woman. I tell you that that man already has sex with that woman who is not that man's wife in that man's heart.","e":0,"w":6,"h":"But I(Jesus) tell you(people) [a man [who looks at a woman [(implicit-situational) who is not that man's wife]] [and who wants/desire [to sex that woman]] already sexes that woman [who is not the wife of that man] in that man’s heart]."},{"ref":"Nahum 2:3","ai":"The soldiers' shields are red. And the soldiers wear red/scarlet clothes. The metal [that is on the chariots of the soldiers] shines. The soldiers are ready [to use the soldiers' spears].","st":"error","bt":"The soldiers' shields are red. And the soldiers wear scarlet clothes. The metal that is on the chariots of the soldiers shines. The soldiers are ready to use the soldiers' spears.","e":3,"w":0,"h":"The soldiers’ shields are red.  And the soldiers are wearing bright red clothes. The metal [that is on the soldiers' chariots] is very bright. The soldiers are ready [to use the soldiers' spears]."},{"ref":"Proverbs 12:3","ai":"_paragraph A person will not become safe [by doing evil things]. (literal) But a good/righteous person is roots [that people are not able [to pull-out of the ground]]. (dynamic) But a good/righteous person will be safe [just-like roots [that people are not able [to pull-out of the ground]] are safe].","st":"warning","bt":"(paragraph) A person will not become safe by doing evil things. (literal) But a righteous person is roots that people are not able to pull out of the ground. (dynamic) But a righteous person will be safe just like roots that people are not able to pull out of the ground are safe.","e":0,"w":6,"h":"_paragraphOrIndent1 A person will not become safe [by doing evil things]. (literal) But a good/righteous _good-B person is like roots [that people _implicitNecessary are not able-A [to pull-out from the ground _implicit]]. (dynamic) But a good/righteous _good-B person will be safe/secure [just like roots [that people _implicitNecessary are not able-A [to pull-out from the ground _implicit]] are safe/secure]."},{"ref":"Philemon 1:7","ai":"Your(Philemon's) love [(implicit-situational) that is for God's people] causes me(Paul) [to be very happy/joyful]. And your(Philemon's) love [(implicit-situational) that is for God's people] encourages me(Paul). (literal) For you(Philemon), [who are my(Paul's) friend/brother], encourage the hearts of God's special/holy people. (dynamic) For you(Philemon), [who are my(Paul's) friend/brother], encourage God's special/holy people.","st":"error","bt":"Your love <<that is for God's people>> causes me to be very joyful. And your love <<that is for God's people>> encourages me. (literal) For you, who are my brother, encourage the hearts of God's holy people. (dynamic) For you, who are my brother, encourage God's holy people.","e":5,"w":2,"h":"Your(Philemon's) love [that (implicit-situational) is for God's people] causes [me(Paul) to be very happy/joyful]. And your(Philemon's) love [that (implicit-situational) is for God's people] encourages me(Paul). For you(Philemon) [who are my(Paul's) friend/brother-D] encourage God's _implicit special/holy people of hearts _literalExpansion ."},{"ref":"2 John 1:4","ai":"(title) You(people) (imp) obey God's commands. (title) And you(people) (imp) reject the false things [that people teach]. [When I(John) heard [some of your(people's) children obey God],] I(John) was very happy. Your(people's) children do the things [that our(John's) _incl Father _implicit commanded us(people) _incl [we(people) _incl should do those things]].","st":"error","bt":"(title) Obey God's commands. (title) And reject the false things that people teach. When I heard some of your children obey God, I was very happy. Your children do the things that <<our Father>> commanded us that we should do those things.","e":1,"w":1,"h":"You(people) (title) (imp) obey God’s commands.  And you(people) (title) (imp) reject the false things [that people teach]. I(John) was very happy [when I(John) heard about some of your(people’s) children]. I(John) heard [that your(people’s) children are doing the things [that God showed us(people) [that God truly wants [us(people) to do]]]]. Your(people’s) children are doing the things [that God [who is our(John's) Father] told us(people) [that we(people) should do]]."},{"ref":"Daniel 6:17","ai":"A big _implicit stone was brought by the soldiers _implicitActiveAgent to the pit [that the lions were in]. The stone was put over the entrance of the pit by the soldiers _implicitActiveAgent. Then the king put the sign of the king's ring and the signs of the leaders' rings on the stone [so-that no person will free Daniel from the pit].","st":"error","bt":"A <<big>> stone was brought <<by the soldiers>> to the pit that the lions were in. The stone was put over the entrance of the pit <<by the soldiers>>. Then the king put the sign of the king's ring and the signs of the leaders' rings on the stone so that no person will free Daniel from the pit.","e":3,"w":2,"h":"The soldiers brought a big stone to the pit [that the lions were in]. The soldiers put the stone over the pit's door. Then the king put the sign of the king's ring on the stone. The king also put the sign of the rings of the important men on the stone."},{"ref":"Psalms 57:7","ai":"_paragraph God, I(David) of the heart _literalExpansion am completely confident about you(God) _implicit. I(David) will sing [because I(David) of the heart _literalExpansion am confident]. And I(David) will play music [in-order-to I(David) (implicit-situational) praise you(God)].","st":"ok","bt":"(paragraph) God, {the heart of} I am completely confident <<about you>>. I will sing because {the heart of} I am confident. And I will play music <<in order to I praise you>>.","e":0,"w":0,"h":"(paragraph) I(David) of the heart _literalExpansion am completely confident about you(God) _implicit. God, [because I(David) of the heart _literalExpansion am confident,] I(David) will sing. And I(David) will play music [in order to (implicit-situational) praise you(God)]."}]</script>
+<script>
+(function(){
+  function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+  function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+
+  // collapsible briefs: the first card of every experiment panel
+  ["exp-1","exp-2","exp-3","exp-4","exp-5"].forEach(function(id){
+    var p=document.getElementById(id);if(!p)return;
+    var card=p.querySelector(".x-card");if(!card)return;
+    var bar=mk("button","x-fold");bar.type="button";
+    var ic=mk("i");bar.appendChild(ic);bar.appendChild(document.createTextNode("Brief"));
+    var key="brief-"+id,open=true;
+    try{if(localStorage.getItem(key)==="0")open=false;}catch(e){}
+    function set(o,save){open=o;card.hidden=!o;bar.setAttribute("aria-expanded",String(o));ic.textContent=o?"▾":"▸";
+      if(save){try{localStorage.setItem(key,o?"1":"0");}catch(e){}}}
+    bar.onclick=function(){set(!open,true);};
+    card.parentNode.insertBefore(bar,card);
+    set(open,false);
+  });
+
+  // AI Phase 1 search
+  var out=document.getElementById("p1s-out"),qEl=document.getElementById("p1s-q"),srcEl=document.getElementById("p1s-src");
+  if(!out)return;
+  var LIMIT=100,recs=[],suggDocs=[],nvDocs=[];
+  function js(id,def){var el=document.getElementById(id);try{return el?JSON.parse(el.textContent):def;}catch(e){return def;}}
+  suggDocs=js("seed-suggestions",[]);nvDocs=js("seed-newverses",[]);
+  var pilot=window.__pilotSeed||[];
+  function byDate(a,b){return a.date<b.date?1:a.date>b.date?-1:0;}
+  function build(){
+    var r=[];
+    pilot.forEach(function(x){r.push({k:"p",src:"Experiment 3 pilot",date:"",ref:x.ref,niv:"",ai:x.ai,st:x.st,bt:x.bt,notes:[],msgs:[],more:0,counts:[x.e,x.w],cl:"Phase 1 (database)",cmp:x.h});});
+    var n=[];
+    nvDocs.slice().sort(byDate).forEach(function(d){(d.verses||[]).forEach(function(v){var a=v.ai_assist;
+      if(a&&a.phase_1)n.push({k:"n",src:"New verses",date:d.date,ref:v.ref,niv:v.niv||"",ai:a.phase_1,st:a.check_status||"",bt:a.back_translation||"",notes:a.notes||[],msgs:a.messages||[],more:a.collapsed_count||0,cl:"Hand-drafted encoding (niv-to-phase1)",cmp:v.encoding||""});});});
+    var s=[];
+    suggDocs.slice().sort(byDate).forEach(function(d){(d.corrections||[]).forEach(function(c){var a=c.ai_assist;
+      if(a&&a.phase_1)s.push({k:"s",src:"Suggested changes",date:d.date,ref:c.ref,niv:c.niv||"",ai:a.phase_1,st:a.check_status||"",bt:a.back_translation||"",notes:a.notes||[],msgs:a.messages||[],more:a.collapsed_count||0,cl:"Reviewed fix (phase1-encoding-review)",cmp:c.suggested||""});});});
+    recs=r.concat(n,s);
+    recs.forEach(function(x){x.h=(x.ref+" "+x.niv+" "+x.ai+" "+x.bt+" "+x.notes.join(" ")+" "+x.cmp).toLowerCase();});
+  }
+  function match(x,q,src){
+    if(src&&x.k!==src)return false;
+    if(!q)return true;
+    var m=q.match(/^(.+?)\s+(\d+)(?::(\d+))?$/);
+    if(m){var rf=x.ref.toLowerCase(),qq=q.toLowerCase().replace(/\s+/g," ");
+      if(rf.indexOf(qq)===0){var nx=rf.charAt(qq.length);if(nx===""||nx===":")return true;}}
+    return q.toLowerCase().split(/\s+/).every(function(w){return x.h.indexOf(w)>=0;});
+  }
+  function pill(st){var c=st==="error"?"e":st==="warning"?"w":"ok";return '<span class="pill '+c+'">check: '+esc(st||"—")+'</span>';}
+  function row(x){
+    var sev=x.st==="error"?"sev-error":x.st==="warning"?"sev-warn":"sev-ok";
+    var msgs=x.msgs.slice(0,8).map(function(m){return '<div class="msg '+(m.label==="error"?"e":"w")+'"><span class="tok">'+esc(m.token)+'</span><span>'+esc(m.message)+'<span class="rid">'+esc(m.rule_id)+'</span></span></div>';}).join("");
+    var extra=x.more?'<div class="ai-collapsed">'+esc(x.more)+' more messages collapsed</div>':"";
+    if(x.counts)extra='<div class="ai-collapsed">'+x.counts[0]+' error(s), '+x.counts[1]+' warning(s) from /check</div>';
+    var notes=x.notes.length?'<div><div class="lbl">AI’s comments</div><ul class="ai-notes">'+x.notes.map(function(n){return '<li>'+esc(n)+'</li>';}).join("")+'</ul></div>':"";
+    return '<details class="verse '+sev+'"><summary><span class="stripe"></span><span class="ref">'+esc(x.ref)+'</span><span class="tally"><span class="x-src">'+esc(x.src)+(x.date?" · "+esc(x.date.slice(0,10)):"")+'</span>'+pill(x.st)+'</span></summary><div class="body">'+
+      (x.niv?'<div><div class="lbl">Raw NIV verse</div><div class="bt">'+esc(x.niv)+'</div></div>':"")+
+      '<div><div class="lbl">AI-generated Phase 1</div><div class="enc">'+esc(x.ai)+'</div></div>'+
+      (x.bt?'<div><div class="lbl">Back-translation</div><div class="bt">'+esc(x.bt)+'</div></div>':"")+
+      notes+(msgs?'<div><div class="lbl">Check messages</div><div class="msgs">'+msgs+'</div></div>'+extra:extra)+
+      (x.cmp?'<div><div class="lbl">'+esc(x.cl)+' for comparison</div><div class="enc">'+esc(x.cmp)+'</div></div>':"")+
+      '</div></details>';
+  }
+  function draw(){
+    var q=qEl.value.trim(),src=srcEl.value;
+    var hits=recs.filter(function(x){return match(x,q,src);});
+    var by={p:0,n:0,s:0};hits.forEach(function(x){by[x.k]++;});
+    var head=hits.length+" verse"+(hits.length===1?"":"s")+(q?" matching “"+q+"”":" with an AI-generated Phase 1")+" (Experiment 3 pilot "+by.p+", New verses "+by.n+", Suggested changes "+by.s+")";
+    out.innerHTML='<div class="x-note">'+esc(head)+'</div>'+(hits.length?'<div class="verses">'+hits.slice(0,LIMIT).map(row).join("")+'</div>'+(hits.length>LIMIT?'<div class="x-note">Showing the first '+LIMIT+'. Narrow the search to see the rest.</div>':""):"");
+  }
+  build();draw();
+  document.addEventListener("pilotseed",function(){pilot=window.__pilotSeed||[];build();draw();});
+  var tm;
+  qEl.addEventListener("input",function(){clearTimeout(tm);tm=setTimeout(draw,150);});
+  qEl.addEventListener("keydown",function(e){if(e.key==="Enter"){clearTimeout(tm);draw();}});
+  srcEl.addEventListener("change",draw);
+  document.getElementById("p1s-go").addEventListener("click",draw);
+
+  if(window.claude&&window.claude.use){
+    window.claude.use("db").then(function(db){
+      if(!db)return;
+      function all(c){return db.collection(c).orderBy("date","desc").limit(300).get().then(function(snap){
+        var o=[];((snap&&snap.docs)||[]).forEach(function(d){var v=d.exists?d.data():null;if(v&&v.date)o.push(v);});return o;});}
+      return Promise.all([all("suggestions"),all("new_verses")]).then(function(r){
+        if(r[0].length)suggDocs=r[0];if(r[1].length)nvDocs=r[1];build();draw();});
+    }).catch(function(){});
+  }
+})();
+</script>
+<script>
+(function(){
+  var list=document.getElementById("ov-books");if(!list)return;
+  var split={};
+  function num(s){var m=/(\d[\d,]*)\s*checked/.exec(s||"");return m?parseInt(m[1].replace(/,/g,""),10):0;}
+  function f(n){return Number(n).toLocaleString("en-US");}
+  function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  function fill(row){
+    var d=row.querySelector(".bk-detail");if(!d)return;
+    d.replaceChildren();
+    var book=row.getAttribute("data-book"),total=parseInt(row.getAttribute("data-total"),10)||0,canon=parseInt(row.getAttribute("data-canon"),10)||0;
+    var chk=num((row.querySelector(".bk-checked")||{}).textContent),s=split[book],nv=nvByBook[book]||0;
+    if(s){
+      var o=s.ok||0,w=s.warning||0,e=s.error||0,sum=o+w+e||1,bar=mk("div","bk-split");
+      [[o,"var(--ok)"],[w,"var(--warn)"],[e,"var(--err)"]].forEach(function(p){var i=mk("i");i.style.width=(100*p[0]/sum)+"%";i.style.background=p[1];bar.appendChild(i);});
+      d.appendChild(bar);
+      var n=mk("div","bk-nums");
+      [["o","ok",o],["w","warning",w],["e","error",e]].forEach(function(p){var sp=mk("span",p[0]);var b=mk("b","",f(p[2]));sp.appendChild(b);sp.appendChild(document.createTextNode(" "+p[1]));n.appendChild(sp);});
+      d.appendChild(n);
+      d.appendChild(mk("div","x-note","Of "+f(o+w+e)+" verses with a recorded check result. "+f(total-chk)+" of "+f(total)+" verses not yet checked. Each verse counts once, by its most recent check. "+f(canon-total)+" of this book's "+f(canon)+" canonical verses have no corpus row at all."));
+      d.appendChild(mk("div","x-note","New verses logged for this book (hand-drafted or AI-generated, via New Verses): "+f(nv)+"."));
+      drill(d,book);
+    }else{
+      var n2=mk("div","bk-nums");
+      [["","in corpus",total],["","checked",chk],["","not yet checked",Math.max(0,total-chk)],["","new verses logged",nv]].forEach(function(p){var sp=mk("span");sp.appendChild(mk("b","",f(p[2])));sp.appendChild(document.createTextNode(" "+p[1]));n2.appendChild(sp);});
+      d.appendChild(n2);
+      d.appendChild(mk("div","x-note","No per-verse results saved for this book yet. The scheduled task now records each checked verse's status, so the split fills in as its runs sample verses from this book. This book has "+f(canon)+" canonical verses in total; "+f(nv)+" have a hand-drafted or AI-generated Phase 1 encoding logged under New Verses."));
+    }
+  }
+  function toggle(row){
+    var d=row.querySelector(".bk-detail");
+    if(d){d.remove();row.setAttribute("aria-expanded","false");return;}
+    d=mk("div","bk-detail");d.addEventListener("click",function(e){e.stopPropagation();});
+    row.appendChild(d);row.setAttribute("aria-expanded","true");fill(row);
+  }
+  Array.prototype.forEach.call(list.querySelectorAll(".rule-list-item"),function(row){
+    row.tabIndex=0;row.setAttribute("role","button");row.setAttribute("aria-expanded","false");
+    row.addEventListener("click",function(){toggle(row);});
+    row.addEventListener("keydown",function(e){if(e.target===row&&(e.key==="Enter"||e.key===" ")){e.preventDefault();toggle(row);}});
+    var total=parseInt(row.getAttribute("data-total"),10)||0,canon=parseInt(row.getAttribute("data-canon"),10)||0;
+    if(canon&&total>=canon)row.classList.add("bk-full");
+  });
+  // Per-verse results. Collection "verse_status" holds one doc per corpus slice (chunk_NN, the same ids as
+  // "coverage"): {chunk, updated, verses:{"<ref>":{status, errors, warnings, rules?, msgs?, run, prev?:{status,run}}}}.
+  // Every scheduled run read-modify-writes the slice it sampled, so a verse always shows its most recent
+  // check and the results accumulate run after run. They are folded here into split[book] (counts) and
+  // bv[book] (the verse list). Each run's own per-book split is in runs.by_book (read via window.__p1Runs).
+  var bv={},DB=null,encCache={},RANK={error:0,warning:1,ok:2},nvByBook={};
+  function tallyNewVerses(docs){
+    var tally={};
+    docs.forEach(function(dd){
+      (dd.verses||[]).forEach(function(v){
+        var b=bookOf(v&&v.ref);if(!b)return;
+        tally[b]=(tally[b]||0)+1;
+      });
+    });
+    nvByBook=tally;
+  }
+  var sty=document.createElement("style");
+  sty.textContent=".bk-mini{font-family:var(--mono);font-size:.72rem;margin-left:8px;white-space:nowrap}.bk-mini b{font-weight:600}.bk-mini .o{color:var(--ok)}.bk-mini .w{color:var(--warn)}.bk-mini .e{color:var(--err)}.bk-detail .verses{max-height:520px;overflow:auto}.bk-detail .x-ctl{margin:4px 0}.bk-detail .lbl{margin-top:6px}";
+  document.head.appendChild(sty);
+  function bookOf(ref){var m=/^(.+?)\s+\d+:\d+$/.exec(ref||"");return m?m[1]:null;}
+  function refKey(ref){var m=/^.+?\s+(\d+):(\d+)$/.exec(ref||"");return m?[parseInt(m[1],10),parseInt(m[2],10)]:[0,0];}
+  function ingest(docs){
+    split={};bv={};
+    docs.forEach(function(dd){
+      var chunk=dd.chunk||"",vs=dd.verses||{};
+      Object.keys(vs).forEach(function(ref){
+        var v=vs[ref],b=bookOf(ref);if(!b||!v)return;
+        (bv[b]=bv[b]||[]).push({ref:ref,chunk:chunk,status:v.status,errors:v.errors||0,warnings:v.warnings||0,rules:v.rules||null,msgs:v.msgs||[],run:v.run||"",prev:v.prev||null});
+        if(v.status==="ok"||v.status==="warning"||v.status==="error"){
+          var s=split[b]||(split[b]={book:b,ok:0,warning:0,error:0});
+          s[v.status]++;
+        }
+      });
+    });
+  }
+  function loadEnc(v,cb){
+    if(!DB||!v.chunk){cb("Encoding unavailable.");return;}
+    var c=encCache[v.chunk];
+    if(!c){
+      c=encCache[v.chunk]=DB.collection("corpus").doc(v.chunk).get().then(function(doc){
+        var m={},data=doc&&doc.exists?doc.data():null;
+        ((data&&data.verses)||[]).forEach(function(x){m[x.ref]=x.enc;});
+        return m;
+      }).catch(function(){return {};});
+    }
+    c.then(function(m){cb(m[v.ref]||"Encoding unavailable.");});
+  }
+  function verseRow(v){
+    var cls=v.status==="error"?"e":(v.status==="warning"?"w":(v.status==="ok"?"ok":""));
+    var det=mk("details","verse "+(v.status==="error"?"sev-error":(v.status==="warning"?"sev-warn":"sev-ok")));
+    var sum=mk("summary");
+    sum.appendChild(mk("span","stripe"));
+    sum.appendChild(mk("span","ref",v.ref));
+    var t=mk("span","tally");
+    t.appendChild(mk("span","pill "+cls,v.status||"?"));
+    if(v.errors)t.appendChild(mk("span","pill e",v.errors+" error"+(v.errors>1?"s":"")));
+    if(v.warnings)t.appendChild(mk("span","pill w",v.warnings+" warning"+(v.warnings>1?"s":"")));
+    sum.appendChild(t);det.appendChild(sum);
+    var body=null;
+    det.addEventListener("toggle",function(){
+      if(!det.open||body)return;
+      body=mk("div","body");
+      var meta=["Last checked in run "+(v.run||"unknown")];
+      if(v.prev&&v.prev.status)meta.push("previous result: "+v.prev.status+(v.prev.run?" ("+v.prev.run+")":""));
+      body.appendChild(mk("div","x-note",meta.join(" · ")));
+      var eb=mk("div");eb.appendChild(mk("div","lbl","Phase 1 encoding (as checked)"));
+      var enc=mk("div","enc","Loading…");eb.appendChild(enc);body.appendChild(eb);
+      loadEnc(v,function(txt){enc.textContent=txt;});
+      if(v.rules){
+        var ks=Object.keys(v.rules).sort(function(a,b){return v.rules[b]-v.rules[a];});
+        if(ks.length){
+          var rb=mk("div");rb.appendChild(mk("div","lbl","Rules that fired"));
+          rb.appendChild(mk("div","x-note",ks.map(function(k){return k+" ×"+v.rules[k];}).join("  ·  ")));
+          body.appendChild(rb);
+        }
+      }
+      if(v.msgs&&v.msgs.length){
+        var mb=mk("div");mb.appendChild(mk("div","lbl","Checker messages"));
+        var ml=mk("div","msgs");
+        v.msgs.forEach(function(m){
+          var r=mk("div","msg "+(m.label==="error"?"e":"w"));
+          r.appendChild(mk("span","tok",m.token));
+          var sp=mk("span");sp.appendChild(document.createTextNode(m.message||""));
+          sp.appendChild(mk("span","rid",m.rule_id||""));
+          r.appendChild(sp);ml.appendChild(r);
+        });
+        mb.appendChild(ml);
+        var tot=(v.errors||0)+(v.warnings||0);
+        if(tot>v.msgs.length)mb.appendChild(mk("div","x-note","Showing "+v.msgs.length+" of "+tot+" messages."));
+        body.appendChild(mb);
+      }
+      det.appendChild(body);
+    });
+    return det;
+  }
+  function drill(d,book){
+    var all=bv[book]||[];if(!all.length)return;
+    var cnt={};all.forEach(function(v){cnt[v.status]=(cnt[v.status]||0)+1;});
+    var flt="all",limit=150;
+    d.appendChild(mk("div","lbl","Verses checked"));
+    var ctl=mk("div","x-ctl"),out=mk("div","verses");
+    function paint(){
+      Array.prototype.forEach.call(ctl.children,function(b){
+        var on=b.getAttribute("data-k")===flt;
+        b.style.borderColor=on?"var(--accent)":"";b.style.fontWeight=on?"600":"";
+      });
+      var rows=all.filter(function(v){return flt==="all"||v.status===flt;}).sort(function(a,b){
+        var ra=RANK[a.status]===undefined?3:RANK[a.status],rb=RANK[b.status]===undefined?3:RANK[b.status];
+        if(ra!==rb)return ra-rb;
+        if(b.errors!==a.errors)return b.errors-a.errors;
+        if(b.warnings!==a.warnings)return b.warnings-a.warnings;
+        var x=refKey(a.ref),y=refKey(b.ref);return (x[0]-y[0])||(x[1]-y[1]);
+      });
+      out.replaceChildren();
+      rows.slice(0,limit).forEach(function(v){out.appendChild(verseRow(v));});
+      if(rows.length>limit){
+        var more=mk("button","x-btn","Show "+Math.min(150,rows.length-limit)+" more ("+f(rows.length-limit)+" left)");
+        more.type="button";
+        more.addEventListener("click",function(e){e.stopPropagation();limit+=150;paint();});
+        out.appendChild(more);
+      }
+      if(!rows.length)out.appendChild(mk("div","x-note","No verses with this status."));
+    }
+    [["all","All",all.length],["error","Error",cnt.error||0],["warning","Warning",cnt.warning||0],["ok","Ok",cnt.ok||0]].forEach(function(p){
+      var b=mk("button","x-btn",p[1]+" "+f(p[2]));b.type="button";b.setAttribute("data-k",p[0]);
+      b.addEventListener("click",function(e){e.stopPropagation();flt=p[0];limit=150;paint();});
+      ctl.appendChild(b);
+    });
+    d.appendChild(ctl);d.appendChild(out);paint();
+  }
+  function paintRows(){
+    // The ok/warning/error breakdown (e.g. "120 / 40 / 400") used to be shown inline on every
+    // collapsed row via a ".bk-mini" span; that's now reserved for the expanded detail (fill()),
+    // which already shows the same split as a bar plus numbers, so it isn't duplicated here.
+    Array.prototype.forEach.call(list.querySelectorAll(".rule-list-item[data-book]"),function(row){
+      var old=row.querySelector(".bk-mini");
+      if(old)old.remove();
+      var nvSpan=row.querySelector(".bk-new");
+      if(nvSpan){
+        var b=row.getAttribute("data-book"),nv=nvByBook[b]||0;
+        nvSpan.textContent=" · "+f(nv)+" new";
+      }
+      if(row.querySelector(".bk-detail"))fill(row);
+    });
+  }
+  document.addEventListener("p1runs",paintRows);
+  if(window.claude&&window.claude.use){
+    window.claude.use("db").then(function(db){
+      if(!db)return;
+      DB=db;
+      db.collection("new_verses").limit(200).get().then(function(snap2){
+        var nvDocs=[];
+        ((snap2&&snap2.docs)||[]).forEach(function(d){var v=d.exists?d.data():null;if(v)nvDocs.push(v);});
+        tallyNewVerses(nvDocs);
+        paintRows();
+      }).catch(function(){});
+      return db.collection("verse_status").limit(100).get().then(function(snap){
+        var docs=[];
+        ((snap&&snap.docs)||[]).forEach(function(d){var v=d.exists?d.data():null;if(v){if(!v.chunk)v.chunk=d.id;docs.push(v);}});
+        return fetch("phase1_backfill.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():[];}).catch(function(){return [];}).then(function(bf){
+          // One-off backlog (re-check of every verse in the coverage ledgers, 2026-11-25). Live run results win:
+          // a backfill entry is used only for verses that have no verse_status entry yet.
+          var by={};docs.forEach(function(d){by[d.chunk]=d;});
+          (bf||[]).forEach(function(b){
+            var d=by[b.chunk];
+            if(!d){docs.push(b);by[b.chunk]=b;return;}
+            d.verses=d.verses||{};
+            Object.keys(b.verses).forEach(function(k){if(!d.verses[k])d.verses[k]=b.verses[k];});
+          });
+          ingest(docs);paintRows();
+        });
+      });
+    }).catch(function(){});
+  }
+})();
+</script>
+<script>
+(function(){
+  var panel=document.getElementById("exp-3"),nav=document.getElementById("x3-tabs");
+  if(!panel||!nav)return;
+  var grp={overview:[],search:[],results:[]},after=false;
+  Array.prototype.forEach.call(panel.children,function(el){
+    if(el===nav){after=true;return;}
+    if(!after)return;
+    if(el.id==="x3-viewer")grp.search.push(el);
+    else if(el.id==="x3-results")grp.results.push(el);
+    else grp.overview.push(el);
+  });
+  var btns=nav.querySelectorAll(".tab-btn");
+  function show(k){
+    for(var g in grp)grp[g].forEach(function(el){el.hidden=(g!==k);});
+    for(var i=0;i<btns.length;i++)btns[i].classList.toggle("active",btns[i].getAttribute("data-x3")===k);
+  }
+  for(var i=0;i<btns.length;i++)btns[i].addEventListener("click",function(e){show(e.currentTarget.getAttribute("data-x3"));});
+  show("overview");
+})();
+</script>
+<script>
+(function(){
+  var tb=document.getElementById("x3-restab");if(!tb)return;
+  function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  var hr=tb.querySelector("thead tr");
+  ["Raw NIV verse","Phase 1","Phase 2"].forEach(function(h){hr.appendChild(mk("th","wide",h));});
+  var rows=Array.prototype.slice.call(tb.querySelectorAll("tbody tr"));
+  rows.forEach(function(r){[1,2,3].forEach(function(){r.appendChild(mk("td","wide","Loading…"));});});
+  var note=mk("p","x-note","Raw NIV is the 1984 text from the project's NIV file, not api.bible (api.bible needs an API key). Phase 1 shows the AI text and the human text; Phase 2 is the decoded tree, as in the Search tab.");
+  tb.parentNode.parentNode.insertBefore(note,tb.parentNode.nextSibling);
+  fetch("/_blob/dbf1326727e8ef1884d10fad982ae543").then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}).then(function(D){
+    rows.forEach(function(r){
+      var ref=r.cells[0].textContent.trim(),d=D[ref],n=r.cells.length;
+      var c1=r.cells[n-3],c2=r.cells[n-2],c3=r.cells[n-1];
+      c1.textContent=d?d.niv:"Not available";
+      c2.textContent="";c3.textContent="";
+      if(!d)return;
+      c2.appendChild(mk("div","p1l","AI Phase 1"));c2.appendChild(mk("div","p1t",d.ai));
+      c2.appendChild(mk("div","p1l","Human Phase 1"));c2.appendChild(mk("div","p1t",d.h));
+      var det=mk("details"),sm=mk("summary","","Show tree ("+d.t.length+" lines)");
+      det.appendChild(sm);det.appendChild(mk("pre","x3tree",d.t.join("\n")));c3.appendChild(det);
+    });
+  }).catch(function(e){rows.forEach(function(r){var n=r.cells.length;for(var k=n-3;k<n;k++)r.cells[k].textContent="Could not load ("+(e&&e.message||e)+")";});});
+})();
+</script>
+<script>
+(function(){
+  // Briefs: the Goal stays visible; everything else sits behind Show more.
+  ["exp-1","exp-2","exp-3","exp-4","exp-5"].forEach(function(id){
+    var p=document.getElementById(id);if(!p)return;
+    var old=p.querySelector(".x-fold");if(old)old.remove();
+    var card=p.querySelector(".x-card");if(!card)return;
+    card.hidden=false;
+    var kids=Array.prototype.slice.call(card.children),goal=kids[0];
+    if(!goal||kids.length<2)return;
+    var more=document.createElement("div");more.hidden=true;more.id=id+"-more";
+    kids.slice(1).forEach(function(k){more.appendChild(k);});
+    var btn=document.createElement("button");btn.type="button";btn.className="x-more-btn";
+    btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-controls",more.id);
+    btn.style.cssText="display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin:8px auto 0;padding:6px 0;border:0;background:none;box-shadow:none;outline-offset:2px;cursor:pointer;font:inherit;font-weight:600;color:inherit";
+    var ARROW='<svg class="x-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transition:transform .2s"><path d="M3 6l5 5 5-5"/></svg>';
+    function paint(o){btn.innerHTML='<span>'+(o?"Show less":"Show more")+'</span>'+ARROW;btn.querySelector(".x-arrow").style.transform=o?"rotate(180deg)":"none";}
+    paint(false);
+    btn.onclick=function(){var o=more.hidden;more.hidden=!o;paint(o);btn.setAttribute("aria-expanded",String(o));};
+    card.appendChild(btn);
+    card.insertBefore(more,btn);
+  });
+})();
+</script>
+<style>
+#x3-cards{display:block}
+.rc{border:1px solid #e5e2d8;border-radius:10px;background:#fff;padding:12px 14px;margin:0 0 10px}
+.rc-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.rc-v{font-weight:700;font-size:14px;margin-right:4px}
+.rc-chip{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;background:#f0eee6;color:#3d3d3a;white-space:nowrap}
+.rc-chip.ok{background:#e3f1e4;color:#1f5d2a}.rc-chip.warning{background:#fbefd0;color:#7a5200}.rc-chip.error{background:#f8dcd7;color:#8a2a1a}
+.rc-chip.td{background:#f8dcd7;color:#8a2a1a}.rc-chip.mi{background:#fbefd0;color:#7a5200}.rc-chip.sv{background:#dfeaf7;color:#1f4a7a}.rc-chip.mt{background:#e3f1e4;color:#1f5d2a}
+.rc-d{margin:8px 0 2px;line-height:1.5}
+.rc-s{margin-top:10px}.rc-s b{display:block;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:#6b6a63;margin-bottom:2px}
+.rc-s div,.rc-s pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;line-height:1.5}
+.rc-s pre{font:12px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;background:#faf9f5;border-radius:6px;padding:8px 10px;max-height:none;overflow:visible}
+</style>
+<script>
+(function(){
+  var BLOB="/_blob/dbf1326727e8ef1884d10fad982ae543";
+  var tbl=null;if(!tbl)return;
+  var host=tbl.parentNode;
+  function esc(s){return String(s==null?"":s).replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c];});}
+  function cls(t){t=(t||"").toLowerCase();return t.indexOf("true")>-1?"td":t.indexOf("missing")>-1?"mi":t.indexOf("stylistic")>-1?"sv":t.indexOf("match")>-1?"mt":"";}
+  function st(t){t=(t||"").toLowerCase();return t.indexOf("error")>-1?"error":t.indexOf("warn")>-1?"warning":t.indexOf("ok")>-1?"ok":"";}
+  function build(det){
+    var old=document.getElementById("x3-cards");if(old)old.remove();
+    var box=document.createElement("div");box.id="x3-cards";
+    Array.prototype.forEach.call(tbl.querySelectorAll("tbody tr"),function(tr){
+      var c=tr.children;if(c.length<5)return;
+      var v=c[0].textContent.trim(),a=c[1].textContent.trim(),h=c[2].textContent.trim(),k=c[3].textContent.trim(),w=c[4].innerHTML;
+      var d=det[v]||{};
+      var el=document.createElement("div");el.className="rc";
+      el.innerHTML='<div class="rc-h"><span class="rc-v">'+esc(v)+'</span>'+
+        '<span class="rc-chip '+st(a)+'">AI: '+esc(a)+'</span>'+
+        '<span class="rc-chip '+st(h)+'">Human: '+esc(h)+'</span>'+
+        '<span class="rc-chip '+cls(k)+'">'+esc(k)+'</span></div>'+
+        '<div class="rc-d">'+w+'</div>'+
+        '<div class="rc-s"><b>Raw NIV verse</b><div>'+esc(d.niv||"")+'</div></div>'+
+        '<div class="rc-s"><b>Phase 1 (AI)</b><div>'+esc(d.ai||"")+'</div></div>'+
+        '<div class="rc-s"><b>Phase 1 (human)</b><div>'+esc(d.h||"")+'</div></div>'+
+        '<div class="rc-s"><b>Phase 2</b><pre>'+esc((d.t||[]).join("\n"))+'</pre></div>';
+      box.appendChild(el);
+    });
+    tbl.style.display="none";
+    for(var n=host;n&&n.id!=="x3-results"&&n!==document.body;n=n.parentNode){n.style.overflow="visible";n.style.maxHeight="none";}
+    tbl.parentNode.insertBefore(box,tbl);
+  }
+  fetch(BLOB).then(function(r){return r.json();}).then(build).catch(function(){build({});});
+})();
+</script>
+<script>
+(function(){
+  var SVG='<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg>';
+  function icon(b){b.innerHTML=SVG;b.setAttribute("aria-label","Search");b.title="Search";b.style.marginLeft="auto";b.style.display="inline-flex";b.style.alignItems="center";}
+  function flex(nav){if(getComputedStyle(nav).display!=="flex"){nav.style.display="flex";nav.style.flexWrap="wrap";}}
+  // Experiment 1: Search becomes an icon tab, right aligned
+  var nav=document.getElementById("tabs"),card=document.getElementById("p1s");
+  if(nav&&card){
+    var view=document.createElement("div");view.id="view-search";view.className="view";view.hidden=true;
+    card.parentNode.removeChild(card);view.appendChild(card);
+    nav.parentNode.insertBefore(view,nav.nextSibling);
+    var sb=document.createElement("button");sb.type="button";sb.className="tab-btn";sb.setAttribute("data-view","search");icon(sb);nav.appendChild(sb);flex(nav);
+    var kids=function(){return Array.prototype.filter.call(nav.parentNode.children,function(e){return e.classList&&e.classList.contains("view");});};
+    sb.addEventListener("click",function(){
+      kids().forEach(function(v){v.hidden=(v!==view);});
+      Array.prototype.forEach.call(nav.querySelectorAll(".tab-btn"),function(b){b.classList.toggle("active",b===sb);});
+    });
+    Array.prototype.forEach.call(nav.querySelectorAll(".tab-btn"),function(b){if(b!==sb)b.addEventListener("click",function(){view.hidden=true;sb.classList.remove("active");});});
+  }
+  // Experiment 3: same icon, right aligned
+  var n3=document.getElementById("x3-tabs");
+  if(n3){var s3=n3.querySelector('[data-x3="search"]');if(s3){icon(s3);flex(n3);n3.appendChild(s3);}}
+  // Book filters in Bible order
+  var ORDER="Genesis,Exodus,Leviticus,Numbers,Deuteronomy,Joshua,Judges,Ruth,1 Samuel,2 Samuel,1 Kings,2 Kings,1 Chronicles,2 Chronicles,Ezra,Nehemiah,Esther,Job,Psalms,Proverbs,Ecclesiastes,Song of Songs,Isaiah,Jeremiah,Lamentations,Ezekiel,Daniel,Hosea,Joel,Amos,Obadiah,Jonah,Micah,Nahum,Habakkuk,Zephaniah,Haggai,Zechariah,Malachi,Matthew,Mark,Luke,John,Acts,Romans,1 Corinthians,2 Corinthians,Galatians,Ephesians,Philippians,Colossians,1 Thessalonians,2 Thessalonians,1 Timothy,2 Timothy,Titus,Philemon,Hebrews,James,1 Peter,2 Peter,1 John,2 John,3 John,Jude,Revelation".split(",");
+  var ALIAS={"Psalm":"Psalms","Song of Solomon":"Song of Songs","Song of Songs":"Song of Songs","Revelation of John":"Revelation"};
+  function rank(t){t=(t||"").trim();t=ALIAS[t]||t;var i=ORDER.indexOf(t);return i<0?999:i;}
+  function sortSel(sel){
+    if(sel.__busy)return;
+    var o=Array.prototype.slice.call(sel.options);
+    var head=o.filter(function(x){return x.value===""||/^all\b/i.test(x.text);});
+    var rest=o.filter(function(x){return head.indexOf(x)<0;});
+    rest.sort(function(a,b){var d=rank(a.text)-rank(b.text);return d||(a.text<b.text?-1:a.text>b.text?1:0);});
+    var want=head.concat(rest),same=want.every(function(x,i){return x===o[i];});
+    if(same)return;
+    sel.__busy=true;var v=sel.value;
+    want.forEach(function(x){sel.appendChild(x);});
+    sel.value=v;sel.__busy=false;
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("select"),function(sel){
+    var f=sel.options[0];if(!f||!/^all books/i.test(f.text))return;
+    sortSel(sel);
+    new MutationObserver(function(){sortSel(sel);}).observe(sel,{childList:true});
+  });
+})();
+</script>
+<script>
+(function(){
+  var BLOB="/_blob/dac46c606ad3a53d7edc25fb4ca1abc9";
+  var host=document.getElementById("x3-results");if(!host)return;
+  function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+  function cls(t){return t==="True Discrepancy"?"td":t==="Missing Implicit Info"?"mi":t==="Stylistic Variation"?"sv":"mt";}
+  var GAPS=[
+    "Passives: an 'Optional Agent of Passive' flag means the active tree must be written as a passive with 'by X _implicitActiveAgent'. The mapping row does not say so.",
+    "'more-than' only validates as [more-than _adp [I want [to live]]]; 'be-U' fails, 'is like' works.",
+    "Pairings: woman/sister needs -D; make/made-up fails, make/make-up works; a vocative at the start of a quote in a simple alternate fails, so 'Master, master' is used.",
+    "'choose-B' needs the subject inside the bracket (X chose-B [Y to Verb]). Interrogatives such as Mark 10:17 validate only in their own bracket.",
+    "Quantities: '.5 meters' works and '0.5' is not recognised. 'sound-like' needs _present. Coordinate NPs need the adposition repeated (checker:17).",
+    "Closing quotation frames cannot be placed in Phase 1, so only the opening frame is written (Nahum 1:13, 1:14, Jonah 4:3, Daniel 8:13).",
+    "Unconfirmed or lossy: -ListMarker (Nehemiah 7:39), plural 'truths' (2 John 1:1), rhetorical/statement pair in a nested quote (2 Samuel 7:5), 'the Father of us _incl _implicit' (2 John 1:4), and Joshua 15:38, whose Phase 2 has no verb or subject."
+  ];
+  fetch(BLOB).then(function(r){return r.json();}).then(function(D){
+    window.__pilotSeed=D.seed;document.dispatchEvent(new Event("pilotseed"));
+    render(D);
+  }).catch(function(){});
+  function render(D){
+    var tbl=document.getElementById("x3-restab");
+    var topEl=null;
+    if(tbl){topEl=tbl;while(topEl.parentNode&&topEl.parentNode!==host)topEl=topEl.parentNode;if(topEl.parentNode!==host)topEl=null;}
+    if(tbl)tbl.style.display="none";
+    if(topEl)topEl.style.display="none";
+    for(var an=host;an&&an.id!=="exp-3"&&an!==document.body;an=an.parentNode){an.style.overflow="visible";an.style.maxHeight="none";an.style.height="auto";}
+    var old=document.getElementById("x3-cards");if(old)old.remove();
+    Array.prototype.forEach.call(host.querySelectorAll("h2,h3"),function(h){if(/First 10 pilot results/i.test(h.textContent))h.textContent="Pilot results (30 verses)";});
+    Array.prototype.forEach.call(host.querySelectorAll("p,div,span"),function(el){
+      var t=el.textContent||"";
+      if(t.length<700&&/api\.bible|1984 text|human text/i.test(t)&&!el.closest("#x3-new")&&!el.querySelector("p,div"))el.style.display="none";
+    });
+    // retire the caveat and the old skill-fix block written for the first 10 verses
+    Array.prototype.forEach.call(host.querySelectorAll("p,.x-note,h3,h4,h5"),function(el){
+      var t=el.textContent||"";
+      if(t.length<1500&&/blind/i.test(t)&&!el.closest("#x3-new"))el.hidden=true;
+      if(/^Skill fixes from the AI side/i.test(t.trim())){el.hidden=true;var n=el.nextElementSibling;if(n&&/^(UL|OL|DIV|P)$/.test(n.tagName))n.hidden=true;}
+    });
+    var box=document.createElement("div");box.id="x3-new";
+    var rows=D.rows,cnt={},ai={},db={};
+    rows.forEach(function(r){cnt[r.cls]=(cnt[r.cls]||0)+1;ai[r.ai]=(ai[r.ai]||0)+1;db[r.db]=(db[r.db]||0)+1;});
+    var sum=document.createElement("div");sum.style.cssText="margin:0 0 16px";
+    sum.innerHTML='<div class="rc-v">30 pilot verses, generated blind</div>'+
+      '<div class="rc-d">An AI agent wrote each Phase 1 from the Phase 2 tree alone. It did not see the NIV or the Phase 1 in the database. Each text was then run through <code>/check</code> and the back-translations were compared and classified. The first 10 verses were regenerated this way, and the earlier non-blind versions are discarded. Set 1 (the first 10) was then run again with the updated skill; the comparison is below.</div>'+
+      '<div class="rc-h" style="margin-top:8px">'+
+        ['True Discrepancy','Missing Implicit Info','Stylistic Variation','Match'].map(function(k){return '<span class="rc-chip '+cls(k)+'">'+(cnt[k]||0)+' '+k+'</span>';}).join("")+
+      '</div>'+
+      '<div class="rc-h" style="margin-top:6px"><span class="rc-chip ok">AI check: '+(ai.ok||0)+' ok, '+(ai.warning||0)+' warning, '+(ai.error||0)+' error</span>'+
+      '<span class="rc-chip">Database check: '+(db.ok||0)+' ok, '+(db.warning||0)+' warning, '+(db.error||0)+' error</span></div>'+
+      '<div class="rc-d" style="color:#6b6a63">Phase 1 (database) is the existing Phase 1 in the corpus. The raw verse is '+esc(D.niv_label)+'. A database <code>error</code> is often a level 2/3 word or notation slip and is not a meaning difference. Classifications are a first pass for Linguist review.</div>';
+    box.appendChild(sum);
+    var ctl=document.createElement("div");ctl.className="rc-h";ctl.style.cssText="margin:4px 0 10px;position:sticky;top:0;z-index:20;padding:8px 0;background:var(--surface,#fff);border-bottom:1px solid var(--line,#e5e2d8)";
+    var list=document.createElement("div");
+    var cur="All";
+    var S1=D.set1||[],RR=D.rerun||null,RM={};
+    if(RR)RR.rows.forEach(function(x){RM[x.ref]=x;});
+    function card(r){
+      var d=D.det[r.ref]||{},x=RM[r.ref],el=document.createElement("div");el.className="rc";
+      var ai=x?x.ai:r.ai,cl=x?x.cls:r.cls,df=x?x.diff:r.diff,wr=x?x.wrong:r.wrong,p1=x?x.p1:d.ai;
+      el.innerHTML='<div class="rc-h"><span class="rc-v">'+esc(r.ref)+'</span>'+
+        '<span class="rc-chip '+ai+'">AI check: '+esc(ai)+'</span>'+
+        '<span class="rc-chip '+r.db+'">Database check: '+esc(r.db)+'</span>'+
+        '<span class="rc-chip '+cls(cl)+'">'+esc(cl)+'</span></div>'+
+        '<div class="rc-d">'+esc(df)+(wr&&wr!=="-"?' <b>Looks wrong: '+esc(wr)+'.</b>':'')+'</div>'+
+        '<div class="rc-s"><b>Raw NIV verse (NIV 2011)</b><div>'+esc(d.niv)+'</div></div>'+
+        (x?'<div class="rc-s"><b>Phase 1 (AI)</b><div style="margin-top:4px"><span style="font-weight:600;color:#6b6a63">Run 1, before skill update:</span> '+esc(x.p1_1)+'</div><div style="margin-top:6px"><span style="font-weight:600;color:#6b6a63">Run 2, after skill update:</span> '+esc(x.p1)+'</div></div>'
+           :'<div class="rc-s"><b>Phase 1 (AI)</b><div>'+esc(p1)+'</div></div>')+
+        '<div class="rc-s"><b>Phase 1 (database)</b><div>'+esc(d.db)+'</div></div>'+
+        '<div class="rc-s"><b>Phase 2</b><pre>'+esc((d.t||[]).join("\n"))+'</pre></div>';
+      return el;
+    }
+    function compare(){
+      var c=document.createElement("div");c.className="rc";
+      var t='<div class="rc-v">Run 1 vs Run 2: '+esc(RR.label)+', '+esc(RR.date)+'</div><div class="rc-d">'+esc(RR.summary)+'</div>'+
+        '<div class="rc-d"><b>Skill rules applied in Run 2</b> (Mikayla’s feedback on Run 1):</div><ul style="margin:4px 0 8px;padding-left:18px;line-height:1.5">'+RR.rules.map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul>'+
+        '<div class="x-wrap"><table class="x-t"><thead><tr><th>Verse</th><th>Run 1</th><th>Run 2</th><th>AI check (Run 1 → 2)</th><th class="r">Overlap with database (Run 1 → 2)</th><th>Phase 1 changed</th></tr></thead><tbody>'+
+        RR.rows.map(function(x){var up=x.sim2-x.sim1,arr=Math.abs(up)<0.005?'':(up>0?' ▲':' ▼');
+          return '<tr><td>'+esc(x.ref)+'</td><td>'+esc(x.cls1)+'</td><td>'+esc(x.cls)+'</td><td>'+esc(x.ai1)+' → '+esc(x.ai)+'</td><td class="r">'+x.sim1.toFixed(2)+' → '+x.sim2.toFixed(2)+arr+'</td><td>'+(x.changed?'Yes':'No')+'</td></tr>';}).join("")+
+        '</tbody></table></div><div class="rc-d" style="color:#6b6a63">Overlap is the word-sequence similarity of the two back-translations (1.00 = identical), not a quality score. A drop can be correct when the database has content that Phase 2 does not.</div>';
+      c.innerHTML=t;return c;
+    }
+    function head(txt,sub){var h=document.createElement("h3");h.style.cssText="margin:18px 0 4px";h.textContent=txt;var f=document.createDocumentFragment();f.appendChild(h);if(sub){var p=document.createElement("p");p.style.cssText="margin:0 0 8px;color:#6b6a63";p.textContent=sub;f.appendChild(p);}return f;}
+    var curSet="1",setBar=document.createElement("nav");setBar.className="tabs";setBar.setAttribute("aria-label","Pilot sets");setBar.style.margin="12px 0 4px";
+    [["1","Set 1 · first 10 verses"],["2","Set 2 · next 20 verses"]].forEach(function(p){
+      var b=document.createElement("button");b.type="button";b.className="tab-btn"+(p[0]===curSet?" active":"");b.setAttribute("data-set",p[0]);b.textContent=p[1];
+      b.addEventListener("click",function(){curSet=p[0];Array.prototype.forEach.call(setBar.children,function(x){x.classList.toggle("active",x===b);});paint();});
+      setBar.appendChild(b);
+    });
+    function paint(){
+      Array.prototype.forEach.call(ctl.children,function(b){b.style.outline=b.getAttribute("data-k")===cur?"2px solid #2f4b99":"none";});
+      list.innerHTML="";
+      function want(r){var x=RM[r.ref];return cur==="All"||(x?x.cls:r.cls)===cur;}
+      var e;
+      if(curSet==="1"){
+        var a=rows.filter(function(r){return S1.indexOf(r.ref)>=0;});
+        a.sort(function(p,q){return S1.indexOf(p.ref)-S1.indexOf(q.ref);});
+        list.appendChild(head("Set 1: first 10 verses","Run 1 generated these blind; Run 2 regenerated them on "+(RR?RR.date:"")+" with the skill updated from Mikayla's feedback on Run 1."));
+        if(RR&&cur==="All")list.appendChild(compare());
+        var fa=a.filter(want);fa.forEach(function(r){list.appendChild(card(r));});
+        if(!fa.length){e=document.createElement("p");e.textContent="No verses in Set 1 with this classification.";list.appendChild(e);}
+      }else{
+        var bb=rows.filter(function(r){return S1.indexOf(r.ref)<0;});
+        list.appendChild(head("Set 2: next 20 verses","Regenerated blind on 2026-12-16 with the skill updated from Mikayla's feedback on Set 1. These replace the Run 1 drafts."));
+        var fb=bb.filter(want);fb.forEach(function(r){list.appendChild(card(r));});
+        if(!fb.length){e=document.createElement("p");e.textContent="No verses in Set 2 with this classification.";list.appendChild(e);}
+      }
+    }
+    ["All","True Discrepancy","Missing Implicit Info","Stylistic Variation","Match"].forEach(function(k){
+      var b=document.createElement("button");b.type="button";b.className="rc-chip";b.setAttribute("data-k",k);b.style.cursor="pointer";b.style.border="0";b.textContent=k;
+      b.addEventListener("click",function(){cur=k;paint();var y=list.getBoundingClientRect().top+(window.pageYOffset||document.documentElement.scrollTop)-ctl.offsetHeight-8;if((window.pageYOffset||document.documentElement.scrollTop)>y)window.scrollTo(0,Math.max(0,y));});ctl.appendChild(b);
+    });
+    box.appendChild(setBar);box.appendChild(ctl);box.appendChild(list);
+    if(!document.getElementById("x3-totop")){
+      var up=document.createElement("button");up.id="x3-totop";up.type="button";up.textContent="↑ Top";up.setAttribute("aria-label","Back to top");
+      up.style.cssText="position:fixed;right:20px;bottom:20px;z-index:50;display:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line,#e5e2d8);background:var(--surface,#fff);color:var(--ink,#1f1e1d);font:inherit;font-size:.84rem;font-weight:600;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18)";
+      up.addEventListener("click",function(){var y=list.getBoundingClientRect().top+(window.pageYOffset||document.documentElement.scrollTop)-ctl.offsetHeight-8;window.scrollTo({top:Math.max(0,y),behavior:"smooth"});});
+      document.body.appendChild(up);
+      var upd=function(){up.style.display=(!host.hidden&&host.offsetParent!==null&&(window.pageYOffset||document.documentElement.scrollTop)>300)?"block":"none";};
+      window.addEventListener("scroll",upd,{passive:true});document.addEventListener("click",function(){setTimeout(upd,0);});upd();
+    }
+    var g=document.createElement("div");g.className="rc";
+    g.innerHTML='<div class="rc-v">Mapping gaps found in the blind run</div><ul style="margin:6px 0 0;padding-left:18px;line-height:1.5">'+GAPS.map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul>';
+    box.appendChild(g);
+    if(topEl)host.insertBefore(box,topEl);else host.appendChild(box);
+    paint();
+    // tracker text
+    var p3=document.getElementById("exp-3");
+    if(p3){
+      var tw=document.createTreeWalker(p3,NodeFilter.SHOW_TEXT),nodes=[],n;
+      while((n=tw.nextNode()))nodes.push(n);
+      nodes.forEach(function(t){
+        var s=t.nodeValue;
+        if(/10 of 30 generated/.test(s))t.nodeValue="30 of 30 generated blind from Phase 2 only and run through /check";
+        else if(/First 10 classified/.test(s))t.nodeValue="All 30 classified: "+(cnt["True Discrepancy"]||0)+" True Discrepancy, "+(cnt["Missing Implicit Info"]||0)+" Missing Implicit Info, "+(cnt["Stylistic Variation"]||0)+" Stylistic Variation, "+(cnt.Match||0)+" Match";
+        else if(/Works on the first 10/.test(s))t.nodeValue="Back-translations compared for all 30 verses; flags confirmed by reading both sides against Phase 2";
+        else if(/Run skill on pilot verses|Diff and alignment via back-translation|Classify differences/.test(s)){
+          var el=t.parentNode;for(var i=0;i<4&&el&&el!==p3;i++,el=el.parentNode){
+            if((el.textContent||"").length<700&&/In progress/.test(el.textContent)){
+              var w2=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),m;
+              while((m=w2.nextNode())){if(/^\s*In progress\s*$/.test(m.nodeValue)){m.nodeValue="Done";var se=m.parentNode;if(se&&se!==el){se.style.color="#1e6b4d";se.style.fontWeight="600";if(se.style.background||getComputedStyle(se).backgroundColor!=="rgba(0, 0, 0, 0)")se.style.backgroundColor="#d4e8dd";}break;}}
+              break;
+            }
+          }
+        }
+      });
+    }
+  }
+})();
+</script>
+<script>
+(function(){
+  var tries=0;
+  function move(){
+    var view=document.getElementById("view-runs");if(!view)return true;
+    var sel=Array.prototype.filter.call(document.querySelectorAll("select"),function(s){return s.options.length&&/^\d{4}-\d{2}-\d{2}T/.test(s.options[0].text);})[0];
+    if(!sel)return false;
+    if(view.contains(sel))return true;
+    var bar=document.createElement("div");bar.id="runs-filter";
+    bar.style.cssText="display:flex;align-items:center;gap:8px;margin:0 0 12px;";
+    var lab=document.createElement("label");lab.textContent="Run";lab.style.cssText="font-weight:600;color:var(--muted,#5a6379)";
+    lab.setAttribute("for",sel.id||(sel.id="run-select"));
+    var par=sel.parentNode,old=par&&par!==document.body&&(par.textContent||"").trim().length<60&&/^Run\b/.test((par.textContent||"").trim())?par:null;
+    bar.appendChild(lab);bar.appendChild(sel);
+    if(old&&!old.querySelector("select")&&old!==view)old.style.display="none";
+    view.insertBefore(bar,view.firstChild);
+    return true;
+  }
+  if(!move()){var iv=setInterval(function(){tries++;if(move()||tries>40)clearInterval(iv);},250);}
+})();
+</script>
+<script>
+(function(){
+  var list=document.getElementById("suggest-list");if(!list)return;
+  var cur="all",bar=document.createElement("div"),btns={};
+  bar.id="sugg-filter";bar.style.cssText="display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px";
+  [["all","All"],["ok","now: ok"],["warning","now: warning"],["error","now: error"]].forEach(function(p){
+    var b=document.createElement("button");b.type="button";b.setAttribute("data-k",p[0]);
+    b.style.cssText="border:0;border-radius:999px;padding:3px 10px;font:inherit;font-size:12px;font-weight:600;cursor:pointer;background:"+({ok:"var(--ok-soft)",warning:"var(--warn-soft)",error:"var(--err-soft)"}[p[0]]||"#eef0f5")+";color:"+({ok:"var(--ok)",warning:"var(--warn)",error:"var(--err)"}[p[0]]||"#161a23");
+    b.textContent=p[1];b.addEventListener("click",function(){cur=p[0];apply();});
+    bar.appendChild(b);btns[p[0]]=b;
+  });
+  list.parentNode.insertBefore(bar,list);
+  function status(d){var s=d.querySelector("summary .pill");var all=d.querySelectorAll("summary .pill"),t="";
+    Array.prototype.forEach.call(all,function(x){var m=/now:\s*(\w+)/i.exec(x.textContent);if(m)t=m[1].toLowerCase();});return t;}
+  function apply(){
+    var cnt={all:0,ok:0,warning:0,error:0},items=list.querySelectorAll("details.verse");
+    Array.prototype.forEach.call(items,function(d){var s=status(d);cnt.all++;if(cnt[s]!==undefined)cnt[s]++;d.hidden=!(cur==="all"||s===cur);});
+    // hide a date group when none of its verses are shown
+    var group=[];
+    function flush(){if(!group.length)return;var any=group.some(function(g){return g.querySelector&&g.querySelector("details.verse:not([hidden])");});group.forEach(function(g){g.hidden=!any&&cur!=="all";});group=[];}
+    Array.prototype.forEach.call(list.children,function(ch){if(ch.classList.contains("suggest-date")){flush();}group.push(ch);});
+    flush();
+    for(var k in btns){btns[k].style.outline=k===cur?"2px solid #2f4b99":"none";btns[k].textContent=(k==="all"?"All":"now: "+k)+" "+cnt[k];}
+  }
+  new MutationObserver(apply).observe(list,{childList:true});
+  apply();
+})();
+</script>
+
+<script>
+(function(){
+  // Status filter for the New verses tab, matching the Suggested changes filter.
+  var list=document.getElementById("newverses-list");if(!list)return;
+  var cur="all",bar=document.createElement("div"),btns={};
+  bar.id="newverses-filter";bar.style.cssText="display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px";
+  [["all","All"],["ok","ok"],["warning","warning"],["error","error"]].forEach(function(p){
+    var b=document.createElement("button");b.type="button";b.setAttribute("data-k",p[0]);
+    b.style.cssText="border:0;border-radius:999px;padding:3px 10px;font:inherit;font-size:12px;font-weight:600;cursor:pointer;background:"+({ok:"var(--ok-soft)",warning:"var(--warn-soft)",error:"var(--err-soft)"}[p[0]]||"#eef0f5")+";color:"+({ok:"var(--ok)",warning:"var(--warn)",error:"var(--err)"}[p[0]]||"#161a23");
+    b.textContent=p[1];b.addEventListener("click",function(){cur=p[0];apply();});
+    bar.appendChild(b);btns[p[0]]=b;
+  });
+  list.parentNode.insertBefore(bar,list);
+  function status(d){var x=d.querySelector("summary .tally .pill");return x?x.textContent.trim().toLowerCase():"";}
+  function apply(){
+    var cnt={all:0,ok:0,warning:0,error:0},items=list.querySelectorAll("details.verse");
+    Array.prototype.forEach.call(items,function(d){var s=status(d);cnt.all++;if(cnt[s]!==undefined)cnt[s]++;d.hidden=!(cur==="all"||s===cur);});
+    var group=[];
+    function flush(){if(!group.length)return;var any=group.some(function(g){return g.querySelector&&g.querySelector("details.verse:not([hidden])");});group.forEach(function(g){g.hidden=!any&&cur!=="all";});group=[];}
+    Array.prototype.forEach.call(list.children,function(ch){if(ch.classList.contains("suggest-date")){flush();}group.push(ch);});
+    flush();
+    for(var k in btns){btns[k].style.outline=k===cur?"2px solid #2f4b99":"none";btns[k].textContent=(k==="all"?"All":k)+" "+cnt[k];}
+  }
+  new MutationObserver(apply).observe(list,{childList:true});
+  apply();
 })();
 </script>
 </body></html>

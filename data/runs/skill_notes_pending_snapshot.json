@@ -1,3 +1,19 @@
 {
- "items": []
+ "items": [
+  {
+   "date": "2026-12-16T07:23",
+   "note": "Glued brackets (token:syntax 'Missing a space before [') can also HIDE errors, not only create false ones: 1 Kings 12:30 showed 5 syntax errors only, and restoring the spaces surfaced 6 real errors (sinful, worship x2, statue x2, even) plus a warning. Suggest the 'Glued bracket' section say to re-check after the spacing fix and expect the error count to go up as well as down, so a syntax-only verse is never reported as one quick fix.",
+   "skill": "phase1-encoding-review"
+  },
+  {
+   "date": "2026-12-17T02:06",
+   "note": "Bare 'temple' in a complex pairing ('house/temple') now fails checker:built-in:5 'Word must be a level 2 or 3' (15 of 22 built-in:5 errors in the 2026-12-17 sample: Ezra 6:15, Haggai 2:9 and others). The ontology has temple-A (level 2, pairing house//building) and temple-C (level 2, other gods), so unsensed 'temple' is ambiguous. Writing 'house/temple-A' re-checked as ok on Ezra 6:15. Suggest the review skill's pairing guidance say to add the sense to 'temple' (temple-A for the Jerusalem temple) and treat this as one mechanical fix per site, not a content problem.",
+   "skill": "phase1-encoding-review"
+  },
+  {
+   "date": "2026-12-18T02:07",
+   "note": "Jussive/hortative 'let' ('Let a light be in the sky', 'let _jussive this man come-down', 'let _suggestive us make') fails three rules together: built-in:1 'Put brackets around the clause after let', checker:5 two verbs, checker:6 imperative subject (Genesis 1:14, Ezra 10:3, Matthew 27:42; 5 bracket errors in the 2026-12-18 sample). Bracketing the clause alone, with or without _jussive or 'You(X) (imp)', still left let-A errors on Genesis 1:14. Suggest niv-to-phase1 get a worked example of the accepted encoding for third-person 'let' once a ruling is found, and avoid bare 'Let X do Y' meanwhile.",
+   "skill": "niv-to-phase1"
+  }
+ ]
 }

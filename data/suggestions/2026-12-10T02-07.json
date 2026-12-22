@@ -1,0 +1,127 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "After Abraham and Isaac reached the place that God previously told Abraham about, Abraham built a structure that people give sacrifices to God on at that place. And Abraham put the wood on that structure. Abraham tied Abraham's son Isaac. And Abraham put Isaac on that wood that was on that structure.",
+    "check_status": "ok",
+    "collapsed_count": 0,
+    "messages": [],
+    "notes": [
+     "Replaced 'altar' with the recommended explication 'structure [that people give gifts/sacrifices to God on]'.",
+     "Replaced 'arranged' and 'laid' with 'put' to use a recognized level 1 verb.",
+     "Replaced 'bound' with 'tied-C' as suggested by the ontology hint.",
+     "Avoided 'on-top-of' by using 'on' and restructuring the final clause to 'on that wood [that was on that structure]'."
+    ],
+    "phase_1": "[After Abraham and Isaac reached the place [that God previously told Abraham about]], Abraham built a structure [that people give gifts/sacrifices to God on] at that place. And Abraham put the wood on that structure. Abraham tied-C Abraham's son Isaac. And Abraham put Isaac on that wood [that was on that structure]."
+   },
+   "changes": [
+    {
+     "now": "arrived to the place",
+     "reason": "checker:built-in:1 (Verb argument structure/case frame) — `arrive-A`'s case frame maps `in`/`at` to an invalid patient role instead of destination; `to` is the only adposition that resolves to the verb's real destination role. Confirmed by isolation: `arrived at X` errors, `arrived to X` validates clean with the same meaning.",
+     "was": "arrived at the place"
+    },
+    {
+     "now": "built a structure [that people give gifts/sacrifices on] ... on that structure",
+     "reason": "rule 0.2 / checker:built-in:4 — `altar` is a level-2 word with no ontology pairing, only an explication (`ontology.tabitha.bible/search?q=altar`: how_to_hints give the generic explication 'structure [that people give gifts/sacrifices on]' for when no destination/recipient is named). Spelled out in full on first mention, then referred back anaphorically as 'that structure' per rule 0.36 — the NIV verse itself never names God as the altar's recipient at this point, so the plain generic explication (without 'of God/Yahweh') stays closest to the literal wording.",
+     "was": "built an altar ... on the altar (both occurrences)"
+    },
+    {
+     "now": "Then Abraham tied ... And Abraham put Isaac",
+     "reason": "checker:built-in:0 — the first word of each sentence must be capitalized; 'then' and 'and' were lowercase at sentence-initial position.",
+     "was": "then Abraham tied ... and Abraham put Isaac"
+    }
+   ],
+   "note": "All three fixes are independent, not cascades of one another — isolating each (the arrive-A adposition, the bare altar, and the two capitalization slips) reproduces its own error on its own; none disappears as a side effect of another. No residual warnings.",
+   "original_errors": 7,
+   "ref": "Genesis 22:9",
+   "suggested": "Then Abraham and Abraham's son arrived to the place [that God told Abraham about]. Then Abraham built a structure [that people give gifts/sacrifices on] at that place. And Abraham put the wood on that structure. Then Abraham tied Abraham's son named Isaac. And Abraham put Isaac on the wood [that was on that structure].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Therefore the sons of Jacob were with the people who went in order to buy grain because there was not enough food in the land named Canaan also so that many people were dying because of hunger.",
+    "check_status": "error",
+    "collapsed_count": 4,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "Avoid using a negative verb outside a clause expressing cause or purpose, as the scope of the 'not' is ambiguous. See P1 Checklist 27 for suggestions.",
+      "rule_id": "checker:50 - Don't allow negatives with 'purpose' adverbial clauses",
+      "token": "not"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'because' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "because"
+     },
+     {
+      "label": "warning",
+      "message": "'hunger' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "hunger"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "hunger"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "hunger"
+     }
+    ],
+    "notes": [
+     "Replaced 'Israel's sons' with 'sons of Jacob' to avoid the invalid pronoun-like notation 'Israel(Jacob)'.",
+     "Explicated 'famine' using the ontology-suggested structure 'there was not enough food in X [so that many people were dying because of hunger]'.",
+     "Translated 'among those who went' to 'with the people [who went]' to avoid the demonstrative pronoun 'those'."
+    ],
+    "phase_1": "Therefore the sons of Jacob were with the people [who went [in-order-to buy grain]] [because there was not enough food in the land named Canaan also [so that many people were dying because of hunger]]."
+   },
+   "changes": [
+    {
+     "now": "All of the people",
+     "reason": "checker:37 / handbook rule 0.18 (P1 Checklist 0.17) — 'Use all of, unless the modified Noun is generic.' 'the people [who lived in Canaan]' is a determined, non-generic noun (restricted by the relative clause), so it requires 'all of'; this also happens to be the sentence-initial word, folding in the capitalization fix.",
+     "was": "all the people"
+    }
+   ],
+   "note": "The capitalization error (checker:built-in:0, lowercase 'all' at sentence start) and the all/all-of error (checker:37) were two independent messages on the same token, both cleared by one edit ('all' -> 'All of'). No cascade — both were genuine, separate rule violations on the same word.",
+   "original_errors": 2,
+   "ref": "Genesis 42:5",
+   "suggested": "So the sons of Jacob went to Egypt. Many other people [who lived in Canaan] also went to Egypt [in-order-to buy grain]. All of the people [who lived in Canaan] were very hungry.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "I (primary) will describe to you which thing that person who comes to me who hears my words and who obeys those words is similar to.",
+    "check_status": "ok",
+    "collapsed_count": 4,
+    "messages": [],
+    "notes": [
+     "Replaced 'show' with 'describe-A' to resolve the ontology error.",
+     "Replaced 'what-A' with 'which thing-A' to resolve the unrecognized word warning.",
+     "Used 'similar-A' to express 'like'.",
+     "Structured the relative clauses with 'and' only before the final clause."
+    ],
+    "phase_1": "I(Jesus) (primary) will describe-A to you(people) [which thing-A that person [who comes to me(Jesus)] [who hears my(Jesus's) words] [and who obeys those words] is similar-A to]."
+   },
+   "changes": [
+    {
+     "now": "all of the things",
+     "reason": "checker:37 / handbook rule 0.18 — 'the things [that I(Jesus) say]' is a determined, non-generic noun (restricted by its relative clause), so it requires 'all of' rather than bare 'all'.",
+     "was": "all the things"
+    }
+   ],
+   "note": "Single independent fix, no cascade.",
+   "original_errors": 1,
+   "ref": "Luke 6:47",
+   "suggested": "I(Jesus) will tell a story to you(people). This story is about a man [that hears the words [that I(Jesus) say]]. This story is about a man [that does all of the things [that I(Jesus) say]].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-10T02:07",
+ "systemic_note": "The 'all'/'all of' rule (checker:37) and bare level-2/3 word errors (checker:built-in:4) remain the two most mechanical, highest-volume fixes in every calibration sample, including this one (9 and 84 error messages respectively). Both are blanket, rule-driven substitutions rather than per-verse judgment calls, and would be a good target for an automated pre-pass or linting sweep over the corpus rather than continued one-verse-at-a-time review."
+}

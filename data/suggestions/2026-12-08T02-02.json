@@ -1,0 +1,219 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "After the soldiers returned to the camp, the elders of the nation named Israel asked, \"For what reason did the LORD cause the Philistines to defeat us on this day?\" And those elders said, \"Let's bring the ark of the covenant of the LORD from the town of Shiloh so that that ark will go with us and so that that ark will save us from the power of our enemies.\"",
+    "check_status": "warning",
+    "collapsed_count": 1,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "For"
+     },
+     {
+      "label": "warning",
+      "message": "'what' always becomes 'which thing-A'. Consider writing 'which X' if you want something different.",
+      "rule_id": "checker:33 - Warn about using 'what' instead of 'which thing'",
+      "token": "what"
+     }
+    ],
+    "notes": [
+     "Replaced 'elders' with 'leaders/elders' as suggested by the ontology.",
+     "Replaced 'covenant' with 'agreement/covenant' to use level 0/1 words.",
+     "Used 'ark-B' for the Ark of the Covenant.",
+     "Replaced 'Why' with 'For what reason' and 'today' with 'on this day'.",
+     "Bracketed the direct quotes as patient clauses of 'asked' and 'said' to avoid multiple verbs in the main clause.",
+     "Used 'so-that' for the purpose clauses and coordinated them properly.",
+     "Used '_suggestiveLets' with 'bring' for 'Let us bring'."
+    ],
+    "phase_1": "[After the soldiers returned to the camp], the leaders/elders of the nation named Israel asked, [\"For what reason did Yahweh cause [the Philistines to defeat us(Israelites) on this day]?\"] And those leaders/elders said, [\"We(Israelites) bring _suggestiveLets the ark-B of the agreement/covenant of Yahweh from the town named Shiloh [so-that that ark-B will go with us(Israelites)] [and so-that that ark-B will save us(Israelites) from the power of our(Israelites's) enemies].\"]"
+   },
+   "changes": [
+    {
+     "now": "the place [that the Israelites were camping in]",
+     "reason": "checker:34, 'Don't allow where as a relativizer' — 'where' can't introduce a relative clause; rewrite as 'that ... <adposition>', stranding the preposition at the end. This single fix also cleared 3 cascaded warnings on 'returned' ('does not match any sense', 'cannot be used with a different-participant patient clause' x2) that the checker itself flagged as caused by the malformed relativizer.",
+     "was": "the place [where the Israelites were camping]"
+    },
+    {
+     "now": "asked each-other(leaders),",
+     "reason": "checker:2, 'each other must be hyphenated' — the reciprocal has to be written 'each-other' and, per pronoun:built-in:0, needs its antecedent noun in parentheses ('each-other(leaders)'); unhyphenated 'each other' also cascades into two false case-frame errors on 'ask'.",
+     "was": "asked each other,"
+    },
+    {
+     "now": "We(Israelites) bring (jussive) the Ark-of-the-Covenant...",
+     "reason": "checker:10, \"Check for 'Let X...'\" — Phase 1 doesn't use 'Let X do Y' for a jussive; write 'X do (jussive) ...' instead. This single fix also clears the imperative-no-subject error (checker:6), the let-bracketing error, the two-verbs-in-one-clause error (checker:5), and a stray case-frame warning on 'Israelites' as let-A's patient — all five were cascading from the invalid 'Let' construction, not independent faults.",
+     "was": "Let us(Israelites) bring the Ark-of-the-Covenant..."
+    },
+    {
+     "now": "We(Israelites) bring (jussive) the ark-of-the-covenant from Shiloh to this place.",
+     "reason": "2026-12-15 refresh, closing the residual this correction left open: the ontology entry is lowercase 'ark-of-the-covenant'. The capitalised form is what went unrecognized and poisoned the 'bring' case frame. With the lowercase spelling the whole suggested encoding re-checks ok with 0 messages (was error).",
+     "was": "We(Israelites) bring (jussive) the Ark-of-the-Covenant from Shiloh to this place."
+    }
+   ],
+   "note": "All three changes above were genuinely independent fixes, but each one also cleared 2-4 cascaded messages on top of its own named error (10 of the verse's 10 original messages trace to just these 3 root causes). One residual remained after all three fixes: 'This use of bring does not match any sense in the Ontology' on the main verb, caused by the unrecognized capitalised 'Ark-of-the-Covenant' poisoning its clause. 2026-12-15 refresh: the ontology does have this term, in lowercase ('ark-of-the-covenant'); with that spelling the suggested encoding checks ok with 0 messages, so the status is updated error -> ok.",
+   "original_errors": 7,
+   "original_warnings": 3,
+   "ref": "1 Samuel 4:3",
+   "suggested": "Then the Israelite soldiers returned to the place [that the Israelites were camping in]. And the leaders of Israel asked each-other(leaders), [\"Why did Yahweh allow [the Philistines to defeat us(Israelites)]]? We(Israelites) bring (jussive) the ark-of-the-covenant from Shiloh to this place. Then Yahweh will help [us(Israelites) fight the Philistines]. And Yahweh will protect us(Israelites) from our(Israelites') enemies.\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "And God created the great animals that live in the sea, every living animal that moves that teems in the water according to their kinds, and every bird that has wings according to its kind. And God saw that those things were good.",
+    "check_status": "error",
+    "collapsed_count": 16,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "created"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "living"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "teems-A"
+     },
+     {
+      "label": "warning",
+      "message": "'teems-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "teems-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "teems-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "teems-A"
+     },
+     {
+      "label": "warning",
+      "message": "'according-to' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "according-to"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "according-to"
+     }
+    ],
+    "notes": [
+     "Replaced 'great creatures of the sea' with 'great animals [that live in the sea]'.",
+     "Translated 'every living and moving thing' to 'every living animal [that moves-A]'.",
+     "Translated 'with which the water teems' to '[that teem-A in the water]'.",
+     "Replaced 'winged bird' with 'bird [that has wings]'.",
+     "Replaced 'it' in 'it was good' with 'those things' to refer to the created animals, and omitted 'that' at the start of the patient clause per Rule 0.7."
+    ],
+    "phase_1": "And God created the great animals [that live in the sea], every living animal [that moves-A] [that teems-A in the water] according-to their(animals') kinds, and every bird [that has wings] according-to its(bird's) kind. And God saw [those things were good]."
+   },
+   "changes": [
+    {
+     "now": "make/created",
+     "reason": "checker:built-in:4, level 2/3 word used bare (P1 Checklist 0.2/0.17) — /simplification_hints confirms 'create' is level 2, paired with the level-0/1 word 'make' ('make/create'). The level-0 word goes first in the pairing, and the complex side alone carries the inflection ('make/created'), confirmed against the API.",
+     "was": "created (x3)"
+    },
+    {
+     "now": "all of the fish / all of the animals / all of the birds / all of these animals",
+     "reason": "checker:37, \"Use 'all of' rather than 'all' for non-generic Nouns\" (P1 Checklist 0.17) — each noun here is determined ('the fish', 'these animals'), not generic, so the rule applies at every occurrence; this is the single most mechanical fix in the corpus per the review skill.",
+     "was": "all the fish / all the animals / all the birds / all these animals (4 occurrences)"
+    }
+   ],
+   "note": "Re-checked the corrected encoding directly against /check: status: ok, zero messages. No residual warnings to flag.",
+   "original_errors": 7,
+   "original_warnings": 0,
+   "ref": "Genesis 1:21",
+   "suggested": "Thus God make/created the big animals [that live in the ocean].  God make/created all of the fish and all of the animals [that live in the ocean].  And God also make/created all of the birds.  God saw all of these animals. And these animals were good.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Our ancestors ate the manna in the desert. This is just like that a person wrote in the Scripture, \"God gave bread which came from heaven to those ancestors so that those ancestors would eat that bread.\"",
+    "check_status": "error",
+    "collapsed_count": 43,
+    "messages": [
+     {
+      "label": "error",
+      "message": "This use of 'be' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "is"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'just-like' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "just-like"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'in' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "in"
+     },
+     {
+      "label": "warning",
+      "message": "'Scripture' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Scripture"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Scripture"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Scripture"
+     }
+    ],
+    "notes": [
+     "Replaced 'ancestors' with the approved pairing 'fathers/ancestors'.",
+     "Replaced 'scriptures' with 'Scripture' as suggested by the ontology.",
+     "Replaced 'writer' with 'person' to avoid unrecognized word error.",
+     "Replaced third-person pronouns 'He' and 'them' with 'God' and 'those fathers/ancestors' respectively.",
+     "Corrected 'This happened' to 'This is just-like' to avoid incorrect usage of happen-A."
+    ],
+    "phase_1": "Our(Jews') fathers/ancestors ate the manna in the desert. This is just-like [a person wrote in the Scripture, [\"God gave bread [which came from heaven] to those fathers/ancestors [so-that those fathers/ancestors would eat-A that bread].\"]]"
+   },
+   "changes": [
+    {
+     "now": "_implicit, [\"God gave...",
+     "reason": "checker:22, 'Expect a , before a quote_begin clause' — a quote-opening clause needs a comma immediately before its bracket, not a bare period.",
+     "was": "_implicit .  [\"God gave..."
+    },
+    {
+     "now": "God gave bread [that come-down from heaven] to people",
+     "reason": "checker:built-in:1, 'give' case frame — 'give' requires its patient to immediately follow the verb, with the destination expressed as 'to X' rather than a bare indirect object before the patient. Reordering to 'give <patient> to <destination>' clears both the 'does not match any sense' error and the 'patient must immediately follow' error on the same verb.",
+     "was": "God gave people bread [that come-down from heaven]"
+    }
+   ],
+   "note": "Re-checked the corrected encoding directly against /check: status: ok, zero messages.",
+   "original_errors": 4,
+   "original_warnings": 0,
+   "ref": "John 6:31",
+   "suggested": "Our(people's) parents/ancestors ate manna in the desert/wilderness. The following words were written by a person _implicitActiveAgent in God's book _implicit, [\"God gave bread [that come-down from heaven] to people [so that those people could eat that bread _implicit].\"]\" (footnote) You(people) (imp) see Psalms 78:24.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-08T02:02",
+ "systemic_note": "'Ark-of-the-Covenant' recurs across the corpus (this run's 1 Samuel 4:3 fix, plus prior calibration runs on 1 Samuel 4:4-11, 6:18, 2 Samuel 6:6, 15:24, 15:29) as an ontology-unrecognized compound term. On its own it only throws a warning, but whenever its clause also needs its governing verb's case frame checked (a jussive, an unusual word order, anything beyond a bare declarative with a common verb), the unrecognized term poisons that check and turns an otherwise-clean verse into a false verb error. 2026-12-15 refresh: the ontology already has the entry, spelled in lowercase as 'ark-of-the-covenant' (first noticed in the 2026-10-06 new-verses batch, 2 Chronicles 1:4). Writing it in lowercase clears the false verb error, so the fix for these corpus rows is a spelling change, not an ontology addition."
+}

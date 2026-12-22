@@ -1,0 +1,738 @@
+{
+ "by_book": {
+  "1 Corinthians": {
+   "error": 0,
+   "n": 1,
+   "ok": 0,
+   "warning": 1
+  },
+  "1 John": {
+   "error": 2,
+   "n": 3,
+   "ok": 1,
+   "warning": 0
+  },
+  "1 Kings": {
+   "error": 5,
+   "n": 5,
+   "ok": 0,
+   "warning": 0
+  },
+  "1 Samuel": {
+   "error": 5,
+   "n": 8,
+   "ok": 3,
+   "warning": 0
+  },
+  "1 Thessalonians": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "1 Timothy": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "2 Corinthians": {
+   "error": 2,
+   "n": 4,
+   "ok": 1,
+   "warning": 1
+  },
+  "2 John": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "2 Kings": {
+   "error": 9,
+   "n": 12,
+   "ok": 3,
+   "warning": 0
+  },
+  "2 Samuel": {
+   "error": 6,
+   "n": 8,
+   "ok": 1,
+   "warning": 1
+  },
+  "2 Timothy": {
+   "error": 1,
+   "n": 3,
+   "ok": 1,
+   "warning": 1
+  },
+  "Acts": {
+   "error": 4,
+   "n": 12,
+   "ok": 7,
+   "warning": 1
+  },
+  "Colossians": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Daniel": {
+   "error": 0,
+   "n": 2,
+   "ok": 1,
+   "warning": 1
+  },
+  "Deuteronomy": {
+   "error": 2,
+   "n": 5,
+   "ok": 3,
+   "warning": 0
+  },
+  "Ephesians": {
+   "error": 0,
+   "n": 2,
+   "ok": 0,
+   "warning": 2
+  },
+  "Esther": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "Exodus": {
+   "error": 2,
+   "n": 5,
+   "ok": 1,
+   "warning": 2
+  },
+  "Ezra": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Galatians": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Genesis": {
+   "error": 16,
+   "n": 20,
+   "ok": 3,
+   "warning": 1
+  },
+  "Habakkuk": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Hebrews": {
+   "error": 0,
+   "n": 4,
+   "ok": 2,
+   "warning": 2
+  },
+  "Isaiah": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "James": {
+   "error": 0,
+   "n": 2,
+   "ok": 1,
+   "warning": 1
+  },
+  "Joel": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "John": {
+   "error": 2,
+   "n": 11,
+   "ok": 7,
+   "warning": 2
+  },
+  "Joshua": {
+   "error": 1,
+   "n": 9,
+   "ok": 4,
+   "warning": 4
+  },
+  "Judges": {
+   "error": 5,
+   "n": 7,
+   "ok": 1,
+   "warning": 1
+  },
+  "Luke": {
+   "error": 4,
+   "n": 8,
+   "ok": 2,
+   "warning": 2
+  },
+  "Mark": {
+   "error": 3,
+   "n": 7,
+   "ok": 3,
+   "warning": 1
+  },
+  "Matthew": {
+   "error": 7,
+   "n": 13,
+   "ok": 4,
+   "warning": 2
+  },
+  "Nahum": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "Nehemiah": {
+   "error": 1,
+   "n": 3,
+   "ok": 2,
+   "warning": 0
+  },
+  "Numbers": {
+   "error": 2,
+   "n": 9,
+   "ok": 1,
+   "warning": 6
+  },
+  "Philippians": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "Proverbs": {
+   "error": 2,
+   "n": 4,
+   "ok": 2,
+   "warning": 0
+  },
+  "Psalms": {
+   "error": 0,
+   "n": 4,
+   "ok": 4,
+   "warning": 0
+  },
+  "Revelation": {
+   "error": 3,
+   "n": 9,
+   "ok": 4,
+   "warning": 2
+  },
+  "Romans": {
+   "error": 1,
+   "n": 4,
+   "ok": 1,
+   "warning": 2
+  }
+ },
+ "clean": 69,
+ "coverage": {
+  "chunk": "chunk_25",
+  "chunk_checked_this_round": 400,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 10457,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-12-16T07:23",
+ "n": 200,
+ "seed": 20261216,
+ "status_counts": {
+  "error": 94,
+  "ok": 69,
+  "warning": 37
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 118
+   },
+   "count": 118,
+   "rule": "checker:built-in:8"
+  },
+  {
+   "by_label": {
+    "error": 81,
+    "warning": 24
+   },
+   "count": 105,
+   "rule": "checker:built-in:1"
+  },
+  {
+   "by_label": {
+    "error": 2,
+    "warning": 103
+   },
+   "count": 105,
+   "rule": "checker:built-in:7"
+  },
+  {
+   "by_label": {
+    "error": 74,
+    "warning": 0
+   },
+   "count": 74,
+   "rule": "checker:built-in:4"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 17
+   },
+   "count": 17,
+   "rule": "checker:17"
+  },
+  {
+   "by_label": {
+    "error": 13,
+    "warning": 0
+   },
+   "count": 13,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 4
+   },
+   "count": 12,
+   "rule": "checker:built-in:2"
+  },
+  {
+   "by_label": {
+    "error": 10,
+    "warning": 0
+   },
+   "count": 10,
+   "rule": "checker:37"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 0
+   },
+   "count": 8,
+   "rule": "checker:built-in:5"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 6
+   },
+   "count": 6,
+   "rule": "checker:50"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 5
+   },
+   "count": 5,
+   "rule": "checker:built-in:6"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 4
+   },
+   "count": 4,
+   "rule": "checker:built-in:9"
+  }
+ ],
+ "total_errors": 219,
+ "total_warnings": 289,
+ "transport_errors": 0,
+ "verses_with_errors": 94,
+ "verses_with_warnings": 87,
+ "worst": [
+  {
+   "bt": "God allowed only one priest to enter the holy room that was in the temple. When a priest was in that holy room, the priest burned incense on the altar. The priests used lots in order to choose the priest that will burn incense on the altar. The lots chose Zechariah. So Zechariah went into the holy room.",
+   "enc": "God allowed [only one priest to enter the holy room [that was in the temple]]. [When a priest was in that holy room] the priest burned incense on the altar. The priests used lots [in order to choose the priest [that will burn incense on the altar]]. The lots chose Zechariah. So Zechariah went into the holy room.",
+   "errors": 9,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "only"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "holy"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. temple-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": 1,
+     "token": "temple"
+    }
+   ],
+   "ref": "Luke 1:9",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "During those days <<that Jotham reigned at>> the LORD began to send Rezin, who was the king of Aram, and Pekah that who was the son of Remaliah so that Rezin, who was the king of Aram, and Pekah that who was the son of Remaliah would attack Judah.",
+   "enc": "During those days [that (implicit-situational) Jotham ruled/reigned at] Yahweh began to send Rezin [who was the king of Aram] and Pekah [who was the son of Remaliah] [so that Rezin [who was the king of Aram] and Pekah [who was the son of Remaliah] would attack Judah].",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'send' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "send"
+    },
+    {
+     "label": "error",
+     "message": "'send' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "send"
+    },
+    {
+     "label": "warning",
+     "message": "'Pekah' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Pekah"
+    }
+   ],
+   "ref": "2 Kings 15:37",
+   "status": "error",
+   "warnings": 12
+  },
+  {
+   "bt": "(paragraph) (rhetorical) You, snakes, group of poisonous snakes, how will you avoid God deciding to punish you? (statement) You, snakes, group of poisonous snakes, you will not be able to avoid God deciding to punish you.",
+   "enc": "_paragraph (rhetorical) You(scribes), snakes, group of poisonous snakes, how will you(scribes) avoid [God deciding to punish you(scribes)]? (statement) You(scribes), snakes, group of poisonous snakes, you(scribes) will not be able [to avoid [God deciding to punish you(scribes)]].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The Noun 'scribes' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    },
+    {
+     "label": "warning",
+     "message": "'scribes' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    }
+   ],
+   "ref": "Matthew 23:33",
+   "status": "error",
+   "warnings": 17
+  },
+  {
+   "bt": "I wrote those things so that when I will come <<later>>, I would not be very sad because of the people who should have caused me to be very joyful. (complex) For I was confident that you will have the same joy that I have about all of you. (simple) For I was confident that you will be joyful just like I am joyful about all of you.",
+   "enc": "I(Paul) wrote those things [so that [when I(Paul) will come later _implicit], I(Paul) would not be very sad because-B of the people [who should have caused [me(Paul) to be very happy/joyful]]]. (complex) For I(Paul) was confident [you(people) will have the same joy [that I(Paul) have]] about all of you(people). (simple) For I(Paul) was confident [you(people) will be happy/joyful [just-like I(Paul) am happy/joyful]] about all of you(people).",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "later"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "For"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'confident' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "confident"
+    }
+   ],
+   "ref": "2 Corinthians 2:3",
+   "status": "error",
+   "warnings": 5
+  },
+  {
+   "bt": "(literal) And if a person erases words from this scroll's prophecy, God will take away a person's portion from the tree of life and the holy city. (dynamic) And if a person erases words from this book's prophecy, God will take away a person's right to eat from the tree that gives life and a person's right to dwell in the holy city. That tree and that city are written about <<by me>> in this book.",
+   "enc": "(literal) And [if a person take-away/erases words from this book's/scroll's message/prophecy] God will take-away a person's part/portion from the tree of life and the special/holy city. (dynamic) And [if a person take-away/erases words from this book's message/prophecy] God will take-away a person's right [to eat from the tree [that gives life]] and a person's right [to live/dwell in the special/holy city]. That tree and that city are written about by me(John) _implicitActiveAgent in this book.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'take-away' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "take-away"
+    },
+    {
+     "label": "error",
+     "message": "'take-away' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "take-away"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "right"
+    }
+   ],
+   "ref": "Revelation 22:19",
+   "status": "error",
+   "warnings": 2
+  },
+  {
+   "bt": "On one day Laban said to me, \"After the animals birth the animals' babies, I will give all the babies of the animals that have black marks to you \". After Laban said those words, the animals birthed babies that had black marks. But then Laban said, \"After the animals birth the animals' babies, I will give all the babies of the animals that have stripe to you \". Then all the animals birthed babies that had stripe.",
+   "enc": "On one day Laban said to me(Jacob), [\"[After the animals birth the animals' babies] I(Laban) will give all the babies of the animals [that have black marks] to you(Jacob)\"]. [After Laban said those words] the animals birthed babies [that had black marks]. But then Laban said, [\"[After the animals birth the animals' babies] I(Laban) will give all the babies of the animals [that have stripe] to you(Jacob)”]. Then all the animals birthed babies [that had stripe].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Cannot use two conjunctions. Pick the one that is most meaningful.",
+     "rule_id": "checker:44 - Cannot have two conjunctions to begin a sentence",
+     "severity": 0,
+     "token": "then"
+    },
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    }
+   ],
+   "ref": "Genesis 31:8",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Rizpah, who was Aiah's daughter, put sackcloth on a rock. Rizpah protected those bodies from the time when people started harvesting barley until the time when the weather was rain. During the days Rizpah did not allow the birds to touch the bodies of Rizpah's sons. And during the nights Rizpah did not allow the wild animals to touch those bodies.",
+   "enc": "Rizpah [who was Aiah's daughter] put sackcloth on a rock.  Rizpah protected those bodies from the time [when people started harvesting barley] until the time [when the weather was rain].  During the days Rizpah did not allow [the birds to touch the bodies of Rizpah's sons]. And during the nights Rizpah did not allow [the wild animals to touch those bodies].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "sackcloth"
+    },
+    {
+     "label": "error",
+     "message": "The Noun 'rock' is not in the Ontology. Hover over the word for hints from the How-To document.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 0,
+     "token": "rock"
+    },
+    {
+     "label": "error",
+     "message": "Cannot use 'when' as a relativizer. Use 'the time [that...]' instead. See P1 Checklist 0.8.",
+     "rule_id": "checker:35 - Don't allow 'when' as a relativizer",
+     "severity": 0,
+     "token": "when"
+    }
+   ],
+   "ref": "2 Samuel 21:10",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Jesus also told many demons to come out from people. The demons often shouted to Jesus, \"You are God's Son!\" But Jesus ordered the demons to stop talking because the demons knew that that Jesus was the Messiah.",
+   "enc": "Jesus also told [many demons to come out from people]. The demons often shouted to Jesus, [\"You(Jesus) are God's Son!\"] But Jesus ordered [the demons to stop talking] [because the demons knew [that Jesus was the Messiah]].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "demons"
+    },
+    {
+     "label": "error",
+     "message": "'out' must be hyphenated with the Verb (i.e. come-out). DO NOT inflect the Verb (e.g. NOT cried-out).",
+     "rule_id": "checker:29 - Check for unhyphenated Verbs with 'out'",
+     "severity": 0,
+     "token": "out"
+    },
+    {
+     "label": "warning",
+     "message": "'out' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "out"
+    }
+   ],
+   "ref": "Luke 4:41",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "(yesrhetorical) Do you think that I am not able to ask my Father to immediately send to me very many angels? (statement) You should know that I am able to ask my Father to immediately send to me very many angels.",
+   "enc": "(yesrhetorical) Do you(followers) think [I(Jesus) am not able [to ask [my(Jesus's) Father to immediately send to me(Jesus) very many angels]]]? (statement) You(followers) should know [I(Jesus) am able [to ask [my(Jesus's) Father to immediately send to me(Jesus) very many angels]]].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "This use of 'send' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 1,
+     "token": "send"
+    },
+    {
+     "label": "warning",
+     "message": "'send' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 1,
+     "token": "send"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "angels"
+    }
+   ],
+   "ref": "Matthew 26:53",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "After Lot left Abram, the LORD said to Abram, \"Look at all the places that are around you. Look at the northern regions and at the southern regions and at the eastern regions and at the western regions.",
+   "enc": "[After Lot left Abram] Yahweh said to Abram, [\"You(Abram) (imp) look at all the places [that are around you(Abram)]].  You(Abram) (imp) look at the northern regions and at the southern regions and at the eastern regions and at the western regions.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Use 'all of', unless the modified Noun is generic. See P1 Checklist 0.17.",
+     "rule_id": "checker:37 - Use 'all of' rather than 'all' for non-generic Nouns",
+     "severity": 0,
+     "token": "of"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "regions"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "regions"
+    }
+   ],
+   "ref": "Genesis 13:14",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "Soldiers are using whips in order to make that the soldiers' horses run faster. Chariots are coming to the city. Horses are running quickly. Horses are pulling the chariots to Nineveh.",
+   "enc": "Soldiers are using whips [in order to make [the soldiers' horses run faster]]. Chariots are coming to the city. Horses are running quickly. Horses are pulling the chariots to Nineveh.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'run' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "run"
+    },
+    {
+     "label": "error",
+     "message": "'run' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "run"
+    },
+    {
+     "label": "error",
+     "message": "'run' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "faster"
+    }
+   ],
+   "ref": "Nahum 3:2",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "The things[ that Jeroboam did were sinful. And the things[ that Jeroboam did caused Israel to do things[ that the LORD hates. Some people went to Bethel in order to worship the statue[ that was in that place. Other people even went far to Dan in order to worship the statue[ that was in that place.",
+   "enc": "The things[that Jeroboam did] were sinful. And the things[that Jeroboam did] caused [Israel to do things[that Yahweh hates]]. Some people went to Bethel [in-order-to worship the statue[that was in that place]]. Other people even went far to Dan [in-order-to worship the statue[that was in that place]].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "things["
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "things["
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "things["
+    }
+   ],
+   "ref": "1 Kings 12:30",
+   "status": "error",
+   "warnings": 0
+  }
+ ]
+}

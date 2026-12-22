@@ -1,0 +1,55 @@
+{
+ "corrections": [
+  {
+   "changes": [
+    {
+     "now": "will give the things [that you(Hannah) asked God for] to you(Hannah)",
+     "reason": "checker:built-in:1 (Check Verb argument structure/case frame) — 'give' requires its patient to immediately follow the verb, with the destination expressed as a trailing 'to X'. Moving the patient (the relative-clause NP) ahead of 'to you(Hannah)' satisfies the case frame; all three 'give'/'GAP_REL' messages were the same underlying word-order fault, not three independent problems.",
+     "was": "will give to you(Hannah) the things [that you(Hannah) asked God for]"
+    }
+   ],
+   "note": "All 3 original errors were one root cause (patient-after-verb word order for 'give'), confirmed cascade — fixing the order cleared all three in an isolated re-check. Could not re-check the full multi-sentence verse as a single request (its query string exceeds the ~260-290 character limit this run's transport path could carry — see the run report); verified instead by re-checking the exact changed clause in isolation, which the phase1-encoding-review workflow treats as the standard cascade-isolation technique.",
+   "original_errors": 3,
+   "ref": "1 Samuel 1:17",
+   "suggested": "Then Eli said, [\"I(Eli) hope [that you(Hannah) have peace]]. And I(Eli) hope [that the God of Israel will give the things [that you(Hannah) asked God for] to you(Hannah)]].\"",
+   "suggested_status": "ok"
+  },
+  {
+   "changes": [
+    {
+     "now": "all of the good-B things [that you(people) do]",
+     "reason": "checker:35 (P1 Checklist 0.17) — 'all' must be 'all of' before a determined/non-generic noun; 'good-B things' here is restricted by a relative clause so it is not generic. Occurs twice (the literal and dynamic alternates) — one fix pattern, two sites.",
+     "was": "all the good-B things [that you(people) do]"
+    },
+    {
+     "now": "more _adv and more _adv",
+     "reason": "checker:built-in:8 (ambiguous part of speech) — the editor can't resolve 'more' as Adverb vs. Adjective on its own; adding the '_adv' tag (a separate token, space before the underscore) resolves it, per the standard part-of-speech-tag fix.",
+     "was": "more and more"
+    }
+   ],
+   "note": "Both fixes verified independently and clear their respective messages with nothing left over — re-checked status is 'ok' with zero messages on each isolated span. The full verse (430 chars of encoding) is too long to re-check as one request over this run's transport path, so verification is per-change-span rather than whole-verse; no other messages were reported against this verse in the original check.",
+   "original_errors": 2,
+   "original_warnings": 2,
+   "ref": "Colossians 1:10",
+   "suggested": "We(Paul) pray that thing [so that you(people) would live [so that you(people) would honor the Lord] [and so that you(people) would please the Lord-B completely]]. (literal) Then all of the good-B things [that you(people) do] will produce fruit. (dynamic) Then good things will happen because of all of the good-B things [that you(people) do] [just like a good tree produces much good fruit]. And you(people) will know God more _adv and more _adv.",
+   "suggested_status": "ok"
+  },
+  {
+   "changes": [
+    {
+     "now": "Then David gave",
+     "reason": "checker:42 (cannot have two conjunctions to begin a sentence) plus checker:built-in:0 (capitalize the first word of a sentence) — 'and' and 'then' were stacked at the sentence start; dropping the redundant 'and' and capitalizing 'Then' (the more meaningful of the two, carrying the temporal sequence) satisfies both rules at once.",
+     "was": "and then David gave"
+    }
+   ],
+   "note": "Fixes the 2 errors (confirmed cleared by isolated re-check of the corrected sentence). Two checker:built-in:6 warnings on 'temple' (ambiguous complexity — multiple senses) remain unaddressed this run; per the phase1-encoding-review skill these are normally fixable with a sense tag (e.g. 'temple-A'), but confirming the correct sense wasn't attempted this run, so suggested_status is 'warning' rather than 'ok'.",
+   "original_errors": 2,
+   "original_warnings": 2,
+   "ref": "Luke 6:4",
+   "suggested": "So David went into the temple. And David took the special bread [that only priests eat]. The law [that Moses wrote] said [that only priests may eat the bread [that is in the temple]]. But David ate some of that bread. Then David gave that bread to David's men also. So David and David's men broke the law [that Moses wrote].\"",
+   "suggested_status": "warning"
+  }
+ ],
+ "date": "2026-09-11T14:55",
+ "systemic_note": "The dominant blocker this run was not an encoding-quality pattern but a transport one: only 37 of 200 sampled verses could be reliably rule-checked (163 transport errors) because the sandboxed environment's direct network path to editor.tabitha.bible is blocked by organization egress policy, and the WebFetch fallback that can reach the host only carries requests whose encoded query string stays under roughly 250-290 characters — most real Phase-1 verse encodings (which routinely run 100-600+ characters once relative-clause brackets are involved) exceed that, and are either rejected outright (HTTP 403) or come back as a truncated, misleadingly 'clean' empty stub. This is a systemic constraint on the calibration pipeline itself, not a fixable pattern in the encodings — flagging for Yu Hui's attention rather than as a niv-to-phase1/phase1-encoding-review skill note, since it isn't about encoding rules."
+}

@@ -1,0 +1,744 @@
+{
+ "by_book": {
+  "1 Corinthians": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "1 John": {
+   "error": 0,
+   "n": 3,
+   "ok": 2,
+   "warning": 1
+  },
+  "1 Kings": {
+   "error": 4,
+   "n": 9,
+   "ok": 4,
+   "warning": 1
+  },
+  "1 Samuel": {
+   "error": 8,
+   "n": 13,
+   "ok": 2,
+   "warning": 3
+  },
+  "1 Thessalonians": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "1 Timothy": {
+   "error": 0,
+   "n": 2,
+   "ok": 0,
+   "warning": 2
+  },
+  "2 Corinthians": {
+   "error": 2,
+   "n": 4,
+   "ok": 1,
+   "warning": 1
+  },
+  "2 Kings": {
+   "error": 5,
+   "n": 9,
+   "ok": 4,
+   "warning": 0
+  },
+  "2 Samuel": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "2 Thessalonians": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "3 John": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Acts": {
+   "error": 6,
+   "n": 12,
+   "ok": 3,
+   "warning": 3
+  },
+  "Colossians": {
+   "error": 0,
+   "n": 2,
+   "ok": 0,
+   "warning": 2
+  },
+  "Daniel": {
+   "error": 1,
+   "n": 3,
+   "ok": 1,
+   "warning": 1
+  },
+  "Deuteronomy": {
+   "error": 1,
+   "n": 2,
+   "ok": 0,
+   "warning": 1
+  },
+  "Ecclesiastes": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Ephesians": {
+   "error": 0,
+   "n": 2,
+   "ok": 1,
+   "warning": 1
+  },
+  "Esther": {
+   "error": 2,
+   "n": 2,
+   "ok": 0,
+   "warning": 0
+  },
+  "Exodus": {
+   "error": 2,
+   "n": 5,
+   "ok": 2,
+   "warning": 1
+  },
+  "Ezra": {
+   "error": 3,
+   "n": 4,
+   "ok": 0,
+   "warning": 1
+  },
+  "Galatians": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Genesis": {
+   "error": 7,
+   "n": 13,
+   "ok": 3,
+   "warning": 3
+  },
+  "Haggai": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Hebrews": {
+   "error": 0,
+   "n": 2,
+   "ok": 2,
+   "warning": 0
+  },
+  "Isaiah": {
+   "error": 1,
+   "n": 5,
+   "ok": 1,
+   "warning": 3
+  },
+  "John": {
+   "error": 3,
+   "n": 11,
+   "ok": 6,
+   "warning": 2
+  },
+  "Joshua": {
+   "error": 2,
+   "n": 3,
+   "ok": 0,
+   "warning": 1
+  },
+  "Jude": {
+   "error": 0,
+   "n": 1,
+   "ok": 1,
+   "warning": 0
+  },
+  "Judges": {
+   "error": 2,
+   "n": 7,
+   "ok": 4,
+   "warning": 1
+  },
+  "Luke": {
+   "error": 10,
+   "n": 10,
+   "ok": 0,
+   "warning": 0
+  },
+  "Malachi": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Mark": {
+   "error": 6,
+   "n": 13,
+   "ok": 2,
+   "warning": 5
+  },
+  "Matthew": {
+   "error": 5,
+   "n": 12,
+   "ok": 7,
+   "warning": 0
+  },
+  "Nehemiah": {
+   "error": 1,
+   "n": 4,
+   "ok": 3,
+   "warning": 0
+  },
+  "Numbers": {
+   "error": 0,
+   "n": 6,
+   "ok": 2,
+   "warning": 4
+  },
+  "Philippians": {
+   "error": 1,
+   "n": 1,
+   "ok": 0,
+   "warning": 0
+  },
+  "Proverbs": {
+   "error": 3,
+   "n": 11,
+   "ok": 7,
+   "warning": 1
+  },
+  "Psalms": {
+   "error": 2,
+   "n": 6,
+   "ok": 3,
+   "warning": 1
+  },
+  "Revelation": {
+   "error": 1,
+   "n": 2,
+   "ok": 1,
+   "warning": 0
+  },
+  "Romans": {
+   "error": 0,
+   "n": 6,
+   "ok": 3,
+   "warning": 3
+  },
+  "Ruth": {
+   "error": 4,
+   "n": 5,
+   "ok": 1,
+   "warning": 0
+  }
+ },
+ "clean": 71,
+ "coverage": {
+  "chunk": "chunk_28",
+  "chunk_checked_this_round": 400,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 11057,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-12-19T02:07",
+ "n": 200,
+ "seed": 20261219,
+ "status_counts": {
+  "error": 86,
+  "ok": 71,
+  "warning": 43
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 125
+   },
+   "count": 125,
+   "rule": "checker:built-in:7"
+  },
+  {
+   "by_label": {
+    "error": 87,
+    "warning": 32
+   },
+   "count": 119,
+   "rule": "checker:built-in:1"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 96
+   },
+   "count": 96,
+   "rule": "checker:built-in:8"
+  },
+  {
+   "by_label": {
+    "error": 57,
+    "warning": 0
+   },
+   "count": 57,
+   "rule": "checker:built-in:4"
+  },
+  {
+   "by_label": {
+    "error": 12,
+    "warning": 10
+   },
+   "count": 22,
+   "rule": "checker:built-in:2"
+  },
+  {
+   "by_label": {
+    "error": 22,
+    "warning": 0
+   },
+   "count": 22,
+   "rule": "checker:built-in:5"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 14
+   },
+   "count": 14,
+   "rule": "checker:17"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 13
+   },
+   "count": 13,
+   "rule": "checker:built-in:6"
+  },
+  {
+   "by_label": {
+    "error": 12,
+    "warning": 0
+   },
+   "count": 12,
+   "rule": "checker:built-in:0"
+  },
+  {
+   "by_label": {
+    "error": 8,
+    "warning": 0
+   },
+   "count": 8,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 5,
+    "warning": 0
+   },
+   "count": 5,
+   "rule": "checker:37"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 5
+   },
+   "count": 5,
+   "rule": "checker:33"
+  }
+ ],
+ "total_errors": 232,
+ "total_warnings": 308,
+ "transport_errors": 0,
+ "verses_with_errors": 86,
+ "verses_with_warnings": 93,
+ "worst": [
+  {
+   "bt": "After Jesus came to the Mount of Olives that which was near the village named Bethphage and near the village named Bethany, Jesus told two disciples to go to the next place that Jesus was going to.",
+   "enc": "[After Jesus came to the Mount of Olives [which was near the village named Bethphage and near the village named Bethany]] Jesus told two disciples [to go to the next place [that Jesus was going to]].",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'come' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "came"
+    },
+    {
+     "label": "error",
+     "message": "'come' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "came"
+    },
+    {
+     "label": "warning",
+     "message": "'Mount' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Mount"
+    }
+   ],
+   "ref": "Luke 19:29",
+   "status": "error",
+   "warnings": 7
+  },
+  {
+   "bt": "Amaziah was 25 years old that when Amaziah became the king. And Amaziah reigned for 29 years in Jerusalem. Amaziah's mother's name was Jehoaddan. Jehoaddan was from Jerusalem.",
+   "enc": "Amaziah was 25 years old [when Amaziah became the king]. And Amaziah ruled/reigned for 29 years in Jerusalem. Amaziah's mother's name was Jehoaddan. Jehoaddan was from Jerusalem.",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Amaziah' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Amaziah"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Amaziah"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Amaziah"
+    }
+   ],
+   "ref": "2 Kings 14:2",
+   "status": "error",
+   "warnings": 19
+  },
+  {
+   "bt": "(paragraph) People who teach the religious laws and Pharisees, people who pretend to be righteous, you will much suffer! You build stone structures that where people put dead bodies for the prophets. And you put things on the graves of righteous people that cause those graves to look beautiful.",
+   "enc": "_paragraph People [who teach the religious laws] and Pharisees, people [who pretend [to be good/righteous]], you(scribes) will much suffer! You(scribes) build stone _madeOf structures [where people put dead bodies] for the prophets. And you(scribes) put things-A on the graves of good/righteous people [that cause [those graves to look beautiful]].",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'scribes' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "scribes"
+    }
+   ],
+   "ref": "Matthew 23:29",
+   "status": "error",
+   "warnings": 11
+  },
+  {
+   "bt": "So Hanun captured David's officials. Then Hanun cut off half of each official's beard. Hanun (implicit-info) wanted to embarrass those men. And Hanun cut off those officials' clothes so that people could see those officials' legs. Then Hanun told[ those officials to leave that city.",
+   "enc": "So Hanun captured David’s officials. Then Hanun cut off half of each official's beard. Hanun (implicit-info) wanted [to embarrass those men]. And Hanun cut off those officials' clothes [so that people could see those officials’ legs]. Then Hanun told[those officials to leave that city].",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "captured"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of cut-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "cut"
+    },
+    {
+     "label": "error",
+     "message": "'off' must be hyphenated with the Verb (i.e. cut-off). DO NOT inflect the Verb (e.g. NOT took-off).",
+     "rule_id": "checker:27 - Check for unhyphenated Verbs with 'off'",
+     "severity": 0,
+     "token": "off"
+    }
+   ],
+   "ref": "2 Samuel 10:4",
+   "status": "error",
+   "warnings": 6
+  },
+  {
+   "bt": "The other Jews, that lived in Xerxes' kingdom, met in order to protect themselves on March 7. Those Jews killed 75000 people. But the Jews did not take away the things that those people owned.",
+   "enc": "The other Jews [that lived in Xerxes' kingdom] met [in order to protect themselves(Jews)] on March 7. Those Jews killed 75000 people. But the Jews did not take away the things [that those people owned].",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "kingdom"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. kingdom-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": 1,
+     "token": "kingdom"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'meet' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "met"
+    }
+   ],
+   "ref": "Esther 9:16",
+   "status": "error",
+   "warnings": 4
+  },
+  {
+   "bt": "Those enemies came to Zerubbabel and the leaders of the families. The enemies said, \"Let us help you build this building/temple_implicit. (literal) For we are seeking for your God just like you sought for your God. (dynamic) For we worship your God just like you worship your God. And we gave sacrifices to your God since Esarhaddon, who brought us here, was the king of Assyria.\"",
+   "enc": "Those enemies came to Zerubbabel and the leaders of the families. The enemies said, [\"You(leaders) (imp) let [us(enemies) help [you(leaders) build this building/temple_implicit]]]. (literal) For we(enemies) are searching/seeking for your(leaders) God [just-like you(leaders) searched/sought for your(leaders) God]. (dynamic) For we(enemies) worship your(leaders) God [just-like you(leaders) worship your(leaders) God]. And we(enemies) gave offerings/sacrifices to your(leaders) God [since Esarhaddon [who brought us(enemies) here,] was the king of Assyria].\"",
+   "errors": 7,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "The adposition should be repeated before 'leaders' to coordinate with the preceding noun.",
+     "rule_id": "checker:17 - Repeat the adposition before a coordinated noun",
+     "severity": 1,
+     "token": "leaders"
+    },
+    {
+     "label": "error",
+     "message": "Notes notation should have a space before the underscore, e.g., ⎕_implicit.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "building/temple_implicit"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "For"
+    }
+   ],
+   "ref": "Ezra 4:2",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "Some of those seeds fell on ground that that had many stones and that that did not have much soil. The plants grew quickly because the soil was not deep.",
+   "enc": "Some of those seeds fell on ground [that had many stones] [and that did not have much soil]. The plants grew-E quickly [because the soil was not deep].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'fall' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "fell"
+    },
+    {
+     "label": "error",
+     "message": "'fall' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "fell"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'on' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+     "severity": 0,
+     "token": "on"
+    }
+   ],
+   "ref": "Matthew 13:5",
+   "status": "error",
+   "warnings": 1
+  },
+  {
+   "bt": "Therefore I will give you the thing that you asked me. I will give you a wise mind. No person who lived before you lived will be like you. And no person who lives after you live will be like you.",
+   "enc": "Therefore I(Yahweh) will give you(Solomon) the thing [that you(Solomon) asked me(Yahweh)]. I(Yahweh) will give you(Solomon) a wise mind. No person [who lived [before you(Solomon) lived]] will be like you(Solomon). And no person [who lives [after you(Solomon) live]] will be like you(Solomon).",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "give"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "thing"
+    }
+   ],
+   "ref": "1 Kings 3:12",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "(paragraph) Those chief priests, those scribes, and those old leaders talked about this question to each-other. And those chief priests, those scribes, and those old leaders said, \"we might say that <that John's authority came> from heaven. Then Jesus will ask us, \"Why did you not believe John?\" <<So we should not say that that John's authority came from heaven.>>",
+   "enc": "(paragraph) Those chief priests, those people/scribes, and those old leaders talked about this question to each-other(priests). And those chief priests, those people/scribes, and those old leaders said, [\"we(priests) might say [that John's authority _implicitNecessary came _implicitNecessary from heaven]]. Then Jesus will ask-D us(priests), [\"Why did you(priests) not believe John?\"] (implicit-situational) So we(priests) should not say [that John's authority came from heaven].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 2 or 3",
+     "rule_id": "checker:built-in:5 - Check word complexity level of complex pairings",
+     "severity": 0,
+     "token": "scribes"
+    },
+    {
+     "label": "warning",
+     "message": "'scribes' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    }
+   ],
+   "ref": "Mark 11:31",
+   "status": "error",
+   "warnings": 4
+  },
+  {
+   "bt": "Then Samuel chose a young lamb. And Samuel sacrificed that lamb to the LORD. And Samuel cried out to the LORD for the Israelites. And the LORD heard Samuel.",
+   "enc": "Then Samuel chose a young lamb. And Samuel gave/sacrificed that lamb to Yahweh. And Samuel cried out to Yahweh for the Israelites. And Yahweh heard Samuel.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "lamb"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "lamb"
+    },
+    {
+     "label": "error",
+     "message": "Incorrect usage of cry-A. Check other errors and warnings for more information, and consult the Ontology.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "cried"
+    }
+   ],
+   "ref": "1 Samuel 7:9",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "Then the leader of the LORD's army said to Joshua, \"(imp) You take off your sandals. The place that you are standing on is holy.\" So Joshua took off Joshua's sandals.",
+   "enc": "Then the leader of Yahweh's army said to Joshua, [\"(imp) You(Joshua) take-off your(Joshua's) sandals]. The place [that you(Joshua) are standing on] is holy.\" So Joshua took off Joshua's sandals.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "sandals"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "holy"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'take' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "took"
+    }
+   ],
+   "ref": "Joshua 5:15",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "(literal) Gates <<of the temple of the LORD>>, lift your heads. (dynamic) Let (jussive) gates <<of the temple of the LORD>> be opened by the men <<of Levi>>. (literal) (complex) Very old doors, lift <your heads> so that the king of glory could enter <<the temple of the LORD>>. (literal) (simple) Very old doors, lift <your heads> so that the glorious king could enter <<the temple of the LORD>>. (dynamic) Let (jussive) very old doors be opened by the men <<of Levi>> so that the glorious king could enter <<the temple of the LORD>>.",
+   "enc": "(literal) Gates of the house/temple _implicit of Yahweh, you(gates) (imp) lift your(gates') heads. (dynamic) Gates of the house/temple _implicit of Yahweh (jussive) be opened by the men of Levi _implicitActiveAgent. (literal) (complex) Very old doors, you(doors) (imp) lift your(doors') heads _implicitNecessary [so that the king of glory could enter the house/temple _implicit of Yahweh]. (literal) (simple) Very old doors, you(doors) (imp) lift your(doors') heads _implicitNecessary [so that the great/glorious king could enter the house/temple _implicit of Yahweh]. (dynamic) Very old doors (jussive) be opened by the men of Levi _implicitActiveAgent [so that the great/glorious king could enter the house/temple _implicit of Yahweh].",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 2 or 3",
+     "rule_id": "checker:built-in:5 - Check word complexity level of complex pairings",
+     "severity": 0,
+     "token": "temple"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 2 or 3",
+     "rule_id": "checker:built-in:5 - Check word complexity level of complex pairings",
+     "severity": 0,
+     "token": "temple"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 2 or 3",
+     "rule_id": "checker:built-in:5 - Check word complexity level of complex pairings",
+     "severity": 0,
+     "token": "temple"
+    }
+   ],
+   "ref": "Psalms 24:9",
+   "status": "error",
+   "warnings": 0
+  }
+ ]
+}

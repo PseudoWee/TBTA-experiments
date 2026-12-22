@@ -1,0 +1,167 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "(begin-poetry) Jael's hand reached for the tent nail. And Jael's right hand <<reached>> for the hammer of a person who works. Jael hit Sisera. Jael crushed Sisera's head. Jael broke Sisera's temple. And Jael made a hole in Sisera's temple. (end-poetry)",
+    "check_status": "error",
+    "collapsed_count": 2,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "peg"
+     },
+     {
+      "label": "warning",
+      "message": "'shattered' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "shattered"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "shattered"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "shattered"
+     }
+    ],
+    "notes": [
+     "Replaced 'peg' with the pairing 'peg/nail' to resolve level 2 word error.",
+     "Replaced 'worker' with the explication 'person [who works]'.",
+     "Replaced 'struck-A' with 'hit' to resolve unrecognized sense error.",
+     "Replaced 'shattered-A' with the pairing 'shattered/broke'.",
+     "Replaced 'pierced-A' with the explication 'made a hole in'."
+    ],
+    "phase_1": "(begin-poetry) Jael's hand reached for the tent peg/nail. And Jael's right hand reached _implicit for the hammer of a person [who works]. Jael hit Sisera. Jael crushed Sisera's head. Jael shattered/broke Sisera's temple-B. And Jael made a hole in Sisera's temple-B. (end-poetry)"
+   },
+   "changes": [
+    {
+     "now": "temple-B",
+     "reason": "checker:built-in:6 (ambiguous complexity): 'temple' has two relevant ontology senses (A: a place of worship, level 2; B: 'the spot on the side of a human's head', level 1). The checker can't pick between them on its own. Tagging temple-B selects the anatomical sense Jael actually struck, and clears the warning with status: ok.",
+     "was": "temple"
+    }
+   ],
+   "note": "Single residual warning, not a cascade. Verified against the ontology's own /search: sense B is exactly 'the spot on the side of a human's head', matching the verse's meaning (Jael drove the tent peg into the side of Sisera's head, not a building). The bare sense tag was preferred over a full explication because the editor-review skill's 'temple' lesson (1 Kings 10:12 / Luke 6:4) only documents an explication for senses A and C (places of worship); sense B has no how-to explication on file, so the tag is the only fix available here.",
+   "original_warnings": 1,
+   "ref": "Judges 5:26",
+   "suggested": "Then Jael pick-up a tent's stick. And Jael pick-up a hammer of a person [who works] with Jael's right hand. Then Jael hit Sisera. Jael crushed Sisera's head. Jael broke Sisera's head. And Jael put that sharp stick into Sisera's temple-B.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Therefore, because I myself previously and carefully investigated all of those things from the time that those things started, I also decided to write an orderly account about those things for you, who are a very important person.",
+    "check_status": "error",
+    "collapsed_count": 6,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'investigated' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "investigated"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "investigated"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "investigated"
+     },
+     {
+      "label": "error",
+      "message": "Must use 'start' with another Verb. See P1 Checklist 0.19.",
+      "rule_id": "checker:38 - Cannot use aspect auxilliaries (eg start) without another Verb",
+      "token": "started"
+     },
+     {
+      "label": "warning",
+      "message": "This use of 'start' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "started"
+     },
+     {
+      "label": "warning",
+      "message": "Unexpected patient for 'start'. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "started"
+     },
+     {
+      "label": "warning",
+      "message": "Unexpected patient for 'start'. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "GAP_REL"
+     },
+     {
+      "label": "warning",
+      "message": "'orderly' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "orderly"
+     }
+    ],
+    "notes": [
+     "Added '(Luke)' to 'myself' to resolve the checker error regarding first-person pronouns.",
+     "Kept the nested clause structure with 'because' and 'to write' to represent the Greek causal and infinitive constructions.",
+     "Translated 'most excellent' as 'who are a very important person' to use simpler, level-1/2 equivalent concepts."
+    ],
+    "phase_1": "Therefore, [because I(Luke) myself(Luke) previously and carefully investigated all of those things from the time [that those things started]], I(Luke) also decided [to write an orderly account about those things for you(Theophilus), [who are a very important person]]."
+   },
+   "changes": [
+    {
+     "now": "all of the books / all of the things (x2)",
+     "reason": "checker:37, P1 Checklist 0.17/0.18: 'all' before a determined (non-generic) noun must be 'all of'. Fires identically at all 3 occurrences in this verse — one mechanical fix pattern, not three separate judgment calls.",
+     "was": "all the books / all the things (x2)"
+    },
+    {
+     "now": "I(Luke) will write",
+     "reason": "checker:45: TBTA has no discourse-marker sense of 'now' — only the literal time adverb. A sentence-initial 'Now' used as a connective isn't a recognized clause tag, so it's dropped rather than reworded; no content is lost since the original is a bare transition marker, not a time reference.",
+     "was": "Now I(Luke) will write"
+    }
+   ],
+   "note": "All 3 errors were the same checker:37 pattern (independent, not cascading from one another), plus one independent warning on the discourse-marker \"Now\". Re-checking the corrected text returns status: ok with zero messages.",
+   "original_errors": 3,
+   "original_warnings": 1,
+   "ref": "Luke 1:3",
+   "suggested": "I(Luke) have studied carefully all of the books [that those people wrote]. I(Luke) will write about all of the things [that Jesus did]. Theophilus, I(Luke) will describe all of the things [that Jesus did] for you(Theophilus).",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "I (primary) will pour out my Spirit on my servants who are men and on my servants who are women during those days also. And those servants will say God's message to people.",
+    "check_status": "ok",
+    "collapsed_count": 1,
+    "messages": [],
+    "notes": [
+     "Replaced 'prophesy' with the explication 'say God's message to people _generic' to resolve the ontology error.",
+     "Replaced 'even' with 'also-A' to comply with Rule 0.16.",
+     "Avoided 'both' by expanding 'both men and women' into coordinated relative clauses (Rule 0.47).",
+     "Replaced the third-person pronoun 'they' with 'those servants' (Rule 0.1)."
+    ],
+    "phase_1": "I(God) (primary) will pour-out my(God's) Spirit on my(God's) servants [who are men] and on my(God's) servants [who are women] during those days also-A. And those servants will say God's message to people _generic."
+   },
+   "changes": [
+    {
+     "now": "said to these men and to these women",
+     "reason": "checker:17: when an adposition ('to') governs a coordinated noun phrase, it has to be repeated before the second conjunct, not stated once for both ('to X and to Y', not 'to X and Y').",
+     "was": "said to these men and these women"
+    }
+   ],
+   "note": "The verse's first sentence ('who include men and women') is a bare NP complement of 'include', not a prepositional phrase, so it already validated as written and needed no change — only the second sentence's 'to X and Y' prepositional coordination (inside the bracketed complement clause) triggered the rule. Isolating the two sentences confirmed the warning lived only in the second one.",
+   "original_warnings": 1,
+   "ref": "Acts 2:18",
+   "suggested": "On all of my(God's) servants-B [_descriptive who include men and women] I(God) will pour-out my(God's) Spirit in those days. These men and these women will tell/prophesy my(God's) message [that (implicit-situational) I(God) said to these men and to these women] to people _generic.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-02T02:09",
+ "systemic_note": "The 'all X' -> 'all of X' fix (checker:37 / P1 Checklist 0.17-0.18) fired 10 times across this run's 200-verse sample (a top-10 rule in every calibration run so far) and is purely mechanical: any determined/possessed non-generic noun after 'all' needs 'of' inserted, with no per-verse judgment call needed. This is a strong candidate for a pre-processing pass (regex-style sweep for 'all (the|this|these|that|those|my|your|his|her|our|their|\\w+'s) ' not already followed by 'of') rather than fixing it verse-by-verse during review."
+}

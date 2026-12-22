@@ -1,0 +1,24 @@
+{
+ "corrections": [
+  {
+   "changes": [
+    {
+     "now": "in a town named Halah _noun, in a town named Gozan _noun, and in the towns of Media",
+     "reason": "checker:built-in:8 — re-running /check on the literal text recorded in the corpus (2026-09-09 entry) returned status: error, not the \"warning\" on file. The error was on 'be': \"This use of 'be' does not match any sense in the Ontology\", on the final sentence \"A river named Habor is beside that town named Gozan.\" Isolating the sentence confirmed the fault: with Habor's part of speech unresolved, the checker couldn't parse 'be's arguments. Adding a space-preceded '_noun' tag after every \"named X\" proper noun in the verse (Halah, Gozan ×2, Habor) resolved the ambiguous-POS warnings AND cleared the 'be' error as a cascade — confirmed by isolating the fix on the last sentence alone before re-checking the whole verse.",
+     "was": "in a town named Halah, in a town named Gozan, and in the towns of Media (no POS tag on any \"named X\" noun)"
+    },
+    {
+     "now": "A river named Habor _noun is beside that town named Gozan _noun.",
+     "reason": "Same fix as above, applied to the two \"named X\" nouns in this sentence specifically — this is the sentence the 'be' error was actually on.",
+     "was": "A river named Habor is beside that town named Gozan."
+    }
+   ],
+   "note": "The three earlier fixes from the 2026-09-09 review (take-away/forced-to-go decomposition, the garbled 'king of the army of Assyria' subject, and pulling the Habor/Gozan relative clause into its own sentence) all still hold and are unchanged here — this correction only adds the missing '_noun' tags. Re-verified clean down to 4 acceptable residual warnings: 'Halah', 'Gozan' (×2), and 'Habor' each still register as 'not recognized' — genuine Bible proper nouns absent from the ontology, logged on the new Missing from Ontology tab. Backtranslation checked sentence-by-sentence against the NIV and matches. This closes out the full 28-item warning-status queue — an earlier working count of 27 had missed this verse; recount against the suggestions collection confirmed 28 distinct refs.",
+   "ref": "2 Kings 18:11",
+   "suggested": "The king of Assyria take-away _past the Israelites from Israel. And the king of Assyria forced [the Israelites to go to Assyria]. The king of Assyria forced [those Israelites to live in a town named Halah _noun, in a town named Gozan _noun, and in the towns of Media of the people _dynamicExpansion]. A river named Habor _noun is beside that town named Gozan _noun.",
+   "suggested_status": "warning"
+  }
+ ],
+ "date": "2026-09-21T17:44",
+ "systemic_note": "A re-verification pass, not a new sample run: re-checking the queue of 28 verses whose latest recorded suggested_status is \"warning\" turned up two problems worth flagging generally, not just for this verse. First, the recorded status itself can be wrong — re-running /check on the literal suggested text for 2 Kings 18:11 returned status: error, not the \"warning\" on file, so a stored suggested_status should be treated as a claim to re-verify, not a given, before trusting a queue built from it. Second, an unresolved part-of-speech tag on one proper noun can cascade past its own clause: three untagged \"named X\" nouns here produced a false case-frame error on a verb in the sentence that followed. This correction replaces the 2026-09-09 entry for this verse; that entry is left in place below for the record, but this one is the current, re-verified fix."
+}

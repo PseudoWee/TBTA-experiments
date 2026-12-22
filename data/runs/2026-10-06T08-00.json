@@ -1,0 +1,832 @@
+{
+ "clean": 80,
+ "coverage": {
+  "chunk": "chunk_06",
+  "chunk_checked_this_round": 200,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 6657,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-10-06T08:00",
+ "n": 200,
+ "seed": 20261006080000,
+ "status_counts": {
+  "error": 90,
+  "ok": 77,
+  "warning": 33
+ },
+ "top_rules": [
+  {
+   "by_label": {
+    "error": 62,
+    "warning": 34
+   },
+   "count": 96,
+   "rule": "checker:built-in:1 - Check Verb argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 87
+   },
+   "count": 87,
+   "rule": "checker:built-in:8 - Check for words with ambiguous parts of speech"
+  },
+  {
+   "by_label": {
+    "error": 81,
+    "warning": 0
+   },
+   "count": 81,
+   "rule": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate"
+  },
+  {
+   "by_label": {
+    "error": 1,
+    "warning": 76
+   },
+   "count": 77,
+   "rule": "checker:built-in:7 - Check ontology status"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 14
+   },
+   "count": 14,
+   "rule": "checker:built-in:6 - Warn user if the word's complexity is ambiguous"
+  },
+  {
+   "by_label": {
+    "error": 14,
+    "warning": 0
+   },
+   "count": 14,
+   "rule": "token:syntax"
+  },
+  {
+   "by_label": {
+    "error": 11,
+    "warning": 0
+   },
+   "count": 11,
+   "rule": "checker:5 - Flag two verbs within the same sentence"
+  },
+  {
+   "by_label": {
+    "error": 9,
+    "warning": 0
+   },
+   "count": 9,
+   "rule": "checker:built-in:0 - Check capitalization for first word in a sentence or quote"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 5
+   },
+   "count": 5,
+   "rule": "clause:nesting_depth"
+  },
+  {
+   "by_label": {
+    "error": 2,
+    "warning": 3
+   },
+   "count": 5,
+   "rule": "checker:built-in:2 - Check argument structure/case frame"
+  },
+  {
+   "by_label": {
+    "error": 4,
+    "warning": 0
+   },
+   "count": 4,
+   "rule": "checker:35 - Use 'all of' rather than 'all' for non-generic Nouns"
+  },
+  {
+   "by_label": {
+    "error": 0,
+    "warning": 3
+   },
+   "count": 3,
+   "rule": "checker:built-in:3 - Check if a Verb has no theta grid information"
+  }
+ ],
+ "total_errors": 205,
+ "total_warnings": 228,
+ "transport_errors": 0,
+ "verses_with_errors": 87,
+ "verses_with_warnings": 77,
+ "worst": [
+  {
+   "bt": "I gave you and your brothers land. But I am giving you more land. I am giving you the hill that I took from the Amorites. I fought the Amorites on that hill with my sword and bow. And I take away that hill from the Amorites.",
+   "enc": "I(Jacob) gave you(Joseph) and your(Joseph's) brothers land.  But I(Jacob) am giving you(Joseph) more land. I(Jacob) am giving you(Joseph) the hill [that I(Jacob) took from the Amorites]. I(Jacob) fought the Amorites on that hill with my(Jacob's) sword and bow.  And I(Jacob) take-away that hill from the Amorites.",
+   "errors": 10,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "gave"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "gave"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "land"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "giving"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "giving"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "land"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'give' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "giving"
+    },
+    {
+     "label": "error",
+     "message": "'give' requires the patient to immediately follow the Verb. Make sure to use 'to X' for the destination.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "giving"
+    }
+   ],
+   "ref": "Genesis 48:22",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "After some years the king of the south region and the king of the north region will make a covenant. The daughter of the king of the south region will go to the king of the north region in order to make peace. But the daughter of the king of the south region will lose the daughter's power. Likewise the king of the south region will lose the king's power. Then a person will kill the daughter, the daughter's father, and the people who helped the daughter.",
+   "enc": "After some years the king of the south region and the king of the north region will make a covenant. The daughter of the king of the south region will go to the king of the north region [in order to make peace]. But the daughter of the king of the south region will lose the daughter's power. Likewise the king of the south region will lose the king's power. Then a person will kill the daughter, the daughter's father, and the people [who helped the daughter].",
+   "errors": 8,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "covenant"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    },
+    {
+     "label": "error",
+     "message": "The Adverb 'likewise' is not in the Ontology. Hover over the word for hints from the How-To document.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 0,
+     "token": "Likewise"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "region"
+    }
+   ],
+   "ref": "Daniel 11:6",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "(title) Jesus talks about the time when the temple will be destroyed by enemies. (paragraph) While Jesus was leaving the temple <<of the courtyard with Jesus's disciples>>, one of Jesus's disciples said to Jesus, \"Teacher, look at these wonderful stones <<that the people built this temple with>>! And look at these wonderful buildings!\"",
+   "enc": "(title) Jesus talks about the time [when the temple will be destroyed by enemies]. (paragraph) [While Jesus was leaving the temple _frameInferable of the courtyard _implicitType with Jesus's disciples _implicit,] one of Jesus's disciples said to Jesus, [\"Master/Teacher, you(Jesus) (imp) look at these wonderful stones [(implicit-situational) that the people built this temple with]!] And you(Jesus) (imp) look at these wonderful buildings!\"",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Cannot use 'when' as a relativizer. Use 'the time [that...]' instead. See P1 Checklist 0.8.",
+     "rule_id": "checker:33 - Don't allow 'when' as a relativizer",
+     "severity": 0,
+     "token": "when"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. temple-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": 1,
+     "token": "temple"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. temple-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": 1,
+     "token": "temple"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "courtyard"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "disciples"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "wonderful"
+    },
+    {
+     "label": "warning",
+     "message": "This word has multiple senses and ambiguous complexity. Consider including the sense (e.g. temple-A).",
+     "rule_id": "checker:built-in:6 - Warn user if the word's complexity is ambiguous",
+     "severity": 1,
+     "token": "temple"
+    }
+   ],
+   "ref": "Mark 13:1",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "I asked Rebekah, \"Who is your father?\" and Rebekah answered, that My father is Bethuel, who is the son of Milcah and Nahor, \". Then I put the ring on Rebekah's nose. and I put the bracelet on Rebekah's arms.",
+   "enc": "I(servant) asked Rebekah, [\"Who is your(Rebekah's) father?\"] and Rebekah answered, [My(Rebekah's) father is Bethuel [who is the son of Milcah and Nahor]\"]. Then I(servant) put the ring on Rebekah's nose. and I(servant) put the bracelet on Rebekah's arms.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "and"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'answer' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "answered"
+    },
+    {
+     "label": "error",
+     "message": "'answer' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "answered"
+    },
+    {
+     "label": "error",
+     "message": "'answer' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "and"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "bracelet"
+    }
+   ],
+   "ref": "Genesis 24:47",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "You, your sons, and your servants will grow crops on that land for Mephibosheth. And all of you will harvest the crops so that Mephibosheth will have money. And Mephibosheth who is your master's grandson will always eat with me.\" (Ziba had 15 sons and 20 servants.)",
+   "enc": "You(Ziba), your(Ziba's) sons,  and your(Ziba's) servants will grow crops on that land for Mephibosheth. And all of you(Ziba) will harvest the crops [so that Mephibosheth will have money]. And Mephibosheth [who is your(Ziba's) master's grandson] will always eat with me(David).\" (Ziba had 15 sons and 20 servants.)",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "harvest"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "grandson"
+    },
+    {
+     "label": "error",
+     "message": "Missing a closing parenthesis.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "(Ziba"
+    },
+    {
+     "label": "error",
+     "message": "The first word of each sentence should be capitalized.",
+     "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+     "severity": 0,
+     "token": "had"
+    },
+    {
+     "label": "error",
+     "message": "Missing an opening parenthesis.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": ".)"
+    },
+    {
+     "label": "error",
+     "message": "Each verse must end in a period (or ? and !).",
+     "rule_id": "clause:syntax",
+     "severity": 0,
+     "token": "."
+    }
+   ],
+   "ref": "2 Samuel 9:10",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "So that man showed those spies a place so that those spies could enter that city. After the men of Joseph's tribes entered that city, the men of Joseph's tribes killed all of the people who were in Bethel. But those spies allowed that man who helped those spies to leave that city. Those spies also allowed the family of that man to leave that city.",
+   "enc": "So that man showed those spies a place [so that those spies could enter that city]. [After the men of Joseph's tribes entered that city] the men of Joseph's tribes killed all of the people [who were in Bethel]. But those spies allowed [that man [who helped those spies] to leave that city]. Those spies also allowed [the family of that man to leave that city].",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'show' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "showed"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "spies"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "spies"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "spies"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "spies"
+    },
+    {
+     "label": "error",
+     "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+     "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+     "severity": 0,
+     "token": "spies"
+    }
+   ],
+   "ref": "Judges 1:25",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "And then the third brother married this woman. But (implicit info) this brother also died before this brother had children. The same thing happened to all 7 brothers. The (implicit info) 7 brothers married this woman. But all 7 brothers died. Those brothers did not have a child.",
+   "enc": "And then the third brother married this woman. But (implicit info) this brother also died [before this brother had  children]. The same thing happened to all 7 brothers. The (implicit info) 7 brothers married this woman. But all 7 brothers died. Those brothers did not have a child.",
+   "errors": 6,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Cannot use two conjunctions. Pick the one that is most meaningful.",
+     "rule_id": "checker:42 - Cannot have two conjunctions to begin a sentence",
+     "severity": 0,
+     "token": "then"
+    },
+    {
+     "label": "error",
+     "message": "Missing a closing parenthesis.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "(implicit"
+    },
+    {
+     "label": "error",
+     "message": "Missing an opening parenthesis.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "info)"
+    },
+    {
+     "label": "error",
+     "message": "Missing a closing parenthesis.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "(implicit"
+    },
+    {
+     "label": "error",
+     "message": "Missing an opening parenthesis.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "info)"
+    },
+    {
+     "label": "error",
+     "message": "Cannot have multiple verbs in the same clause (do and have). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+     "rule_id": "checker:5 - Flag two verbs within the same sentence",
+     "severity": 0,
+     "token": "have"
+    }
+   ],
+   "ref": "Luke 20:31",
+   "status": "error",
+   "warnings": 0
+  },
+  {
+   "bt": "(title) Menahem becomes the king of Israel. (paragraph) After Azariah, who was the king of Judah, reigned for 39 years, Menahem, who was the son of Gadi, became king of Israel. And Menahem reigned for 10 years in Samaria.",
+   "enc": "(title) Menahem becomes the king of Israel. _paragraph [After Azariah, [who was the king of Judah,] ruled/reigned for 39 years,] Menahem, [who was the son of Gadi,] became king of Israel. And Menahem ruled/reigned for 10 years in Samaria.",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'Menahem' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Menahem"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Menahem"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Menahem"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'become' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "becomes"
+    },
+    {
+     "label": "warning",
+     "message": "'Menahem' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Menahem"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Menahem"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Menahem"
+    },
+    {
+     "label": "error",
+     "message": "'become' cannot be used with an agent clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    }
+   ],
+   "ref": "2 Kings 15:17",
+   "status": "error",
+   "warnings": 12
+  },
+  {
+   "bt": "Jesus said to these people, \"that The Scriptures say, \"that My house will be a house that where people pray. But you have caused this house to become a place that where people who steal things from other people live.\" \"",
+   "enc": "Jesus said to these people, \"[The Scriptures say, \"[My(God's) house will be a house [where people pray]]]. But you(people) have caused [this house to become a place [where people [who steal things from other people] live]].\"\"",
+   "errors": 5,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "Missing bracket before an opening quote",
+     "rule_id": "checker:19 - Expect a [ before a quote",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "warning",
+     "message": "'Scriptures' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Scriptures"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Scriptures"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Scriptures"
+    },
+    {
+     "label": "error",
+     "message": "This use of 'say' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "say"
+    },
+    {
+     "label": "error",
+     "message": "Missing bracket before an opening quote",
+     "rule_id": "checker:19 - Expect a [ before a quote",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "warning",
+     "message": "This may be caused by 'where' used as a relativizer. Fix that first.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 1,
+     "token": "be"
+    },
+    {
+     "label": "warning",
+     "message": "This use of 'be' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 1,
+     "token": "be"
+    }
+   ],
+   "ref": "Luke 19:46",
+   "status": "error",
+   "warnings": 7
+  },
+  {
+   "bt": "(paragraph) The chief priests and the scribes heard about <<the things>> that Jesus did. And those chief priests and those scribes started planning/plotting-B[ those chief priests and those scribes to kill Jesus. <<But those chief priests and those scribes did not try to arrest Jesus at that time.>> For those chief priests and those scribes were afraid of Jesus because the things that Jesus was teaching amazed the whole crowd.",
+   "enc": "(paragraph) The chief priests and the scribes heard-D about the things _implicit [that Jesus did]. And those chief priests and those people/scribes started planning/plotting-B[those chief priests and those people/scribes to kill Jesus]. (implicit-situational) But those chief priests and those people/scribes did not try [to take-away/arrest Jesus at that time]. For those chief priests and those people/scribes were afraid of Jesus [because the things [that Jesus was teaching] surprised/amazed the whole crowd ].",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "warning",
+     "message": "'scribes' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "scribes"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "scribes"
+    },
+    {
+     "label": "error",
+     "message": "Must use 'start' with another Verb. See P1 Checklist 0.19.",
+     "rule_id": "checker:36 - Cannot use aspect auxilliaries (eg start) without another Verb",
+     "severity": 0,
+     "token": "started"
+    },
+    {
+     "label": "error",
+     "message": "Missing a space before [.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "planning/plotting-B["
+    },
+    {
+     "label": "error",
+     "message": "Cannot have multiple verbs in the same clause (do and try). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+     "rule_id": "checker:5 - Flag two verbs within the same sentence",
+     "severity": 0,
+     "token": "try"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "For"
+    },
+    {
+     "label": "error",
+     "message": "Cannot have multiple verbs in the same clause (be and teach). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+     "rule_id": "checker:5 - Flag two verbs within the same sentence",
+     "severity": 0,
+     "token": "teaching"
+    }
+   ],
+   "ref": "Mark 11:18",
+   "status": "error",
+   "warnings": 4
+  },
+  {
+   "bt": "Solomon tried to kill Jeroboam. But Jeroboam run away to Egypt. And Jeroboam went to Shishak that who was the king of Egypt. Jeroboam stayed in Egypt until Solomon died.",
+   "enc": "Solomon tried [to kill Jeroboam]. But Jeroboam run-away to Egypt. And Jeroboam went to Shishak [who was the king of Egypt]. Jeroboam stayed in Egypt [until Solomon died].",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "This use of 'go' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "went"
+    },
+    {
+     "label": "error",
+     "message": "'go' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "went"
+    },
+    {
+     "label": "warning",
+     "message": "'Shishak' is not recognized. Consult the How-To document or consider using a different word.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Shishak"
+    },
+    {
+     "label": "warning",
+     "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:7 - Check ontology status",
+     "severity": 1,
+     "token": "Shishak"
+    },
+    {
+     "label": "warning",
+     "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+     "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+     "severity": 1,
+     "token": "Shishak"
+    },
+    {
+     "label": "error",
+     "message": "'go' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "["
+    },
+    {
+     "label": "error",
+     "message": "This use of 'be' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+     "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+     "severity": 0,
+     "token": "was"
+    }
+   ],
+   "ref": "1 Kings 11:40",
+   "status": "error",
+   "warnings": 3
+  },
+  {
+   "bt": "(paragraph) Then the priests and people of Levi said to John, \"Who are you? Tell us the answer so that we could tell the answer to the people who sent us(priests). What do you say about yourself?\"",
+   "enc": "(paragraph) Then the priests and people of Levi _tribe said to John, [\"Who are you(John)?] Tell us(priests) the answer [so that we(priests) could tell the answer to the people [who sent us(priests )]]. What do you(John) say about yourself(John)?\"",
+   "errors": 4,
+   "msgs": [
+    {
+     "label": "error",
+     "message": "An imperative clause must have an explicit subject.",
+     "rule_id": "checker:6 - Check for an Imperative Verb with no subject at the beginning of a sentence",
+     "severity": 0,
+     "token": "You(X) (imp)"
+    },
+    {
+     "label": "error",
+     "message": "Missing a closing parenthesis.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": "us(priests"
+    },
+    {
+     "label": "error",
+     "message": "Missing an opening parenthesis.",
+     "rule_id": "token:syntax",
+     "severity": 0,
+     "token": ")"
+    },
+    {
+     "label": "warning",
+     "message": "'what' always becomes 'which thing-A'. Consider writing 'which X' if you want something different.",
+     "rule_id": "checker:31 - Warn about using 'what' instead of 'which thing'",
+     "severity": 1,
+     "token": "What"
+    },
+    {
+     "label": "error",
+     "message": "Cannot have multiple verbs in the same clause (do and say). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+     "rule_id": "checker:5 - Flag two verbs within the same sentence",
+     "severity": 0,
+     "token": "say"
+    }
+   ],
+   "ref": "John 1:22",
+   "status": "error",
+   "warnings": 1
+  }
+ ]
+}

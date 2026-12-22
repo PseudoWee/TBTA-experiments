@@ -1,0 +1,203 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Afterwards, that king will go to the lands that that are near the sea. And that king will defeat many of those lands. But a military commander will cause that king to stop-C be proud. And that military commander will cause that that king to experience trouble because that that king was proud.",
+    "check_status": "error",
+    "collapsed_count": 44,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'Afterwards' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Afterwards"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Afterwards"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Afterwards"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'go' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "go"
+     },
+     {
+      "label": "error",
+      "message": "'go' cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "go"
+     },
+     {
+      "label": "error",
+      "message": "TBTA does not use the plural 'lands'. Put '_plural' after the singular form to indicate plurality.",
+      "rule_id": "checker:31 - Some noun plurals aren't recognized",
+      "token": "lands"
+     },
+     {
+      "label": "warning",
+      "message": "'lands' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "lands"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "lands"
+     }
+    ],
+    "notes": [
+     "Replaced third-person pronouns with 'that king' and 'that military leader/commander'.",
+     "Explicated 'coastlands' as 'lands [that are near the sea]'.",
+     "Paired 'commander' with 'military leader'.",
+     "Translated 'put an end to his insolence' as 'cause [that king to stop-C be-V proud]'.",
+     "Translated 'turn his insolence back upon him' as 'cause [that king to experience trouble because [that king was proud]]'."
+    ],
+    "phase_1": "Afterwards, that king will go to the lands [that are near the sea]. And that king will defeat many of those lands. But a military leader/commander will cause [that king to stop-C be-V proud]. And that military leader/commander will cause [that king to experience trouble because [that king was proud]]."
+   },
+   "changes": [
+    {
+     "now": "the north place/region",
+     "reason": "checker:built-in:4 (rule 0.2) — 'region' is a level 2/3 word used bare; paired with its level-0/1 simple word per the ontology's simplification hint ('area or place'). Occurs twice in the verse; both sites changed the same way.",
+     "was": "the north region"
+    },
+    {
+     "now": "catch/capture",
+     "reason": "checker:built-in:4 (rule 0.2) — 'capture' is level 2/3; ontology hint gives 'catch//defeat' as alternatives, and 'catch/capture' (simple/complex pairing order, rule 0.2) validates cleanly for this sense (taking captives, not military defeat).",
+     "was": "capture"
+    },
+    {
+     "now": "a leader/captain",
+     "reason": "checker:built-in:4 (rule 0.2) — 'captain' is level 2/3; ontology hint gives the pairing 'leader'. Occurs twice (both 'captain' mentions); both changed.",
+     "was": "a captain"
+    },
+    {
+     "now": "to be sorry [that the king attacked people]",
+     "reason": "checker:built-in:4 (rule 0.2) — 'regret' is level 2/3 with no pairing, only an explication ('X is sorry [that something happened]'). The explication also required restructuring the complement from a bare gerund to an explicit 'that'-clause with its own subject, since the explication's case frame needs a finite complement, not a gerund.",
+     "was": "to regret [attacking people]"
+    }
+   ],
+   "note": "All six original errors were independent level-2/3 word violations (rule 0.2), not cascades — each of 'region' (x2), 'capture', 'captain' (x2), and 'regret' was flagged on its own, and fixing one did not affect the others. No residual warnings after the fix; status is a clean ok.",
+   "original_errors": 6,
+   "ref": "Daniel 11:18",
+   "suggested": "Then the king of the north place/region will attack the nations [that are near the sea]. That king will catch/capture many people. But a leader/captain [who is in that king's army] will prevent [that king from attacking people]. This leader/captain will cause [the king of the north place/region to be sorry [that the king attacked people]].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "All of those people gave those people's gifts from those people's wealth. But that widow put all of the money that that widow had in order to buy food into the box from that widow's poverty.",
+    "check_status": "error",
+    "collapsed_count": 3,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "widow"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "widow"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "widow's"
+     },
+     {
+      "label": "warning",
+      "message": "'poverty' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "poverty"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "poverty"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "poverty"
+     }
+    ],
+    "notes": [
+     "Replaced all third-person pronouns ('their', 'she', 'her') with their referents ('those people's', 'that widow', 'that widow's') to comply with Rule 0.1.",
+     "Used 'put ... into the box' instead of 'put-in' to use standard ontology verbs.",
+     "Structured the subordinate clauses with correct bracket nesting."
+    ],
+    "phase_1": "All of those people gave those people's gifts from those people's wealth. But that widow put all of the money [that that widow had [in-order-to buy-A food]] into the box from that widow's poverty."
+   },
+   "changes": [
+    {
+     "now": "smaller than the amount of money [that those people have]",
+     "reason": "checker:built-in:2 — the Adjective 'small' is 'never used predicatively with a different-participant clausal argument' (confirmed via /search on small-A), but 'sometimes used comparatively'. Wrapping the whole 'than...' comparison in its own bracket makes the checker read it as small-A's clausal argument, which its theta grid forbids; dropping that outer bracket (while keeping the inner relative clause '[that those people have]' bracketed) lets 'than X' stand as a bare comparative adjunct instead, which the grid does allow.",
+     "was": "smaller [than the amount of money [that those people have]]"
+    },
+    {
+     "now": "woman [who had a husband [who died]]",
+     "reason": "checker:built-in:4 (rule 0.2) — 'widow' is level 2/3 with no recorded ontology pairing, only the explication 'woman [who had a husband [who died]]'. Written out in full at every occurrence (3 bare + 1 possessive) per rule 0.2's convention for a repeating L2 word.",
+     "was": "widow (x3) / widow's"
+    },
+    {
+     "now": "all of the widow's money",
+     "reason": "checker:37 (rule 0.18/old 0.17) — 'all' before a determined/possessed noun needs 'all of'; 'the widow's money' is possessed, so the generic-noun exception doesn't apply.",
+     "was": "all the widow's money"
+    }
+   ],
+   "note": "The 'smaller' case-frame error and the three 'widow'-is-level-2/3 errors were independent, confirmed by isolating each clause separately before combining the fixes — none of the four error types resolved as a side effect of fixing another. No residual warnings or errors remain.",
+   "original_errors": 7,
+   "ref": "Luke 21:4",
+   "suggested": "Those other people have very much money. But the amount of money [that those people put into the containers] was much smaller than the amount of money [that those people have]. This poor woman [who had a husband [who died]] had very little money [that the woman bought food with]. But this poor woman [who had a husband [who died]] gave all of the woman's money to God.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Therefore I say to you, \"Do not worry about your life. Do not worry about the food that you will eat. And do not worry about the thing that you will drink. And do not worry about your body. And do not worry about the clothes that you will wear. (yesrhetorical) Is life more important than food? (statement) Life is more important than food. (yesrhetorical) And is the body more important than clothes? (statement) And the body is more important than clothes.\"",
+    "check_status": "ok",
+    "collapsed_count": 1,
+    "messages": [],
+    "notes": [
+     "Replaced 'disciples' with 'followers' to use a level 1 word.",
+     "Replaced 'tell-D' with 'say-A' to avoid different-participant patient clause error.",
+     "Split the complex 'what you will eat or drink' into separate clauses with 'the food [that you(followers) will eat]' and 'the thing [that you(followers) will drink]' to ensure one verb per clause and avoid 'worry-A' patient clause errors.",
+     "Removed sense suffixes from words where the default sense is intended (e.g., worry, life, eat, drink, body, wear, important, food, clothes)."
+    ],
+    "phase_1": "Therefore I(Jesus) say-A to you(followers), [\"You(followers) (imp) do not worry about your(followers') life]. You(followers) (imp) do not worry about the food [that you(followers) will eat]. And you(followers) (imp) do not worry about the thing [that you(followers) will drink]. And you(followers) (imp) do not worry about your(followers') body. And you(followers) (imp) do not worry about the clothes [that you(followers) will wear]. (yesrhetorical) Is life more important than food? (statement) Life is more important than food. (yesrhetorical) And is the body more important than clothes? (statement) And the body is more important than clothes.\""
+   },
+   "changes": [
+    {
+     "now": "Jesus tells [people to not worry]",
+     "reason": "checker:built-in:1 — 'tell' cannot be used with a same-participant patient clause; the bracket already existed but was scoped too narrowly, excluding the embedded subject 'people'. Moving 'people' inside the bracket (subject+infinitive together) gives 'tell' a different-participant clause, which its theta grid does accept.",
+     "was": "Jesus tells people [to not worry]"
+    },
+    {
+     "now": "I(Jesus) tell [you(people) to not worry about your(people's) lives]",
+     "reason": "checker:built-in:1 — same bracket-scoping fault as the title sentence, same fix: 'you(people)' moves inside the bracket with the infinitive.",
+     "was": "I(Jesus) tell you(people) [to not worry about your(people's) lives]"
+    }
+   ],
+   "note": "Both errors were the same bracket-scoping fault on 'tell', occurring independently at two separate sentences (the title and the body's first sentence) — fixing one did not affect the other, since they're separate clauses. The rest of the verse (the worry clauses, the two rhetorical/statement pairs comparing life to food and body to clothes) had no errors to begin with and needed no change. No residual warnings or errors remain.",
+   "original_errors": 6,
+   "ref": "Matthew 6:25",
+   "suggested": "(title) Jesus tells [people to not worry]. (paragraph) So I(Jesus) tell [you(people) to not worry about your(people's) lives]. You(people) (imp) do not worry [you(people) might not have enough food or drink]. And you(people) (imp) do not worry about the things [that your(people's) body needs]. You(people) (imp) do not worry about the clothes [that you(people) will wear]. (yesrhetorical) Is life-B more important than food ? (statement) Life-B is more important than food . (yesrhetorical) Is the body _frameInferable more important than clothes ? (statement) The body _frameInferable is more important than clothes.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-03T02:08",
+ "systemic_note": "The bracket-scoping fault on causative/communication verbs like 'tell' (bracket present but excluding the embedded subject) recurred twice in this single verse and is the same pattern already named in the phase1-encoding-review skill for 'tell'/'order'/'ask'/'command' — worth a blanket check ('does the bracket after tell/ask/order/command include the embedded subject, not just the infinitive?') rather than a per-verse fix. Separately, 'region'/'captain'/'capture'/'widow' (level 2/3 words used bare) remain the single most common fixable error type in this sample, consistent with every prior calibration run."
+}

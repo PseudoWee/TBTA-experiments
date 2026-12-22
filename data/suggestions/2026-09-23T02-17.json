@@ -1,0 +1,178 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "The time arrived. Then the poor man died. And messengers from God took the poor man to the place beside Abraham. The rich man also died. And people buried the rich man.",
+    "check_status": "error",
+    "collapsed_count": 22,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "messengers-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'beggar' with 'poor-A man-A' as 'beggar' is not in the ontology.",
+     "Replaced 'angels' with 'messengers-A from God-A' to use level 1 words.",
+     "Replaced 'carried' with 'took-A' and 'him' with 'the poor-A man-A'.",
+     "Avoided the patient clause on 'arrive-A' by splitting 'The time came when...' into two sentences.",
+     "Replaced 'Abraham's side' with 'the place-A beside-C Abraham-A'.",
+     "Converted the passive 'was buried' to active 'people-A buried-A the rich-A man-A' using 'bury-A'."
+    ],
+    "phase_1": "The time-A arrived-A. Then-A the poor-A man-A died-A. And-A messengers-A from God-A took-A the poor-A man-A to the place-A beside-C Abraham-A. The rich-A man-A also-A died-A. And-A people-A buried-A the rich-A man-A."
+   },
+   "changes": [
+    {
+     "now": "servants/angels",
+     "reason": "checker:built-in:4 (P1 Checklist 0.2) — 'angel' is a level 2/3 ontology word and can never appear bare; it needs a simple/complex pairing or explication. Paired with the level-1 word 'servants', the same pairing already used elsewhere in this corpus for 'angel'.",
+     "was": "angels"
+    },
+    {
+     "now": "[that people eat food at]",
+     "reason": "checker:32 / P1 Checklist 0.8 — 'where' can never be used as a relativizer; reworded as 'the place [that... at]'.",
+     "was": "[where people eat food]"
+    },
+    {
+     "now": "was near Abraham's seat",
+     "reason": "checker:built-in:1 (verb argument/case frame) — unhyphenated 'next to' gets tokenized so that the trailing 'to' is read as a destination argument of 'be', which has no such sense in the Ontology. This single phrase produced 3 of the verse's 5 original error messages (both flags on 'was' plus the one on 'seat'). Swapping in the single-word preposition 'near' removes the ambiguity and clears all 3 as one fix — a cascade, not three independent errors.",
+     "was": "was next to Abraham's seat"
+    },
+    {
+     "now": "Later _adv the rich man also died.",
+     "reason": "2026-12-15 refresh: the current /check now reads sentence-initial 'Later' as the adjective sense later-A and errors on it, so this suggestion had silently fallen from ok to error. Tagging it '_adv' restores the time-adverb reading; re-checked ok with 0 messages.",
+     "was": "Later the rich man also died."
+    }
+   ],
+   "note": "Of the 5 original errors, 3 were a single cascade from the unhyphenated 'next to' (see above); the 'angels' and 'where' fixes were independent, one message each. No residual errors or warnings after the fix. 2026-12-15 refresh: a later checker update started flagging sentence-initial 'Later' (later-A); fixed with 'Later _adv', status still ok.",
+   "original_errors": 5,
+   "ref": "Luke 16:22",
+   "suggested": "One day the poor man died. Then servants/angels carried Lazarus to a seat [that was in heaven]. That seat was at a table [that people eat food at].  And Lazarus' seat was near Abraham's seat. Later _adv the rich man also died.  And people buried the rich man's body.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Those rules seem to make people wise. Those rules command that that people worship God in ways which people choose, and that that people pretend that that people are not proud, and that that people cause people's bodies to suffer. But those rules do not help people to control the evil things which people's bodies want.",
+    "check_status": "error",
+    "collapsed_count": 21,
+    "messages": [
+     {
+      "label": "error",
+      "message": "This use of 'make' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "make"
+     },
+     {
+      "label": "error",
+      "message": "'make' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "make"
+     },
+     {
+      "label": "error",
+      "message": "'make' can never be used with a predicate adjective. Consider using something like 'cause [X to be...]'. Consult its usage in the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "wise-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "worship-V"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'cause' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "cause"
+     },
+     {
+      "label": "error",
+      "message": "Unexpected patient for 'cause'. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "cause"
+     },
+     {
+      "label": "error",
+      "message": "'cause' cannot be used with a same-participant patient clause. This likely should be '[in-order-to...]' or '[so-that...]' instead.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "cause"
+     },
+     {
+      "label": "error",
+      "message": "Unexpected patient for 'cause'. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "bodies"
+     }
+    ],
+    "notes": [
+     "Replaced 'regulations' with 'rules' to use a recognized noun.",
+     "Split the complex sentence into three shorter sentences to avoid deep clause nesting and improve readability.",
+     "Replaced 'worship-A' with 'worship-V' and 'humble-A' with 'not proud-A' to use valid level 0/1 terms.",
+     "Replaced third-person pronouns (their, themselves) with 'people' or 'people's' as required.",
+     "Omitted 'own' to avoid the 'people's own bodies' error.",
+     "Replaced 'harshly' with 'cause people's bodies to suffer-V'.",
+     "Replaced 'stop' (not in ontology) and 'restraining sensual indulgence' with 'control-V the evil-A things which people's bodies want-V'."
+    ],
+    "phase_1": "Those rules seem [to make people wise-A]. Those rules command [that people worship-V God in ways [which people choose-V]], and [that people pretend [that people are not proud-A]], and [that people cause people's bodies [to suffer-V]]. But those rules do not help-V people [to control-V the evil-A things [which people's bodies want-V]]."
+   },
+   "changes": [
+    {
+     "now": "(implicit-situational)",
+     "reason": "token:syntax — clause notation tags are case-sensitive; the capitalized form isn't recognized as valid notation at all (2 occurrences fixed the same way). Because the malformed tag broke clause-boundary parsing, it cascaded downstream into a false 'two verbs in the same clause' flag on 'help' and on 'doing', plus a false 'stop is not in the Ontology' error and theta-grid warning on 'stop' — 6 messages total (5 errors + 1 warning), all from this one typo repeated twice.",
+     "was": "(Implicit-situational)"
+    }
+   ],
+   "note": "Every one of this verse's 6 original messages (5 errors + 1 warning) was cascade from the single mis-capitalized clause notation — there were no independent errors on this verse at all. Confirms the pattern already in the changelog's cascade-sources group: a malformed or unrecognized clause tag doesn't just fail on its own, it can silently break parsing for the rest of the sentence.",
+   "original_errors": 5,
+   "original_warnings": 1,
+   "ref": "Colossians 2:23",
+   "suggested": "Some people _necessaryImplicit might think [that the people _necessaryImplicit [who make those rules] are wise]. (implicit-situational) But those people are not wise. Those people force [those people to follow/worship God _implicit]. Those people say [that those people are not proud]. (implicit-situational) But those people are proud of the things [that those people do]. Those people force [those people's bodies to suffer]. But the things [that those people do] do not help [those people to stop doing the bad-B things [that those people want [to do]]].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "I do not know that to which place the Spirit of the LORD will carry you when I leave you. if I go, and if I tell Ahab that you are at this place, and if Ahab does not find you, Ahab will kill me. But I, who am your servant, have served the LORD since the time that I was young.",
+    "check_status": "error",
+    "collapsed_count": 10,
+    "messages": [
+     {
+      "label": "error",
+      "message": "The first word of each sentence should be capitalized.",
+      "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+      "token": "if"
+     }
+    ],
+    "notes": [
+     "Changed 'know-A' to 'know-B' because it takes a patient clause (knowing a fact).",
+     "Changed 'to what place' to 'to which place' to avoid the unrecognized word 'what'.",
+     "Split the conditional sentence into separate coordinated 'if' clauses to avoid multiple verbs in a single clause.",
+     "Removed 'that' from the complement clause of 'tell-A'.",
+     "Replaced 'worshiped-A' (level 2) with 'served-A' (level 1).",
+     "Replaced 'when' with 'that' in the relative clause modifying 'time'."
+    ],
+    "phase_1": "I(Obadiah) do not know-B [to which place the Spirit-A of Yahweh will carry-A you(Elijah) [when I(Obadiah) leave-A you(Elijah)]]. [if I(Obadiah) go-A], and [if I(Obadiah) tell-A Ahab [you(Elijah) are at this place]], and [if Ahab does not find-A you(Elijah)], Ahab will kill-A me(Obadiah). But I(Obadiah) [who am your(Elijah's) servant] have served-A Yahweh since the time [that I(Obadiah) was young-A]."
+   },
+   "changes": [
+    {
+     "now": "hill [that / Ahab [that / time [that (space added)",
+     "reason": "token:syntax — a space is required before every opening bracket; without it the tokenizer fails to recognize where the bracketed clause starts. All 3 missing spaces in this verse cascaded into false 'two verbs in the same clause' (checker:5) errors on 'know', 'found', 'find', and 'worshiped' — 4 of the verse's 8 original errors were this same cascade, cleared by 3 mechanical spacing fixes.",
+     "was": "hill[that / Ahab[that / time[that (no space)"
+    },
+    {
+     "now": "served/worshiped",
+     "reason": "checker:built-in:4 (P1 Checklist 0.2) — 'worship' is a level 2/3 word and can't stand bare; paired with the level-1 word 'serve', the pairing already established for this sense elsewhere in the corpus.",
+     "was": "worshiped"
+    }
+   ],
+   "note": "7 of the verse's 8 original errors were cascade from just 3 missing-space typos before opening brackets — genuinely independent case-frame or ontology problems, there were none. The only fix that touched vocabulary rather than punctuation was pairing 'worshiped' with 'serve'.",
+   "original_errors": 8,
+   "ref": "1 Kings 18:12",
+   "suggested": "But [when I(Obadiah) leave you(Elijah)] the Spirit of Yahweh might take you(Elijah) to a hill [that I(Obadiah) do not know about]. [If I(Obadiah) go to Ahab] [and if I(Obadiah) tell Ahab [that I(Obadiah) have found you(Elijah)]] [and if Ahab does not find you(Elijah)] then Ahab will kill me(Obadiah). But I(Obadiah) have served/worshiped Yahweh since the time [that I(Obadiah) was young].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-23T02:17",
+ "systemic_note": "Two of this run's three worst-verse fixes (1 Kings 18:12, Luke 16:22) and one entirely (Colossians 2:23) trace to mechanical, non-vocabulary typos — a missing space before an opening bracket, an unhyphenated two-word preposition, and a mis-capitalized clause-notation tag — that cascade into false 'two verbs in the same clause' or false case-frame errors on unrelated tokens elsewhere in the sentence. None of these three are one-off: 'missing space before [' and case-sensitive clause notation are both already logged as recurring failure patterns in the Ontology & structure changelog, and this run adds a new one — reused prepositions/particles ('next to', 'up'/'down' unhyphenated) misread by the case-frame checker as verb arguments — which is not yet in that changelog."
+}

@@ -1,0 +1,219 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "John A's disciple A-plural came, and John A's disciple A-plural took John A's body, and John A's disciple A-plural buried John A's body. Then John A's disciple A-plural went, and John A's disciple A-plural told Jesus about those things.",
+    "check_status": "error",
+    "collapsed_count": 21,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'John-A's' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "John-A's"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "John-A's"
+     },
+     {
+      "label": "warning",
+      "message": "'disciple-A-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "disciple-A-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "disciple-A-plural"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of come-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "came-A"
+     },
+     {
+      "label": "warning",
+      "message": "'John-A's' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "John-A's"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "John-A's"
+     },
+     {
+      "label": "warning",
+      "message": "'disciple-A-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "disciple-A-plural"
+     }
+    ],
+    "notes": [
+     "Changed 'disciples' to 'disciple-A-plural' to use the correct TBTA lexical item.",
+     "Added sense tags to nouns and verbs (John-A, disciple-A, came-A, took-A, body-A, buried-A, went-A, told-A, Jesus-A) to ensure they are recognized as level 1 words.",
+     "Maintained the coordinate clause structure which will now parse correctly because the subject noun phrase is recognized."
+    ],
+    "phase_1": "John-A's disciple-A-plural came-A, and John-A's disciple-A-plural took-A John-A's body-A, and John-A's disciple-A-plural buried-A John-A's body-A. Then John-A's disciple-A-plural went-A, and John-A's disciple-A-plural told-A Jesus-A [about those things]."
+   },
+   "changes": [
+    {
+     "now": "in a hole/cave [that people put dead bodies in]",
+     "reason": "checker:32 (Don't allow 'where' as a relativizer) — 'where' clauses must be rewritten as 'that ... <adposition>', with the preposition moved to the end of the clause. This is a pure notation-mechanics fix, no meaning change.",
+     "was": "in a hole/cave [where people put dead bodies]"
+    }
+   ],
+   "note": "The two 'put-A' case-frame errors (checker:built-in:1) were cascade, not independent: the malformed 'where' relative was being read as a patient clause on 'put', which the verb's theta grid rejects. Fixing the relativizer alone cleared all 4 original error messages (1 relativizer error + 2 cascading 'put' errors, counted 4 times across nested tokens) — status went from error to ok with zero residual messages.",
+   "original_errors": 4,
+   "ref": "Matthew 14:12",
+   "suggested": "[After (implicit-situational) John's followers/disciples heard [John was dead],] John's followers/disciples came. And those followers/disciples took John's body. Those followers/disciples put John's body in a hole/cave [that people put dead bodies in]. Then those followers/disciples left. And those followers/disciples told Jesus about John's death _implicit.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "But Peter said that that Peter did not know Jesus in front of all of the people who were at that place. Peter said, \"I do not know the thing that you are saying \".",
+    "check_status": "error",
+    "collapsed_count": 6,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of say-B. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "said-B"
+     },
+     {
+      "label": "error",
+      "message": "say-B cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "Incorrect usage of say-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "saying-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'denied-A' with 'said-B [that Peter did not know-A Jesus]' because 'deny' is not in the ontology.",
+     "Changed 'all the people' to 'all of the people' to satisfy the 'all of' rule.",
+     "Corrected the direct quote syntax by placing the bracket before the opening quote: [\"...\"]",
+     "Replaced 'what you are talking about' with 'the thing [that you are saying-A]' to avoid the invalid relativizer 'what' and the unrecognized 'talk-A about'.",
+     "Replaced 'servant-girl' with 'servant-A' which is a recognized noun in the ontology."
+    ],
+    "phase_1": "But Peter said-B [that Peter did not know-A Jesus] in-front-of all of the people [who were at that place]. Peter said-A, [\"I(Peter) do not know-A the thing [that you(servant-A) are saying-A]\"]."
+   },
+   "changes": [
+    {
+     "now": "all of the people [who were there]",
+     "reason": "checker:35 / P1 Checklist 0.17 — 'all' requires 'all of' before a determined (non-generic) noun. 'the people' is determined, so it fires the rule.",
+     "was": "all the people [who were there]"
+    },
+    {
+     "now": "know-A that man",
+     "reason": "checker:built-in:1 (verb argument structure/case frame) — a wrong sense tag, not a missing one. Ontology sense 'know-D' is 'to know about something' and expects its patient introduced by 'about' (John knows about the problem); the bare-object usage 'know that man' (be acquainted with a person) matches sense 'know-A' instead. Confirmed against ontology.tabitha.bible entries 554 (know-A) and 557 (know-D), and against /check in isolation.",
+     "was": "know-D that man"
+    }
+   ],
+   "note": "The two changes are independent — one is a determiner-noun rule on the first sentence, the other a sense-tag correction on the third sentence — not a cascade of a single root cause.",
+   "original_errors": 2,
+   "ref": "Matthew 26:70",
+   "suggested": "_paragraph But Peter said [the thing-C [that that girl said] was not true] in front of all of the people [who were there]. (literal) Peter said, [\"I(Peter) do not know-D about the thing-B [that you(girl) are talking about]\"]. (dynamic) Peter said, [\"I(Peter) do not know-A that man\"].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "And if those people change those people's minds in the land that belongs to the enemies who hold those people as prisoners, and those people turn back to you, and those people pray to you in the land that belongs to the enemies who defeated those people, and those people say, \"We have committed sins. We have done wrong things. We have done wicked things.\"",
+    "check_status": "error",
+    "collapsed_count": 14,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of if-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "if-A"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of change-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "change-A"
+     },
+     {
+      "label": "error",
+      "message": "The Adposition 'as' is not in the Ontology. Hover over the word for hints from the How-To document.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "as"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (change and turn). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "turn-A"
+     },
+     {
+      "label": "error",
+      "message": "Unexpected destination for change-A. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "God"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (turn and pray). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "pray-A"
+     },
+     {
+      "label": "warning",
+      "message": "This is being interpreted as a relative clause. If it's supposed to be a complement clause, remove the 'that'.",
+      "rule_id": "checker:built-in:9 - Check for a relative clause that might supposed to be a complement clause",
+      "token": "that"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (pray and say). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "say-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'if' with 'if-A' to match the ontology.",
+     "Replaced 'change of heart' with 'change-A those people's minds'.",
+     "Replaced 'where they are held captive' with a relative clause structure using 'prisoners-A' to avoid the unrecognized word 'captive' and the relativizer 'where'.",
+     "Replaced 'repent' with 'turn-A back to you(God)' to use level 0/1 ontology concepts.",
+     "Replaced 'conquerors' with 'enemies [who defeated-A those people]'.",
+     "Replaced 'sinned' with 'committed-A sins-A' because 'sin' is a noun in the ontology.",
+     "Replaced 'acted wickedly' with 'done-A wicked-A things' to avoid the adverb 'wickedly'.",
+     "Ensured all verbs are in separate, properly coordinated clauses to avoid multiple-verb-in-clause errors."
+    ],
+    "phase_1": "And if-A those people change-A those people's minds in the land [that belongs to the enemies [who hold-A those people as prisoners-A]], and those people turn-A back to you(God), and those people pray-A to you(God) in the land [that belongs to the enemies [who defeated-A those people]], and those people say-A, [\"We(people) have committed-A sins-A. We(people) have done-A wrong-A things. We(people) have done-A wicked-A things.\"]"
+   },
+   "changes": [
+    {
+     "now": "things [that you(Yahweh) hate]  ...  things [that are bad]",
+     "reason": "token:syntax (missing a space before '[') — an opening bracket glued to the preceding word gets read as part of that token, so the relative clause attaches wrongly and the verbs around it collapse into false case-frame errors. Adding the two spaces alone cleared 7 of the verse's 10 original messages: both 'do-A' usage errors, both 'do-A ... different-participant patient clause' errors, the 'hate' ontology-mismatch error, and (as a further side effect) the 'are'/be-Y theta-grid warning — none of those five distinct problems were real; they were all downstream of the glued bracket.",
+     "was": "things[that you(Yahweh) hate]  ...  things[that are bad]"
+    },
+    {
+     "now": "ask/beg",
+     "reason": "rule 0.2 (level 2/3 words need a pairing/explication/complex alternate) — ontology.tabitha.bible lists 'beg' sense A (structure 'beg X [to Y]', matching this usage) as level 2, with pairing 'ask//tell'. Paired in simple/complex order as 'ask/beg' it validates; this also clears the residual 'beg-D has no theta grid information' warning, since the verb is no longer read under an undocumented default sense.",
+     "was": "beg"
+    }
+   ],
+   "note": "Of the 8 original errors, only the 'beg' level-2/3 violation was independent; the other 7 (including the 2 warnings) were cascade from the single glued-bracket typo. Fixing the bracket spacing and the 'beg' pairing together takes the verse from 8 errors/2 warnings to a clean status: ok with zero residual messages.",
+   "original_errors": 8,
+   "original_warnings": 2,
+   "ref": "1 Kings 8:47",
+   "suggested": "But your(Yahweh's) people might change the actions of your(Yahweh's) people [while your(Yahweh's) people are prisoners in the land of the enemies of your(Yahweh's) people].  And your(Yahweh's) people might change the thoughts of your(Yahweh's) people and the actions of your(Yahweh's) people [so-that those thoughts and actions please God].  And your(Yahweh's) people might ask/beg [you(Yahweh) to help your(Yahweh's) people in the land of the enemies of your(Yahweh's) people].  Your(Yahweh's) people might say, [\"We(people) have done things [that you(Yahweh) hate]].  We(people) have done things [that are bad].  We(people) have done evil things.\"",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-11T19:55",
+ "systemic_note": "The glued-bracket typo (an opening '[' written flush against the preceding word, e.g. 'things[that...') appeared independently in at least 6 of this slice's 200 sampled verses (1 Kings 8:47, 1 Kings 20:22, 1 Kings 14:15, 2 Samuel 6:22, 1 Kings 2:25, plus a related missing-bracket-before-quote pattern in Luke 19:38/21:29/Exodus 4:10/Luke 23:22), and in every case it cascades into multiple false case-frame errors on the surrounding verb. This looks fixable corpus-wide by a simple preprocessing regex that inserts a space before any '[' immediately following a word character, run once over the whole corpus before manual review."
+}

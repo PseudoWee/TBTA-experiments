@@ -1,0 +1,305 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "When all of the Israelites see that the king (Rehoboam) refuse that listen to them (the Israelites), they (the Israelites) answer the king (Rehoboam), \"We (the Israelites) do not have a portion of David (King David). (rhetorical) We (the Israelites) do not have a portion of the son of Jesse (Jesse). (rhetorical) You (the Israelites) (imp) go to your (the Israelites) tents! You (Rehoboam) (imp) care for the family of you (Rehoboam)!\" Therefore all of the Israelites go to their (the Israelites) tents.",
+    "check_status": "error",
+    "collapsed_count": 51,
+    "messages": [
+     {
+      "label": "error",
+      "message": "This use of 'when' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "When"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "see-A"
+     },
+     {
+      "label": "warning",
+      "message": "'see-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "see-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "see-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "see-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "king-A"
+     },
+     {
+      "label": "warning",
+      "message": "'king-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "king-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "king-A"
+     }
+    ],
+    "notes": [
+     "Added spaces before all parentheses to fix parsing errors.",
+     "Changed 'all the' to 'all of the' as required by the checker.",
+     "Changed past tense verbs to base forms (see-A, refuse-A, answer-A, go-A).",
+     "Replaced 'listen-A' with 'listen-to-A' and removed 'to' from the patient clause.",
+     "Replaced 'share' and 'inheritance' with 'portion-A' to use level 1 ontology words.",
+     "Replaced Saxon genitives ('Jesse's', 'David's', 'Rehoboam's') with 'of' constructions to avoid unrecognized word errors.",
+     "Replaced 'look-after-A' with 'care-for-A' and 'own house' with 'family-A of you'.",
+     "Replaced 'homes' with 'tents' to match the context and ontology."
+    ],
+    "phase_1": "When all of the Israelites see-A [the king-A (Rehoboam) refuse-A [listen-to-A them (the Israelites)]], they (the Israelites) answer-A the king-A (Rehoboam), \"We (the Israelites) do not have-A a portion-A of David (King David). (rhetorical) We (the Israelites) do not have-A a portion-A of the son-A of Jesse (Jesse). (rhetorical) You (the Israelites) (imp) go-A to your (the Israelites) tents! You (Rehoboam) (imp) care-for-A the family-A of you (Rehoboam)!\" Therefore all of the Israelites go-A to their (the Israelites) tents.",
+    "total_err_warn": 119
+   },
+   "changes": [
+    {
+     "now": "All of the people of Israel",
+     "reason": "checker:35 (P1 Checklist 0.17) - use 'all of' rather than bare 'all' before a determined, non-generic Noun ('the people of Israel' is specific, not generic).",
+     "was": "All the people of Israel"
+    },
+    {
+     "now": "to listen to the people",
+     "reason": "checker:built-in:1 (Verb argument structure/case frame) - 'listen' has no ontology sense that takes a bare patient; it requires the adposition 'to' before its argument.",
+     "was": "to listen the people"
+    },
+    {
+     "now": "a portion",
+     "reason": "checker:14 (P1 Checklist section 17) - Phase 1 disallows 'any'; use 'a' instead.",
+     "was": "any portion (x2 sites)"
+    },
+    {
+     "now": "part/portion",
+     "reason": "checker:built-in:4 - 'portion' is a level-2 ontology word; its how-to hint gives the pairing 'part/portion'.",
+     "was": "portion (x2 sites)"
+    },
+    {
+     "now": "our(people) houses / your(family) country/kingdom",
+     "reason": "combined fix: 'kingdom' is level-2 (paired 'country/kingdom' per its how-to hint); separately, the trailing 's directly on the parenthetical referent ('people's', 'family's') is not recognized by the ontology lookup - 'your'/'our' are already possessive, so dropping the redundant 's clears the built-in:7/built-in:8 warning cascade. 'homes' (plural) also isn't in the lookup table; 'houses' is the recognized level-0/1 form.",
+     "was": "our(people's) homes / your(family's) kingdom"
+    }
+   ],
+   "note": "All 7 original errors were independent (no single root cascade) - the 'all'->'all of', 'listen'->'listen to', two 'any'->'a' sites, and the two 'portion'/'kingdom' pairings are each a separate, unrelated rule. All 13 residual warnings, by contrast, were one pattern repeated three times (the unparseable possessive-apostrophe notation on 'people's'/'family's' plus the unrecognized 'homes'); fixing that one pattern cleared every warning.",
+   "original_errors": 7,
+   "original_warnings": 13,
+   "ref": "1 Kings 12:16",
+   "suggested": "All of the people of Israel saw [the king refused [to listen to the people]]. So the people answered the king, [\"We(people) do not have a part/portion in the royal family of David].  We(people) do not have a part/portion in the son of Jesse.  People of Israel, we(people) return to our(people) houses.  (imp) Royal family of David, you(family) care for your(family) country/kingdom!\"  So the people of Israel returned to the houses of those people.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "After Jacob entered Egypt, the children of Jacob cried out to the Lord so that the Lord would help the children of Jacob. And the Lord sent Moses and Aaron. And Moses and Aaron brought your ancestors from Egypt, and Moses and Aaron caused your ancestors to live in this place.",
+    "check_status": "error",
+    "collapsed_count": 18,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "entered-A"
+     },
+     {
+      "label": "warning",
+      "message": "'entered-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "entered-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "entered-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "entered-A"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "cried-out-A"
+     },
+     {
+      "label": "warning",
+      "message": "'cried-out-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "cried-out-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "cried-out-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "cried-out-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'Jacob's descendants' with 'the children of Jacob' to use level 0/1 vocabulary.",
+     "Changed 'cried-A' to 'cried-out-A' and 'sent' to 'sent-A'.",
+     "Simplified the relative clause structure into a separate sentence to avoid parser errors with 'send-A'.",
+     "Replaced 'forefathers' with 'ancestors' and 'out-of' with 'from'.",
+     "Replaced 'settled' with 'caused-A ... to live-A' for clarity and compatibility."
+    ],
+    "phase_1": "[After Jacob entered-A Egypt], the children of Jacob cried-out-A to the Lord [so-that the Lord would help-A the children of Jacob]. And the Lord sent-A Moses and Aaron. And Moses and Aaron brought-A your(plural) ancestors from Egypt, and Moses and Aaron caused-A your(plural) ancestors to live-A in this place.",
+    "total_err_warn": 36
+   },
+   "changes": [
+    {
+     "now": "the person/descendants of Jacob / the person/descendants",
+     "reason": "checker:built-in:4 - 'descendants' is a level-2 ontology word; how-to hint pairs it with 'person'. Writing 'of Jacob' instead of the possessive also clears the 'Jacob's not recognized' warning as a side effect.",
+     "was": "Jacob's descendants / the descendants (4 sites total)"
+    },
+    {
+     "now": "cry-out",
+     "reason": "checker:27 (unhyphenated 'out' Verbs) - particle verbs with 'out' must be written as one hyphenated, UNINFLECTED token; 'cried-out' or 'cried out' both fail, only the bare 'cry-out' form validates. Tense is not marked on this class of particle verb in Phase 1.",
+     "was": "cried out"
+    },
+    {
+     "now": "your(Israelites) person/ancestors",
+     "reason": "combined fix: 'ancestors' is level-2/3 (paired 'person/ancestors' per its how-to hint); the trailing 's on the referent ('Israelites'') is unparseable and redundant since 'your' already carries the possessive.",
+     "was": "your(Israelites') ancestors (3 sites)"
+    }
+   ],
+   "note": "All 8 original errors were independent occurrences of two rule types (4x level-2 'descendants', 3x level-2 'ancestors', 1x hyphenation on 'cry-out'), not a single cascading fault. All 18 warnings were the same 'Jacob's'/'Israelites'' unrecognized-possessive pattern repeated at 6 sites; the vocabulary fixes above cleared them as a byproduct rather than needing a separate change.",
+   "original_errors": 8,
+   "original_warnings": 18,
+   "ref": "1 Samuel 12:8",
+   "suggested": "[After Jacob went to Egypt] the person/descendants of Jacob cry-out to Yahweh. The person/descendants of Jacob asked [Yahweh to help the person/descendants]. So Yahweh sent Moses and Aaron [in order to help the person/descendants]. Then Moses and Aaron led your(Israelites) person/ancestors from Egypt.  And Moses and Aaron brought your(Israelites) person/ancestors to this place [so that your(Israelites) person/ancestors could live at this place].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "When David and the people came to the threshing floor of Nacon, Uzzah extended the hand of Uzzah and Uzzah grasped the ark of God because the ox tripped.",
+    "check_status": "error",
+    "collapsed_count": 14,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "threshing"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (come and thresh). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "threshing"
+     },
+     {
+      "label": "warning",
+      "message": "'Nacon' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Nacon"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Nacon"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Nacon"
+     },
+     {
+      "label": "warning",
+      "message": "No sense 'A' was found for this word in any part-of-speech.",
+      "rule_id": "part_of_speech:built-in:4 - Disambiguate part-of-speech based on the selected sense",
+      "token": "extended-A"
+     },
+     {
+      "label": "warning",
+      "message": "'extended-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "extended-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "extended-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'threshing-floor' with 'threshing floor' to use the level 1 compound noun.",
+     "Replaced 'stretched-out' with 'extended-A' and 'his(Uzzah's)' with 'the hand-A of Uzzah' to avoid unrecognized words and pronoun errors.",
+     "Replaced 'held-A' with 'grasped-A' and added the sense 'ark-A' to resolve sense errors.",
+     "Replaced 'oxen' with 'ox-A' and 'stumbled' with 'tripped-A' to use level 1 vocabulary."
+    ],
+    "phase_1": "[When David and the people came to the threshing floor of Nacon], Uzzah extended-A the hand-A of Uzzah and Uzzah grasped-A the ark-A of God [because the ox-A tripped-A].",
+    "total_err_warn": 29
+   },
+   "changes": [
+    {
+     "now": "the place [that Nakon separated the grain of Nakon from the plants in]",
+     "reason": "checker:32 (Don't allow 'where' as a relativizer) - rewritten as 'that ... in' with the adposition moved to clause-end. This one fix also cascade-cleared 3 of the 'come' case-frame errors (checker:built-in:1), which were a mis-parse of the malformed relative clause rather than a real problem with 'come'.",
+     "was": "the place [where Nakon threshed Nakon's grain]"
+    },
+    {
+     "now": "separated the grain ... from the plants",
+     "reason": "checker:built-in:4 - 'thresh' is level-2 with no direct pairing; its how-to hint's explication is 'separate X from the plants'.",
+     "was": "threshed"
+    },
+    {
+     "now": "the vehicle/wagon",
+     "reason": "checker:built-in:4 - 'wagon' is level-2, paired with 'vehicle' per its how-to hint.",
+     "was": "the wagon (2 sites)"
+    },
+    {
+     "now": "the cows/oxen fell/tripped",
+     "reason": "combined fix: 'ox' is level-2 (paired 'cow/ox'); 'trip' is also level-2 with no listed pairing, so it is paired with the level-1 near-synonym 'fall' ('fall/tripped').",
+     "was": "the oxen tripped"
+    },
+    {
+     "now": "quickly took",
+     "reason": "checker:built-in:4 - 'grab' is level-2; its how-to hint's explication is 'quickly take' rather than a pairing.",
+     "was": "grabbed"
+    },
+    {
+     "now": "(implicit-situational)",
+     "reason": "token:syntax ('This clause notation is not recognized') - '(implicit-info)' is not a valid Phase 1 clause tag. The corpus's actual notation for this construction is '(implicit-situational)', confirmed against other verses in this slice and directly against the API. Clearing this tag also removed the false 'fall' case-frame error that followed from the unrecognized clause.",
+     "was": "(implicit-info) (2 sites)"
+    },
+    {
+     "now": "the ark of the agreement/covenant of God / the hand of Uzzah",
+     "reason": "combined fix: 'Ark' must be written lowercase ('ark') to match the ontology entry - the capitalized form is simply unrecognized, a casing issue rather than a real proper-noun gap; 'Covenant' is level-2 and pairs with 'agreement' per its how-to hint. Separately, 'God's'/'Uzzah's' hit the same unparseable-possessive issue as the other two verses and are rewritten with 'of'.",
+     "was": "God's Ark of the Covenant / the Ark of the Covenant (3 sites) / Uzzah's hand"
+    }
+   ],
+   "note": "The most heavily cascaded verse of the three: fixing the 'where' relativizer alone cleared 3 of the original 14 errors, and fixing the '(implicit-situational)' tag cleared a 4th (a false 'fall' error) - so roughly a third of the errors were downstream of just two root causes rather than independent word-level problems. One residual warning remains and could not be cleared: 'ark' keeps an 'ambiguous complexity / multiple senses' warning even after trying the checker's own suggested fix (adding an 'ark-A' or 'ark-B' sense tag) - both tags come back as 'not found in any part-of-speech', so the sense-tagging mechanism does not work for this ontology entry. Status moved from error (14 errors / 27 warnings) to warning (0 errors / 3 warnings, all the same residual message).",
+   "original_errors": 14,
+   "original_warnings": 27,
+   "ref": "2 Samuel 6:6",
+   "suggested": "[When the vehicle/wagon came near the place [that Nakon separated the grain of Nakon from the plants in]] the cows/oxen fell/tripped. (implicit-situational) The ark of the agreement/covenant started falling from the vehicle/wagon. So Uzzah quickly took the ark of the agreement/covenant of God with the hand of Uzzah. (implicit-situational) Uzzah did not want [the ark of the agreement/covenant to fall].",
+   "suggested_status": "warning"
+  }
+ ],
+ "date": "2026-09-12T05:55",
+ "systemic_note": "The dominant pattern in this slice (chunk_28) and in the prior run's chunk_27 alike is a proper-noun/referent possessive - 'Jacob's', 'Israelites'', 'Nakon's', 'God's', 'Uzzah's', 'Hazael's', plus the parenthetical forms 'people's', 'family's' - that the ontology lookup never recognizes, regardless of whether the base word itself is a common ontology entry (plain 'Jacob' and 'Israel' both check clean). Each occurrence fires 3 messages (checker:built-in:7 x2 + built-in:8 x1), and this run alone had roughly 30 distinct sites of it, accounting for the majority of the slice's warning volume (built-in:7 and built-in:8 together were 1298 of this run's 1537 warnings). It is mechanically fixable corpus-wide with a blanket rewrite rule: never attach 's directly to a proper noun or to a pronoun's parenthetical referent in Phase 1 notation - always rewrite as 'of X' (X's book -> the book of X) or, for a pronoun referent, drop the 's entirely since the pronoun (your/our/my) already carries the possession (your(family's) -> your(family))."
+}

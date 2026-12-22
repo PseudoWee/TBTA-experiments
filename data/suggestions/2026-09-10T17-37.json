@@ -1,0 +1,275 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "My brother plural that who trust Jesus, this command is very important. You(brother-plural of James) (imp) not make an oath by the name of heaven or by the name of earth or by the name of another thing. Instead, that when you(brother-plural of James) want to say \" yes \", you(brother-plural of James) (imp) say \" yes \". And that when you(brother-plural of James) want to say \" no \", you(brother-plural of James) (imp) say \" no \". If you(brother-plural of James) not obey this command, God will punish you(brother-plural of James).",
+    "check_status": "error",
+    "collapsed_count": 21,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'brother-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "brother-plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "brother-plural"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of trust-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "trust-A"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "You(brother-plural"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "James)"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of make-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "make-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "oath"
+     },
+     {
+      "label": "error",
+      "message": "say-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     }
+    ],
+    "notes": [
+     "Replaced 'believe-A in' with 'trust-A' to match TBTA ontology.",
+     "Replaced 'you(James's brothers)' with 'you(brother-plural of James)' to avoid apostrophe parsing errors.",
+     "Replaced 'do-not' with 'not' as 'do-not' is not a recognized TBTA word.",
+     "Replaced 'swear-A' with 'make-A an oath' because 'swear' is not in the ontology.",
+     "Replaced 'any' with 'another' per P1 Checklist section 17.",
+     "Replaced single quotes with escaped double quotes for direct speech.",
+     "Replaced 'mean-A' with 'want-A to say-A' to use valid ontology verbs.",
+     "Replaced 'condemn-A' with 'punish-A' as 'condemn' is not a level 0/1 verb.",
+     "Properly bracketed all subordinate clauses (when, if, infinitive)."
+    ],
+    "phase_1": "My(James) brother-plural [who trust-A Jesus], this command is very important. You(brother-plural of James) (imp) not make-A an oath [by the name of heaven] or [by the name of earth] or [by the name of another thing]. Instead, [when you(brother-plural of James) want-A [to say-A \"yes\"]], you(brother-plural of James) (imp) say-A \"yes\". And [when you(brother-plural of James) want-A [to say-A \"no\"]], you(brother-plural of James) (imp) say-A \"no\". [If you(brother-plural of James) not obey-A this command], God will punish-A you(brother-plural of James)."
+   },
+   "changes": [
+    {
+     "now": "you(friends) only (imp) say, [\"Yes\"] [when you(friends) say, [\"Yes\"]]",
+     "reason": "checker:20 requires a comma before any quote_begin clause, and checker:built-in:0 requires the first word inside a quote to be capitalized. Both fire on each of the two 'yes' quotes in this verse (4 of the verse's 8 errors).",
+     "was": "you(friends) only (imp) say [\"yes\"] [when you(friends) say [\"yes\"]]"
+    },
+    {
+     "now": "you(friends) only (imp) say, [\"No\"] [when you(friends) say, [\"No\"]]",
+     "reason": "Same two rules (checker:20, checker:built-in:0) on the two 'no' quotes (the remaining 4 errors). All 8 of the verse's original errors were this one mechanical comma+capitalization pattern repeated 4 times.",
+     "was": "you(friends) only (imp) say [\"no\"] [when you(friends) say [\"no\"]]"
+    }
+   ],
+   "note": "All 8 original errors were the same mechanical fix (missing comma + missing capitalization on quoted 'yes'/'no'), not a cascade from a deeper fault - independent, formulaic corrections. Two warnings remain and were left alone: checker:built-in:3 ('promise-C has no theta grid information') is on the accepted-residual list in the review skill - nothing to fix, the grid is simply missing upstream. checker:48 (ambiguous scope of 'not' on 'do not promise/swear') was tried in isolation - bracketing as 'do not [promise/swear [...]]' cleared it standalone, but the fix did not carry through once re-tested in the verse's full 'so that... would think...' context, so it was left as residual rather than force closing it with an untested rewrite. suggested_status reflects a residual warning, not error - all originally-flagged errors are gone.",
+   "original_errors": 8,
+   "original_warnings": 2,
+   "ref": "James 5:12",
+   "suggested": "_paragraph But friends/brothers-D and null/sisters-D _implicit of me(James) _coordinate, the most important thing-B is [you(friends) do not promise/swear [to do a thing-B] in the name of heaven, in the name of earth, or in the name of another thing [so that (implicit-situational) people would think [you(friends) are telling the truth]]]. Instead you(friends) only (imp) say, [\"Yes\"] [when you(friends) say, [\"Yes\"]]. And you(friends) only (imp) say, [\"No\"] [when you(friends) say, [\"No\"]]. [If you(friends) say more things-C] you(friends) will be punished/condemned by God _implicitActiveAgent.",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "The leaders discussed the question together. And the leaders said \" if we say that John's authority came from heaven, Jesus will ask that why did you not believe John?\".",
+    "check_status": "error",
+    "collapsed_count": 7,
+    "messages": [
+     {
+      "label": "error",
+      "message": "The Adverb 'together' is not in the Ontology. Hover over the word for hints from the How-To document.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "together-A"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of say-B. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "said-B"
+     },
+     {
+      "label": "error",
+      "message": "Missing comma before an opening quote",
+      "rule_id": "checker:20 - Expect a , before a quote_begin clause",
+      "token": ","
+     },
+     {
+      "label": "error",
+      "message": "say-B cannot be used with direct speech. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "The first word of each sentence should be capitalized.",
+      "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+      "token": "if"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'if' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "if"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of say-B. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "say-B"
+     },
+     {
+      "label": "error",
+      "message": "say-B cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     }
+    ],
+    "notes": [
+     "Replaced 'with each-other' with 'together-A' to avoid ontology errors with 'with'.",
+     "Changed 'said-A' to 'say-B' for the clause-taking sense of 'say'.",
+     "Corrected bracket placement for the direct quote so the opening bracket is before the opening quote.",
+     "Lowercased 'if' and 'why' so they are recognized as grammatical keywords.",
+     "Replaced 'he' with 'Jesus' as required for third-person pronouns.",
+     "Added spaces before punctuation marks inside the clauses."
+    ],
+    "phase_1": "The leaders discussed the question together-A . And the leaders said-B [ \"if we(leaders) say-B [ John's authority came-A from heaven ] , Jesus will ask-A [ why did you(leaders) not believe-A John ? ] \" ] ."
+   },
+   "changes": [
+    {
+     "now": "[\"we(leaders) ... [\"Why did you(leaders) not believe John]?\"",
+     "reason": "checker:19 expects the opening bracket to precede the opening quote mark ('[\"...'); both quotes in the original had them reversed ('\"[...'). Fixing the order (2 sites) cleared both checker:19 errors.",
+     "was": "\"[we(leaders) ... \"[Why did you(leaders) not believe John]?\""
+    },
+    {
+     "now": "John could dip people in water",
+     "reason": "checker:built-in:4 - 'baptize' is a level-2 ontology word and can't stand bare. /simplification_hints gives the bare-object sense (\"baptize X\", no 'in Y' phrase) as the explication 'dip X in water'.",
+     "was": "John could baptize people"
+    },
+    {
+     "now": "Then Jesus will ask",
+     "reason": "checker:42 disallows two conjunctions opening a sentence ('But' + 'then'). Dropped 'But' and kept 'then'; dropping 'then' and keeping 'But' would validate equally well - a stylistic choice for the reviewer.",
+     "was": "But then Jesus will ask"
+    }
+   ],
+   "note": "The two checker:built-in:7 warnings on 'Why' ('not recognized in ontology') were cascade, not independent: they cleared automatically once the bracket/quote order was fixed (change 1). The reversed bracket had mis-scoped the quoted clause, so 'Why' was being evaluated outside its proper context; once the clause was correctly bounded, 'Why' resolved as the ordinary interrogative and needed no tag or change of its own. After the fix, /check's message list is completely empty (0 errors, 0 warnings, one advisory 'suggest' recommending the removal of a redundant 'that' - not applied here since it's stylistic, not required). The top-level status field still reads 'error' even with a clean message list - a known quirk of this endpoint documented in the phase1-encoding-review skill (status can read 'error' on a sentence carrying no error/warning messages at all) - so judge this fix by the message list, not the status string.",
+   "original_errors": 4,
+   "original_warnings": 2,
+   "ref": "Luke 20:5",
+   "suggested": "These Jewish leaders talked to each-other(leaders) about the thing [that the leaders should say to Jesus]. One leader said to the other leaders, [\"we(leaders) might say [that God gave authority to John [so that John could dip people in water]]]. Then Jesus will ask, [\"Why did you(leaders) not believe John]?\"",
+   "suggested_status": "error"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "I was ashamed because I would request soldier and soldier who ride horse from the king in order that the soldier protect Ezra and the people who travel with Ezra from enemy who are on the road, because Ezra and the people who travel with Ezra had said to the king, \"God is kind to every person who trust God, but God is very angry with every person who reject God.\"",
+    "check_status": "error",
+    "collapsed_count": 7,
+    "messages": [
+     {
+      "label": "error",
+      "message": "The Noun 'request' is not in the Ontology. Hover over the word for hints from the How-To document.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "request-V"
+     },
+     {
+      "label": "error",
+      "message": "This use of 'order' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "order"
+     },
+     {
+      "label": "error",
+      "message": "Unexpected source for 'order'. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "order"
+     },
+     {
+      "label": "warning",
+      "message": "'that-C' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "that-C"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "that-C"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (order and protect). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "protect-V"
+     },
+     {
+      "label": "error",
+      "message": "Unexpected source for 'order'. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "enemy-N"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of say-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "said-V"
+     }
+    ],
+    "notes": [
+     "Replaced 'ashamed-A' with a same-participant patient clause with a 'because-C' clause.",
+     "Replaced 'ask-A' with 'request-V' which takes the requested items as Patient and the king as Source.",
+     "Replaced 'horsemen' with 'soldier-N [who ride-V horse-N]'.",
+     "Replaced 'protect-A' with 'protect-V'.",
+     "Replaced 'Ezra's-group' with 'Ezra and the people-N [who travel-V with Ezra]'.",
+     "Replaced 'because' with 'because-C'.",
+     "Replaced 'told-A' with 'said-V' to allow direct speech.",
+     "Replaced 'everyone' with 'every person-N'.",
+     "Replaced 'looks to him' with 'trust-V God'.",
+     "Replaced 'his great anger is against all who forsake him' with 'God is very angry-A with every person-N [who reject-V God]' to use level 1 concepts and avoid pronoun errors."
+    ],
+    "phase_1": "I(Ezra) was ashamed-A [because-C I(Ezra) would request-V soldier-N and soldier-N [who ride-V horse-N] from the king-N [in order that-C the soldier-N protect-V Ezra and the people-N [who travel-V with Ezra] from enemy-N [who are on-P the road-N]]], because-C Ezra and the people-N [who travel-V with Ezra] had said-V to-P the king-N, \"God is kind-A to-P every person-N [who trust-V God], but God is very angry-A with-P every person-N [who reject-V God].\""
+   },
+   "changes": [
+    {
+     "now": "I(Ezra) wanted [to ask the king for soldiers and soldiers [who ride horses]] [so that the soldiers would protect us(Ezra) from enemies [while we(Ezra) traveled]]. But I(Ezra) was ashamed.",
+     "reason": "checker:built-in:2. Looked up 'ashamed' in the ontology: both sense A (no-object) and sense B (nominal object only) are explicitly marked 'never used predicatively with a same participant clausal argument' AND 'never used predicatively with a different participant clausal argument' - i.e. 'ashamed' cannot take ANY bracketed clause as its complement, so the checker's generic '[in-order-to...]/[so-that...]' suggestion doesn't actually apply to this word. Split into two clauses instead - what Ezra wanted to do, and the separate fact that he was ashamed (sense A, no argument) - which preserves the sense that shame is what kept him from asking.",
+     "was": "I(Ezra) was ashamed [to ask the king for soldiers and soldiers [who ride horses]] [so that the soldiers would protect us(Ezra) from enemies [while we(Ezra) traveled]]."
+    },
+    {
+     "now": "For _conj we(Ezra) had told the king,",
+     "reason": "checker:built-in:8 flagged 'For' here as ambiguous part of speech; tagged it '_conj' per the checker's own suggest message so it resolves as the conjunction it is.",
+     "was": "For we(Ezra) had told the king,"
+    },
+    {
+     "now": "[who look at God]], [\" (dynamic)",
+     "reason": "checker:20 - the verse has two quoted alternates (a '(literal)' and a '(dynamic)' rendering); the second one is itself a new quote_begin clause and needs its own comma before the opening bracket, same as the first.",
+     "was": "[who look at God]] [\" (dynamic)"
+    }
+   ],
+   "note": "The 3 original checker:built-in:2 messages on 'ashamed' (1 sense-mismatch + 2 same-participant-clause messages) were one independent root cause, not a cascade - all three pointed at the identical restriction (no clausal argument at all for this Adjective), so the single restructure clears all three together. The comma fix and the '_conj' tag were both independent, unrelated errors. Re-checked clean: status ok, 0 errors, 0 warnings.",
+   "original_errors": 4,
+   "original_warnings": 1,
+   "ref": "Ezra 8:22",
+   "suggested": "I(Ezra) wanted [to ask the king for soldiers and soldiers [who ride horses]] [so that the soldiers would protect us(Ezra) from enemies [while we(Ezra) traveled]]. But I(Ezra) was ashamed. For _conj we(Ezra) had told the king, [\" (literal) The kind/gracious hand of our(Ezra) God is on all of the people [who look at God]], [\" (dynamic) Our(Ezra) God is kind/gracious to all of the people [who serve God]]. But God is very angry with all of the people [who leave/forsake God].\"",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-10T17:37",
+ "systemic_note": "This run's 3 most-fixable verses cleared through three different mechanical/structural patterns rather than one shared root cause: two James-style quote-begin errors (missing comma + missing capitalization, checker:20/built-in:0 - purely mechanical and this run's own top-10 rule list has 8 of these across the 200-verse sample), a reversed bracket/quote-mark order (checker:19, 2 sites) whose fix cascaded into clearing two unrelated 'unrecognized word' warnings on a mis-scoped interrogative, and an Adjective ('ashamed') whose ontology entry forbids ANY clausal argument at all rather than just the same-participant form the checker's generic hint implies - worth flagging since the checker's own error-message suggestion ('use [in-order-to...] or [so-that...]') was actively misleading for this word and would have wasted a review cycle if followed literally."
+}

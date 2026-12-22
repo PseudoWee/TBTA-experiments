@@ -1,0 +1,187 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "",
+    "check_status": "ok",
+    "collapsed_count": 0,
+    "messages": [],
+    "notes": [
+     "Replaced the third-person pronoun 'his' with the possessive noun 'Joseph's' to comply with Rule 0.1.",
+     "Represented 'generation' as 'people [who lived during that time]'."
+    ],
+    "phase_1": "Then Joseph, and all of Joseph's brothers, and all of the people [who lived during that time] died."
+   },
+   "changes": [
+    {
+     "now": "all of the brothers of Joseph",
+     "reason": "checker:37 (P1 Checklist 0.17) — use 'all of' rather than bare 'all' before a non-generic Noun; 'the brothers of Joseph' names a specific, bounded set, not a generic class.",
+     "was": "all the brothers of Joseph"
+    },
+    {
+     "now": "all of the wives of Joseph's brothers",
+     "reason": "checker:37 (P1 Checklist 0.17) — same rule, second occurrence in the same verse; 'the wives of Joseph's brothers' is likewise a specific set.",
+     "was": "all the wives of Joseph's brothers"
+    }
+   ],
+   "note": "Both errors were independent instances of the same rule (checker:37), not a cascade — fixing one did not affect the other. Re-checking the corrected encoding returns status ok with 0 messages, so nothing is left unresolved.",
+   "original_errors": 2,
+   "ref": "Exodus 1:6",
+   "suggested": "After many years Joseph, all of the brothers of Joseph, and all of the wives of Joseph's brothers died.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "",
+    "check_status": "warning",
+    "collapsed_count": 3,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "The adposition should be repeated before 'son' to coordinate with the preceding noun.",
+      "rule_id": "checker:17 - Repeat the adposition before a coordinated noun",
+      "token": "son"
+     },
+     {
+      "label": "warning",
+      "message": "'far-away' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "far-away"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "far-away"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "far-away"
+     },
+     {
+      "label": "warning",
+      "message": "The adposition should be repeated before 'son' to coordinate with the preceding noun.",
+      "rule_id": "checker:17 - Repeat the adposition before a coordinated noun",
+      "token": "son"
+     }
+    ],
+    "notes": [
+     "Replaced all third-person pronouns with the explicit noun 'the younger son' to resolve the checker errors and comply with Rule 0.1.",
+     "Used 'at that place' instead of 'there' for clarity.",
+     "Used 'time-short-days' to represent 'not long after' per Rule 0.54."
+    ],
+    "phase_1": "After a time-short-days, the younger son gathered all of the things [that the younger son owned]. And the younger son went to a country [that was far-away]. And at that place, the younger son wasted the younger son's wealth [because the younger son lived in a bad-B way]."
+   },
+   "changes": [
+    {
+     "now": "all of the things [that the younger son owned]",
+     "reason": "checker:37 (P1 Checklist 0.17) — 'the things that the younger son owned' is a specific, non-generic set, so 'all' must be 'all of'.",
+     "was": "all the things [that the younger son owned]"
+    },
+    {
+     "now": "all of the younger son's money",
+     "reason": "checker:37 (P1 Checklist 0.17) — same rule, second instance; a specific person's money is non-generic.",
+     "was": "all the younger son's money"
+    }
+   ],
+   "note": "Both errors were independent instances of checker:37, not a cascade. Re-checking the corrected encoding returns status ok with 0 messages.",
+   "original_errors": 2,
+   "ref": "Luke 15:13",
+   "suggested": "After several days the younger son gathered all of the things [that the younger son owned]. And the younger son went to a country [that was far from the father's house].   The younger son did not live wisely.  And the younger son wasted all of the younger son's money.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "After the Philistines heard that loud noise, those Philistines asked, \"For which reason are those Hebrew people shouting in the camp of those Hebrew people?\" After those Philistines learned that the covenant box of the LORD had come into that camp.",
+    "check_status": "error",
+    "collapsed_count": 5,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "Incorrect usage of ask-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "asked-A"
+     },
+     {
+      "label": "warning",
+      "message": "ask-A cannot be used with direct speech. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "For"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of learn-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "learned-A"
+     },
+     {
+      "label": "error",
+      "message": "learn-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "'covenant-box' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "covenant-box"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "covenant-box"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "covenant-box"
+     }
+    ],
+    "notes": [
+     "Replaced 'uproar' with 'loud-B noise' to use standard ontology terms.",
+     "Replaced 'asked' with 'asked-A' and properly bracketed the quote as a patient clause.",
+     "Replaced 'What's all this shouting' with 'For which reason are those Hebrew people shouting' to avoid the unrecognized word 'Why'/'What's' and to structure it as a single-verb clause.",
+     "Replaced 'the ark of the Lord' with 'the covenant-box of Yahweh' as per standard biblical terminology in TBTA.",
+     "Replaced third-person pronouns ('they') with their referent ('those Philistines').",
+     "Ensured every clause has exactly one verb and is properly bracketed."
+    ],
+    "phase_1": "[After the Philistines heard that loud-B noise], those Philistines asked-A, [\"For which reason are those Hebrew people shouting in the camp of those Hebrew people]?\" [After those Philistines learned-A [the covenant-box of Yahweh had come into that camp]]."
+   },
+   "changes": [
+    {
+     "now": "each-other(Philistines)",
+     "reason": "checker:2 — the reciprocal 'each other' must be hyphenated, and (per pronoun:built-in:0, surfaced only after hyphenating) the stand-alone pronoun 'each-other' needs its referent Noun in parentheses.",
+     "was": "each other"
+    },
+    {
+     "now": "the place [that the Israelites were camping at]",
+     "reason": "checker:34 — 'where' is not allowed as a relativizer; the checker's own message names the fix, 'the place [that...]'.",
+     "was": "the place [where the Israelites were camping]"
+    },
+    {
+     "now": "Then the Philistines find-out _past [that the Israelites brought the ark-of-the-covenant to ...]",
+     "reason": "2026-12-15 refresh, closing the residual this correction left open: 'found out' is not recognized, but the hyphenated 'find-out' with a separate _past tag is (same rule as 'take-away _past'); and the ontology's own entry is lowercase 'ark-of-the-covenant' (found in the 2026-10-06 2 Chronicles 1:4 batch), while capitalised 'Ark-of-the-Covenant' fails. With both fixed, 'bring' also resolves. Re-checked: status ok, 0 messages (was error).",
+     "was": "Then the Philistines found out [that the Israelites brought the Ark-of-the-Covenant to ...]"
+    }
+   ],
+   "note": "These two fixes cleared more than their own two flagged errors: with 'each other' unhyphenated, the parser had also misread 'asked' and thrown 3 extra case-frame warnings on 'ask' and 'each' that vanished once the reciprocal was fixed -- a cascade, not independent bugs. Likewise the 'where'-relativizer fix cleared a warning on 'brought' that explicitly blamed 'where' ('This may be caused by \"where\" used as a relativizer. Fix that first'), plus a different-participant-clause warning and one bracket error on the same verb. What was left after both fixes (3 errors, 7 warnings) came from 'find out' and the capitalised 'Ark-of-the-Covenant'. 2026-12-15 refresh: both now have working forms ('find-out _past', lowercase 'ark-of-the-covenant'), so the suggested encoding checks ok with 0 messages; status updated error -> ok.",
+   "original_errors": 5,
+   "original_warnings": 13,
+   "ref": "1 Samuel 4:6",
+   "suggested": "The Philistines heard [the Israelites shouting]. Then the Philistines asked each-other(Philistines), [\"Why are the Israelites shouting]?\" Then the Philistines find-out _past [that the Israelites brought the ark-of-the-covenant to the place [that the Israelites were camping at]].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-06T02:02",
+ "systemic_note": "The clearest systemic pattern this run is checker:37 ('all' vs 'all of' before a non-generic Noun): it fired 10 times across the 200-verse sample (2 of 3 correction verses here), always in the same shape -- a bare 'all' immediately before a definite/possessive non-generic Noun phrase. A blanket pass that rewrites 'all <the|X's> <noun>' to 'all of <the|X's> <noun>' whenever the noun phrase is not marked generic would likely clear most of these without per-verse judgment."
+}

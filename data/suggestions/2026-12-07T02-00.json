@@ -1,0 +1,201 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Those men brought the head of Ish Bosheth to David at Hebron. And those men said to David who was the king, \"This is the head of Ish Bosheth who was the descendant of Saul who was your enemy. Ish Bosheth tried to kill you. On this day the LORD has punished Saul and Saul's descendants because Saul and Saul's descendants did bad things to you who are my lord and king.\"",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening bracket somewhere in the following sentence.",
+      "rule_id": "clause:syntax",
+      "token": "["
+     }
+    ],
+    "notes": [
+     "Enclosed the direct quotation in square brackets to resolve the multiple-verbs-in-clause error.",
+     "Replaced 'his offspring' with 'Saul's children/descendants' to resolve the third-person pronoun and level-2 word errors.",
+     "Replaced 'my lord' with 'my(Rechab's) master/lord' to resolve the 'speaker's' and 'lord' errors.",
+     "Replaced 'son' with 'son/descendant' for ontological precision."
+    ],
+    "phase_1": "Those men brought the head of Ish-Bosheth to David at Hebron. And those men said to David [who was the king], [\"This is the head of Ish-Bosheth [who was the son/descendant of Saul [who was your(David's) enemy]]. Ish-Bosheth tried [to kill you(David)]. On this day Yahweh has punished Saul and Saul's children/descendants [because Saul and Saul's children/descendants did bad-B things to you(David) [who are my(Rechab's) master/lord and king]].\"]"
+   },
+   "changes": [
+    {
+     "now": "]. Then",
+     "reason": "token:syntax — a sentence-ending period glued directly to the next word ('.Then') makes the parser read both sentences as one clause, which can cascade into false multi-verb/case-frame errors. Restoring the space is a pure typo fix.",
+     "was": "].Then"
+    },
+    {
+     "now": "(implicit-situational)",
+     "reason": "token:syntax (clause notation) — '(implicit-info)' is never a recognized clause tag; the correct tag for implicit background action is '(implicit-situational)'. Occurs twice in the verse; both fixed the same way.",
+     "was": "(implicit-info)"
+    },
+    {
+     "now": "king David",
+     "reason": "checker:built-in:7 (ontology status) — capitalized 'King' (not sentence-initial) has no ontology entry of its own; only the lowercase common noun 'king' (level 1, 'ruler of a people') is recognized. This warning was not visible in the original check at all — it only surfaced after the period/clause-tag syntax faults above were fixed, which had been swallowing the rest of the sentence's checks (same 'fixing a cascade unmasks a new fault' pattern documented for the where/Genesis 22:2 case).",
+     "was": "King David"
+    },
+    {
+     "now": "2 men",
+     "reason": "checker:built-in:7 (ontology status) — this encoding represents cardinal numbers as digits ('2'), not spelled-out words; 'two' has no Adjective entry in the ontology. Occurs twice (first and second sentence); both fixed the same way. Also unmasked only after the syntax fixes above, for the same reason as the King/king fix.",
+     "was": "two men"
+    },
+    {
+     "now": "Saul tried [to kill you(David)]",
+     "reason": "checker:built-in:1 / checker:5 — 'try' is a causative-type verb whose embedded infinitival complement must be bracketed (the same missing-bracket pattern as 'let'/'tell'); left bare, 'to kill you(David)' is read as a second main-clause verb, firing both 'Incorrect usage of try-A' and 'Cannot have multiple verbs in the same clause'. This is the verse's second occurrence of 'tried + infinitive' — the first (earlier in the verse) already had the bracket and was never broken; this was an independent instance of the same construction, not a cascade from anything else.",
+     "was": "Saul tried to kill you(David)"
+    },
+    {
+     "now": "Today _adv",
+     "reason": "checker:built-in:8 (ambiguous part of speech) — tagging the adverbial sense per the checker's own suggestion clears the warning.",
+     "was": "Today"
+    }
+   ],
+   "note": "Two of the five original errors (the period and clause-tag syntax faults) were independent typos, not cascades of each other. Fixing them then unmasked two previously-invisible ontology warnings ('King'/'two') that the broken syntax had been hiding — those were real but undiagnosable until the syntax was fixed. The 'tried [to kill ...]' bracket fix is a second, independent occurrence of the same missing-bracket construction already correctly bracketed earlier in the same verse — not a cascade either. No residual warnings or errors remain.",
+   "original_errors": 5,
+   "original_warnings": 1,
+   "ref": "2 Samuel 4:8",
+   "suggested": "Those 2 men brought Ish-Bosheth's head to king David [who was at Hebron]. Then (implicit-situational) those 2 men gave that head to David. And Rekab said to David, [\"We(Rekab) will give Ish-Bosheth's head to you(David)]. Ish-Bosheth was Saul's son. Saul was your(David's) enemy. Saul tried [to kill you(David) often]. Today _adv Yahweh punished Saul and Saul's family [because Saul tried [to kill you(David)]]. We(Rekab) (implicit-situational) killed Ish-Bosheth for you(David). You(David) are our(Rekab's) king and our(Rekab's) master.\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "If you believe, you will receive every thing that you request when you pray.",
+    "check_status": "error",
+    "collapsed_count": 4,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "disciples"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of believe-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "believe-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "disciples"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "disciples"
+     },
+     {
+      "label": "error",
+      "message": "The Noun 'request' is not in the Ontology. Hover over the word for hints from the How-To document.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "request-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "disciples"
+     }
+    ],
+    "notes": [
+     "Replaced 'you' with 'you(disciples)' to specify the referent.",
+     "Translated 'whatever' to 'every thing [that...]' to avoid complex pronouns.",
+     "Used 'request-A' for 'ask for' and structured 'in prayer' as an adverbial clause '[when you(disciples) pray-A]'."
+    ],
+    "phase_1": "[If you(disciples) believe-A], you(disciples) will receive-A every thing [that you(disciples) request-A [when you(disciples) pray-A]]."
+   },
+   "changes": [
+    {
+     "now": "you(followers)",
+     "reason": "rule 0.2 (level 2/3 word bare) — 'disciple' is a level-2 ontology word, and here it occurs only inside pronoun-referent parens, where a referent must be exactly one level-0/1 token (never a phrase or a level-2/3 word, even inside the parens). Swapped for 'follower' (level 1, 'a person who follows another person's lifestyle, a disciple'), which still distinguishes the participants. Occurs 4 times in the verse; all fixed the same way.",
+     "was": "you(disciples)"
+    },
+    {
+     "now": "all of the things",
+     "reason": "checker:37 / rule 0.18 — 'all' before a determined (non-generic) Noun must be 'all of'; 'things' here is determined by the following relative clause, not generic/mass.",
+     "was": "all the things"
+    },
+    {
+     "now": "ask God _implicit for",
+     "reason": "checker:built-in:1 (verb argument structure) — 'ask' sense B ('to request something from someone') requires an explicit Destination argument (who is being asked); the clause never named one. Supplying the implicit addressee (God, consistent with '[when you(followers) pray]') and tagging it '_implicit' matches the convention already used for 'believe in God _implicit' earlier in the same verse.",
+     "was": "ask for"
+    }
+   ],
+   "note": "All three fixes are independent of one another — none is a cascade of the others. No residual warnings or errors remain.",
+   "original_errors": 5,
+   "original_warnings": 1,
+   "ref": "Matthew 21:22",
+   "suggested": "[If you(followers) believe in God _implicit,] you(followers) will receive all of the things [that you(followers) ask God _implicit for [when you(followers) pray]].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "King, come down whenever you want to come down. And we(people of Ziph) will put David in your hands.",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "we(people"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "Ziph)"
+     }
+    ],
+    "notes": [
+     "Replaced 'King(Saul)' with 'King, you(king)' to fix the unrecognized pronoun error.",
+     "Replaced 'Ziphites' with 'people of Ziph' to resolve the unrecognized word warning.",
+     "Replaced 'promise' and 'hand-over' with 'will put David in your(king's) hands' to follow the ontology's explication hint."
+    ],
+    "phase_1": "King, you(king) (imp) come-down [whenever you(king) want [to come-down]]. And we(people of Ziph) will put David in your(king's) hands."
+   },
+   "changes": [
+    {
+     "now": "area/region",
+     "reason": "rule 0.2 — 'region' is a level-2 word; ontology /simplification_hints gives the pairing 'area' (or 'place').",
+     "was": "region"
+    },
+    {
+     "now": "hole/cave",
+     "reason": "rule 0.2 — 'cave' is a level-2 word; ontology /simplification_hints gives the pairing 'hole'.",
+     "was": "cave"
+    },
+    {
+     "now": "show the hole/cave [that David is in] to you(Saul)",
+     "reason": "checker:built-in:1 — 'show' (sense A: Agent, Patient, Destination) requires its Patient to immediately follow the verb; the original order put the Destination (you(Saul)) right after the verb instead, so 'show' matched no sense. Reordering so the Patient (the cave phrase) comes first, with the Destination moved to a trailing 'to' phrase, validates with the identical meaning.",
+     "was": "show you(Saul) the cave [that David is in]"
+    },
+    {
+     "now": "help you(Saul) [so that you(Saul) catch/capture David]",
+     "reason": "checker:built-in:1 — 'help' cannot take a bare same-participant patient clause; the checker's own advisory names the fix ('should be [in-order-to...] or [so-that...] instead'). Folds in the 'capture' pairing fix at the same time (rule 0.2 — level-2/3 word; paired as 'catch/capture').",
+     "was": "help you(Saul) [capture David]"
+    }
+   ],
+   "note": "These four fixes are independent of each other — none is a cascade. Content-fidelity flag (not introduced by this pass, predates it): the NIV text for this verse is the Ziphites' offer to 'hand David over to the king' — it does not itself mention a cave or 'capturing' David (the cave appears later, in 1 Samuel 24's En Gedi episode). The existing corpus encoding already carries this more specific framing; this review only fixed its rule violations and left that content choice alone, but it is worth a human re-check against the verse in isolation.",
+   "original_errors": 7,
+   "original_warnings": 1,
+   "ref": "1 Samuel 23:20",
+   "suggested": "You(Saul) are our(people's) king. So you(Saul) may come to our(people's) area/region. Then we(people) will show the hole/cave [that David is in] to you(Saul). We(people) will help you(Saul) [so that you(Saul) catch/capture David].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-07T02:00",
+ "systemic_note": "'all' vs 'all of' before a determined noun (checker:37) and level-2/3 words left bare, especially inside pronoun-referent parens (rule 0.2), remain the two most mechanical, highest-volume fixes in this sample (15 and a large share of the 83 rule-0.2 errors respectively) — both are blanket, regexable patterns rather than per-verse judgment calls, and the pronoun-referent variant of rule 0.2 in particular doesn't seem to be consistently caught in review passes that only check the word when it appears as a free NP."
+}

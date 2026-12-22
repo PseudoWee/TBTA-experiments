@@ -1,0 +1,243 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "That person was given authority, glory, and kingly power <<by God>>. All of those peoples, nations, and people who speak different languages worshiped that person. The rule of that person is a rule that will continue forever and that will not end. And the kingdom of that person is a kingdom that will never be destroyed by <<anyone>>.",
+    "check_status": "error",
+    "collapsed_count": 8,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Unrecognized pronoun \"person\"",
+      "rule_id": "pronoun:built-in:1 - Tag valid pronoun referents and check for invalid ones",
+      "token": "person"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "glory"
+     },
+     {
+      "label": "warning",
+      "message": "'kingly' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "kingly"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "kingly"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "kingly"
+     },
+     {
+      "label": "warning",
+      "message": "'peoples' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "peoples"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "peoples"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "peoples"
+     }
+    ],
+    "notes": [
+     "Identified 'He' as 'that person(Son-of-Man)'.",
+     "Added 'by God _implicitActiveAgent' to the passive 'was given'.",
+     "Translated 'sovereign power' as 'kingly power'.",
+     "Simplified 'men of every language' to 'people [who speak different languages]'.",
+     "Translated 'dominion' as 'rule'.",
+     "Explicated 'everlasting' as '[that will continue forever]'.",
+     "Translated 'pass away' as '[and that will not end]'.",
+     "Added 'by anyone _implicitActiveAgent' to the passive 'will never be destroyed'."
+    ],
+    "phase_1": "That person(Son-of-Man) was given authority, glory, and kingly power by God _implicitActiveAgent. All of those peoples, nations, and people [who speak different languages] worshiped that person(Son-of-Man). The rule of that person(Son-of-Man) is a rule [that will continue forever] [and that will not end]. And the kingdom of that person(Son-of-Man) is a kingdom [that will never be destroyed by anyone _implicitActiveAgent]."
+   },
+   "changes": [
+    {
+     "now": "all of the people",
+     "reason": "checker:37 (P1 Checklist 0.17): 'all' must be followed by 'of' before a determined/specific Noun — only a generic or mass noun can skip it, and 'the people' here names a specific group.",
+     "was": "all the people"
+    },
+    {
+     "now": "country/kingdom",
+     "reason": "checker:built-in:4 (rule 0.2): 'kingdom' is a level 2 ontology word and may only appear inside a pairing, explication or complex alternate. Pairing it with the level-0/1 word 'country' validates every occurrence; no ontology-suggested pairing exists for 'kingdom' but any valid simple/complex pair satisfies the rule.",
+     "was": "kingdom (3 occurrences)"
+    },
+    {
+     "now": "honor _noun",
+     "reason": "checker:built-in:8: the checker could not resolve 'honor''s part of speech. Tagging it clears not only that warning but also a checker:17 'repeat the adposition before a coordinated noun' warning on 'power' later in the same clause — isolating the sentence confirmed the checker:17 message was a pure cascade from the unresolved tag on 'honor', not an independent fault.",
+     "was": "honor"
+    }
+   ],
+   "note": "Only the 'honor'/'power' pair is a cascade (one root cause, two messages); the three 'kingdom' fixes are independent occurrences of the same rule, not cascading from each other. Re-checked clean (status: ok) with zero remaining error/warning messages — the encoding still backtranslates as 'authority, honor, and royal power... his kingdom... never be destroyed', unchanged in meaning from the draft.",
+   "original_errors": 4,
+   "original_warnings": 5,
+   "ref": "Daniel 7:14",
+   "suggested": "The Ancient-of-Days gave authority, honor _noun, and royal power to this person. All of the people served this person. The country/kingdom of this person will exist forever. This country/kingdom will never end. No person is able [to destroy this country/kingdom].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Indeed, after the Israelites counted the people, the Israelites saw that no person who lived in the town of Jabesh Gilead was at that place.",
+    "check_status": "warning",
+    "collapsed_count": 2,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'Indeed' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Indeed"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "Indeed"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "Indeed"
+     }
+    ],
+    "notes": [
+     "Replaced 'Because' with 'Indeed' to avoid a sentence-starting fragment error and match TBTA ontology senses.",
+     "Replaced 'found' with 'saw' because 'find' cannot take a patient clause with a different participant.",
+     "Replaced 'they' with 'the Israelites' to specify the referent.",
+     "Replaced 'there' with 'at that place' per Rule 0.1.",
+     "Used 'town named Jabesh-Gilead' instead of 'town of Jabesh-Gilead' per Rule 0.23."
+    ],
+    "phase_1": "Indeed, [after the Israelites counted the people], the Israelites saw [no person [who lived in the town named Jabesh-Gilead] was at that place]."
+   },
+   "changes": [
+    {
+     "now": "When the Israelites counted",
+     "reason": "checker:built-in:0: the first word of a sentence must be capitalized.",
+     "was": "when the Israelites counted"
+    },
+    {
+     "now": "find-out _past",
+     "reason": "checker:built-in:7 / checker:built-in:1: 'out' is not a recognized standalone word, so the phrasal verb must be written as one hyphenated, UNINFLECTED stem ('find-out', not 'found-out') with the tense carried as a separate '_past' tag. The 'This use of find does not match any sense' and 'find cannot be used with a different-participant patient clause' errors were both a cascade from the unrecognized 'out', not a real case-frame fault on 'find' itself.",
+     "was": "found out"
+    }
+   ],
+   "note": "Confirmed by isolation: capitalizing 'When' alone left all four 'find'/'out'-related messages unchanged, but switching to 'find-out _past' alone (capitalization fix included) cleared every message at once. So the case-frame errors on 'find' were 100% cascade from the particle-verb spelling, not an independent problem with the verb choice.",
+   "original_errors": 4,
+   "original_warnings": 3,
+   "ref": "Judges 21:9",
+   "suggested": "[When the Israelites counted all of the people] the Israelites find-out _past [that no person [who was from Jabesh-Gilead] was in Mizpah].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Solomon carved figures of servants of God who have wings, figures of palm tree, and figures of flowers that were open on those doors. And Solomon put gold that that was beat so that that gold became thin <<by a person who is able to skillfully make things>> on those doors, and that gold covered those figures that that Solomon carved completely.",
+    "check_status": "error",
+    "collapsed_count": 18,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'figures' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "figures"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "figures"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "figures"
+     },
+     {
+      "label": "warning",
+      "message": "'figures' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "figures"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "figures"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "figures"
+     },
+     {
+      "label": "warning",
+      "message": "'palm-tree' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "palm-tree"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "palm-tree"
+     }
+    ],
+    "notes": [
+     "Replaced 'He' and 'them' with 'Solomon' and 'those doors' to avoid third-person pronouns.",
+     "Explicated 'cherubim' as 'servants [who have wings] of God' per ontology guidelines.",
+     "Used 'palm-tree _plural' to avoid inflecting the hyphenated word 'palm-tree'.",
+     "Explicated 'craftsman' as 'person [who is able [to skillfully make things]]'.",
+     "Rephrased 'overlaid... with gold hammered evenly' to 'put gold [that was beat-A [so-C that that gold became thin]...]... and that gold covered those figures... completely' to resolve the 'cover' theta grid error and avoid the unrecognized word 'evenly'."
+    ],
+    "phase_1": "Solomon carved figures of servants [who have wings] of God, figures of palm-tree _plural, and figures of flowers [that were open] on those doors. And Solomon put gold [that was beat-A [so-C that that gold became thin] by a person [who is able [to skillfully make things]] _implicitActiveAgent] on those doors, and that gold covered those figures [that Solomon carved] completely."
+   },
+   "changes": [
+    {
+     "now": "people/workers",
+     "reason": "checker:built-in:4 (rule 0.2): 'worker' is level 2 (explication 'person [who works]', no listed pairing) — any valid simple/complex pairing satisfies the rule, and 'people/workers' validates every occurrence.",
+     "was": "workers (2 occurrences)"
+    },
+    {
+     "now": "servants/cherubim",
+     "reason": "checker:built-in:4: 'cherub' is level 2 (explication 'servant [that has wings] of God'). The plural simple/complex pairing 'servants/cherubim' validates; pairing with 'statue(s)' instead does not, since 'statue' is itself level 2/3.",
+     "was": "cherubim"
+    },
+    {
+     "now": "gold [that people/workers caused [gold",
+     "reason": "token:syntax 'Missing a space before [' (fires twice): an opening bracket glued directly to the preceding word is read as part of that token, corrupting the clause boundary the same way the handbook's glued-bracket cascade describes.",
+     "was": "gold[that workers caused[gold"
+    },
+    {
+     "now": "gold _noun / flat _adj",
+     "reason": "checker:built-in:8: the checker could not resolve 'gold''s part of speech, and that ambiguity cascaded into three separate false case-frame errors three clauses apart — on 'cover...with' (checker:built-in:2), on 'cause [gold to be flat]' (checker:built-in:1, the 'be' error), and on 'hit...with a hammer' (checker:built-in:1, the 'hit' error). Tagging 'gold _noun' (every occurrence) and 'flat _adj' cleared all three at once with no other change.",
+     "was": "gold (4 occurrences) / flat"
+    }
+   ],
+   "note": "This verse stacks two of the handbook's documented cascade patterns: the glued-bracket fault (unmasking rather than only clearing errors once fixed) and the ambiguous-part-of-speech cascade, here reaching much further downstream than usual — three unrelated verbs' case frames, not just the clause the ambiguous word sits in. Re-checked clean (status: ok, zero error/warning messages; one leftover 'suggest'-level message about optionally repeating 'of' before the second 'pictures', which is not an error or warning).",
+   "original_errors": 6,
+   "original_warnings": 1,
+   "ref": "1 Kings 6:35",
+   "suggested": "Those people/workers carved pictures of servants/cherubim, pictures of tree-palm, and pictures of flowers on the doors. Those people/workers covered the doors with gold _noun. And those people/workers covered the pictures with gold _noun [that people/workers caused [gold _noun to be flat _adj] [by hitting gold _noun with a hammer]].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-01T02:04",
+ "systemic_note": "Two of this run's three reviewed verses (Daniel 7:14, 1 Kings 6:35) failed not because of a genuine case-frame problem on the flagged verb, but because an unrelated ambiguous-part-of-speech warning on a noun earlier in the sentence cascaded into false case-frame errors on a verb elsewhere in the clause or even several clauses away. The existing guidance to 'tag it, don't dismiss it' already covers the fix, but the remote reach of the cascade (three clauses downstream in 1 Kings 6:35) is worth flagging explicitly: an ambiguous-POS warning should be resolved before trusting any other error message in the same sentence, not just the same clause."
+}

@@ -1,0 +1,148 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "My master, the king who is David, all of the people who live in Israel look at you in order to know that which person will sit on the chair of my master who is the king after you die.",
+    "check_status": "warning",
+    "collapsed_count": 2,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'look-at' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "look-at"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "look-at"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "look-at"
+     }
+    ],
+    "notes": [
+     "Replaced 'lord' with 'master' as suggested by the ontology pairing.",
+     "Replaced 'throne' with 'chair' of the king to use level 1 words.",
+     "Corrected 'looking-at' to the uninflected hyphenated verb 'look-at'.",
+     "Replaced 'learn' with 'know' to match supported ontology senses.",
+     "Removed the invalid pronoun-like parentheses from 'king' and used a relative clause '[who is David]' instead.",
+     "Resolved the apposition of 'my lord the king' in the non-addressee position by using a relative clause '[who is the king]'."
+    ],
+    "phase_1": "My(Bathsheba's) master, the king [who is David], all of the people [who live in Israel] look-at you(David) [in-order-to know [which person will sit on the chair of my(Bathsheba's) master [who is the king] [after you(David) die]]]."
+   },
+   "changes": [
+    {
+     "now": "All of the people of Israel are waiting",
+     "reason": "checker:37 — 'all' before a non-generic Noun requires 'all of'; the generic-noun exception ('all his grain') doesn't extend to a specific group like 'the people of Israel'.",
+     "was": "All the people of Israel are waiting"
+    }
+   ],
+   "note": "Single, isolated fix — confirmed by /check before (status: error, 1 error on 'of') and after (status: ok) with no other change.",
+   "original_errors": 1,
+   "original_warnings": 0,
+   "ref": "1 Kings 1:20",
+   "suggested": "You(David) are my(Bathsheba's) master and my(Bathsheba's) king. All of the people of Israel are waiting [in-order-to see the thing [that you(David) will do]]. The people want [people to know the person [who will rule the people [after you(David) rule the people]]].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "the land that belongs to the Kenite people, the Kenizzite people, and the Kadmonite people.",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "The first word of each sentence should be capitalized.",
+      "rule_id": "checker:built-in:0 - Check capitalization for first word in a sentence or quote",
+      "token": "the"
+     }
+    ],
+    "notes": [
+     "Added a period at the end of the verse to satisfy the checker's requirement.",
+     "Expanded the people groups to 'Kenite people', 'Kenizzite people', and 'Kadmonite people' for clarity.",
+     "Used a relative clause with 'belongs to' to express possession of the land."
+    ],
+    "phase_1": "the land [that belongs to the Kenite people, the Kenizzite people, and the Kadmonite people]."
+   },
+   "changes": [
+    {
+     "now": "the place [that the Kenite, Kenizzite and Kadmonite live in]",
+     "reason": "checker:34 — 'where' can never be used as a relativizer; 'the place [that...live in]' is the documented fix.",
+     "was": "the place [where the Kenite, Kenizzite and Kadmonite live]"
+    }
+   ],
+   "note": "One root cause, not three separate faults: the 'where' swap clears the named checker:34 error AND both cascading 'be'/is case-frame warnings at once — confirmed by isolated /check before (status: error, 1 error + 2 warnings) and after (status: ok, 0 messages). Classic checker:34 cascade pattern, already catalogued in the skill file.",
+   "original_errors": 1,
+   "original_warnings": 2,
+   "ref": "Genesis 15:19",
+   "suggested": "This land is the place [that the Kenite, Kenizzite and Kadmonite live in].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "But those Jews were upset because the people liked Paul and Silas more than those people liked those Jews. Therefore those Jews gathered some bad men from the market. And those Jews gathered a crowd that was angry. And those Jews caused the people in that city to become violent. Those Jews ran quickly to the house that belonged to Jason because those Jews were searching for Paul and for Silas in order to bring Paul and Silas out of that house to that crowd.",
+    "check_status": "warning",
+    "collapsed_count": 5,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "upset"
+     },
+     {
+      "label": "warning",
+      "message": "'out-of' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "out-of"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "out-of"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "out-of"
+     }
+    ],
+    "notes": [
+     "Replaced 'jealous' with the explication 'upset [because the people liked Paul and Silas [more-than those people liked those Jews]]' based on ontology hints.",
+     "Replaced 'marketplace' with 'market' to use a recognized level 1 word.",
+     "Replaced 'riot' with 'become violent' based on ontology hints.",
+     "Repeated the preposition 'for' before 'Silas' to coordinate properly.",
+     "Replaced 'out' with the preposition 'out-of' to specify the source location clearly."
+    ],
+    "phase_1": "But those Jews were upset [because the people liked Paul and Silas [more-than those people liked those Jews]]. Therefore those Jews gathered some bad men from the market. And those Jews gathered a crowd [that was angry]. And those Jews caused [the people in that city to become violent]. Those Jews ran quickly to the house [that belonged to Jason] [because those Jews were searching-A for Paul and for Silas] [in-order-to bring Paul and Silas out-of that house to that crowd]."
+   },
+   "changes": [
+    {
+     "now": "[in order to search for Paul and for Silas]",
+     "reason": "search-A's case frame marks its Patient with 'for'; checker:17's adposition-repeat rule then applies because that Patient is a coordinated pair — 'for' must precede each conjunct, not just the first. New verb-specific gap, not previously catalogued.",
+     "was": "[in order to search Paul and Silas]"
+    },
+    {
+     "now": "were upset _adj [because...",
+     "reason": "checker:built-in:8 — ambiguous part of speech on 'upset'; the standard '_adj' tag resolves it.",
+     "was": "were upset [because..."
+    }
+   ],
+   "note": "Two independent faults, not a cascade: the search-A/checker:17 case-frame gap and the ambiguous-POS warning on 'upset' were isolated and confirmed separately — fixing either one alone leaves the other's message unchanged, and together they clear to status: ok. The search-A finding is new this run (added to the skill notes and changelog); the AI-assist model's independent draft of this verse converged on the identical 'for Paul and for Silas' fix without seeing this review, corroborating it.",
+   "original_errors": 1,
+   "original_warnings": 1,
+   "ref": "Acts 17:5",
+   "suggested": "But some of the Jews were upset _adj [because the people liked Paul and Silas [more-than the people liked the Jews]]. So those Jews gathered-A some evil men from the market. That group of men became violent in the city. Those Jews and the other men [that those Jews gathered] ran to the house of Jason named a man _implicitExplainName [in order to search for Paul and for Silas]. Those men _newNounIndex wanted [to bring Paul and Silas to a place [that was in front of the crowd]].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-11-29",
+ "systemic_note": "This run adds a sixth verb-specific case-frame gap to the arrive/belong/give/kill/choose/learn list: 'search' (search-A) needs its Patient marked with 'for', repeated across coordinated objects per checker:17 — independently corroborated by the AI-assist model's own draft of Acts 17:5, which converged on the identical 'searching-A for Paul and for Silas' fix without ever seeing the hand-reviewed correction. The other two corrections (1 Kings 1:20, Genesis 15:19) are both instances of long-documented, high-frequency rules (checker:37 'all'/'all of' and checker:34 'where' relativizer) that continue to dominate this corpus's error counts run after run."
+}

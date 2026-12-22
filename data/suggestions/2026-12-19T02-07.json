@@ -1,0 +1,130 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "(begin-poetry) You, (imp) lift up your heads. And you(ancient doors), (imp) lift up your heads so that the King who is glorious will enter.",
+    "check_status": "error",
+    "collapsed_count": 2,
+    "messages": [
+     {
+      "label": "warning",
+      "message": "'lift-up' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "lift-up"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "lift-up"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "lift-up"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "you(ancient"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "doors)"
+     }
+    ],
+    "notes": [
+     "Used 'lift-up' as a hyphenated verb.",
+     "Resolved the metaphor of gates/doors having 'heads' by keeping the poetic personification.",
+     "Translated 'King of glory' as 'King [who is glorious]'.",
+     "Used 'so-that' to introduce the purpose clause."
+    ],
+    "phase_1": "(begin-poetry) You(gates), (imp) lift-up your(gates') heads. And you(ancient doors), (imp) lift-up your(doors') heads [so-that the King [who is glorious] will enter]."
+   },
+   "changes": [
+    {
+     "now": "house/temple-A (5 sites)",
+     "reason": "checker:built-in:5: the second word of a complex pairing must be level 2 or 3. Bare 'temple' is ambiguous between temple-A (the Jerusalem temple, level 2, pairs with house//building) and temple-C, so the checker no longer treats it as level 2. Adding the sense clears it; all 5 errors are the same fix at 5 independent sites.",
+     "was": "house/temple (5 sites)"
+    }
+   ],
+   "note": "All five errors were independent instances of one mechanical fix (same as Ezra 6:15 on 2026-12-17). No other errors or warnings in the verse.",
+   "original_errors": 5,
+   "ref": "Psalms 24:9",
+   "suggested": "(literal) Gates of the house/temple-A _implicit of Yahweh, you(gates) (imp) lift your(gates') heads. (dynamic) Gates of the house/temple-A _implicit of Yahweh (jussive) be opened by the men of Levi _implicitActiveAgent. (literal) (complex) Very old doors, you(doors) (imp) lift your(doors') heads _implicitNecessary [so that the king of glory could enter the house/temple-A _implicit of Yahweh]. (literal) (simple) Very old doors, you(doors) (imp) lift your(doors') heads _implicitNecessary [so that the great/glorious king could enter the house/temple-A _implicit of Yahweh]. (dynamic) Very old doors (jussive) be opened by the men of Levi _implicitActiveAgent [so that the great/glorious king could enter the house/temple-A _implicit of Yahweh].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Therefore Jonathan made an agreement//promise with the family of David. And Jonathan said, \"Let (jussive) the Lord will punish the enemies of David.\"",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Complex pairings should have the form simple/complex, e.g., follower/disciple.",
+      "rule_id": "token:syntax",
+      "token": "agreement//promise"
+     }
+    ],
+    "notes": [
+     "Replaced 'covenant' with the ontology-approved pairing 'agreement//promise'.",
+     "Enclosed the direct quotation in square brackets to resolve the multiple-verbs error and correctly mark it as a complement clause.",
+     "Translated 'house of David' to 'family of David' for clarity.",
+     "Used 'enemies of David' instead of 'David's enemies' to avoid possessive noun issues."
+    ],
+    "phase_1": "Therefore Jonathan made an agreement//promise with the family of David. And Jonathan said, [\"The Lord (jussive) will punish the enemies of David.\"]"
+   },
+   "changes": [
+    {
+     "now": "promised David [Jonathan would always be David's friend]",
+     "reason": "checker:built-in:1 / built-in:9: with 'that' the bracket is read as a relative clause on 'David', so 'promise' loses its content clause and no sense matches. Dropping 'that' makes it a complement clause; this cleared the 'promise' error and the 'that' warning together (cascade).",
+     "was": "promised David [that Jonathan would always be David's friend]"
+    },
+    {
+     "now": "(alternate-1)",
+     "reason": "token:syntax: '(alt)' is not a recognized clause notation; the checker suggests (alternate-1).",
+     "was": "(alt)"
+    }
+   ],
+   "note": "Cascade: the 'promise' error and the relative-clause warning on 'that' share one root. Independent: the '(alt)' notation. NIV says Jonathan 'made a covenant with the house of David' and 'May the Lord call David's enemies to account'; the encoding's 'always be David's friend' and the alternate about David's family are interpretive and may deserve a content review.",
+   "original_errors": 2,
+   "original_warnings": 1,
+   "ref": "1 Samuel 20:16",
+   "suggested": "So Jonathan promised David [Jonathan would always be David's friend]. Jonathan said to David, [\"I(Jonathan) hope [that Yahweh will punish David's enemies]].\" (alternate-1) I(Jonathan) hope [that Yahweh will punish David's family [if David does not treat me(Jonathan) kindly]].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "But a man who sexes a person that that man is not married to does not have wisdom. A man who sexes a person that that man is not married to destroys that man's life.",
+    "check_status": "ok",
+    "collapsed_count": 1,
+    "messages": [],
+    "notes": [
+     "Replaced 'commits adultery' with the recommended explication 'sexes a person [that that man is not married to]'.",
+     "Replaced 'whoever does so' with a repetition of the conditional clause to avoid the vague back-reference 'does so' and the forbidden word 'any/whoever'.",
+     "Replaced 'himself' with 'that man's life' to avoid third-person pronouns."
+    ],
+    "phase_1": "But a man [who sexes a person [that that man is not married to]] does not have wisdom-A. A man [who sexes a person [that that man is not married to]] destroys that man's life."
+   },
+   "changes": [
+    {
+     "now": "a man [who sexes a woman [who is not that man's wife]] is",
+     "reason": "checker:20: a relative clause must be bracketed. Without the bracket the checker saw two verbs ('sex' and 'be') in one clause (checker:5); bracketing the 'who' clause cleared both errors (cascade).",
+     "was": "a man who sexes a woman [who is not that man's wife] is"
+    }
+   ],
+   "note": "Both errors were one root cause (the unbracketed relative clause). The second sentence 'destroys that man of the life _metonymy' passed the checker but reads oddly; NIV has 'destroys himself'.",
+   "original_errors": 2,
+   "ref": "Proverbs 6:32",
+   "suggested": "But a man [who sexes a woman [who is not that man's wife]] is extremely stupid/foolish. That man destroys that man of the life _metonymy.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-19T02:07",
+ "systemic_note": "Bare 'temple' inside a 'house/temple' pairing caused 11 of 22 checker:built-in:5 errors this run (Psalms 24:9, Acts 14:13, Ezra 7:20, 2 Kings 12:14), the third run in a row. Replacing 'house/temple ' with 'house/temple-A ' is a safe blanket fix for the Jerusalem temple and re-checked as ok on Psalms 24:9 and Ezra 6:15."
+}

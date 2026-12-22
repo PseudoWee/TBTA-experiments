@@ -1,0 +1,27 @@
+{
+ "clean": 0,
+ "coverage": {
+  "chunk": "chunk_16",
+  "chunk_checked_this_round": 0,
+  "chunk_total": 471,
+  "corpus_checked_distinct": 857,
+  "corpus_total": 18830,
+  "round_completed_this_run": false
+ },
+ "date": "2026-09-11T17:56",
+ "n": 0,
+ "note": "Total transport blockage this run, the third consecutive failure of this kind (same failure mode as the 2026-09-11T15:57 and 2026-09-11T16:57 runs). A direct /check call and the agent-proxy status endpoint both confirm the gateway is rejecting the CONNECT tunnel to editor.tabitha.bible:443 with HTTP 403 (policy denial), before any request reaches the TaBiThA API itself -- recentRelayFailures showed three fresh connect_rejected entries against editor.tabitha.bible for this run alone. This is an organization egress-policy block, not something retries or alternate transport can route around (and per the web-content-restriction rules, alternate fetch methods are not attempted). 0/200 of chunk_16's intended sample could be checked. Per the precedent set by the 15:57 and 16:57 runs, the per-slice coverage ledger and cross-slice coverage_summary were NOT advanced for chunk_16, so these verses remain eligible for sampling once connectivity is restored. The rotation slot itself was still claimed (next_slice_index advanced to 17) per the fixed step-1 procedure, so a subsequent run will move on to chunk_17 rather than retrying chunk_16 immediately -- chunk_16 will come back up in the normal 40-slice rotation.",
+ "seed": 20260911175600,
+ "status_counts": {
+  "error": 0,
+  "ok": 0,
+  "warning": 0
+ },
+ "top_rules": [],
+ "total_errors": 0,
+ "total_warnings": 0,
+ "transport_errors": 200,
+ "verses_with_errors": 0,
+ "verses_with_warnings": 0,
+ "worst": []
+}

@@ -1,0 +1,249 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Then God say, \"Take your son Isaac, who is your only son, whom you love. And go to the land of Moriah. And offer Isaac there for a burnt offering on one of the mountains which I will show to you.\"",
+    "check_status": "error",
+    "collapsed_count": 14,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     },
+     {
+      "label": "warning",
+      "message": "The Adposition 'of-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "of-A"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening bracket somewhere in the following sentence.",
+      "rule_id": "clause:syntax",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Cannot mark complement clauses as imperative.",
+      "rule_id": "checker:8 - Check for an imperative note in a non-quote subordinate clause",
+      "token": "(imp)"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of offer-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "offer-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "for-A"
+     },
+     {
+      "label": "warning",
+      "message": "'burnt-offering-A' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "burnt-offering-A"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "burnt-offering-A"
+     }
+    ],
+    "notes": [
+     "Enclosed the direct speech in brackets [ \"...\" ] to resolve the clause-level verb conflicts with 'say-A'.",
+     "Replaced 'region' with 'land-A' to use a level 1 noun.",
+     "Replaced 'sacrifice' with 'offer-A' and 'as a burnt offering' with 'for-A a burnt-offering-A' to avoid the unrecognized adposition 'as' and the unrecognized word 'burnt'.",
+     "Replaced the pronoun 'him' with 'Isaac'.",
+     "Replaced 'on' with 'on-A' and 'tell you about' with 'show-A to you(Abraham)' to use valid ontology senses."
+    ],
+    "phase_1": "Then God say-A, [ \"You(Abraham) (imp) take-A your(Abraham's) son Isaac [who is your(Abraham's) only son] [whom you(Abraham) love-A]. And you(Abraham) (imp) go-A to-A the land-A of-A Moriah. And you(Abraham) (imp) offer-A Isaac there for-A a burnt-offering-A on-A one of-A the mountains [which I(God) will show-A to you(Abraham)].\" ]"
+   },
+   "changes": [
+    {
+     "now": "the area/region named Moriah",
+     "reason": "checker:built-in:4 (level 2/3 word outside a complex alternate) — 'region' is ontology level 2 on its own; the simplification hints give the pairing 'area/region' (level-0/1 word first), which validates.",
+     "was": "the region named Moriah"
+    },
+    {
+     "now": "And you(Abraham) (imp) burn",
+     "reason": "checker:built-in:0 (capitalization) — the first word of each sentence must be capitalized; 'and' here starts a new sentence.",
+     "was": "and you(Abraham) (imp) burn"
+    },
+    {
+     "now": "will kill/sacrifice Isaac to me(God) ... should kill/sacrifice Isaac",
+     "reason": "checker:built-in:4 — 'sacrifice' (Verb, sense A) is level 2. Its ontology hint for the 'to God' structure says pair with 'give' or 'kill'; 'kill/sacrifice' validates and matches the narrative (Abraham killing Isaac himself).",
+     "was": "will sacrifice Isaac to me(God) ... should sacrifice Isaac"
+    },
+    {
+     "now": "the mountain [that you(Abraham) should kill/sacrifice Isaac on]",
+     "reason": "checker:32 — 'where' cannot be used as a relativizer. Rewritten as 'that ... on', per the P1 Checklist pattern (relativizer + trailing adposition).",
+     "was": "the mountain [where you(Abraham) should sacrifice Isaac]"
+    },
+    {
+     "now": "I(God) will show the mountain [...] to you(Abraham)",
+     "reason": "checker:built-in:1 — 'show' (Verb, sense A) requires its Patient (the thing shown) immediately after the verb, with the Destination as a separate 'to X' phrase. This surfaced only after the 'where' fix restructured the clause — it was not one of the verse's original 5 errors, but a latent word-order fault the malformed relativizer had been masking.",
+     "was": "I(God) will show you(Abraham) the mountain [...]"
+    }
+   ],
+   "note": "The 'region'/'sacrifice' word-complexity errors and the capitalization and relativizer errors were all independent — fixing one did not clear another. The 'show' word-order fix was a new issue that only became checkable once the relativizer clause was well-formed; it was not part of the original error count but had to be fixed to reach status:ok.",
+   "original_errors": 5,
+   "ref": "Genesis 22:2",
+   "suggested": "Then God said to Abraham, [\"You(Abraham) (imp) take your(Abraham's) only son named Isaac [who you(Abraham) love] to the area/region named Moriah]. You(Abraham) (imp) kill Isaac at that place. And you(Abraham) (imp) burn the body of Isaac. Thus you(Abraham) will kill/sacrifice Isaac to me(God). I(God) will show the mountain [that you(Abraham) should kill/sacrifice Isaac on] to you(Abraham)\".",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Gideon made an ephod from that gold. And Gideon put that ephod in Ophrah, which was the town of Gideon. All of the people of Israel sinned against God because those people worshiped that ephod at that place. And that ephod became a trap for Gideon and the family of Gideon.",
+    "check_status": "error",
+    "collapsed_count": 5,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "ephod-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "ephod-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "sinned"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "worshiped"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "ephod-A"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "ephod-A"
+     }
+    ],
+    "notes": [
+     "Replaced 'ephod' with 'ephod-A' to use the correct level 1 ontology term.",
+     "Replaced 'placed' with 'put' to use a recognized level 0 verb.",
+     "Changed 'All the people' to 'All of the people' to satisfy the checker's requirement for non-generic nouns.",
+     "Replaced 'became unfaithful to God' with 'sinned against God' to avoid the unrecognized adjective 'unfaithful' and the resulting 'become' error.",
+     "Replaced 'snare' with 'trap-A' to use a valid level 1 noun."
+    ],
+    "phase_1": "Gideon made an ephod-A from that gold. And Gideon put that ephod-A in Ophrah [which was the town of Gideon]. All of the people of Israel sinned against God [because those people worshiped that ephod-A at that place]. And that ephod-A became a trap-A for Gideon and the family of Gideon."
+   },
+   "changes": [
+    {
+     "now": "the town named Ophrah [that Gideon lived in]",
+     "reason": "checker:32 — 'where' cannot be used as a relativizer; rewritten as 'that ... in'. This also cleared two 'put-A' case-frame warnings as a cascade: the malformed relative clause had been misread as an argument of 'put', not just 'lived'.",
+     "was": "the town named Ophrah [where Gideon lived]"
+    },
+    {
+     "now": "All of the Israelites",
+     "reason": "checker:35 (P1 Checklist 0.17) — 'all' must be 'all of' before a determined/non-generic Noun like 'the Israelites'.",
+     "was": "All the Israelites"
+    },
+    {
+     "now": "became like a trap/snare [that hurt Gideon and Gideon's family]",
+     "reason": "checker:built-in:1 — 'become-G' (Agent, State only) does not have a Beneficiary slot, so 'for Gideon...' was flagged as an unsupported argument. Recasting the beneficiary as a relative clause on 'trap/snare' validates cleanly.",
+     "was": "became like a trap/snare for Gideon and for Gideon's family"
+    }
+   ],
+   "note": "The two 'put-A' warnings were pure cascade from the 'where' relativizer and cleared for free. The 'became ... for' fix narrows the phrasing slightly (from 'a snare to Gideon' to 'a snare that hurt Gideon') to fit become-G's theta grid — flagged here for review rather than treated as a pure mechanical fix.",
+   "original_errors": 2,
+   "original_warnings": 3,
+   "ref": "Judges 8:27",
+   "suggested": "Then Gideon used that gold [in-order-to make a shirt/ephod [that Gideon put in the town named Ophrah [that Gideon lived in]]]. All of the Israelites left/abandoned God [by honoring/worshiping that shirt/ephod at that place]. And that shirt/ephod became like a trap/snare [that hurt Gideon and Gideon's family].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "All of the people became very afraid. And all of the people praised God. The people said, \"A great prophet has appeared among us \". And the people said, \"God has come in order to help God's people \".",
+    "check_status": "error",
+    "collapsed_count": 7,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "prophet-A"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of among-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "among-B"
+     },
+     {
+      "label": "error",
+      "message": "First person pronouns require their respective Noun in parentheses, e.g., us(Paul).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "us"
+     },
+     {
+      "label": "warning",
+      "message": "'us' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "us"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "us"
+     }
+    ],
+    "notes": [
+     "Changed 'All the people' to 'All of the people' to satisfy the checker's rule for non-generic nouns.",
+     "Changed 'afraid-C' to 'afraid-A'.",
+     "Changed 'prophet' to 'prophet-A' and 'great' to 'great-B'.",
+     "Changed 'among' to 'among-B'.",
+     "Removed the parenthetical explanation from 'us' to avoid parenthesis errors.",
+     "Replaced 'his(God's)' with 'God's' to avoid third-person pronoun issues."
+    ],
+    "phase_1": "All of the people became very afraid-A. And all of the people praised-A God. The people said, [\"A great-B prophet-A has appeared-A among-B us\"]. And the people said, [\"God has come [in order to help-A God's people]\"]."
+   },
+   "changes": [
+    {
+     "now": "All of the people",
+     "reason": "checker:35 (P1 Checklist 0.17) — 'all' must be 'all of' before the determined noun 'the people'; occurs at both sentence starts in the verse.",
+     "was": "All the people (x2)"
+    },
+    {
+     "now": "surprised/amazed",
+     "reason": "checker:built-in:4 — 'amazed' is ontology level 2. Its simplification hint gives the pairing 'surprised' (level-0/1 word first); 'surprised/amazed' validates.",
+     "was": "amazed"
+    },
+    {
+     "now": "man [who tells God's messages to people]",
+     "reason": "checker:built-in:4 — 'prophet' is level 2. Replaced with the ontology's generic-sense explication rather than a pairing (no pairing exists for this sense).",
+     "was": "prophet"
+    }
+   ],
+   "note": "All four original errors were independent word-complexity/all-of issues on distinct tokens — none was a cascade of another.",
+   "original_errors": 4,
+   "ref": "Luke 7:16",
+   "suggested": "All of the people were surprised/amazed. And all of the people praised God. The people said, [\"A great man [who tells God's messages to people] is at this place with us(people)]. God has come to this place [in order to help God's people].\"",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-10T21:12",
+ "systemic_note": "Level-2/3 words used bare (checker:built-in:4) and 'all' before a determined noun (checker:35) each fired independently in 2 of these 3 verses and remain the most mechanical, highest-volume fixes in the corpus — both are near-blanket-rule fixable via the ontology pairing table rather than case-by-case judgment."
+}

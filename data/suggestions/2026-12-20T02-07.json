@@ -1,0 +1,146 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Therefore, the people who lived with Jacob gave all of those foreign gods that those people had and those rings that were in the ears of those people to Jacob. And Jacob buried those gods and those rings under that large tree that was at the town of Shechem.",
+    "check_status": "error",
+    "collapsed_count": 0,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "foreign"
+     },
+     {
+      "label": "error",
+      "message": "The Adjective 'large' is not in the Ontology. Hover over the word for hints from the How-To document.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "large"
+     }
+    ],
+    "notes": [
+     "Replaced 'they' and 'their' with 'the people [who lived with Jacob]' and 'those people' to avoid pronoun ambiguity and parenthesis parsing errors.",
+     "Substituted the unrecognized complex word 'oak' with 'large tree' to comply with the ontology.",
+     "Used 'the ears of those people' instead of possessive apostrophes to ensure clean parsing.",
+     "Formatted 'Shechem' as 'the town named Shechem' per Rule 0.23."
+    ],
+    "phase_1": "Therefore, the people [who lived with Jacob] gave all of those foreign gods [that those people had] and those rings [that were in the ears of those people] to Jacob. And Jacob buried those gods and those rings under that large tree [that was at the town named Shechem]."
+   },
+   "changes": [
+    {
+     "now": "all of the objects/idols",
+     "reason": "checker:37: 'all' before a specific (non-generic) noun must be 'all of' (P1 Checklist 0.17). Independent.",
+     "was": "all the idols"
+    },
+    {
+     "now": "objects/idols, jewelry/earrings",
+     "reason": "checker:built-in:4: idol-A and earring-A are level 2 and must sit in a pairing. The ontology pairs idol with 'object' and earring with 'jewelry'. The simple word goes first, the complex word second; reversing them gives built-in:4 plus built-in:5. Four errors, two independent fixes.",
+     "was": "idols (2 sites), earrings (2 sites)"
+    },
+    {
+     "now": "to Jacob. And the people",
+     "reason": "checker:built-in:0: sentence must start with a capital. Independent.",
+     "was": "to Jacob. and the people"
+    }
+   ],
+   "note": "All 6 errors were independent. Re-checked: ok, 0 errors, 0 warnings.",
+   "original_errors": 6,
+   "ref": "Genesis 35:4",
+   "suggested": "So the people gave all of the objects/idols to Jacob. And the people gave the jewelry/earrings of the people to Jacob. Then Jacob buried those objects/idols and the jewelry/earrings under a big tree [that was near the city named Shechem].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Abraham took some food and a container which <<a person>> created from skin and which contained water on the next morning which was early. And Abraham gave that food and that container which contained water to Hagar. Abraham put that food and that container which contained water on the shoulders of Hagar. And Abraham sent Hagar and the boy to another place. Hagar left. And Hagar walked or traveled in the desert which <<people>> named Beersheba.",
+    "check_status": "error",
+    "collapsed_count": 2,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "created-A"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "early"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (walk and travel). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "traveled"
+     }
+    ],
+    "notes": [
+     "Moved the time phrase to the end of the first sentence to prevent the parser from incorrectly coordinating 'Abraham' with 'morning'.",
+     "Converted passive clauses ('was made', 'was named') to active clauses with '_implicitActiveAgent' to avoid passive-agent errors and 'make' sense mismatches.",
+     "Replaced 'away' with 'to another place' to resolve the unrecognized word error.",
+     "Used the recommended pairing 'walked or traveled' for 'wandered'.",
+     "Removed 'then' to avoid the double conjunction error."
+    ],
+    "phase_1": "Abraham took some food and a container [which a person _implicitActiveAgent created-A from skin] [and which contained water] on the next morning [which was early]. And Abraham gave that food and that container [which contained water] to Hagar. Abraham put that food and that container [which contained water] on the shoulders of Hagar. And Abraham sent Hagar and the boy to another place. Hagar left. And Hagar walked or traveled in the desert [which people _implicitActiveAgent named Beersheba]."
+   },
+   "changes": [
+    {
+     "now": "to Hagar. And Abraham / water. And Hagar",
+     "reason": "checker:built-in:0 at two sentence starts. Independent.",
+     "was": "to Hagar. and Abraham / water.  and Hagar"
+    },
+    {
+     "now": "told Hagar [Hagar must leave]",
+     "reason": "checker:built-in:1: 'tell' cannot take a same-participant infinitive clause. A finite complement with 'must' matches the tell sense. The 'does not match any sense' error on 'told' is a cascade of the same problem, so 3 errors clear with one fix.",
+     "was": "told Hagar [to leave]"
+    },
+    {
+     "now": "walk/wander",
+     "reason": "checker:built-in:4: wander-A is level 2; the ontology pairs it with 'walk'. Independent.",
+     "was": "wander"
+    }
+   ],
+   "note": "4 independent errors, 2 cascade (the tell-sense errors). Re-checked: ok.",
+   "original_errors": 6,
+   "ref": "Genesis 21:14",
+   "suggested": "The next morning Abraham gave food and a bag [that contained water] to Hagar. And Abraham told Hagar [Hagar must leave]. So Hagar took the food and water. And Hagar and the son of Hagar started to walk/wander in the desert in Beersheba.",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "We will choose 10 men from every group which contains 100 men from all of the tribes of Israel. And we will choose 100 men from every group which contains 1000 men. And we will choose 1000 men from every group which contains 10000 men in order to get food for the army. Then, after the army goes to the city of Gibeah, which is in the land named Benjamin, the army will be able to punish those people who live in Gibeah in the way that those people deserve because those people did this very bad action in Israel.",
+    "check_status": "ok",
+    "collapsed_count": 1,
+    "messages": [],
+    "notes": [
+     "Replaced number words with digits (10, 100, 1000, 10000) to avoid unrecognized adjective errors.",
+     "Replaced 'take' with 'choose' and 'has' with 'contains' to match valid ontology senses.",
+     "Replaced 'arrives' with 'goes to' to avoid theta grid errors with 'arrive-A'.",
+     "Replaced 'territory' with 'land' as suggested by the ontology pairing hint.",
+     "Simplified 'vileness' to 'very bad action'."
+    ],
+    "phase_1": "We(Israelites) will choose 10 men from every group [which contains 100 men] from all of the tribes of Israel. And we(Israelites) will choose 100 men from every group [which contains 1000 men]. And we(Israelites) will choose 1000 men from every group [which contains 10000 men] [in-order-to get food for the army]. Then, [after the army goes to the city named Gibeah [which is in the land named Benjamin]], the army will be able [to punish those people [who live in Gibeah] in the way [that those people deserve] [because those people did this very bad action in Israel]]."
+   },
+   "changes": [
+    {
+     "now": "all of the tribes of Israel",
+     "reason": "checker:37: specific noun after 'all' needs 'all of'. Three sites of one mechanical fix.",
+     "was": "all the tribes of Israel (3 sites)"
+    },
+    {
+     "now": "area/region",
+     "reason": "checker:built-in:4: region-A is level 2; the ontology pairs it with 'area'. Independent.",
+     "was": "region"
+    }
+   ],
+   "note": "All 4 errors independent. Re-checked: ok. The AI draft of this verse is also ok.",
+   "original_errors": 4,
+   "ref": "Judges 20:10",
+   "suggested": "We(men) will choose 10 men of every 100 men [who are in all of the tribes of Israel].  And we(men) will choose 100 men from every 1000 men [who are in all of the tribes of Israel]. And we(men) will choose 1000 men from every 10000 men [who are in all of the tribes of Israel].  Those men will bring food for the army. Then the army will go to Gibeah [which is in the area/region [that the tribe of Benjamin lives in]]. Then the army will punish those people [because those people did this evil thing in Israel].\"",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-12-20T02:07",
+ "systemic_note": "checker:37 ('all' before a specific noun must be 'all of') gave 8 errors in this sample; it is a mechanical fix. Level-2 nouns in pairings must go simple/complex (objects/idols, jewelry/earrings, area/region, walk/wander); reversing the order gives built-in:4 and built-in:5 together."
+}

@@ -1,0 +1,304 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Therefore Jacob said to the family of Jacob and to all people who were with Jacob, \"that throw away the foreign gods which you have with you. And make yourselves clean. And put on other clothes.\"",
+    "check_status": "error",
+    "collapsed_count": 28,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of say-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "said-A"
+     },
+     {
+      "label": "error",
+      "message": "Missing bracket before an opening quote",
+      "rule_id": "checker:19 - Expect a [ before a quote",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "say-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "warning",
+      "message": "'plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "plural"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "plural"
+     },
+     {
+      "label": "error",
+      "message": "Cannot mark complement clauses as imperative.",
+      "rule_id": "checker:8 - Check for an imperative note in a non-quote subordinate clause",
+      "token": "(imp)"
+     },
+     {
+      "label": "error",
+      "message": "Word must be a level 0 or 1. Hover over the word to get pairing or explication hints.",
+      "rule_id": "checker:built-in:4 - Check that level 2/3 words are within a (complex) alternate",
+      "token": "foreign-A"
+     },
+     {
+      "label": "warning",
+      "message": "'plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "plural"
+     }
+    ],
+    "notes": [
+     "Replaced 'household' with 'family-A of Jacob' to use a valid ontology concept.",
+     "Avoided single quotes inside parentheses to prevent parser errors.",
+     "Enclosed the direct speech properly in brackets inside the quotes.",
+     "Replaced 'purify-A' with 'make-A yourselves clean-A' because 'purify-A' is not supported.",
+     "Replaced 'change-A' with 'put-A on other clothes-A' to avoid incorrect usage of 'change-A'."
+    ],
+    "phase_1": "Therefore Jacob said-A to the family-A of Jacob and to all people [who were with Jacob], \"[You(plural) (imp) throw-away-A the foreign-A gods [which you(plural) have with you(plural)]. And you(plural) (imp) make-A yourselves clean-A. And you(plural) (imp) put-A on other clothes-A.]\""
+   },
+   "changes": [
+    {
+     "now": "(imp) You(people) ...",
+     "reason": "checker:built-in:0 - Check capitalization for first word in a sentence or quote. The '(imp)' marker isn't counted as a word, so the pronoun right after it is still the sentence's/quote's true first word and must be capitalized. This pattern ('(imp) you(...)' lowercase) recurred across the sampled slice, so it looks corpus-wide rather than a slip in this verse alone.",
+     "was": "(imp) you(people) ... (3 occurrences: before destroy, clean, put-on)"
+    },
+    {
+     "now": "all of the people",
+     "reason": "checker:35 (P1 Checklist 0.17) - 'all' must be 'all of' before a non-generic (relative-clause-restricted) noun.",
+     "was": "all the people"
+    },
+    {
+     "now": "objects/idols",
+     "reason": "checker:built-in:4 - 'idols' is a level 2/3 word and must appear inside a pairing/explication/complex alternate; paired with the level-0 word 'objects', matching the 'object/idol' pairing already used elsewhere in this same slice (e.g. Deuteronomy 5:9).",
+     "was": "idols (both occurrences)"
+    },
+    {
+     "now": "People/foreigners",
+     "reason": "checker:built-in:4 - 'Foreigners' is a level 2/3 word needing a simple/complex pairing; paired with 'people'.",
+     "was": "Foreigners"
+    },
+    {
+     "now": "honor/worship",
+     "reason": "checker:built-in:4 - 'worship' is a level 2/3 word; paired as 'honor/worship', the exact pairing already used for this word in the same slice (John 8:2, John 10:22).",
+     "was": "worship"
+    },
+    {
+     "now": "put-on  clean clothes",
+     "reason": "checker:built-in:1 - 'put' + bare 'on' does not match a valid case frame; 'on' must be hyphenated onto the verb as the phrasal form 'put-on', the form already used correctly elsewhere in this slice (1 Kings 14:2's 'put-on different clothes').",
+     "was": "put on  clean clothes"
+    }
+   ],
+   "note": "None of this verse's 9 original errors were cascade from each other -- isolated testing confirmed each fix (capitalization, all-of, idols pairing x2, Foreigners pairing, worship pairing, put-on) clears exactly its own error(s) and no others. One residual warning is left alone: 'clean' still triggers an ambiguous-part-of-speech warning (checker:built-in:8) because the verse uses 'clean' as both a verb ('clean yourselves') and an adjective ('clean clothes') in nearby clauses; no encoding change available to disambiguate it further.",
+   "original_errors": 9,
+   "original_warnings": 1,
+   "ref": "Genesis 35:2",
+   "suggested": "So Jacob said to Jacob's family and to all of the people [who were with Jacob], [\"(imp) You(people) destroy the objects/idols [that you(people) made]]. People/foreigners honor/worship those objects/idols! (imp) You(people) clean yourselves(people). Then (imp) You(people) put-on  clean clothes.",
+   "suggested_status": "warning"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "And Jeroboam (Jeroboam) said to his (Jeroboam) wife (wife of Jeroboam), \"You (wife of Jeroboam) (imp) go. You (wife of Jeroboam) (imp) change the way that you (wife of Jeroboam) look so that people will not know that that you (wife of Jeroboam) are the wife (wife of Jeroboam) of Jeroboam (Jeroboam). Then you (wife of Jeroboam) (imp) go to Shiloh (Shiloh). Ahijah (Ahijah), who is a prophet, is at that place. Ahijah (Ahijah) is the person who told me (Jeroboam) that that I (Jeroboam) would be king over these people.\"",
+    "check_status": "error",
+    "collapsed_count": 25,
+    "messages": [
+     {
+      "label": "error",
+      "message": "This clause notation is not recognized.",
+      "rule_id": "token:syntax",
+      "token": "(Jeroboam)"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of say-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "said-A"
+     },
+     {
+      "label": "error",
+      "message": "Third person pronouns should be replaced with the Noun they represent, e.g., Paul (instead of his).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "his"
+     },
+     {
+      "label": "warning",
+      "message": "'his' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "his"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "his"
+     },
+     {
+      "label": "error",
+      "message": "This clause notation is not recognized.",
+      "rule_id": "token:syntax",
+      "token": "(Jeroboam)"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "(wife"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "Jeroboam)"
+     }
+    ],
+    "notes": [
+     "Replaced 'Jeroboam's wife' with 'wife of Jeroboam' to avoid apostrophe parsing issues.",
+     "Replaced 'disguise yourself' with 'change the way that you look' to use recognized ontology terms.",
+     "Replaced 'be recognized as' with 'know that you are' to avoid the unrecognized adposition 'as'.",
+     "Simplified 'prophet-A' to 'prophet' to ensure it is a level 1 word.",
+     "Replaced 'rule as king' with 'be king' to avoid the adposition 'as'."
+    ],
+    "phase_1": "And Jeroboam (Jeroboam) said-A to his (Jeroboam) wife (wife of Jeroboam), \"You (wife of Jeroboam) (imp) go-A. You (wife of Jeroboam) (imp) change-A the way [that you (wife of Jeroboam) look-A] so-that people will not know-A [that you (wife of Jeroboam) are-A the wife (wife of Jeroboam) of Jeroboam (Jeroboam)]. Then you (wife of Jeroboam) (imp) go-A to Shiloh (Shiloh). Ahijah (Ahijah) [who is a prophet] is-A at that place. Ahijah (Ahijah) is-A the person [who told-A me (Jeroboam) [that I (Jeroboam) would be-A king over these people]].\""
+   },
+   "changes": [
+    {
+     "now": "Shiloh [that the Ahijah [who tells...] is at]",
+     "reason": "checker:32 - 'where' cannot be used as a relativizer; rewritten as 'that ... is at'. This single fix, together with the bracket-spacing fix below, cleared 6 of the verse's 10 original errors as cascade: the misparsed clause boundary had made the checker misattribute 'go' (x2), '[' , and 'tells' as if they had the wrong argument structure, and those case-frame errors disappeared once the clause was correctly bounded -- none of those verbs themselves needed to change.",
+     "was": "Shiloh [where the Ahijah[who tells...] is]"
+    },
+    {
+     "now": "Ahijah [who",
+     "reason": "token:syntax - missing space before '['. Bundled with the relativizer fix above since both were needed together to resolve the clause-boundary misparse.",
+     "was": "Ahijah[who"
+    },
+    {
+     "now": "(imp) You(wife) ...",
+     "reason": "checker:built-in:0 - the pronoun right after a sentence-initial '(imp)' marker is still the sentence's first word and must be capitalized. Independent of the relativizer fix -- clears its own 3 errors only.",
+     "was": "(imp) you(wife) go]. / (imp) you(wife) put-on... / (imp) you(wife) go to Shiloh (3 occurrences)"
+    },
+    {
+     "now": "Ahijah",
+     "reason": "checker:built-in:7 - 'Ahiajh' is a misspelling of the correctly-spelled 'Ahijah' used earlier in the same verse, so it wasn't recognized in the ontology. Fixing the spelling cleared its own 2 warnings AND, as cascade, the 'told' case-frame error on the next clause: the unrecognized name had corrupted case-frame checking for the rest of that clause (the checker's own message says as much: 'errors and warnings within the same clause may not be accurate' when a word is unrecognized).",
+     "was": "Ahiajh (2 occurrences)"
+    }
+   ],
+   "note": "6 of the 10 original errors were cascade from the where/bracket clause-boundary fault, and the 'told' error was cascade from the Ahiajh misspelling -- only 4 of the 10 original errors (the 'where' and bracket faults themselves, plus the 3 capitalization slips, counted distinctly) were independent root causes needing their own fix; the rest resolved automatically once those roots were corrected. Re-checked: status ok, 0 errors, 0 warnings. Left 'the Ahijah' (definite article before a proper name) and a doubled 'that that' in the back-translation of the untouched 'people will not know [that...]' clause as pre-existing quirks that the checker doesn't flag.",
+   "original_errors": 10,
+   "original_warnings": 3,
+   "ref": "1 Kings 14:2",
+   "suggested": "Jeroboam said to Jeroboam's wife, [\"(imp) You(wife) go]. (imp) You(wife) put-on different clothes.  Then people will not know [that you(wife) are my(Jeroboam's) wife].  (imp) You(wife) go to Shiloh [that the Ahijah [who tells God's messages to the people] is at]. Ahijah told me(Jeroboam) [I(Jeroboam) would be the king of the people of Israel].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "I God caused stinging insect plural that forced the two Amorite king plural to leave ahead of you plural to go ahead of you plural. You plural did not defeat those king plural with your plural sword plural and bow weapon plural.",
+    "check_status": "error",
+    "collapsed_count": 17,
+    "messages": [
+     {
+      "label": "error",
+      "message": "First person pronouns require their respective Noun in parentheses, e.g., I(Paul).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "I"
+     },
+     {
+      "label": "warning",
+      "message": "'I' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "I"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "I"
+     },
+     {
+      "label": "error",
+      "message": "'cause' cannot be used with an agent clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "This use of 'cause' does not match any sense in the Ontology. Check other errors and warnings for more information.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "caused"
+     },
+     {
+      "label": "error",
+      "message": "'cause' cannot be used with an agent clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "caused"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (cause and sting). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "stinging"
+     },
+     {
+      "label": "warning",
+      "message": "'insect-plural' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "insect-plural"
+     }
+    ],
+    "notes": [
+     "Replaced 'sent' with 'caused... to go' to avoid ontology issues with 'send'.",
+     "Replaced 'hornets' with the level 1 concept 'stinging insect-plural'.",
+     "Moved the relative clause immediately after 'stinging insect-plural' so the parser correctly associates it as a modifier rather than a complement of the main verb.",
+     "Replaced 'drove... out' with 'forced... to leave'.",
+     "Replaced 'two' with the cardinal '2'.",
+     "Replaced 'before' and 'in-front-of' with the spatial preposition 'ahead-of'.",
+     "Replaced 'by using' with the instrument preposition 'with'.",
+     "Omitted 'own' as possession is already indicated by 'your-plural'.",
+     "Replaced 'bows' with the level 1 concept 'bow-weapon-plural'."
+    ],
+    "phase_1": "I [God] caused stinging insect-plural [that forced the 2 Amorite king-plural to leave ahead-of you-plural] to go ahead-of you-plural. You-plural did not defeat those king-plural with your-plural sword-plural and bow-weapon-plural."
+   },
+   "changes": [
+    {
+     "now": "arrived to that region",
+     "reason": "checker:built-in:1 - arrive-A's case frame maps 'in'/'at' to an invalid role; only 'to' resolves to its real destination role (a pattern already flagged in a prior run's skill note). This single preposition fix cascaded to clear 2 errors (the 'arrived' incorrect-usage error and the 'region' unexpected-patient error) AND 3 warnings on the following clause ('fight' x2, 'swords') -- the mis-scoped case frame on 'arrived' had been corrupting how the checker parsed the adjacent 'fight ... with ... swords and ... bows' clause.",
+     "was": "arrived at that region"
+    },
+    {
+     "now": "did not need [to fight]",
+     "reason": "checker:41 - 'have to {Verb}' is disallowed for expressing obligation/necessity; restructured with 'need [to ...]' to keep the negated-necessity meaning (rather than 'must not', which would wrongly imply prohibition). Independent fix.",
+     "was": "did not have to fight"
+    },
+    {
+     "now": "area/region",
+     "reason": "checker:built-in:4 - 'region' is a level 2/3 word; paired with 'area', the same pairing already used in this slice for a region name (Acts 7:4's 'area/region named Mesopotamia'). Independent of the other fixes -- each of the 3 occurrences needed its own pairing.",
+     "was": "region (3 occurrences)"
+    },
+    {
+     "now": "weapon/bows",
+     "reason": "checker:built-in:4 - 'bows' is a level 2/3 word needing a simple/complex pairing; paired with 'weapon'. Independent fix.",
+     "was": "bows"
+    },
+    {
+     "now": "the 2 Amorite kings",
+     "reason": "checker:built-in:7 - the spelled-out adjective 'two' isn't recognized in the ontology; the corpus convention (used elsewhere in this same slice, e.g. '2 Kings 11:7') is to write small cardinal numbers as numerals. Independent fix; clears the verse's last residual warning.",
+     "was": "the two Amorite kings"
+    }
+   ],
+   "note": "The arrived-at/to fix was the biggest single win in this sample: one preposition swap cleared 2 errors and 3 warnings as cascade, because the wrong case frame on 'arrived' had been throwing off how the checker read the following clause. The other 3 fixes (have-to, region pairing x3, bows pairing, two->2) were each independent, one-to-one with their own message. Re-checked: status ok, 0 errors, 0 warnings.",
+   "original_errors": 7,
+   "original_warnings": 4,
+   "ref": "Joshua 24:12",
+   "suggested": "[While your(Israelites') army was traveling toward those people] I(Yahweh) sent insects/hornets [that stung those people]. Those insects caused [those people to leave that area/region] [before you(Israelites) arrived to that area/region]. And those insects/hornets also caused [the 2 Amorite kings to leave that area/region].  You(Israelites) did not need [to fight those people with your(Israelites') swords and your(Israelites') weapon/bows].",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-11T19:09",
+ "systemic_note": "9 of this run's 200 sampled verses (4.5%) carry a capitalization error on a pronoun immediately after a sentence-initial '(imp)' marker (e.g. '(imp) you(people)...' instead of '(imp) You(people)...') -- the '(imp)' tag doesn't count as a word, so the following pronoun is still the sentence's/quote's first word and needs a capital. This is a mechanical, regex-fixable pattern (lowercase pronoun immediately after a sentence- or quote-initial '(imp)') rather than a case-by-case judgment call, and it was undercounted in earlier review passes: the checker nests some of these capitalization messages inside a token's 'pronoun' sub-object rather than its own 'sub_tokens' array, so a walker that only recurses into 'sub_tokens' misses them."
+}

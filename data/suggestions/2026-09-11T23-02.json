@@ -1,0 +1,251 @@
+{
+ "corrections": [
+  {
+   "ai_assist": {
+    "back_translation": "Therefore the LORD said, \"I will destroy people whom I made from the surface of the earth. I will destroy people, and animals, and creatures which move on the ground, and birds which fly in the sky because I am sad because I made them.\"",
+    "check_status": "error",
+    "collapsed_count": 10,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening bracket somewhere in the following sentence.",
+      "rule_id": "clause:syntax",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (destroy and be). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "am"
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of make-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "made-A"
+     },
+     {
+      "label": "error",
+      "message": "Third person pronouns should be replaced with the Noun they represent, e.g., Paul (instead of them).",
+      "rule_id": "pronoun:built-in:0 - Check for invalid stand-alone pronouns",
+      "token": "them"
+     },
+     {
+      "label": "warning",
+      "message": "'them' is not recognized. Consult the How-To document or consider using a different word.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "them"
+     },
+     {
+      "label": "warning",
+      "message": "WARNING: Because this word is not recognized, errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:7 - Check ontology status",
+      "token": "them"
+     }
+    ],
+    "notes": [
+     "Used direct quote brackets [\"...\"] to resolve the say-A and clause boundary errors.",
+     "Replaced 'mankind' and 'men' with 'people' to use recognized vocabulary.",
+     "Replaced 'land-animals' with 'animals'.",
+     "Replaced 'created-A' with 'made-A' to use a level 0/1 verb.",
+     "Replaced 'crawl-A' with 'move-A' to avoid unrecognized verb level.",
+     "Fixed 'am-sad-A' to 'am sad-A' (removing the incorrect hyphen).",
+     "Simplified the final clause to avoid the incorrect use of 'do-A'."
+    ],
+    "phase_1": "Therefore Yahweh said-A, [\"I(Yahweh) will destroy-A people [whom I(Yahweh) made-A] from the surface of the earth. I(Yahweh) will destroy-A people, and animals, and creatures [which move-A on the ground], and birds [which fly-A in the sky] because I(Yahweh) am sad-A [because I(Yahweh) made-A them].\"]"
+   },
+   "changes": [
+    {
+     "now": "all of these people / all of the animals / all of the birds / all of these things",
+     "reason": "checker:35 (P1 Checklist 0.17): 'all' before a determined, non-generic Noun must be 'all of'. Fired 4 times, once per occurrence, and each is an independent instance of the same rule rather than a cascade.",
+     "was": "all these people / all the animals / all the birds / all these things"
+    },
+    {
+     "now": "made/create",
+     "reason": "checker:built-in:4: 'create' is a level-2 Ontology word and cannot stand bare (rule 0.2). /simplification_hints pairs it with the level-0/1 word 'make', so 'make/create' validates while keeping the sense. Occurs twice in the verse; both instances get the same pairing.",
+     "was": "created"
+    },
+    {
+     "now": "am sorry [that ...]",
+     "reason": "checker:built-in:4: 'regret' is level 2. Its Ontology explication is 'X is sorry [that something happened]'; 'is-sorry' as a single hyphenated word is not a recognized entry, so it has to stay as two words with the correct copula (am, matching 1st person 'I(God)').",
+     "was": "regret"
+    }
+   ],
+   "note": "None of the 7 original errors were cascades of one another — the four all-of instances and the two level-2/3 word instances (created x2, regret x1) each needed its own independent fix. The backtranslation still shows a stray “that that” and a number-agreement slip (“creatures ... that lives”) inherited from the original encoding; neither is flagged by the checker, so both are left as pre-existing quirks outside the scope of the flagged errors.",
+   "original_errors": 7,
+   "ref": "Genesis 6:7",
+   "suggested": "So God said, [\"I(God) will destroy all of these people [that I(God) made/created]]. I(God) will destroy all of the animals [that lives on the earth]. I(God) will also destroy all of the birds. I(God) will destroy all of these things [because I(God) am sorry [that I(God) made/created these things]].\"",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "Then Jesus started to speak to those leaders by using stories (parables-A). Jesus said, \"A man planted a garden (vineyard-A). That man built a wall around that garden (vineyard-A). That man dug a hole (pit-A) for a vat (winepress-A). That man built a tower. Then that man rented that garden (vineyard-A) to some workers (farmers-A). And that man went to another country.\"",
+    "check_status": "error",
+    "collapsed_count": 28,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of start-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "started-A"
+     },
+     {
+      "label": "error",
+      "message": "Must use 'start' with another Verb. See P1 Checklist 0.19.",
+      "rule_id": "checker:36 - Cannot use aspect auxilliaries (eg start) without another Verb",
+      "token": "started-A"
+     },
+     {
+      "label": "error",
+      "message": "start-A cannot be used with a same-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Incorrect usage of by-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:2 - Check argument structure/case frame",
+      "token": "by-A"
+     },
+     {
+      "label": "error",
+      "message": "Cannot have multiple verbs in the same clause (speak and use). Check for an unbracketed subordinate clause or consider splitting the sentence.",
+      "rule_id": "checker:5 - Flag two verbs within the same sentence",
+      "token": "using-A"
+     },
+     {
+      "label": "error",
+      "message": "This clause notation is not recognized.",
+      "rule_id": "token:syntax",
+      "token": "(parables-A)"
+     },
+     {
+      "label": "error",
+      "message": "This clause notation is not recognized.",
+      "rule_id": "token:syntax",
+      "token": "(vineyard-A)"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing bracket somewhere in the previous sentence.",
+      "rule_id": "clause:syntax",
+      "token": "]"
+     }
+    ],
+    "notes": [
+     "Replaced 'began-A' with 'started-A' to allow a same-participant patient clause.",
+     "Paired level 2 words: 'stories-A (parables-A)', 'garden-A (vineyard-A)', 'hole-A (pit-A)', 'vat-A (winepress-A)', and 'workers-A (farmers-A)'.",
+     "Replaced 'watchtower' with 'tower-A' since 'watchtower' is not in the ontology.",
+     "Corrected the quote syntax by placing the opening bracket before the opening quote."
+    ],
+    "phase_1": "Then-A Jesus started-A [to speak-A to those leaders by-A using-A stories-A (parables-A)]. Jesus said-A, [\"A man planted-A a garden-A (vineyard-A). That man built-A a wall-A around-A that garden-A (vineyard-A). That man dug-A a hole-A (pit-A) for-A a vat-A (winepress-A). That man built-A a tower-A. Then-A that man rented-A that garden-A (vineyard-A) to-A some workers-A (farmers-A). And that man went-A to-A another country-A.\"]"
+   },
+   "changes": [
+    {
+     "now": "a place [that people squeeze fruit/grapes in [in-order-to make wine]]",
+     "reason": "checker:32: 'where' cannot be a relativizer; rewrite as 'the place [that ... <adposition>]' with the preposition moved to the end of the clause. This single fix also cleared 3 cascade errors on 'built' (checker:built-in:1) — the malformed where-clause was being misread as a patient clause on the preceding verb, so 'build' looked like it was used with an impossible different-participant patient clause. Verified by isolating the clause and re-checking before and after.",
+     "was": "a place [where people squeeze fruit/grapes [in-order-to make wine]]"
+    },
+    {
+     "now": "story/parable",
+     "reason": "checker:built-in:4: 'parable' is level 2. /simplification_hints gives the pairing 'story' (or 'lesson'); 'story/parable' validates and keeps the specific sense.",
+     "was": "parable"
+    },
+    {
+     "now": "stories/parables",
+     "reason": "checker:built-in:4: same rule and pairing as above, applied to the plural occurrence earlier in the verse.",
+     "was": "parables"
+    }
+   ],
+   "note": "3 of the 6 original errors (both built-in:1 messages on ‘built’ plus the message on the following ‘[’) were pure cascade from the where-relativizer fault, confirmed by isolating that one clause and re-checking — they disappeared with no change to ‘build’ itself. The other 3 (parable, parables, and the where violation itself) were independent.",
+   "original_errors": 6,
+   "ref": "Mark 12:1",
+   "suggested": "(title) Jesus tells a story/parable [that is about evil people [who grow crops]]. (paragraph) Then Jesus began telling stories/parables to the people _frameInferable. Jesus said, [\"A certain man planted a garden of fruit/grapes]. And that man built a wall-B around that garden of fruit/grapes. And that man built a place [that people _generic squeeze fruit/grapes _generic in [in-order-to make wine _generic]]. And that man built a tower [that people _generic were able [to watch the garden of fruit/grapes] at]. Then that man rented that garden of fruit/grapes to people [who grow crops]. And that man traveled to a place [that was far-away-from that place].",
+   "suggested_status": "ok"
+  },
+  {
+   "ai_assist": {
+    "back_translation": "I pray that that the LORD will cause each of you(Ruth, Orpah) to find rest inside the house of another husband. Then Naomi kissed them(Ruth, Orpah). And they(Ruth, Orpah) cried loudly.",
+    "check_status": "error",
+    "collapsed_count": 10,
+    "messages": [
+     {
+      "label": "error",
+      "message": "Incorrect usage of pray-A. Check other errors and warnings for more information, and consult the Ontology.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "pray-A"
+     },
+     {
+      "label": "error",
+      "message": "pray-A cannot be used with a different-participant patient clause. Consult the Verb's Theta Grid usage.",
+      "rule_id": "checker:built-in:1 - Check Verb argument structure/case frame",
+      "token": "["
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "you(Ruth"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "Orpah)"
+     },
+     {
+      "label": "warning",
+      "message": "The editor cannot determine which part of speech this word is, so some errors and warnings within the same clause may not be accurate.",
+      "rule_id": "checker:built-in:8 - Check for words with ambiguous parts of speech",
+      "token": "inside-A"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "them(Ruth"
+     },
+     {
+      "label": "error",
+      "message": "Missing an opening parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "Orpah)"
+     },
+     {
+      "label": "error",
+      "message": "Missing a closing parenthesis.",
+      "rule_id": "token:syntax",
+      "token": "they(Ruth"
+     }
+    ],
+    "notes": [
+     "Changed 'home' to 'house-A' as 'home' is not in the TBTA ontology.",
+     "Changed 'in' to 'inside-A' to match ontology senses.",
+     "Fixed the missing spaces after commas in the parenthetical referents: 'you(Ruth, Orpah)', 'them(Ruth, Orpah)', 'they(Ruth, Orpah)'.",
+     "Changed 'wept-A' to 'cried-A' because 'weep' is not a standard level 0/1 ontology word, whereas 'cry-A' is."
+    ],
+    "phase_1": "I(Naomi) pray-A [that Yahweh will cause [each of you(Ruth, Orpah) to find-A rest-A inside-A the house-A of another husband-A]]. Then Naomi kissed-A them(Ruth, Orpah). And they(Ruth, Orpah) cried-A loudly-A."
+   },
+   "changes": [
+    {
+     "now": "you(women)",
+     "reason": "token:syntax + checker:built-in:2: a multi-word referent tag containing a bare preposition ('daughters in law') is mis-parsed — the checker reads the 'in' inside the parentheses as a preposition splitting the tag, producing 'missing closing/opening parenthesis' errors plus an 'in-A' case-frame error. Replacing the referent with a single level-0/1 noun ('women') that still distinguishes the two participants clears all 3 messages per occurrence (6 total across the 2 occurrences in this verse) with no loss of meaning, since the referent is only a disambiguation tag, not the visible text.",
+     "was": "you(daughters in law)"
+    }
+   ],
+   "note": "All 6 errors were the same fault (3 messages × 2 occurrences of the same malformed referent tag), so this is really one fix applied twice rather than 6 independent problems. Worth flagging as systemic: the AI-assist draft for this same verse (see ai_assist below) made the identical mistake with a different multi-name referent, ‘you(Ruth, Orpah)’, suggesting this is a model-wide blind spot, not a one-off.",
+   "original_errors": 6,
+   "ref": "Ruth 1:9",
+   "suggested": "I(Naomi) hope [that Yahweh will give peace to you(women) [by giving new husbands to you(women)]].\" Then Naomi kissed Naomi's daughters in law. Then the daughters in law cried loudly.",
+   "suggested_status": "ok"
+  }
+ ],
+ "date": "2026-09-11T23:02",
+ "systemic_note": "Multi-word pronoun-referent tags that embed a preposition or a comma-separated name list (e.g. \"(daughters in law)\", \"(Ruth, Orpah)\") break the parenthesis parser and cascade into spurious case-frame errors. It showed up independently in both the hand-reviewed fix and the AI-assist model's own draft for Ruth 1:9, so it looks like a shared blind spot rather than a one-off typo — worth a blanket rule: referent tags should always be a single level-0/1 token (or an explicit list without embedded prepositions)."
+}
