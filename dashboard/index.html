@@ -4152,7 +4152,7 @@ body{grid-template-columns:262px minmax(0,1fr)}
     var box=document.createElement("div");box.id="x3-new";
     var rows=D.rows,cnt={},ai={},db={};
     rows.forEach(function(r){cnt[r.cls]=(cnt[r.cls]||0)+1;ai[r.ai]=(ai[r.ai]||0)+1;db[r.db]=(db[r.db]||0)+1;});
-    var sum=document.createElement("div");sum.className="rc";
+    var sum=document.createElement("div");sum.style.cssText="margin:0 0 16px";
     sum.innerHTML='<div class="rc-v">30 pilot verses, generated blind</div>'+
       '<div class="rc-d">An AI agent wrote each Phase 1 from the Phase 2 tree alone. It did not see the NIV or the Phase 1 in the database. Each text was then run through <code>/check</code> and the back-translations were compared and classified. The first 10 verses were regenerated this way, and the earlier non-blind versions are discarded. Set 1 (the first 10) was then run again with the updated skill; the comparison is below.</div>'+
       '<div class="rc-h" style="margin-top:8px">'+
